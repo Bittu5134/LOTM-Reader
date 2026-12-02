@@ -6,18 +6,30 @@
 
   // State
   let activeId = $state("");
+  let ratioytUrl = $state("https://ratioyt.bittu.dev/");
   let rulesModal: HTMLDialogElement;
 
   const BANNERS = [
-    { id: "discord", weight: 4 },
-    { id: "github", weight: 1 },
-    { id: "donate", weight: 3 },
+    { id: "ratioyt", weight: 45 },
+    { id: "donate", weight: 30 },
+    { id: "discord", weight: 15 },
+    { id: "orv", weight: 4 },
+    { id: "download", weight: 2 },
+    { id: "github", weight: 2 },
     { id: "keybinds", weight: 1 },
     { id: "formatting", weight: 1 },
-    { id: "download", weight: 2 },
-    { id: "orv", weight: 1 },
     { id: "none", weight: 0 },
   ];
+
+  function getRatioYTUrl(ua: string) {
+    if (/Firefox/i.test(ua)) {
+      return "https://addons.mozilla.org/en-US/firefox/addon/ratioyt/";
+    }
+    if (/Chrome/i.test(ua)) {
+      return "https://chromewebstore.google.com/detail/ratioyt/ibdoandiabkbigbpjmlgpmndndnjnjkm";
+    }
+    return "https://ratioyt.bittu.dev/";
+  }
 
   function getWeightedBanner() {
     const totalWeight = BANNERS.reduce((sum, item) => sum + item.weight, 0);
@@ -30,9 +42,19 @@
     return BANNERS[0].id;
   }
 
-$effect(() => {
-    const _ = page.url.href; 
-    activeId = getWeightedBanner();
+  $effect(() => {
+    const _ = page.url.href;
+    const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
+    const isMobile =
+      /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua);
+
+    ratioytUrl = getRatioYTUrl(ua);
+
+    let picked: string;
+    do {
+      picked = getWeightedBanner();
+    } while (isMobile && (picked === "ratioyt" || picked === "keybinds"));
+    activeId = picked;
   });
 </script>
 
@@ -41,9 +63,14 @@ $effect(() => {
     class="flex justify-center pb-8 px-4 opacity-75 hover:opacity-100 transition-all duration-300"
   >
     <div
-      class="w-full max-w-3xl rounded-box border border-amber-50/10 bg-base-200 p-5"
+      class="w-full max-w-3xl rounded-box border bg-base-200 p-5 {activeId ===
+      'ratioyt'
+        ? 'border-red-500/40 shadow-sm shadow-red-500/10'
+        : 'border-amber-50/10'}"
     >
-      {#if activeId === "discord"}
+      {#if activeId === "ratioyt"}
+        {@render ratioytBanner()}
+      {:else if activeId === "discord"}
         {@render discordBanner()}
       {:else if activeId === "github"}
         {@render githubBanner()}
@@ -375,5 +402,54 @@ $effect(() => {
     >
       Read ORV
     </a>
+  </div>
+{/snippet}
+
+{#snippet ratioytBanner()}
+  <div
+    class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6"
+  >
+    <div class="text-center md:text-left min-w-0 flex-1">
+      <div
+        class="flex flex-wrap items-center justify-center md:justify-start gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2 py-0.5 rounded-full bg-red-500/15 text-red-500 border border-red-500/35 text-[11px] font-bold uppercase tracking-wide"
+        >
+          by Bittu
+        </span>
+        <p class="text-base font-bold">
+          Tired of YouTube clickbait? Try RatioYT!
+        </p>
+      </div>
+      <p class="text-sm opacity-70 mt-1">
+        See like/dislike ratios directly on video cards and filter out low-rated
+        videos.
+      </p>
+    </div>
+
+    <div class="flex items-center gap-3.5 shrink-0">
+      <a
+        href={ratioytUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-sm bg-red-600 hover:bg-red-700 text-white border-0 uppercase font-bold whitespace-nowrap"
+      >
+        Get RatioYT
+      </a>
+      <a
+        href="https://ratioyt.bittu.dev/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="RatioYT Website"
+        class="shrink-0 hover:opacity-85 transition-opacity"
+      >
+        <img
+          src="https://ratioyt.bittu.dev/logo.png"
+          alt="RatioYT logo"
+          class="w-12 h-12 object-contain"
+        />
+      </a>
+    </div>
   </div>
 {/snippet}
