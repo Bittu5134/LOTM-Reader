@@ -62,3 +62,13 @@ hr::after {
   border-radius: 1em;
   font-size: 1.5rem;
 }
+
+.chapter-content .listen-current {
+  background-color: oklch(0.78 0.11 85 / 0.38);
+  background-color: color-mix(in oklch, var(--color-primary) 36%, transparent);
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  scroll-margin-top: 5.5rem;
+  scroll-margin-bottom: 8rem;
+}
