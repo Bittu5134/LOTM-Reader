@@ -1,0 +1,12 @@
+{
+  "name": "lotm-reader-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test images.test.mjs",
+    "images:optimize": "node images.mjs optimize",
+    "images:epub": "node images.mjs epub"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "sharp": "0.34.5" }
+}

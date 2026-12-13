@@ -12,7 +12,7 @@
     <figure class="md:w-80 w-60 rounded-2xl cursor-pointer">
       <enhanced:img
         src={imgLOTM}
-        alt="Lord of the Mysteries Book Cover"
+        alt="Portada de Lord of the Mysteries"
         fetchpriority="high"
       />
     </figure>
@@ -32,7 +32,7 @@
     <figure class="md:w-80 w-60 rounded-2xl">
       <enhanced:img
         src={imgCOI}
-        alt="Conspiracy of the Infinite Book Cover"
+        alt="Portada de Circle of Inevitability"
         fetchpriority="high"
       />
     </figure>

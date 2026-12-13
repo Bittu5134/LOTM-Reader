@@ -288,7 +288,7 @@ em em em em {
 }
 
 q {
-  quotes: "ΓÇ£" "ΓÇ¥" "ΓÇÿ" "ΓÇÖ";
+  quotes: "«" "»" "“" "”";
 }
 
 @media screen {
@@ -353,6 +353,16 @@ h4,
 h5,
 h6 {
   border-bottom: none;
+}
+
+.subchapter-title {
+  font-size: 1.25em;
+  width: auto;
+  max-width: 90%;
+  margin: 1.8em auto 1em auto;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid currentColor;
+  opacity: 0.9;
 }
 
 p {

@@ -123,7 +123,7 @@
       ? 'sticky top-0'
       : 'relative'}"
   >
-    <div class="tooltip tooltip-bottom" data-tip="Home (H)">
+    <div class="tooltip tooltip-bottom" data-tip="Inicio (H)">
       <a
         href="/book/{bookSlug}"
         class="btn btn-ghost btn-sm btn-square rounded-btn"
@@ -132,7 +132,7 @@
       </a>
     </div>
 
-    <div class="tooltip tooltip-bottom" data-tip="Comments (C)">
+    <div class="tooltip tooltip-bottom" data-tip="Comentarios (C)">
       <button
         onclick={() => {
           if (typeof window !== "undefined") {
@@ -148,14 +148,14 @@
       </button>
     </div>
 
-    <div class="tooltip tooltip-bottom" data-tip="Table of Contents (T)">
+    <div class="tooltip tooltip-bottom" data-tip="Índice (T)">
       <button onclick={openTOC} class="btn btn-outline btn-sm rounded-btn">
         <Icon icon="lucide:table-of-contents" class="size-5" />
-        <span class="hidden sm:inline">Contents</span>
+        <span class="hidden sm:inline">Índice</span>
       </button>
     </div>
 
-    <div class="tooltip tooltip-bottom" data-tip="Edit (E)">
+    <div class="tooltip tooltip-bottom" data-tip="Editar (E)">
       <button
         onclick={openEdit}
         class="btn btn-ghost btn-sm btn-square rounded-btn"
@@ -164,7 +164,7 @@
       </button>
     </div>
 
-    <div class="tooltip tooltip-bottom" data-tip="Settings (S)">
+    <div class="tooltip tooltip-bottom" data-tip="Ajustes (S)">
       <button
         onclick={openSettings}
         class="btn btn-ghost btn-sm btn-square rounded-btn"
@@ -190,7 +190,7 @@
       class="sticky top-0 z-10 bg-base-100/95 backdrop-blur border-b border-base-content/10 p-4 space-y-3"
     >
       <div class="flex justify-between items-center">
-        <h3 class="font-bold text-lg text-primary">Contents</h3>
+        <h3 class="font-bold text-lg text-primary">Índice</h3>
         <form method="dialog">
           <button class="btn btn-sm btn-circle btn-ghost">✕</button>
         </form>
@@ -199,7 +199,7 @@
         <input
           type="search"
           bind:value={navState.searchQuery}
-          placeholder="Search..."
+          placeholder="Buscar..."
           class="input input-bordered input-sm grow rounded-btn focus:input-primary"
         />
         <select
@@ -238,12 +238,12 @@
       class="flex justify-between items-center mb-6 border-b border-base-content/10 pb-4"
     >
       <h3 class="font-bold text-lg flex items-center gap-2 text-primary">
-        <Icon icon="material-symbols:settings-outline-rounded" /> Settings
+        <Icon icon="material-symbols:settings-outline-rounded" /> Ajustes
       </h3>
       <div class="flex gap-2">
         <button
           class="btn btn-xs btn-ghost text-error rounded-btn"
-          onclick={() => prefs.reset()}>Reset</button
+          onclick={() => prefs.reset()}>Restablecer</button
         >
         <form method="dialog">
           <button class="btn btn-sm btn-circle btn-ghost">✕</button>
@@ -254,23 +254,23 @@
     <div class="grid md:grid-cols-2 gap-8">
       <div class="space-y-4">
         <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Appearance
+          Apariencia
         </h4>
 
         <div class="form-control">
-          <label class="label"><span class="label-text">Theme</span></label>
+          <label class="label"><span class="label-text">Tema</span></label>
           <select
             class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
             bind:value={prefs.config.theme}
           >
-            <optgroup label="Recommended">
+            <optgroup label="Recomendados">
               {#each PRIORITY_THEMES as t}
                 <option value={t}
                   >{t.charAt(0).toUpperCase() + t.slice(1)}</option
                 >
               {/each}
             </optgroup>
-            <optgroup label="Other Themes">
+            <optgroup label="Otros temas">
               {#each MISC_THEMES as t}
                 <option value={t}
                   >{t.charAt(0).toUpperCase() + t.slice(1)}</option
@@ -281,17 +281,17 @@
         </div>
 
         <div class="form-control">
-          <label class="label"><span class="label-text">Font</span></label>
+          <label class="label"><span class="label-text">Fuente</span></label>
           <select
             class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
             bind:value={prefs.config.font}
           >
-            <optgroup label="Book Fonts">
+            <optgroup label="Fuentes de libro">
               {#each BOOK_FONTS as f}
                 <option value={f} style="font-family: {f}">{f}</option>
               {/each}
             </optgroup>
-            <optgroup label="System Fonts">
+            <optgroup label="Fuentes del sistema">
               {#each SYSTEM_FONTS as f}
                 <option value={f} style="font-family: {f}">{f}</option>
               {/each}
@@ -306,18 +306,18 @@
               class="toggle toggle-primary toggle-sm"
               bind:checked={prefs.config.solidBackground}
             />
-            <span class="label-text">Solid Background</span>
+            <span class="label-text">Fondo sólido</span>
           </label>
         </div>
       </div>
 
       <div class="space-y-4">
         <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Readability
+          Legibilidad
         </h4>
         <div class="grid grid-cols-2 gap-4">
           <div class="form-control">
-            <label class="label text-xs">Size ({prefs.config.fontSize}px)</label
+            <label class="label text-xs">Tamaño ({prefs.config.fontSize}px)</label
             >
             <input
               type="range"
@@ -329,7 +329,7 @@
           </div>
           <div class="form-control">
             <label class="label text-xs"
-              >Height ({prefs.config.lineHeight})</label
+              >Interlineado ({prefs.config.lineHeight})</label
             >
             <input
               type="range"
@@ -342,7 +342,7 @@
           </div>
         </div>
         <div class="form-control">
-          <label class="label text-xs">Weight ({prefs.config.fontWeight})</label
+          <label class="label text-xs">Grosor ({prefs.config.fontWeight})</label
           >
           <input
             type="range"
@@ -373,7 +373,7 @@
                 class="toggle toggle-primary toggle-sm"
                 bind:checked={prefs.config.indent}
               />
-              <span class="label-text">Indent Paragraphs</span>
+              <span class="label-text">Sangría en párrafos</span>
             </label>
           </div>
           <div class="form-control">
@@ -383,21 +383,21 @@
                 class="toggle toggle-secondary toggle-sm"
                 bind:checked={prefs.config.hyphens}
               />
-              <span class="label-text">Auto-Hyphenation</span>
+              <span class="label-text">Guiones automáticos</span>
             </label>
           </div>
         </div>
 
         <div class="divider my-2"></div>
         <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Interface
+          Interfaz
         </h4>
 
         <button
           class="btn btn-outline btn-primary btn-sm w-full rounded-btn"
           onclick={toggleFullscreen}
         >
-          <Icon icon="material-symbols:fullscreen" class="size-5" /> Toggle Fullscreen
+          <Icon icon="material-symbols:fullscreen" class="size-5" /> Pantalla completa
         </button>
 
         <div class="flex flex-col gap-1">
@@ -408,7 +408,7 @@
                 class="toggle toggle-sm toggle-accent"
                 bind:checked={prefs.config.navbarSticky}
               />
-              <span class="label-text">Sticky Navbar</span>
+              <span class="label-text">Barra fija</span>
             </label>
           </div>
           <div class="form-control">
@@ -418,7 +418,7 @@
                 class="toggle toggle-sm toggle-accent"
                 bind:checked={prefs.config.navbarVisible}
               />
-              <span class="label-text">Show Navbar</span>
+              <span class="label-text">Mostrar barra</span>
             </label>
           </div>
           <div class="form-control">
@@ -428,7 +428,7 @@
                 class="toggle toggle-sm toggle-accent"
                 bind:checked={prefs.config.showBottomBanner}
               />
-              <span class="label-text">Info Banner</span>
+              <span class="label-text">Banner informativo</span>
             </label>
           </div>
           <div class="form-control">
@@ -438,14 +438,14 @@
                 class="toggle toggle-sm toggle-accent"
                 bind:checked={prefs.config.showComments}
               />
-              <span class="label-text">Show Comments</span>
+              <span class="label-text">Ver comentarios</span>
             </label>
           </div>
         </div>
       </div>
     </div>
   </div>
-  <form method="dialog" class="modal-backdrop"><button>close</button></form>
+  <form method="dialog" class="modal-backdrop"><button>cerrar</button></form>
 </dialog>
 
 <dialog bind:this={modals.edit} class="modal modal-bottom sm:modal-middle">
@@ -455,25 +455,25 @@
         >✕</button
       >
     </form>
-    <h3 class="font-bold text-lg mb-4 text-primary">Contribute</h3>
+    <h3 class="font-bold text-lg mb-4 text-primary">Contribuir</h3>
     <div class="flex flex-col gap-3">
       <a
-        href="https://github.com/Bittu5134/LOTM-Reader/blob/main/contributing.md"
+        href="https://github.com/TFoolOne/LOTM-Reader/blob/main/contributing.md"
         target="_blank"
         class="btn btn-outline btn-primary w-full rounded-btn"
       >
-        <Icon icon="mdi:book-open-page-variant" class="size-5 mr-2" /> Read Guide
+        <Icon icon="mdi:book-open-page-variant" class="size-5 mr-2" /> Leer guía
       </a>
       <a
-        href="https://github.com/Bittu5134/LOTM-Reader/blob/main/chapters/{bookSlug}/{navState.selectedTL}/{readerState.ch_meta.slug
+        href="https://github.com/TFoolOne/LOTM-Reader/blob/main/chapters/{bookSlug}/{navState.selectedTL}/{readerState.ch_meta.slug
           .toString()
           .padStart(4, '0')}.md"
         target="_blank"
         class="btn btn-secondary w-full rounded-btn"
       >
-        <Icon icon="mdi:github" class="size-5 mr-2" /> Edit this chapter on Github
+        <Icon icon="mdi:github" class="size-5 mr-2" /> Editar este capítulo en GitHub
       </a>
     </div>
   </div>
-  <form method="dialog" class="modal-backdrop"><button>close</button></form>
+  <form method="dialog" class="modal-backdrop"><button>cerrar</button></form>
 </dialog>

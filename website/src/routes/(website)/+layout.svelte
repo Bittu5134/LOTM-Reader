@@ -27,23 +27,23 @@
   <title>LOTM-Reader</title>
   <meta
     name="description"
-    content="The Fool that doesn’t belong to this era, the mysterious ruler above the gray fog..."
+    content="El Loco que no pertenece a esta era; el gobernante misterioso sobre la niebla gris…"
   />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="LOTM-Reader" />
   <meta
     property="og:description"
-    content="The Fool that doesn’t belong to this era, the mysterious ruler above the gray fog; the King of Yellow and Black who wields good luck…"
+    content="El Loco que no pertenece a esta era; el gobernante misterioso sobre la niebla gris; el Rey del Amarillo y Negro que ejerce la buena suerte…"
   />
-  <meta property="og:image" content="http://beyonder.pages.dev{imgMeta}" />
+  <meta property="og:image" content={imgMeta} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LOTM-Reader" />
   <meta
     name="twitter:description"
-    content="The Fool that doesn’t belong to this era, the mysterious ruler above the gray fog; the King of Yellow and Black who wields good luck…"
+    content="El Loco que no pertenece a esta era; el gobernante misterioso sobre la niebla gris; el Rey del Amarillo y Negro que ejerce la buena suerte…"
   />
-  <meta name="twitter:image" content="http://beyonder.pages.dev{imgMeta}" />
+  <meta name="twitter:image" content={imgMeta} />
 </svelte:head>
 
 <div class="fixed inset-0 -z-10 overflow-hidden">
@@ -57,7 +57,7 @@
     <button
       onclick={handleBack}
       class="btn btn-circle btn-ghost bg-base-300/50 backdrop-blur-md hover:bg-base-300 transition-all shadow-lg"
-      aria-label="Go back"
+      aria-label="Volver"
     >
       <Icon icon="material-symbols:arrow-back-rounded" class="size-6" />
     </button>

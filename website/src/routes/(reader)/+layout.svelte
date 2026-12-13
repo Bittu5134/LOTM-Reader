@@ -55,7 +55,7 @@
     }
 
     reset() {
-      if (confirm("Reset settings?")) {
+      if (confirm("¿Restablecer los ajustes del lector?")) {
         this.config = {
           theme: "sunset",
           font: "Alegreya",
@@ -149,7 +149,7 @@
     if (!id || id <= 0) return;
     try {
       const res = await fetch(
-        `https://api.github.com/repos/bittu5134/lotm-reader/discussions/${id}`
+        `https://api.github.com/repos/TFoolOne/LOTM-Reader/discussions/${id}`
       );
       if (!res.ok) return;
       const data = await res.json();
@@ -274,7 +274,6 @@
         commentsOpen = false;
         giscusStatus = "idle";
         commentCount = null;
-        fetchCommentCount(id);
       }
     }
 
@@ -291,7 +290,7 @@
 
   // 2. Derive values from URL position
   const bookSlug = $derived(pathSegments[1] ?? "lotm");
-  const currentTL = $derived(pathSegments[2] ?? "webnovel");
+  const currentTL = $derived(pathSegments[2] ?? (bookSlug === "lotm" ? "gapmoe" : "skynovels"));
   const currentChapter = $derived(Number(pathSegments[3]) || 1);
 
   // Derive chapter metadata directly from meta.json based on URL (ensuring SSR & crawler accuracy)
@@ -315,7 +314,7 @@
     (bookData as any)[bookSlug]?.[currentTL]?.length ?? 1
   );
 
-  let navState = $state({ searchQuery: "", selectedTL: "webnovel" });
+  let navState = $state({ searchQuery: "", selectedTL: "gapmoe" });
 
   // 4. Sync internal state with URL
   $effect(() => {
@@ -448,14 +447,14 @@
 
 <svelte:head>
   <title>{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}</title>
-  <meta name="description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <meta name="description" content={`Lee ${bookSlug.toUpperCase()} Capítulo ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online en español.`} />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="LOTM Reader" />
   <meta property="og:title" content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}" />
-  <meta property="og:description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <meta property="og:description" content={`Lee ${bookSlug.toUpperCase()} Capítulo ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online en español.`} />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}" />
-  <meta name="twitter:description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <meta name="twitter:description" content={`Lee ${bookSlug.toUpperCase()} Capítulo ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online en español.`} />
 </svelte:head>
 
 <svelte:window onkeydown={handleKeydown} />
@@ -494,14 +493,14 @@
             ? `/book/${bookSlug}` 
             : `/read/${bookSlug}/${navState.selectedTL}/${currentChapter - 1}${commentsOpen ? '?comments=1' : ''}`}
         class="btn btn-soft btn-sm gap-2"
-        aria-label={currentChapter <= 1 ? "Go Home" : "Previous Chapter"}
+        aria-label={currentChapter <= 1 ? "Ir al inicio" : "Capítulo anterior"}
       >
         <Icon icon={currentChapter <= 1 ? "iconamoon:home-light" : "mage:previous"} class="size-5" />
-        <span class="hidden sm:inline">{currentChapter <= 1 ? "Home" : "Prev"}</span>
+        <span class="hidden sm:inline">{currentChapter <= 1 ? "Inicio" : "Anterior"}</span>
       </a>
 
       <span class="text-xs font-mono font-bold opacity-50 tracking-wider">
-        CH. {chapterSlug}
+        CAP. {chapterSlug}
       </span>
 
       <a
@@ -509,10 +508,10 @@
             ? `/book/${bookSlug}`
             : `/read/${bookSlug}/${navState.selectedTL}/${currentChapter + 1}${commentsOpen ? '?comments=1' : ''}`}
         class="btn btn-soft btn-sm gap-2"
-        aria-label={currentChapter >= totalChapters ? "Go Home" : "Next Chapter"}
-        data-sveltekit-preload-data="viewport"
+        aria-label={currentChapter >= totalChapters ? "Ir al inicio" : "Capítulo siguiente"}
+        data-sveltekit-preload-data="hover"
       >
-        <span class="hidden sm:inline">{currentChapter >= totalChapters ? "Home" : "Next"}</span>
+        <span class="hidden sm:inline">{currentChapter >= totalChapters ? "Inicio" : "Siguiente"}</span>
         <Icon icon={currentChapter >= totalChapters ? "iconamoon:home-light" : "mage:next"} class="size-5" />
       </a>
     </div>
@@ -534,8 +533,8 @@
           <Icon icon="iconamoon:comment-bold" class="size-6" />
           <span>
             {commentCount !== null && commentCount > 0
-              ? `Show Comments (${commentCount})`
-              : "Show Comments"}
+              ? `Mostrar comentarios (${commentCount})`
+              : "Mostrar comentarios"}
           </span>
         </button>
       </div>
@@ -547,10 +546,10 @@
           </div>
           <div class="space-y-2 max-w-lg mx-auto text-center">
             <h3 class="text-xl md:text-2xl font-bold text-warning tracking-wide">
-              Comments Rate Limit Exceeded
+              Límite de peticiones de comentarios superado
             </h3>
             <p class="text-sm md:text-base opacity-90 leading-relaxed font-medium">
-              GitHub Giscus rate limit has been reached for anonymous requests. Log in with your GitHub account to use your personal quota, or open the discussion page directly:
+              GitHub Giscus alcanzó el límite para usuarios anónimos. Inicia sesión con tu cuenta de GitHub o abre las discusiones del repositorio:
             </p>
           </div>
           <div class="mt-2 flex flex-col sm:flex-row flex-wrap gap-3 justify-center items-center w-full max-w-md mx-auto">
@@ -561,16 +560,16 @@
               class="w-full sm:w-auto min-h-[52px] py-3.5 px-6 btn btn-warning rounded-xl text-base font-bold flex items-center justify-center gap-2 shadow-md hover:scale-[1.02] active:scale-95 transition-all"
             >
               <Icon icon="material-symbols:login-rounded" class="size-5" />
-              <span>Log In to View Comments</span>
+              <span>Iniciar sesión para comentar</span>
             </a>
             <a
-              href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
+              href={`https://github.com/TFoolOne/LOTM-Reader/discussions`}
               target="_blank"
               rel="noopener noreferrer"
               class="w-full sm:w-auto min-h-[52px] py-3.5 px-6 btn btn-outline btn-warning rounded-xl text-base font-bold flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 transition-all"
             >
               <Icon icon="material-symbols:open-in-new" class="size-5" />
-              <span>Open Discussion Page</span>
+              <span>Abrir Discusiones</span>
             </a>
           </div>
         </div>
@@ -581,8 +580,8 @@
               <Icon icon="iconamoon:info-circle-bold" class="size-6" />
             </div>
             <div>
-              <h4 class="text-sm md:text-base font-bold">Having trouble loading comments?</h4>
-              <p class="text-xs md:text-sm opacity-75">Log in via GitHub or open the discussion page directly.</p>
+              <h4 class="text-sm md:text-base font-bold">¿Problemas al cargar los comentarios?</h4>
+              <p class="text-xs md:text-sm opacity-75">Inicia sesión con GitHub o abre las discusiones directamente.</p>
             </div>
           </div>
           <div class="flex flex-col sm:flex-row gap-2.5 w-full sm:w-auto flex-shrink-0">
@@ -593,16 +592,16 @@
               class="min-h-[48px] py-3 px-5 btn btn-primary rounded-xl text-xs md:text-sm font-bold flex items-center justify-center gap-1.5 shadow-sm hover:scale-[1.02] active:scale-95 transition-all"
             >
               <Icon icon="material-symbols:login-rounded" class="size-5" />
-              <span>Log In</span>
+              <span>Iniciar sesión</span>
             </a>
             <a
-              href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
+              href={`https://github.com/TFoolOne/LOTM-Reader/discussions`}
               target="_blank"
               rel="noopener noreferrer"
               class="min-h-[48px] py-3 px-5 btn btn-outline btn-primary rounded-xl text-xs md:text-sm font-bold flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-95 transition-all"
             >
               <Icon icon="material-symbols:open-in-new" class="size-5" />
-              <span>Open Discussion</span>
+              <span>Abrir Discusión</span>
             </a>
           </div>
         </div>
@@ -612,19 +611,18 @@
         <div>
           <Giscus
             id="comments-giscus"
-            repo="bittu5134/lotm-reader"
-            repoId="R_kgDORObHsw"
+            repo="TFoolOne/LOTM-Reader"
+            repoId="R_kgDOWOVhsw"
             category={bookSlug.toUpperCase()}
-            categoryId={bookSlug === "LOTM"
-              ? "DIC_kwDORObHs84C2RKd"
-              : "DIC_kwDORObHs84C2RKe"}
-            mapping="number"
-            term={String(githubID)}
+            categoryId={bookSlug === "lotm"
+              ? "DIC_kwDOWOVhs84DNZZz"
+              : "DIC_kwDOWOVhs84DNZZy"}
+            mapping="pathname"
             reactionsEnabled="1"
             emitMetadata="1"
             inputPosition="top"
             theme={getGiscusTheme(prefs.config.theme)}
-            lang="en"
+            lang="es"
             loading="lazy"
           />
         </div>

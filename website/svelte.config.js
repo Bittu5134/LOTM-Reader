@@ -20,6 +20,7 @@ const config = {
       concurrency: 5,
       crawl: true,
       handleHttpError: "warn",
+      handleUnseenRoutes: "ignore",
     },
 
     alias: {

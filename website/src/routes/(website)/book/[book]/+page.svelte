@@ -10,7 +10,7 @@
     lotm: {
       title: "Lord of the Mysteries",
       author: "Cuttlefish That Loves Diving",
-      synopsis: `With the rising tide of steam power and machinery, who can come close to being a Beyonder? Shrouded in the fog of history and darkness, who or what is the lurking evil that murmurs into our ears? \n\n Waking up to be faced with a string of mysteries, Zhou Mingrui finds himself reincarnated as Klein Moretti in an alternate Victorian era world where he sees a world filled with machinery, cannons, dreadnoughts, airships, difference machines, as well as Potions, Divination, Hexes, Tarot Cards, Sealed Artifacts…\n\nThe Light continues to shine but mystery has never gone far. Follow Klein as he finds himself entangled with the Churches of the world—both orthodox and unorthodox—while he slowly develops newfound powers thanks to the Beyonder potions.\n\nLike the corresponding tarot card, The Fool, which is numbered 0—a number of unlimited potential—this is the legend of "The Fool."`,
+      synopsis: `Con la marea creciente del vapor y la maquinaria, ¿quién puede acercarse a ser un beyonder? Envuelto en la niebla de la historia y la oscuridad, ¿qué mal acecha y susurra al oído?\n\nAl despertar frente a una cadena de misterios, Zhou Mingrui descubre que ha transmigrado al cuerpo de Klein Moretti en un mundo de estética victoriana repleto de maquinaria, cañones, acorazados, dirigibles, máquinas diferenciales, así como pociones, adivinación, maldiciones, cartas del Tarot y artefactos sellados…\n\nLa luz sigue brillando, pero el misterio nunca se ha alejado. Sigue a Klein mientras se ve envuelto entre las Iglesias ortodoxas y ocultas y desarrolla poco a poco nuevos poderes gracias a las pociones beyonder.\n\nComo la carta del Tarot correspondiente, El Loco —numerada con el 0, cifra de potencial ilimitado—, esta es la leyenda de «El Loco».`,
       title_accent: "text-default",
       button_primary: "btn-accent",
       button_secondary: "btn-info",
@@ -22,7 +22,7 @@
       title: "Circle of Inevitability",
       author: "Cuttlefish That Loves Diving",
       synopsis:
-        "Nature is unkind: It treats all things impartially. Circle of Inevitability is the second book of the Mysteries Series, sequel to the Lord of Mysteries.",
+        "La naturaleza es implacable: trata a todas las cosas con imparcialidad. El Círculo de la Inevitabilidad es el segundo libro de la saga Lord of the Mysteries, continuación directa de su historia.",
       title_accent: "text-primary",
       button_primary: "btn-secondary",
       button_secondary: "btn-primary",
@@ -38,9 +38,16 @@
 
   // State
   let searchQuery = $state("");
-  let selectedTL = $state("webnovel");
+  let selectedTL = $state("gapmoe");
   let isReversed = $state(false);
   let continueData = $state(null); // State to store lastRead data
+
+  $effect(() => {
+    const tls = Object.keys(book_meta[bookSlug] || {});
+    if (tls.length > 0 && !tls.includes(selectedTL)) {
+      selectedTL = tls[0];
+    }
+  });
 
   // Modal References
   let synopsisModal: HTMLDialogElement;
@@ -131,7 +138,7 @@
           {book.title}
         </h1>
         <h2 class="text-sm font-bold opacity-70 uppercase tracking-widest">
-          By: {book.author}
+          Por: {book.author}
         </h2>
       </div>
     </div>
@@ -147,13 +154,13 @@
       >
         {#if continueData}
           <Icon icon="material-symbols:resume" class="size-5" />
-          Continue Reading
+          Seguir leyendo
         {:else}
           <Icon
             icon="material-symbols:menu-book-outline-rounded"
             class="size-5"
           />
-          Start Reading
+          Empezar a leer
         {/if}
       </a>
 
@@ -195,7 +202,7 @@
           >✕</button
         >
       </form>
-      <h3 class="text-lg font-bold mb-4">Synopsis</h3>
+      <h3 class="text-lg font-bold mb-4">Sinopsis</h3>
       <div class="max-h-[60vh] overflow-y-auto">
         <p class="text-sm leading-relaxed whitespace-pre-line opacity-90">
           {book.synopsis}
@@ -215,7 +222,7 @@
       <div class="flex justify-between items-center mb-6">
         <h3 class="font-bold text-lg flex items-center gap-2">
           <Icon icon="material-symbols:translate-rounded" class="size-5" />
-          Select Source
+          Seleccionar traducción
         </h3>
         <form method="dialog">
           <button class="btn btn-sm btn-circle btn-ghost">✕</button>
@@ -225,14 +232,14 @@
       <div class="flex flex-col gap-3">
         {#if bookSlug === "lotm"}
           <a
-            href="../../read/lotm/webnovel/1"
+            href="../../read/lotm/gapmoe/1"
             class="btn btn-outline btn-lg justify-between h-auto py-4 group"
             onclick={() => tlSelectionModal.close()}
           >
             <div class="text-left">
               <div class="font-bold text-base flex items-center gap-2">
-                Webnovel
-                <span class="badge badge-primary badge-sm">Recommended</span>
+                GapMoe
+                <span class="badge badge-primary badge-sm">Recomendado</span>
               </div>
               <div
                 class="text-xs opacity-60 font-normal mt-1 flex items-center gap-1"
@@ -241,7 +248,7 @@
                   icon="material-symbols:imagesmode-outline"
                   class="size-3"
                 />
-                With Illustrations & Notes
+                Edición corregida con ilustraciones y notas
               </div>
             </div>
             <Icon
@@ -251,21 +258,36 @@
           </a>
 
           <a
-            href="../../read/lotm/oldtl/1"
-            class="btn btn-outline btn-lg justify-between h-auto py-4 group"
+            href="../../read/lotm/nova/1"
+            class="btn btn-outline btn-lg justify-between h-auto py-4 group {(book_meta.lotm?.nova?.length ?? 0) === 0 ? 'btn-disabled opacity-50' : ''}"
             onclick={() => tlSelectionModal.close()}
           >
             <div class="text-left">
-              <div class="font-bold text-base">Old Translation</div>
-              <div class="text-xs opacity-60 font-normal mt-1">Older Webnovel Version</div>
+              <div class="font-bold text-base">Nova</div>
+              <div class="text-xs opacity-60 font-normal mt-1">Traducción de NOVA</div>
             </div>
             <Icon
-              icon="material-symbols:history-rounded"
+              icon="material-symbols:translate-rounded"
               class="size-6 group-hover:translate-x-1 transition-transform"
             />
           </a>
 
-          <div class="divider text-xs opacity-50 my-0">OR</div>
+          <a
+            href="../../read/lotm/skynovels/1"
+            class="btn btn-outline btn-lg justify-between h-auto py-4 group {(book_meta.lotm?.skynovels?.length ?? 0) === 0 ? 'btn-disabled opacity-50' : ''}"
+            onclick={() => tlSelectionModal.close()}
+          >
+            <div class="text-left">
+              <div class="font-bold text-base">Skynovels</div>
+              <div class="text-xs opacity-60 font-normal mt-1">Traducción de Skynovels</div>
+            </div>
+            <Icon
+              icon="material-symbols:translate-rounded"
+              class="size-6 group-hover:translate-x-1 transition-transform"
+            />
+          </a>
+
+          <div class="divider text-xs opacity-50 my-0">O</div>
 
           <a
             href={book.external_link}
@@ -274,8 +296,8 @@
             class="btn btn-ghost btn-lg justify-between h-auto py-3 border border-base-content/10"
           >
             <div class="text-left">
-              <div class="font-bold text-sm">Read on Webnovel.com</div>
-              <div class="text-xs opacity-50 font-normal">Official Source</div>
+              <div class="font-bold text-sm">Leer en Webnovel.com</div>
+              <div class="text-xs opacity-50 font-normal">Fuente oficial</div>
             </div>
             <Icon
               icon="material-symbols:open-in-new-rounded"
@@ -284,14 +306,14 @@
           </a>
         {:else if bookSlug === "coi"}
           <a
-            href="../../read/coi/webnovel/1"
-            class="btn btn-outline btn-lg justify-between h-auto py-4 group"
+            href="../../read/coi/gapmoe/1"
+            class="btn btn-outline btn-lg justify-between h-auto py-4 group {(book_meta.coi?.gapmoe?.length ?? 0) === 0 ? 'btn-disabled opacity-50' : ''}"
             onclick={() => tlSelectionModal.close()}
           >
             <div class="text-left">
               <div class="font-bold text-base flex items-center gap-2">
-                Webnovel Official
-                <span class="badge badge-secondary badge-sm">Recommended</span>
+                GapMoe
+                <span class="badge badge-primary badge-sm">Recomendado</span>
               </div>
               <div
                 class="text-xs opacity-60 font-normal mt-1 flex items-center gap-1"
@@ -300,7 +322,7 @@
                   icon="material-symbols:imagesmode-outline"
                   class="size-3"
                 />
-                With Illustrations & Notes
+                Edición corregida y unificada con LOTM
               </div>
             </div>
             <Icon
@@ -309,7 +331,30 @@
             />
           </a>
 
-          <div class="divider text-xs opacity-50 my-0">OR</div>
+          <a
+            href="../../read/coi/skynovels/1"
+            class="btn btn-outline btn-lg justify-between h-auto py-4 group"
+            onclick={() => tlSelectionModal.close()}
+          >
+            <div class="text-left">
+              <div class="font-bold text-base">Skynovels</div>
+              <div
+                class="text-xs opacity-60 font-normal mt-1 flex items-center gap-1"
+              >
+                <Icon
+                  icon="material-symbols:imagesmode-outline"
+                  class="size-3"
+                />
+                Traducción base de Skynovels con ilustraciones
+              </div>
+            </div>
+            <Icon
+              icon="material-symbols:arrow-forward-rounded"
+              class="size-6 group-hover:translate-x-1 transition-transform"
+            />
+          </a>
+
+          <div class="divider text-xs opacity-50 my-0">O</div>
 
           <a
             href={book.external_link}
@@ -318,8 +363,8 @@
             class="btn btn-ghost btn-lg justify-between h-auto py-3 border border-base-content/10"
           >
             <div class="text-left">
-              <div class="font-bold text-sm">Read on Webnovel.com</div>
-              <div class="text-xs opacity-50 font-normal">Official Source</div>
+              <div class="font-bold text-sm">Leer en Webnovel.com</div>
+              <div class="text-xs opacity-50 font-normal">Fuente oficial</div>
             </div>
             <Icon
               icon="material-symbols:open-in-new-rounded"
@@ -344,7 +389,7 @@
         <input
           type="search"
           bind:value={searchQuery}
-          placeholder="Search title or number..."
+          placeholder="Buscar título o número..."
           class="grow"
         />
       </label>
@@ -377,7 +422,7 @@
             class="btn {book.button_secondary} btn-soft justify-start h-auto py-4 text-left shadow-sm hover:scale-[1.01] transition-transform relative w-full overflow-hidden"
           >
             <div class="flex flex-col w-full min-w-0 pr-12">
-              <span class="text-xs opacity-60 font-mono">CHAPTER {ch.slug}</span
+              <span class="text-xs opacity-60 font-mono">CAPÍTULO {ch.slug}</span
               >
 
               <span
@@ -399,7 +444,7 @@
       {:else}
         <div class="flex flex-col items-center justify-center py-20 opacity-30">
           <Icon icon="tabler:ghost" class="size-20" />
-          <p class="text-xl font-bold">No chapters found</p>
+          <p class="text-xl font-bold">No se encontraron capítulos</p>
         </div>
       {/if}
     </div>

@@ -1,72 +1,61 @@
 name: Build & Deploy Website
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '0 0 1,15 * *'
   workflow_dispatch:
 
+concurrency:
+  group: deploy-website
+  cancel-in-progress: false
+
 jobs:
   deploy:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       deployments: write
-    env:
-      PYTHONUTF8: 1
-
     steps:
-      # 1. Checkout Code
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      # 2. Setup Python
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v7
         with:
-          python-version: '3.x'
-
-      # 3. Install Python Dependencies
-      - name: Install Python dependencies
-        run: |
-          pip install python-frontmatter imagesize
-
-      # 4. Install Pandoc (Required by html.py)
-      - name: Install Pandoc
-        run: choco install pandoc --no-progress
-
-      # 5. Copy Images to Static Folder
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
+      - uses: pandoc/actions/setup@v1
+        with:
+          version: '3.14'
       - name: Sync Images to Static
         run: |
-          mkdir website\static\assets\images -Force
-          xcopy images\* website\static\assets\images\ /E /I /Y
-        
-      # 6. Run HTML Builder Script
+          mkdir -p website/static/assets/images
+          cp -a images/. website/static/assets/images/
       - name: Generate Svelte Pages
-        run: python scripts/build_web.py
-
-      # 7. Setup Node.js
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+        run: go run ./scripts/reader web
+      - uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: 'npm'
+          node-version: '22'
+          cache: npm
           cache-dependency-path: website/package-lock.json
-
-      # 8. Install NPM Dependencies
       - name: Install Node dependencies
-        working-directory: ./website
+        working-directory: website
         run: npm ci
-
-      # 9. Build SvelteKit Site
       - name: Build Website
-        working-directory: ./website
+        working-directory: website
         run: npm run build
-
-      # 10. Deploy to Cloudflare Pages
+      - name: Ensure Cloudflare Pages Project
+        uses: cloudflare/wrangler-action@v3
+        continue-on-error: true
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create lotm-es --production-branch main
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy ./website/build/ --project-name=beyonder
+          command: pages deploy ./website/build/ --project-name=lotm-es
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}

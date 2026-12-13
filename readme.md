@@ -1,123 +1,79 @@
-![title image](.github/banner.jpg)
+![imagen de cabecera](.github/banner.jpg)
 
-# LOTM-Reader
+# LOTM-Reader (Edición en Español)
 
-**LOTM-Reader** is a fan-made project hosting unofficial fan translations of the popular webnovel ***Lord of the Mysteries!***
+**LOTM-Reader** es un lector comunitario gratuito con las traducciones al español de ***Lord of the Mysteries*** y ***Circle of Inevitability***, adaptado a la terminología del donghua y preparado para lectura online y offline en Kindle / KOReader.
 
-🌐: [beyonder.pages.dev](https://beyonder.pages.dev) \
-📥: [Download EPUBs](https://beyonder.pages.dev/download/) \
-⭐: Don't forget to star this repository!
-
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Bittu5134/LOTM-Reader/deploy-website.yml?branch=main&style=flat-square)](https://img.shields.io/github/actions/workflow/status/bittu5134/lotm-reader/deploy-website.yml?style=flat-square)
-![GitHub Discussions](https://img.shields.io/github/discussions/Bittu5134/LOTM-Reader?style=flat-square)
-![GitHub Repo stars](https://img.shields.io/github/stars/Bittu5134/LOTM-Reader?style=flat-square)
+[![Estado de despliegue](https://img.shields.io/github/actions/workflow/status/TFoolOne/LOTM-Reader/deploy-website.yml?branch=main&style=flat-square)](https://img.shields.io/github/actions/workflow/status/TFoolOne/LOTM-Reader/deploy-website.yml?style=flat-square)
+![Discusiones en GitHub](https://img.shields.io/github/discussions/TFoolOne/LOTM-Reader?style=flat-square)
 
 ---
 
-## 📖 About LOTM
+## 📖 Sobre la obra
 
-**Lord of the Mysteries (LOTM)** is a masterpiece of steampunk, fantasy, and eldritch horror following Zhou Mingrui, who transmigrates into the body of Klein Moretti in a Victorian-era world filled with machinery, cannons, and Beyonders. The series includes:
+**Lord of the Mysteries (LOTM)** es una novela web de fantasía steampunk y horror cósmico escrita por **Cuttlefish That Loves Diving (爱潜水的乌贼)**. Sigue a Zhou Mingrui tras transmigrar al cuerpo de Klein Moretti en un mundo de inspiración victoriana lleno de maquinaria, cañones, pociones y beyonders.
 
-![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FBittu5134%2FLOTM-Reader%2Fraw%2Frefs%2Fheads%2Fmain%2Fwebsite%2Fsrc%2Flib%2Fmeta.json&query=%24.lotm.webnovel.length&suffix=%20Chapters&style=flat-square&label=LOTM) \
-![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FBittu5134%2FLOTM-Reader%2Fraw%2Frefs%2Fheads%2Fmain%2Fwebsite%2Fsrc%2Flib%2Fmeta.json&query=%24.coi.webnovel.length&suffix=%20Chapters&style=flat-square&label=COI&color=e87952) 
+![Capítulos LOTM GapMoe](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FTFoolOne%2FLOTM-Reader%2Fraw%2Frefs%2Fheads%2Fmain%2Fwebsite%2Fsrc%2Flib%2Fmeta.json&query=%24.lotm.gapmoe.length&suffix=%20cap%C3%ADtulos&style=flat-square&label=LOTM%20GapMoe) \
+![Capítulos COI GapMoe](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FTFoolOne%2FLOTM-Reader%2Fraw%2Frefs%2Fheads%2Fmain%2Fwebsite%2Fsrc%2Flib%2Fmeta.json&query=%24.coi.gapmoe.length&suffix=%20cap%C3%ADtulos&style=flat-square&label=COI%20GapMoe&color=e87952)
 
-Learn more about the author, **Cuttlefish That Loves Diving**:
+Perfiles del autor original:
 
-[![Qidian Profile](https://img.shields.io/badge/Qidian-Profile-BD2C00?style=for-the-badge&logo=book&logoColor=white)](https://my.qidian.com/author/4362088) \
-[![Author Weibo](https://img.shields.io/badge/Author%20Cuttlefish-red?style=for-the-badge&logo=sinaweibo&logoColor=white)](https://www.weibo.com/u/3898277412)
-
----
-
-## ✨ Features
-
-* **Custom Themes:** Multiple themes to fit the atmosphere of the stories.
-* **High-Quality Illustrations:** Official art and community-curated illustrations have been added to the site to enhance immersion.
-* **Reader Settings:** Customize your reading experience with adjustable font size, line height, and more.
-* **EPUB Downloads:** Download the complete volumes as EPUB files for offline reading on your Kindle, Kobo, or phone.
-* **Community Driven:** The website is built with the latest fan translations and can be edited by the community. That includes you, too!
-* **Privacy Focused:** The website does **NOT** have any kind of trackers or ads. We prefer the purity of the Beyonder characteristics.
+[![Perfil Qidian](https://img.shields.io/badge/Qidian-Perfil-BD2C00?style=for-the-badge&logo=book&logoColor=white)](https://my.qidian.com/author/4362088) \
+[![Weibo del autor](https://img.shields.io/badge/Autor%20Cuttlefish-red?style=for-the-badge&logo=sinaweibo&logoColor=white)](https://www.weibo.com/u/3898277412)
 
 ---
 
-## 🤝 Contributing
+## ✨ Características
 
-We welcome contributions from the community! Whether it's fixing typos, improving formatting, or adding new features.
-
-- [**Contribution Guide**](./contributing.md).
-
-Have questions? Join our [Discord Server](https://discord.gg/XmzJVsyuTQ).
-
----
-
-## 📥 Download EPUBs
-
-You can download the complete volumes as EPUB files for offline reading. All EPUBs include high-quality illustrations and are compatible with most e-readers.
-
-📚 **[Go to Download Page](https://beyonder.pages.dev/download/)**
+* **Temas y tipografía personalizables:** múltiples temas claros y oscuros, fuentes de lectura, tamaño e interlineado ajustables.
+* **Ilustraciones integradas:** arte oficial e ilustraciones de la comunidad incluidas dentro de cada capítulo.
+* **Edición GapMoe unificada:** corrección de erratas, puntuación, marcas de agua eliminadas en COI y terminología adaptada al donghua.
+* **EPUBs Legacy listos para e-readers:** modo normal en **8 volúmenes** y modo **18 volúmenes compatible con Dango / MyAnimeList** (con subtítulos navegables por parte).
+* **Sin rastreadores ni anuncios:** lectura limpia y gratuita orientada a la comunidad hispanohablante.
 
 ---
 
-## Official Links
+## 🤝 Contribuir
 
-### Novel
+Las aportaciones de la comunidad son bienvenidas (corregir erratas, mejorar la puntuación o ajustar la terminología).
 
-* [Official English Translation (Webnovel)](https://www.webnovel.com/book/lord-of-mysteries_110227330062345055)
-
-### Circle of Inevitability
-
-* [Book 2 English (Webnovel)](https://www.webnovel.com/book/lord-of-mysteries-2-circle-of-inevitability_25759730405792805)
-
-### Donghua (Anime)
-
-* [WeTV Trailer](https://wetv.vip/en/play/7o961rwa3bmfgob-Lord_of_Mysteries)
-* [Anilist Entry](https://anilist.co/anime/137667/Guimi-Zhi-Zhu)
-* [MyAnimeList Entry](https://myanimelist.net/anime/49818/Guimi_Zhi_Zhu__Xiaochou_Pian)
+* [**Guía de contribución**](./contributing.md)
 
 ---
 
-## 💖 Support the Project
+## 📥 Descargar EPUBs
 
-If you enjoy LOTM-Reader and would like to support the project server costs, you can donate using **Crypto**, **Gift Cards**, or **Steam games**.
+Todos los volúmenes se generan automáticamente en los [Releases de GitHub](https://github.com/TFoolOne/LOTM-Reader/releases/latest) en formato **Legacy (EPUB2)** compatible con Kindle, KOReader, Kobo y móvil:
 
-**[Visit Donation Page](https://beyonder.pages.dev/donate.html)**
-
-You can also contact me directly via Discord **@bittu5134** or email [ssr7a5134@gmail.com](mailto:ssr7a5134@gmail.com).
-
----
-
-## 📜 Sources
-
-The content is sourced from fan translations and online communities, including:
-
-[![Fandom Wiki](https://img.shields.io/badge/WIKI-%23032133?style=for-the-badge&logo=fandom&logoColor=fff)](https://lordofthemysteries.fandom.com/wiki/Lord_of_the_Mysteries_Wiki)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/LordofTheMysteries/)
-[![Discord](https://img.shields.io/badge/Official%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/lordofthemysteries)
+* **LOTM — GapMoe:** 8 volúmenes (normal) y 18 volúmenes (MAL / Dango).
+* **LOTM — NOVA / Skynovels:** tomos únicos.
+* **COI — GapMoe / Skynovels:** 8 volúmenes (GapMoe) y tomo único (Skynovels).
 
 ---
 
-## ⚖️ Legal Information
+## Enlaces oficiales
 
-**We do not own the rights to the original novel.** All translations available on this page are fan translations sourced from the public Internet.
+### Novela (Libro 1)
 
-Support the creator, **Cuttlefish That Loves Diving**, by purchasing official releases through the links above.
+* [Traducción oficial en inglés (Webnovel)](https://www.webnovel.com/book/lord-of-mysteries_11022733006234505)
 
-* **[View Full License & Credits](./license.md)** - Includes art credits and DMCA info.
-* **[Source Code License](./license.md#-website-code-license)** - MIT License for the website engine.
+### Circle of Inevitability (Libro 2)
 
-For any inquiries, reach out via email at <a href="mailto: ssr7a5134@gmail.com">ssr7a5134@gmail.com</a>.
+* [Libro 2 en inglés (Webnovel)](https://www.webnovel.com/book/lord-of-mysteries-2-circle-of-inevitability_25759730405792805)
+
+### Donghua
+
+* [Tráiler en WeTV](https://wetv.vip/en/play/7o961rwa3bmfgob-Lord_of_Mysteries)
+* [Ficha en AniList](https://anilist.co/anime/137667/Guimi-Zhi-Zhu)
+* [Ficha en MyAnimeList](https://myanimelist.net/anime/49818/Guimi_Zhi_Zhu__Xiaochou_Pian)
 
 ---
 
-## ⭐ Star History
+## ⚖️ Información legal
 
-<a href="https://www.star-history.com/#Bittu5134/LOTM-Reader&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Bittu5134/LOTM-Reader&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Bittu5134/LOTM-Reader&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Bittu5134/LOTM-Reader&type=Date" />
- </picture>
-</a>
+**No poseemos los derechos de la obra original.** Todas las traducciones disponibles en este repositorio son traducciones realizadas por fans recopiladas de la comunidad.
 
-<a href="https://github.com/Bittu5134/LOTM-Reader/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Bittu5134/LOTM-Reader" />
-</a>
+Apoya al autor, **Cuttlefish That Loves Diving**, adquiriendo las ediciones oficiales en los enlaces superiores.
+
+* **[Licencia y créditos completos](./license.md)**
+* **[Licencia del código fuente](./license.md#-website-code-license)** (MIT)

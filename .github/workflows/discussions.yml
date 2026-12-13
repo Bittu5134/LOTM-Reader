@@ -12,20 +12,13 @@ jobs:
   notify-and-sanitize:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v7
         with:
-          python-version: '3.10'
-
-      - name: Install dependencies
-        run: |
-          pip install requests better_profanity
-
-      - name: Run Bridge Script
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
+      - name: Run Bridge
         env:
           DISCORD_MAIN: ${{ secrets.DISCORD_MAIN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/discussion.py
+        run: go run ./scripts/reader discussion

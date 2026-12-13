@@ -2,65 +2,41 @@ name: Build & Release EPUBs
 
 on:
   schedule:
-    # Run at 00:00 UTC on the 1st and 15th of every month
     - cron: '0 0 1 * *'
   workflow_dispatch:
-    # Allow manual trigger via GitHub UI
+
+concurrency:
+  group: generate-epub
+  cancel-in-progress: false
 
 jobs:
   build-and-release:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     permissions:
-      contents: write # Required to create releases
-
+      contents: write
     steps:
-      # 1. Check out the code
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      # 2. Setup Python environment
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v7
         with:
-          python-version: '3.x'
-        env:
-          PYTHONUTF8: 1
-
-      # 3. Install Python libraries used in your scripts
-      - name: Install Python dependencies
-        run: |
-          pip install python-frontmatter pyyaml
-
-      # 4. Install Pandoc (Required for epub conversion)
-      - name: Install Pandoc
-        run: choco install pandoc --no-progress
-
-      # 5. Install ImageMagick (Required for 'magick' command)
-      - name: Install ImageMagick
-        run: choco install imagemagick --no-progress
-
-      # 6. Run your Image Manipulator Script
-      #    This creates ./images_default and ./images_legacy
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - name: Install image tools
+        run: npm ci --prefix scripts
+      - uses: pandoc/actions/setup@v1
+        with:
+          version: '3.14'
       - name: Process Images
-        run: python scripts/images_epub.py
-        env:
-          PYTHONUTF8: 1
-          PYTHONIOENCODING: utf-8
-
-      # 7. Run your EPUB Builder Script
-      #    This reads the processed images and creates .epub files in ./epub
+        run: npm run --prefix scripts images:epub
       - name: Build EPUBs
-        run: python scripts/build_epub.py
-        env:
-          PYTHONUTF8: 1
-          PYTHONIOENCODING: utf-8
-      # 8. Generate a unique tag for the release (e.g., v2024.03.15)
+        run: go run ./scripts/reader epub
       - name: Generate Release Tag
         id: tag
-        shell: bash
-        run: echo "date=$(date +'%Y.%m.%d')" >> $GITHUB_OUTPUT
-
-      # 9. Create GitHub Release and Upload Assets
+        run: echo "date=$(date +'%Y.%m.%d')" >> "$GITHUB_OUTPUT"
       - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
@@ -68,5 +44,5 @@ jobs:
           name: EPUB v${{ steps.tag.outputs.date }}
           draft: false
           prerelease: false
-          files: |
-            epub/*.epub
+          fail_on_unmatched_files: true
+          files: epub/*.epub

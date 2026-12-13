@@ -1,0 +1,16 @@
+{
+  "web": [
+    "chapters/lotm/gapmoe",
+    "chapters/lotm/nova",
+    "chapters/lotm/skynovels",
+    "chapters/coi/gapmoe",
+    "chapters/coi/skynovels"
+  ],
+  "epub": [
+    "chapters/lotm/gapmoe",
+    "chapters/lotm/nova",
+    "chapters/lotm/skynovels",
+    "chapters/coi/gapmoe",
+    "chapters/coi/skynovels"
+  ]
+}

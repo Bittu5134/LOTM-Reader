@@ -1,40 +1,20 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
-  import { onMount } from "svelte";
-  import { render } from "svelte/server";
   import { page } from "$app/state";
 
-  // State
   let activeId = $state("");
-  let ratioytUrl = $state("https://ratioyt.bittu.dev/");
   let rulesModal: HTMLDialogElement;
 
   const BANNERS = [
-    { id: "ratioyt", weight: 45 },
-    { id: "donate", weight: 30 },
-    { id: "discord", weight: 15 },
-    { id: "orv", weight: 4 },
-    { id: "download", weight: 2 },
-    { id: "github", weight: 2 },
-    { id: "keybinds", weight: 1 },
-    { id: "formatting", weight: 1 },
-    { id: "none", weight: 0 },
+    { id: "download", weight: 40 },
+    { id: "github", weight: 30 },
+    { id: "keybinds", weight: 15 },
+    { id: "formatting", weight: 15 },
   ];
-
-  function getRatioYTUrl(ua: string) {
-    if (/Firefox/i.test(ua)) {
-      return "https://addons.mozilla.org/en-US/firefox/addon/ratioyt/";
-    }
-    if (/Chrome/i.test(ua)) {
-      return "https://chromewebstore.google.com/detail/ratioyt/ibdoandiabkbigbpjmlgpmndndnjnjkm";
-    }
-    return "https://ratioyt.bittu.dev/";
-  }
 
   function getWeightedBanner() {
     const totalWeight = BANNERS.reduce((sum, item) => sum + item.weight, 0);
     let random = Math.random() * totalWeight;
-
     for (const banner of BANNERS) {
       if (random < banner.weight) return banner.id;
       random -= banner.weight;
@@ -48,75 +28,33 @@
     const isMobile =
       /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua);
 
-    ratioytUrl = getRatioYTUrl(ua);
-
     let picked: string;
     do {
       picked = getWeightedBanner();
-    } while (isMobile && (picked === "ratioyt" || picked === "keybinds"));
+    } while (isMobile && picked === "keybinds");
     activeId = picked;
   });
 </script>
 
 {#if activeId}
   <div
-    class="flex justify-center pb-8 px-4 opacity-75 hover:opacity-100 transition-all duration-300"
+    class="flex justify-center pb-8 px-4 opacity-80 hover:opacity-100 transition-all duration-300"
   >
     <div
-      class="w-full max-w-3xl rounded-box border bg-base-200 p-5 {activeId ===
-      'ratioyt'
-        ? 'border-red-500/40 shadow-sm shadow-red-500/10'
-        : 'border-amber-50/10'}"
+      class="w-full max-w-3xl rounded-box border border-amber-50/10 bg-base-200 p-5"
     >
-      {#if activeId === "ratioyt"}
-        {@render ratioytBanner()}
-      {:else if activeId === "discord"}
-        {@render discordBanner()}
-      {:else if activeId === "github"}
+      {#if activeId === "github"}
         {@render githubBanner()}
-      {:else if activeId === "donate"}
-        {@render donateBanner()}
       {:else if activeId === "keybinds"}
         {@render keybindsBanner()}
       {:else if activeId === "formatting"}
         {@render formattingBanner()}
       {:else if activeId === "download"}
         {@render downloadBanner()}
-      {:else if activeId === "orv"}
-        {@render orvBanner()}
-      {:else if activeId === "none"}
-        <br />
       {/if}
     </div>
   </div>
 {/if}
-
-{#snippet discordBanner()}
-  <div
-    class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6"
-  >
-    <div class="text-center md:text-left">
-      <p
-        class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
-      >
-        <Icon icon="ic:baseline-discord" class="text-[#5865F2] size-5" />
-        Join the Community
-      </p>
-      <p class="text-sm opacity-70 mt-1">
-        Discuss theories, report TL errors, recommend Illustrations or just chat
-        with other readers.
-      </p>
-    </div>
-    <a
-      href="https://discord.gg/XmzJVsyuTQ"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-sm bg-[#5865F2] hover:bg-[#4752C4] text-white border-0 min-w-30"
-    >
-      Join Server
-    </a>
-  </div>
-{/snippet}
 
 {#snippet githubBanner()}
   <div
@@ -127,87 +65,48 @@
         class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
       >
         <Icon icon="mdi:github" class="size-5" />
-        Open Source
+        Edición comunitaria en español
       </p>
       <p class="text-sm opacity-70 mt-1">
-        Intrested in the code? Want to add a feature? Check out the repo!
+        ¿Encontraste una errata o quieres colaborar? Consulta el repositorio en GitHub.
       </p>
     </div>
     <div class="flex gap-2">
       <a
-        href="https://github.com/Bittu5134/LOTM-Reader"
+        href="https://github.com/TFoolOne/LOTM-Reader"
         target="_blank"
+        rel="noopener noreferrer"
         class="btn btn-sm btn-neutral"
       >
-        <Icon icon="mdi:star-outline" class="size-4" /> Star
-      </a>
-      <a
-        href="https://github.com/Bittu5134/"
-        target="_blank"
-        class="btn btn-sm btn-outline"
-      >
-        Developer
+        <Icon icon="mdi:github" class="size-4" /> Ver repositorio
       </a>
     </div>
   </div>
-{/snippet}
-
-{#snippet donateBanner()}
-<div class="flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6">
-  <div class="text-center md:text-left">
-    <p class="text-base font-bold flex items-center justify-center md:justify-start gap-2">
-      <Icon icon="mdi:heart" class="text-orange-500 size-5" />
-      Support the Project
-    </p>
-    <p class="text-xs opacity-60 mt-1">
-      Enjoying the reader? Consider supporting to keep the servers running.
-    </p>
-  </div>
-
-  <div class="flex flex-wrap justify-center gap-3">
-    <a
-      href="https://www.patreon.com/cw/LazyBittu"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-sm bg-[#ffb74d] hover:bg-[#ffa726] text-[#1a1a2e] border-0 min-w-32"
-    >
-      <Icon icon="mdi:patreon" class="size-4" /> Patreon
-    </a>
-
-    <a
-      href="/donate"
-      target="_blank"
-      class="btn btn-sm bg-orange-500 hover:bg-orange-600 text-white border-0 min-w-32"
-    >
-      <Icon icon="mdi:coffee" class="size-4" /> Donate
-    </a>
-  </div>
-</div>
 {/snippet}
 
 {#snippet keybindsBanner()}
   <div class="flex flex-col items-center gap-3 py-1">
     <p class="text-sm font-bold uppercase tracking-widest opacity-40">
-      Keyboard Shortcuts
+      Atajos de teclado
     </p>
     <div class="flex flex-wrap justify-center gap-3 text-xs font-mono">
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">N</kbd> Next
+        <kbd class="kbd kbd-xs">N</kbd> Siguiente
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">P</kbd> Prev
+        <kbd class="kbd kbd-xs">P</kbd> Anterior
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">F</kbd> Fullscreen
+        <kbd class="kbd kbd-xs">F</kbd> Pantalla completa
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">T</kbd> Chapter List
+        <kbd class="kbd kbd-xs">T</kbd> Índice
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">S</kbd> Settings
+        <kbd class="kbd kbd-xs">S</kbd> Ajustes
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">C</kbd> Comments
+        <kbd class="kbd kbd-xs">C</kbd> Comentarios
       </div>
     </div>
   </div>
@@ -222,18 +121,18 @@
         class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
       >
         <Icon icon="mdi:markdown" class="opacity-70 size-5" />
-        Comment Guidelines
+        Normas de comentarios
       </p>
       <p class="text-xs opacity-60 mt-1">
-        Supports Markdown: <span class="font-bold">**bold**</span>,
-        <span class="italic">*italics*</span>, and <code>`code`</code>.
+        Admite Markdown: <span class="font-bold">**negrita**</span>,
+        <span class="italic">*cursiva*</span> y <code>`código`</code>.
       </p>
     </div>
     <button
       onclick={() => rulesModal?.showModal()}
       class="btn btn-sm btn-outline min-w-[120px]"
     >
-      Read Rules
+      Ver normas
     </button>
   </div>
 {/snippet}
@@ -247,14 +146,14 @@
         class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
       >
         <Icon icon="mdi:cloud-download" class="text-success size-5" />
-        Read Offline
+        Leer sin conexión
       </p>
       <p class="text-xs opacity-60 mt-1">
-        Download this book as an EPUB to read on your e-reader or tablet.
+        Descarga los tomos en EPUB Legacy para Kindle, KOReader, Kobo o móvil.
       </p>
     </div>
     <a href="/download" class="btn btn-sm btn-success border-0 min-w-30">
-      <Icon icon="mdi:download" class="size-4" /> Download
+      <Icon icon="mdi:download" class="size-4" /> Descargar
     </a>
   </div>
 {/snippet}
@@ -269,32 +168,16 @@
 
     <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
       <Icon icon="mdi:book-open-page-variant" class="text-primary" />
-      Chat Rules & Formatting
+      Normas de comentarios y formato
     </h3>
 
     <div class="alert alert-warning mb-6 p-3 rounded-lg">
       <Icon icon="mdi:alert-octagon" class="size-6" />
       <div class="text-sm">
-        <h4 class="font-bold">No Spoilers Allowed!</h4>
+        <h4 class="font-bold">¡Sin spoilers!</h4>
         <p class="text-xs opacity-80">
-          Please keep chapter discussions spoiler-free.
+          Por favor, evita destripar capítulos futuros en los comentarios.
         </p>
-        <div class="mt-2 flex gap-2">
-          <a
-            href="https://discord.gg/lordofthemysteries"
-            target="_blank"
-            class="link link-hover text-xs font-bold flex items-center gap-1"
-          >
-            <Icon icon="ic:baseline-discord" /> Discuss on Discord
-          </a>
-          <a
-            href="https://reddit.com/r/LordOfTheMysteries"
-            target="_blank"
-            class="link link-hover text-xs font-bold flex items-center gap-1"
-          >
-            <Icon icon="mdi:reddit" /> Visit Subreddit
-          </a>
-        </div>
       </div>
     </div>
 
@@ -302,154 +185,60 @@
       <h4
         class="text-sm font-bold uppercase tracking-widest opacity-50 border-b border-base-content/10 pb-1"
       >
-        Markdown Guide
+        Guía rápida de Markdown
       </h4>
 
       <div class="overflow-x-auto">
         <table class="table table-xs w-full">
           <thead>
             <tr>
-              <th>Style</th>
-              <th>Syntax</th>
-              <th>Output</th>
+              <th>Estilo</th>
+              <th>Sintaxis</th>
+              <th>Resultado</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Bold</td>
-              <td class="font-mono text-xs">**text**</td>
-              <td class="font-bold">text</td>
+              <td>Negrita</td>
+              <td class="font-mono text-xs">**texto**</td>
+              <td class="font-bold">texto</td>
             </tr>
             <tr>
-              <td>Italics</td>
-              <td class="font-mono text-xs">*text*</td>
-              <td class="italic">text</td>
+              <td>Cursiva</td>
+              <td class="font-mono text-xs">*texto*</td>
+              <td class="italic">texto</td>
             </tr>
             <tr>
-              <td>Code</td>
-              <td class="font-mono text-xs">`text`</td>
-              <td><code class="bg-base-300 rounded px-1">text</code></td>
+              <td>Código</td>
+              <td class="font-mono text-xs">`texto`</td>
+              <td><code class="bg-base-300 rounded px-1">texto</code></td>
             </tr>
             <tr>
-              <td>Quote</td>
-              <td class="font-mono text-xs">> text</td>
-              <td class="prose text-xs"><blockquote>test</blockquote></td>
-            </tr>
-            <tr>
-              <td>Image</td>
-              <td class="font-mono text-xs">![](url)</td>
-              <td><Icon icon="mdi:image" class="opacity-50" /></td>
+              <td>Cita</td>
+              <td class="font-mono text-xs">> texto</td>
+              <td class="prose text-xs"><blockquote>texto</blockquote></td>
             </tr>
           </tbody>
         </table>
-        <a
-          class="btn btn-link w-full justify-center"
-          href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#styling-text"
-          >View Guide On Github</a
-        >
       </div>
 
       <div class="bg-base-200/50 p-3 rounded-lg text-sm">
         <p class="font-bold mb-1 flex items-center gap-1">
-          <Icon icon="mdi:eye-off" /> How to hide spoilers:
+          <Icon icon="mdi:eye-off" /> Cómo ocultar spoilers:
         </p>
         <p class="text-xs opacity-70 mb-2">
-          Use HTML tags to create a collapsible section.
+          Usa etiquetas HTML para crear una caja desplegable.
         </p>
         <div class="mockup-code bg-base-300 text-base-content p-2 min-w-0">
           <pre class="text-xs"><code
               >&lt;details&gt;
-  &lt;summary&gt;Spoiler Warning&lt;/summary&gt;
-  The truth about the Fool is...
-  &lt;/details&gt;</code
+  &lt;summary&gt;Aviso de spoiler&lt;/summary&gt;
+  La verdad sobre El Loco es...
+&lt;/details&gt;</code
             ></pre>
         </div>
-        <p class="text-xs mt-2 opacity-50">Output:</p>
-        <details
-          class="cursor-pointer border border-base-content/10 rounded px-2 py-1 mt-1 bg-base-100"
-        >
-          <summary class="text-xs font-bold text-error">Spoiler Warning</summary
-          >
-          <span class="text-xs">The truth about the Fool is...</span>
-        </details>
       </div>
     </div>
   </div>
-  <form method="dialog" class="modal-backdrop"><button>close</button></form>
+  <form method="dialog" class="modal-backdrop"><button>cerrar</button></form>
 </dialog>
-
-{#snippet orvBanner()}
-  <div
-    class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6"
-  >
-    <div class="text-center md:text-left">
-      <p
-        class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
-      >
-        <Icon icon="mdi:star-four-points" class="text-sky-400 size-5" />
-        Want a change of pace?
-      </p>
-      <p class="text-sm opacity-70 mt-1">
-        Start your next journey with <b>Omniscient Reader's Viewpoint</b>. 
-        Read it now on the sister site: <b>orv.pages.dev</b>.
-      </p>
-    </div>
-    <a
-      href="https://orv.pages.dev" 
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-sm bg-sky-600 hover:bg-sky-700 text-white border-0 min-w-30"
-    >
-      Read ORV
-    </a>
-  </div>
-{/snippet}
-
-{#snippet ratioytBanner()}
-  <div
-    class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6"
-  >
-    <div class="text-center md:text-left min-w-0 flex-1">
-      <div
-        class="flex flex-wrap items-center justify-center md:justify-start gap-2"
-      >
-        <span
-          class="inline-flex items-center px-2 py-0.5 rounded-full bg-red-500/15 text-red-500 border border-red-500/35 text-[11px] font-bold uppercase tracking-wide"
-        >
-          by Bittu
-        </span>
-        <p class="text-base font-bold">
-          Tired of YouTube clickbait? Try RatioYT!
-        </p>
-      </div>
-      <p class="text-sm opacity-70 mt-1">
-        See like/dislike ratios directly on video cards and filter out low-rated
-        videos.
-      </p>
-    </div>
-
-    <div class="flex items-center gap-3.5 shrink-0">
-      <a
-        href={ratioytUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn btn-sm bg-red-600 hover:bg-red-700 text-white border-0 uppercase font-bold whitespace-nowrap"
-      >
-        Get RatioYT
-      </a>
-      <a
-        href="https://ratioyt.bittu.dev/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="RatioYT Website"
-        class="shrink-0 hover:opacity-85 transition-opacity"
-      >
-        <img
-          src="https://ratioyt.bittu.dev/logo.png"
-          alt="RatioYT logo"
-          class="w-12 h-12 object-contain"
-        />
-      </a>
-    </div>
-  </div>
-{/snippet}

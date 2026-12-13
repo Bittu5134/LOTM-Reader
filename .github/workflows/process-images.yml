@@ -3,37 +3,31 @@ name: Image Optimizer
 on:
   push:
     paths:
-      - 'images/**' 
-  workflow_dispatch: 
+      - 'images/**'
+  workflow_dispatch:
+
+concurrency:
+  group: optimize-images-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   optimize:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: write
-
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          fetch-depth: 0 
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-
-      - name: Install ImageMagick
-        run: choco install imagemagick --no-progress
-
-      - name: Run Optimizer Script
-        run: python scripts/optimize_images.py
-        env:
-          PYTHONUTF8: 1
-          PYTHONIOENCODING: utf-8
-
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - name: Install image tools
+        run: npm ci --prefix scripts
+      - name: Optimize Images
+        run: npm run --prefix scripts images:optimize
       - name: Commit and Push Changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: auto-optimize images to webp [skip ci]"
+          commit_message: 'chore: auto-optimize images to webp [skip ci]'
           file_pattern: 'images/**'
