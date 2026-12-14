@@ -35,9 +35,10 @@
       </p>
     </div>
 
-    <div class="flex gap-4">
+    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
       <a class="btn btn-lg btn-soft btn-primary" href="/book" data-sveltekit-preload-data>Leer ahora</a>
       <a class="btn btn-lg btn-soft btn-secondary" href="/download">Descargar EPUB</a>
+      <a class="btn btn-lg btn-soft btn-accent" href="/download?tab=donghua">Donghua</a>
     </div>
   </div>
 

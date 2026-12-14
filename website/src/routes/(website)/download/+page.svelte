@@ -1,6 +1,7 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
   import { fade, fly } from "svelte/transition";
+  import { page } from "$app/state";
 
   const RELEASE_BASE =
     "https://github.com/TFoolOne/LOTM-Reader/releases/latest/download";
@@ -131,21 +132,73 @@
     },
   };
 
-  let selectedBook: "lotm" | "coi" = "lotm";
+  let selectedBook: "lotm" | "coi" | "donghua" =
+    page.url.searchParams.get("tab") === "donghua"
+      ? "donghua"
+      : page.url.searchParams.get("tab") === "coi"
+        ? "coi"
+        : "lotm";
   let selectedVolumes: Record<string, number> = {};
 
-  $: activeData = archives[selectedBook];
+  $: activeData = selectedBook === "donghua" ? null : archives[selectedBook];
+
+  const donghuaResources = [
+    {
+      badgeLeft: "TORRENT · NEKOBT",
+      badgeRight: "DESCARGA",
+      title: "Lord of the Mysteries (Donghua)",
+      subtitle: "Temporada 1 y especiales completos",
+      description:
+        "Descarga los episodios completos en calidad WEB-DL con subtítulos en español (GapMoe), carteles adaptados al canon y fuentes incluidas.",
+      links: [
+        {
+          label: "Temporada 1",
+          sublabel: "NekoBT • Torrent completo",
+          url: "https://nekobt.to/torrents/15659411431693",
+          icon: "mdi:download",
+        },
+        {
+          label: "Todos los especiales",
+          sublabel: "NekoBT • Clases de misticismo y Teatro Chibi",
+          url: "https://nekobt.to/torrents/15659412374795",
+          icon: "mdi:download",
+        },
+      ],
+    },
+    {
+      badgeLeft: "YOUTUBE",
+      badgeRight: "VER ONLINE",
+      title: "Especiales online en YouTube",
+      subtitle: "Listas de reproducción oficiales GapMoe",
+      description:
+        "Puedes ver directamente online en YouTube las clases de misticismo del viejo Neil y los episodios de Teatro Chibi con todos los carteles traducidos.",
+      links: [
+        {
+          label: "Clases de misticismo del viejo Neil",
+          sublabel: "YouTube • Lista de reproducción",
+          url: "https://www.youtube.com/watch?v=s_uTKc7clmY&list=PLPuP6X-Q14Pg",
+          icon: "mdi:youtube",
+        },
+        {
+          label: "Lord of Mysteries: Teatro Chibi",
+          sublabel: "YouTube • Lista de reproducción",
+          url: "https://www.youtube.com/watch?v=G4eFB0ZXtDc&list=PLFMKri9Hr_MI",
+          icon: "mdi:youtube",
+        },
+      ],
+    },
+  ];
 </script>
 
 <div class="flex flex-col items-center justify-center min-h-dvh p-4 md:p-8">
   <div class="max-w-4xl w-full">
     <header class="text-center mb-12">
       <h1 class="text-3xl md:text-5xl font-bold mb-3 tracking-tight">
-        Archivo de EPUBs en Español
+        Archivo de Descargas en Español
       </h1>
       <p class="text-base-content/60 max-w-lg mx-auto">
         Descarga las ediciones ilustradas en formato Legacy (EPUB2) para leer sin
-        conexión en Kindle, KOReader, Kobo o móvil.
+        conexión, o accede al donghua y sus especiales.
       </p>
     </header>
 
@@ -173,6 +226,16 @@
           <Icon icon="game-icons:burning-book" class="size-5" />
           COI
         </button>
+        <button
+          class="px-6 py-2.5 rounded-lg text-sm font-bold transition-all duration-200 flex items-center gap-2
+          {selectedBook === 'donghua'
+            ? 'bg-primary text-primary-content shadow-md'
+            : 'hover:bg-white/5 text-base-content/70'}"
+          on:click={() => (selectedBook = "donghua")}
+        >
+          <Icon icon="mdi:television-play" class="size-5" />
+          Donghua
+        </button>
       </div>
     </div>
 
@@ -182,6 +245,69 @@
         out:fade={{ duration: 150 }}
         class="grid gap-6"
       >
+        {#if selectedBook === "donghua"}
+          {#each donghuaResources as item}
+            <div
+              class="group relative overflow-hidden rounded-2xl border border-white/10 bg-base-200/40 shadow-xl transition-all hover:border-white/20 hover:shadow-2xl hover:bg-base-200/60"
+            >
+              <div
+                class="absolute inset-0 bg-linear-to-br from-sky-900/40 to-black/60 opacity-0 group-hover:opacity-10 transition-opacity duration-500"
+              ></div>
+
+              <div
+                class="relative p-6 md:p-8 flex flex-col md:flex-row gap-8 items-start md:items-center"
+              >
+                <div class="flex-1 space-y-3">
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="badge badge-primary badge-outline font-mono text-xs font-bold tracking-widest"
+                      >{item.badgeLeft}</span
+                    >
+                    <span
+                      class="badge badge-success badge-soft text-xs font-bold"
+                      >{item.badgeRight}</span
+                    >
+                  </div>
+
+                  <h2 class="text-2xl font-bold text-white">{item.title}</h2>
+                  <div
+                    class="flex items-center gap-2 text-xs font-mono opacity-50 uppercase tracking-wider"
+                  >
+                    <Icon icon="mdi:movie-open-outline" class="size-4" />
+                    <span>{item.subtitle}</span>
+                  </div>
+                  <p class="text-base-content/70 leading-relaxed text-sm pt-2">
+                    {item.description}
+                  </p>
+                </div>
+
+                <div class="w-full md:w-80 flex flex-col gap-3 shrink-0">
+                  {#each item.links as link}
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn h-auto py-3.5 px-4 border-none bg-linear-to-r from-primary/90 to-primary text-white hover:brightness-110 shadow-lg shadow-primary/20 flex items-center justify-between group/btn"
+                    >
+                      <div class="text-left">
+                        <div class="font-bold flex items-center gap-2">
+                          {link.label}
+                        </div>
+                        <div class="text-[10px] opacity-80 font-normal">
+                          {link.sublabel}
+                        </div>
+                      </div>
+                      <Icon
+                        icon={link.icon}
+                        class="size-6 opacity-80 group-hover/btn:translate-y-0.5 transition-transform shrink-0"
+                      />
+                    </a>
+                  {/each}
+                </div>
+              </div>
+            </div>
+          {/each}
+        {:else if activeData}
         {#each activeData.tls as tl}
           {@const stateKey = `${selectedBook}:${tl.name}`}
           {@const volIdx = selectedVolumes[stateKey] ?? 0}
@@ -268,6 +394,7 @@
             </div>
           </div>
         {/each}
+        {/if}
       </div>
     {/key}
 
