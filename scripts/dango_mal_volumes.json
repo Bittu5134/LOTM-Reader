@@ -6554,16 +6554,7 @@
               "label": "Parte III - Error"
             }
           ]
-        }
-      ]
-    },
-    {
-      "position": 16,
-      "act": 6,
-      "title": "Lord of the Mysteries — Act 6 - Buscador de Luz - Part 1",
-      "short_title": "Act 6 - Buscador de Luz - Part 1",
-      "slug": "Act_6_Buscador_de_Luz_Part_1",
-      "mal_chapters": [
+        },
         {
           "mal_chapter": 303,
           "title": "Capítulo 303",
@@ -6651,7 +6642,16 @@
               "label": "Parte IV - Mis Anclas"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "act": 6,
+      "title": "Lord of the Mysteries — Act 6 - Buscador de Luz - Part 1",
+      "short_title": "Act 6 - Buscador de Luz - Part 1",
+      "slug": "Act_6_Buscador_de_Luz_Part_1",
+      "mal_chapters": [
         {
           "mal_chapter": 307,
           "title": "Capítulo 307",
@@ -6881,16 +6881,7 @@
               "label": "Parte III - Dos Opciones"
             }
           ]
-        }
-      ]
-    },
-    {
-      "position": 17,
-      "act": 6,
-      "title": "Lord of the Mysteries — Act 6 - Buscador de Luz - Part 2",
-      "short_title": "Act 6 - Buscador de Luz - Part 2",
-      "slug": "Act_6_Buscador_de_Luz_Part_2",
-      "mal_chapters": [
+        },
         {
           "mal_chapter": 318,
           "title": "Capítulo 318",
@@ -6934,7 +6925,16 @@
               "label": "Parte IV - Los Hongos"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "act": 6,
+      "title": "Lord of the Mysteries — Act 6 - Buscador de Luz - Part 2",
+      "short_title": "Act 6 - Buscador de Luz - Part 2",
+      "slug": "Act_6_Buscador_de_Luz_Part_2",
+      "mal_chapters": [
         {
           "mal_chapter": 320,
           "title": "Capítulo 320",
