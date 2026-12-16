@@ -160,7 +160,7 @@
         {
           label: "Todos los especiales",
           sublabel: "NekoBT • Clases de misticismo y Teatro Chibi",
-          url: "https://nekobt.to/torrents/15659412374795",
+          url: "https://nekobt.to/torrents/15768934336513",
           icon: "mdi:download",
         },
       ],
