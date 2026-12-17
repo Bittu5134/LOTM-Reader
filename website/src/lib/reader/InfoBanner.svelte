@@ -192,6 +192,9 @@
     </p>
     <div class="flex flex-wrap justify-center gap-3 text-xs font-mono">
       <div class="flex items-center gap-1">
+        <kbd class="kbd kbd-xs">L</kbd> Listen
+      </div>
+      <div class="flex items-center gap-1">
         <kbd class="kbd kbd-xs">N</kbd> Next
       </div>
       <div class="flex items-center gap-1">
