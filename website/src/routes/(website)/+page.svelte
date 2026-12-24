@@ -39,9 +39,10 @@
       </p>
     </div>
 
-    <div class="flex gap-4">
+    <div class="flex flex-wrap justify-center md:justify-start gap-3 sm:gap-4">
       <a class="btn btn-lg btn-soft btn-primary" href="/book" data-sveltekit-preload-data>Read Now</a>
       <a class="btn btn-lg btn-soft btn-secondary" href="/download">Download</a>
+      <a class="btn btn-lg btn-soft btn-accent" href="/gallery" data-sveltekit-preload-data>Gallery</a>
     </div>
   </div>
 

@@ -6,6 +6,7 @@ import shutil
 import imagesize
 from pathlib import Path
 import frontmatter
+from build_gallery import build_gallery
 
 # --- CONFIGURATION ---
 
@@ -233,6 +234,9 @@ async def main():
     # Save Meta JSON
     with open(META_OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(meta_map, f, indent=2)
+
+    # Generate Gallery Index JSON
+    build_gallery()
 
     gh_endgroup()
 
