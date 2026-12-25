@@ -1,8 +1,33 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
+  import ListenSettings from "$lib/reader/ListenSettings.svelte";
+  import type { ListenController } from "$lib/reader/listen.svelte.ts";
   import { readerState } from "$lib/reader.svelte.ts";
 
-  let { prefs, bookSlug, bookData, navState = $bindable() } = $props();
+  let {
+    prefs,
+    bookSlug,
+    bookData,
+    navState = $bindable(),
+    listen,
+  }: {
+    prefs: any;
+    bookSlug: string;
+    bookData: any;
+    navState: { searchQuery: string; selectedTL: string };
+    listen: ListenController;
+  } = $props();
+
+  const listenTip = $derived(
+    listen.status === "playing" ? "Pause (L)" : listen.status === "paused" ? "Resume (L)" : "Listen (L)",
+  );
+  const listenIcon = $derived(
+    listen.status === "playing"
+      ? "material-symbols:pause"
+      : listen.status === "paused"
+        ? "material-symbols:play-arrow"
+        : "material-symbols:headphones",
+  );
 
   // State
   let modals = $state({
@@ -116,6 +141,22 @@
   export const openEdit = () => modals.edit?.showModal();
 </script>
 
+{#snippet listenButton(tipClass: string)}
+  <div class="tooltip {tipClass}" data-tip={listenTip}>
+    <button
+      type="button"
+      class="btn btn-sm btn-square rounded-btn {listen.status === 'idle' ? 'btn-ghost' : 'btn-primary btn-soft'}"
+      aria-label={listenTip}
+      aria-keyshortcuts="L"
+      aria-pressed={listen.status === "playing"}
+      data-listen-toggle
+      onclick={() => listen.toggle()}
+    >
+      <Icon icon={listenIcon} class="size-6" />
+    </button>
+  </div>
+{/snippet}
+
 {#if prefs.config.navbarVisible}
   <nav
     class="flex w-full items-center justify-center gap-5 bg-base-100 border-b border-base-content/10 p-3 z-50 {prefs
@@ -131,6 +172,8 @@
         <Icon icon="material-symbols:home-outline-rounded" class="size-6" />
       </a>
     </div>
+
+    {@render listenButton("tooltip-bottom")}
 
     <div class="tooltip tooltip-bottom" data-tip="Comments (C)">
       <button
@@ -174,12 +217,17 @@
     </div>
   </nav>
 {:else}
-  <button
-    class="fixed top-4 right-4 z-50 btn btn-circle btn-ghost bg-base-100 shadow-md"
-    onclick={() => (prefs.config.navbarVisible = true)}
-  >
-    <Icon icon="material-symbols:menu-rounded" class="size-6" />
-  </button>
+  <div class="fixed top-4 right-4 z-50 flex items-center gap-2">
+    {@render listenButton("tooltip-left")}
+    <button
+      type="button"
+      class="btn btn-circle btn-ghost bg-base-100 shadow-md"
+      aria-label="Show navbar"
+      onclick={() => (prefs.config.navbarVisible = true)}
+    >
+      <Icon icon="material-symbols:menu-rounded" class="size-6" />
+    </button>
+  </div>
 {/if}
 
 <dialog bind:this={modals.chapter} class="modal modal-bottom sm:modal-middle">
@@ -443,6 +491,11 @@
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="mt-6 border-t border-base-content/10 pt-4 space-y-3">
+      <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">Listen</h4>
+      <ListenSettings {listen} />
     </div>
   </div>
   <form method="dialog" class="modal-backdrop"><button>close</button></form>

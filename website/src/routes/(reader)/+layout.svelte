@@ -10,6 +10,9 @@
   // Components
   import Navbar from "$lib/reader/Navbar.svelte";
   import InfoBanner from "$lib/reader/InfoBanner.svelte";
+  import ListenBar from "$lib/reader/ListenBar.svelte";
+  import ListenEdgeHint from "$lib/reader/ListenEdgeHint.svelte";
+  import { ListenController } from "$lib/reader/listen.svelte.ts";
 
   // Data
   import { readerState } from "$lib/reader.svelte.ts";
@@ -116,8 +119,10 @@
 
   // --- State ---
   const prefs = new UserPreferences();
+  const listen = new ListenController(bookData);
   let mainContainer: HTMLDivElement;
   let navbarRef: any;
+  let chapterEl = $state<HTMLElement | null>(null);
 
   // --- Giscus Lazy Loading & Error Mitigation State ---
   let giscusLoggedIn = $state<boolean>(
@@ -362,6 +367,7 @@
   });
 
   onMount(async () => {
+    listen.mount();
     if (browser) {
       const lastRead = JSON.parse(localStorage.getItem("lastRead") || "{}");
       // Check if saved position matches current URL
@@ -373,7 +379,52 @@
   });
 
   onDestroy(() => {
+    listen.destroy();
     if (browser) window.removeEventListener("scroll", handleScroll);
+  });
+
+  $effect(() => {
+    if (!browser) return;
+    const number = currentChapter;
+    const book = bookSlug;
+    const tl = currentTL;
+    const title = chapterTitle;
+    const total = totalChapters;
+    const comments = commentsOpen;
+    listen.bind(
+      {
+        book,
+        tl,
+        number,
+        title: title || "",
+        hasNext: number < total,
+        nextHref:
+          number < total
+            ? `/read/${book}/${tl}/${number + 1}${comments ? "?comments=1" : ""}`
+            : null,
+        identity: `${book}/${tl}/${number}`,
+      },
+      chapterEl,
+    );
+  });
+
+  $effect(() => {
+    if (!browser || !listen.hydrated) return;
+    const picked = listen.userPickedVoice;
+    const { voiceURI, voiceName, rate, autoAdvance } = listen.settings;
+    try {
+      localStorage.setItem(
+        "listenSettings",
+        JSON.stringify({
+          voiceURI: picked ? voiceURI : "",
+          voiceName: picked ? voiceName : "",
+          rate,
+          autoAdvance,
+        }),
+      );
+    } catch {
+      // Private mode can reject storage. Listening still works for this visit.
+    }
   });
 
   function handleScroll() {
@@ -398,14 +449,22 @@
   }
 
   function handleKeydown(event: KeyboardEvent) {
-    if (["INPUT", "TEXTAREA"].includes((event.target as HTMLElement).tagName))
-      return;
+    const target = event.target as HTMLElement | null;
+    if (!target) return;
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) return;
+    if (target.isContentEditable) return;
 
     // Use derived URL chapter for navigation
     const slug = currentChapter;
     const key = event.key.toLowerCase();
 
     switch (key) {
+      case "l":
+        if (!event.repeat) {
+          event.preventDefault();
+          listen.toggle();
+        }
+        break;
       case "h":
         goto(`/book/${bookSlug}`);
         break;
@@ -433,12 +492,14 @@
       case "arrowright":
         // Check if it's the last chapter before navigating
         if (slug < totalChapters) {
+          listen.gestureTo(bookSlug, currentTL, slug + 1);
           goto(`/read/${bookSlug}/${currentTL}/${slug + 1}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
       case "p":
       case "arrowleft":
         if (slug > 1) {
+          listen.gestureTo(bookSlug, currentTL, slug - 1);
           goto(`/read/${bookSlug}/${currentTL}/${slug - 1}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
@@ -462,7 +523,7 @@
 
 <div
   bind:this={mainContainer}
-  class="min-h-screen w-full bg-base-100 text-base-content relative transition-colors duration-200"
+  class="min-h-screen w-full bg-base-100 text-base-content relative transition-colors duration-200 {listen.status === 'idle' ? '' : 'pb-36'}"
   style="
     --chapter-font: {prefs.config.font}, serif; 
     --chapter-size: {prefs.config.fontSize}px; 
@@ -474,7 +535,7 @@
     --card-bg-opacity: {prefs.config.solidBackground ? 1 : 0};
   "
 >
-  <Navbar bind:this={navbarRef} {prefs} {bookSlug} {bookData} bind:navState />
+  <Navbar bind:this={navbarRef} {prefs} {bookSlug} {bookData} bind:navState {listen} />
 
   <main class="mx-auto my-3 max-w-4xl w-full px-6 py-12 md:px-12 z-0 relative">
     <div
@@ -483,6 +544,8 @@
     ></div>
 
     <article
+      bind:this={chapterEl}
+      data-listen-chapter={`${bookSlug}/${currentTL}/${currentChapter}`}
       class="chapter-content prose prose-lg md:prose-xl max-w-none wrap-break-word"
     >
       {@render children()}
@@ -632,6 +695,9 @@
     {/if}
   </div>
   {/if}
+
+  <ListenBar {listen} />
+  <ListenEdgeHint {listen} />
 </div>
 
 <style>
@@ -646,6 +712,16 @@
 
   .chapter-content :global(p) {
     text-indent: var(--chapter-indent);
+  }
+
+  :global(.chapter-content .listen-current) {
+    background-color: oklch(0.78 0.11 85 / 0.38);
+    background-color: color-mix(in oklch, var(--color-primary) 36%, transparent);
+    border-radius: 0.2em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    scroll-margin-top: 5.5rem;
+    scroll-margin-bottom: 8rem;
   }
 
   :global(:fullscreen) {
