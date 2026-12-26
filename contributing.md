@@ -86,3 +86,36 @@ You can write the note directly inside the sentence using a caret `^` and bracke
 **How to type it:**
 ```text
 Klein looked at the potion formula^[A sequence 9 potion formula].
+```
+
+---
+
+## 🖼️ Adding Images
+
+Want to add or improve an illustration for a chapter or end-of-volume gallery?
+
+1.  **Check for duplicates & spoilers first:** Make sure the image isn't already in `images/` and doesn't spoil future volumes.
+2.  **Avoid watermarked or "DO NOT USE" images:** Skip commissions marked `SAMPLE`, `FOR DISPLAY ONLY`, or `DO NOT REPOST`. Minor artist tags are okay if the art is properly credited in `license.md` and `0000.md`.
+3.  **Place the file in the right folder:**
+    *   In-chapter scenes: `images/lotm/vol_X/` (or `images/coi/vol_X/`)
+    *   End-of-volume galleries: `images/lotm/vol_X/Miscellaneous/`
+4.  **Reference it in the chapter `.md` file:**
+    ```markdown
+    ![Short spoiler-free caption](../../../images/lotm/vol_1/example.webp)
+    ```
+5.  **Sync both editions (LOTM):** Apply the same chapter edit to both `chapters/lotm/webnovel/` and `chapters/lotm/oldtl/`.
+6.  **Add artist credit:** Credit the artist in `license.md` and the book's `0000.md`.
+
+---
+
+## ✅ What Should I Fix?
+
+Great first contributions include:
+
+*   **Typos, punctuation, and missing italics** (especially internal thoughts using `*...*`).
+*   **Scene break consistency** (`---` / `___`) and stray blank lines inside paragraphs.
+*   **Misplaced images or generic/spoiler captions** (make sure the art sits right after the matching paragraph).
+*   **Missing or incorrect footnotes** (`^[translation note]`).
+*   **Broken links or formatting glitches** on either the website or downloaded EPUBs.
+
+If you're unsure about a fix, open an issue with the chapter number and a short snippet (or screenshot) and we'll review it!
