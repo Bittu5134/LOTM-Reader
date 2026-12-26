@@ -1,9 +1,10 @@
+import datetime
 import os
 import re
 import subprocess
-import frontmatter
-import datetime
 from collections import defaultdict
+
+import frontmatter
 
 paths = [
     "./chapters/lotm/webnovel/",
@@ -12,6 +13,31 @@ paths = [
 ]
 os.makedirs("./epub", exist_ok=True)
 today = datetime.date.today().strftime("%B %d, %Y")
+
+
+def strip_body_images(content):
+    """Remove all markdown and HTML images from chapter text for Text-Only editions."""
+    # Remove markdown images ![alt](url)
+    content = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", content)
+    # Remove HTML <img ...> tags
+    content = re.sub(r"<img\b[^>]*>", "", content, flags=re.IGNORECASE)
+    # Remove gallery and pathways-guide sections that become empty in Text-Only builds
+    content = re.sub(
+        r"^## (?:Image Gallery|Pathways Guide)[^\n]*\n(?:.*?(?=^## |^# |^___\s*$|\Z))",
+        "",
+        content,
+        flags=re.MULTILINE | re.DOTALL,
+    )
+    # Remove empty Synopsis image heading if blank
+    content = re.sub(
+        r"^# Synopsis[^\n]*\n\s*(?=^# |\Z)",
+        "",
+        content,
+        flags=re.MULTILINE,
+    )
+    content = re.sub(r"\n{3,}", "\n\n", content)
+    return content
+
 
 for path in paths:
     print(f"{'='*100}\n\n{'-'*10} Starting build for: {path} {'-'*10}")
@@ -27,10 +53,6 @@ for path in paths:
     print(f"{'-'*5}> Indexed {len(files)} files across {len(chapters)} sections.")
     masterMD = frontmatter.load(path + "0000.md")
     masterMD.content = masterMD.content.replace("{{DATE}}", today)
-
-    # chapters = {"vol1": chapters["vol1"][:10]}
-    # for chapter in list(chapters.keys())[2:]:
-    #     del chapters[chapter]
 
     print(f"{'-'*5}> Replacing Sections")
     for section in chapters:
@@ -55,51 +77,61 @@ ___
 
     print(f"{'-'*5}> Producing Epubs")
 
-    for build_type in ["Default", "Legacy"]:
-        # 1. Determine Image Settings
+    for build_type in ["Default", "Legacy", "Text-Only"]:
         if build_type == "Default":
             img_folder = "./images_default"
             img_format = ".webp"
-            epub_version = "epub3"  # Default to Modern EPUB 3
-        else:
+            epub_version = "epub3"
+        elif build_type == "Legacy":
             img_folder = "./images_legacy"
             img_format = ".jpg"
-            epub_version = "epub2"  # Force Legacy EPUB 2
+            epub_version = "epub2"
+        else:  # Text-Only (EPUB3, cover only, no body/gallery images)
+            img_folder = "./images_default"
+            img_format = ".webp"
+            epub_version = "epub3"
 
-        # 2. Prepare Content (Replace paths and extensions)
-        # We perform the replacement on the *string content* not the object to avoid mutation issues
         current_content = masterMD.content
         current_content = current_content.replace("{{TYPE}}", build_type)
-        current_content = current_content.replace("../../../images", img_folder)
 
-        # Regex to swap extensions (e.g., .png -> .jpg)
-        # Note: This is a bit aggressive; ensure your text doesn't coincidentally have these strings.
-        current_content = re.sub(r"\.(jpe?g|png|webp)", img_format, current_content)
+        if build_type == "Text-Only":
+            current_content = strip_body_images(current_content)
+        else:
+            current_content = current_content.replace("../../../images", img_folder)
+            # Targeted regexes so prose text containing ".png"/".jpg"/".webp" is never altered
+            current_content = re.sub(
+                r"(\!\[[^\]]*\]\([^)]*)\.(jpe?g|png|webp)(\))",
+                rf"\1{img_format}\3",
+                current_content,
+            )
+            current_content = re.sub(
+                r'(<img[^>]+src="[^"]*)\.(jpe?g|png|webp)(")',
+                rf"\1{img_format}\3",
+                current_content,
+            )
 
-        # 3. Define Filenames
         epub_filename = f"{bookTitle} - {bookTL} [{build_type}].epub"
-        md_filename = (
-            f"{bookID}_{bookTL}_{build_type}.md"  # Unique temp file per build type
-        )
-
+        md_filename = f"{bookID}_{bookTL}_{build_type}.md"
         epub_path = os.path.join("./epub", epub_filename)
         md_path = os.path.join("./epub", md_filename)
 
-        # 4. Save Temporary Markdown
-        # We create a new Post object to avoid modifying the original masterMD in the loop
-        temp_post = frontmatter.Post(current_content, **masterMD.metadata)
+        # Strip EPUB3-only collection metadata when building EPUB2 Legacy so EPUBCheck passes
+        temp_metadata = dict(masterMD.metadata)
+        if build_type == "Legacy":
+            for epub3_key in ("belongs-to-collection", "collection-type", "group-position"):
+                temp_metadata.pop(epub3_key, None)
+        temp_post = frontmatter.Post(current_content, **temp_metadata)
         with open(md_path, "w", encoding="utf-8") as f:
             f.write(frontmatter.dumps(temp_post))
 
         print(f"\nConverting to {build_type} ({epub_version}) using {img_folder}...")
 
-        # 5. Run Pandoc
         cmd = [
             "pandoc",
             md_path,
             "-o",
             epub_path,
-            f"--to={epub_version}",  # <--- DYNAMIC VERSION HERE
+            f"--to={epub_version}",
             "--css",
             "./scripts/epub.css",
             "--toc",
@@ -109,7 +141,8 @@ ___
             "--epub-title-page=false",
         ]
 
-        subprocess.run(cmd, check=True)  # Added check=True to catch errors
-        print(f"Done! {build_type} EPUB available at: {epub_path}")
+        subprocess.run(cmd, check=True)
+        size_mb = os.path.getsize(epub_path) / (1024 * 1024)
+        print(f"Done! {build_type} EPUB available at: {epub_path} ({size_mb:.2f} MB)")
 
     print("")
