@@ -146,15 +146,36 @@
     });
   });
 
-  // Distribute items row-wise (width-first) across columns while keeping vertical masonry shape
+  // Clamp only extreme outlier aspect ratios in the grid (full image shown in Lightbox)
+  const MIN_CARD_RATIO = 0.55;
+  const MAX_CARD_RATIO = 2.2;
+  const ESTIMATED_FOOTER_RATIO = 0.3;
+
+  function getCardAspectRatio(item: GalleryItem): number | null {
+    if (!item.width || !item.height) return null;
+    const raw = item.width / item.height;
+    return Math.min(MAX_CARD_RATIO, Math.max(MIN_CARD_RATIO, raw));
+  }
+
+  // Shortest-column-first masonry (Pinterest/Unsplash standard): fills width-first while keeping columns balanced
   const masonryColumns = $derived.by(() => {
     const count = Math.max(1, columnCount);
     const cols: Array<Array<{ item: GalleryEntry; idx: number }>> = Array.from(
       { length: count },
       () => []
     );
+    const heights = new Array<number>(count).fill(0);
+
     filteredItems.forEach((item, idx) => {
-      cols[idx % count].push({ item, idx });
+      let targetCol = 0;
+      for (let c = 1; c < count; c++) {
+        if (heights[c] < heights[targetCol]) {
+          targetCol = c;
+        }
+      }
+      cols[targetCol].push({ item, idx });
+      const ratio = getCardAspectRatio(item) ?? 1;
+      heights[targetCol] += 1 / ratio + ESTIMATED_FOOTER_RATIO;
     });
     return cols;
   });
@@ -819,6 +840,8 @@
               {#each col as { item, idx } (item.id)}
                 {@const blurred = isItemBlurred(item)}
                 {@const catMeta = CATEGORY_MAP[item.category]}
+                {@const cardRatio = getCardAspectRatio(item)}
+                {@const isPortrait = Boolean(item.width && item.height && item.height > item.width)}
                 <article
                   class="group relative rounded-xl overflow-hidden bg-base-200/65 border border-white/10 shadow-md hover:border-primary/45 hover:shadow-xl transition-all duration-200"
                 >
@@ -832,9 +855,7 @@
                   >
                     <div
                       class="relative w-full overflow-hidden bg-base-300/70"
-                      style={item.width && item.height
-                        ? `aspect-ratio: ${item.width} / ${item.height};`
-                        : ""}
+                      style={cardRatio ? `aspect-ratio: ${cardRatio};` : ""}
                     >
                       <img
                         src={item.src}
@@ -843,7 +864,7 @@
                         height={item.height || undefined}
                         loading="lazy"
                         decoding="async"
-                        class="w-full h-full object-cover transition-all duration-300 {blurred
+                        class="w-full h-full object-cover {isPortrait ? 'object-top' : 'object-center'} transition-all duration-300 {blurred
                           ? 'blur-2xl scale-110 brightness-50 saturate-50'
                           : 'group-hover:scale-[1.03]'}"
                       />
