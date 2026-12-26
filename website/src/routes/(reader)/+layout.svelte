@@ -523,86 +523,84 @@
   {/if}
 
   {#if prefs.config.showComments}
-  <div id="comments" class="sm:mx-auto mx-0 max-w-4xl sm:px-6 px-3 pb-8 scroll-mt-20">
+  <div id="comments" class="sm:mx-auto mx-0 max-w-3xl sm:px-6 px-4 pb-12 scroll-mt-20">
     {#if !commentsOpen}
-      <div id="show-discussion-container" class="my-6 text-center max-w-xl mx-auto px-2">
+      <div id="show-discussion-container" class="my-4 flex flex-col items-center gap-2">
         <button
           id="show-discussion-btn"
           onclick={() => revealComments()}
-          class="w-full sm:w-auto min-w-[280px] min-h-[56px] py-4 px-8 btn btn-primary rounded-xl font-bold text-base md:text-lg shadow-md hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 mx-auto cursor-pointer"
+          class="btn btn-sm sm:btn-md h-auto min-h-10 py-2.5 px-6 rounded-full bg-base-200/80 hover:bg-base-200 border border-base-content/12 hover:border-primary/40 text-base-content hover:text-primary font-medium text-sm gap-2.5 shadow-xs transition-all duration-200 cursor-pointer"
         >
-          <Icon icon="iconamoon:comment-bold" class="size-6" />
-          <span>
-            {commentCount !== null && commentCount > 0
-              ? `Show Comments (${commentCount})`
-              : "Show Comments"}
-          </span>
+          <Icon icon="iconamoon:comment" class="size-4.5 opacity-80" />
+          <span>{commentCount !== null && commentCount > 0 ? "Show Comments" : "Load Chapter Comments"}</span>
+          {#if commentCount !== null && commentCount > 0}
+            <span class="badge badge-sm bg-primary/15 text-primary border-0 font-mono font-semibold px-2">
+              {commentCount}
+            </span>
+          {/if}
         </button>
       </div>
     {:else}
       {#if giscusStatus === "error"}
-        <div class="card bg-warning/10 border-2 border-warning/40 text-base-content shadow-xl p-6 md:p-8 rounded-2xl my-6 max-w-2xl mx-auto text-center flex flex-col items-center justify-center gap-4 transition-all duration-200">
-          <div class="p-3 bg-warning/20 text-warning rounded-full">
-            <Icon icon="heroicons:exclamation-triangle-solid" class="size-9" />
+        <div class="rounded-box bg-warning/5 border border-warning/30 text-base-content p-5 my-4 max-w-xl mx-auto text-center flex flex-col items-center gap-3">
+          <div class="size-10 bg-warning/15 text-warning rounded-full flex items-center justify-center">
+            <Icon icon="heroicons:exclamation-triangle-solid" class="size-5" />
           </div>
-          <div class="space-y-2 max-w-lg mx-auto text-center">
-            <h3 class="text-xl md:text-2xl font-bold text-warning tracking-wide">
-              Comments Rate Limit Exceeded
+          <div class="space-y-1 max-w-md">
+            <h3 class="text-sm sm:text-base font-semibold text-warning">
+              GitHub Rate Limit Reached
             </h3>
-            <p class="text-sm md:text-base opacity-90 leading-relaxed font-medium">
-              GitHub Giscus rate limit has been reached for anonymous requests. Log in with your GitHub account to use your personal quota, or open the discussion page directly:
+            <p class="text-xs sm:text-sm opacity-75 leading-relaxed">
+              Sign in with GitHub to use your personal quota, or open the discussion thread directly.
             </p>
           </div>
-          <div class="mt-2 flex flex-col sm:flex-row flex-wrap gap-3 justify-center items-center w-full max-w-md mx-auto">
+          <div class="flex flex-wrap gap-2 justify-center items-center pt-1">
             <a
               href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
                 browser ? window.location.href : ""
               )}#comments`}
-              class="w-full sm:w-auto min-h-[52px] py-3.5 px-6 btn btn-warning rounded-xl text-base font-bold flex items-center justify-center gap-2 shadow-md hover:scale-[1.02] active:scale-95 transition-all"
+              class="btn btn-warning btn-sm rounded-lg font-medium gap-1.5"
             >
-              <Icon icon="material-symbols:login-rounded" class="size-5" />
-              <span>Log In to View Comments</span>
+              <Icon icon="material-symbols:login-rounded" class="size-4" />
+              <span>Log In with GitHub</span>
             </a>
             <a
               href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
               target="_blank"
               rel="noopener noreferrer"
-              class="w-full sm:w-auto min-h-[52px] py-3.5 px-6 btn btn-outline btn-warning rounded-xl text-base font-bold flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 transition-all"
+              class="btn btn-ghost btn-sm border border-warning/30 hover:bg-warning/10 rounded-lg font-medium gap-1.5"
             >
-              <Icon icon="material-symbols:open-in-new" class="size-5" />
-              <span>Open Discussion Page</span>
+              <Icon icon="material-symbols:open-in-new" class="size-4" />
+              <span>Open Thread</span>
             </a>
           </div>
         </div>
       {:else if !giscusLoggedIn}
-        <div class="card bg-base-200/80 border border-primary/20 text-base-content shadow-sm p-4 md:p-5 rounded-2xl mb-6 max-w-2xl mx-auto text-center flex flex-col sm:flex-row items-center justify-between gap-4 transition-all duration-200">
-          <div class="flex items-center gap-3 text-left">
-            <div class="p-2.5 bg-primary/10 text-primary rounded-xl flex-shrink-0">
-              <Icon icon="iconamoon:info-circle-bold" class="size-6" />
-            </div>
-            <div>
-              <h4 class="text-sm md:text-base font-bold">Having trouble loading comments?</h4>
-              <p class="text-xs md:text-sm opacity-75">Log in via GitHub or open the discussion page directly.</p>
-            </div>
+        <div class="rounded-box bg-base-200/60 border border-base-content/10 text-base-content px-4 py-3 mb-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 text-center sm:text-left">
+            <Icon icon="iconamoon:info-circle" class="size-4.5 opacity-60 shrink-0 hidden sm:block" />
+            <p class="text-xs sm:text-sm opacity-75">
+              Having trouble loading comments? Sign in or view the thread on GitHub.
+            </p>
           </div>
-          <div class="flex flex-col sm:flex-row gap-2.5 w-full sm:w-auto flex-shrink-0">
+          <div class="flex items-center gap-2 shrink-0">
             <a
               href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
                 browser ? window.location.href : ""
               )}#comments`}
-              class="min-h-[48px] py-3 px-5 btn btn-primary rounded-xl text-xs md:text-sm font-bold flex items-center justify-center gap-1.5 shadow-sm hover:scale-[1.02] active:scale-95 transition-all"
+              class="btn btn-primary btn-xs rounded-md font-medium gap-1.5 px-3 whitespace-nowrap"
             >
-              <Icon icon="material-symbols:login-rounded" class="size-5" />
-              <span>Log In</span>
+              <Icon icon="mdi:github" class="size-3.5" />
+              <span>Sign In</span>
             </a>
             <a
               href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
               target="_blank"
               rel="noopener noreferrer"
-              class="min-h-[48px] py-3 px-5 btn btn-outline btn-primary rounded-xl text-xs md:text-sm font-bold flex items-center justify-center gap-1.5 hover:scale-[1.02] active:scale-95 transition-all"
+              class="btn btn-ghost btn-xs border border-base-content/15 hover:border-base-content/30 rounded-md font-medium gap-1 px-3 whitespace-nowrap"
             >
-              <Icon icon="material-symbols:open-in-new" class="size-5" />
-              <span>Open Discussion</span>
+              <span>GitHub</span>
+              <Icon icon="material-symbols:open-in-new" class="size-3.5 opacity-70" />
             </a>
           </div>
         </div>
