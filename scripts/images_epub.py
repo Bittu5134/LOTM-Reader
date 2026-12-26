@@ -41,10 +41,10 @@ LOCKED = {
 #   locked -> book_card -> portrait -> panorama -> engraving -> scene
 DEFAULT_RULES = {
     "locked":    {"max_dim": 1600, "quality": 85, "sharp_yuv": False},
-    "book_card": {"max_dim": 1600, "quality": 80, "sharp_yuv": True},
+    "book_card": {"max_dim": 1200, "quality": 65, "sharp_yuv": True},
     "portrait":  {"max_dim": 1440, "quality": 75, "sharp_yuv": False},
     "panorama":  {"max_dim": 1600, "quality": 78, "sharp_yuv": False},
-    "engraving": {"max_dim": 1600, "quality": 75, "sharp_yuv": False},
+    "engraving": {"max_dim": 1280, "quality": 65, "sharp_yuv": False},
     "scene":     {"max_dim": 1440, "quality": 78, "sharp_yuv": False},
 }
 
@@ -52,8 +52,8 @@ DEFAULT_RULES = {
 # Keeps gothic text cards, engravings, comics, and panoramas legible while minimizing size
 LEGACY_RULES = {
     "locked":    {"max_dim": 960, "quality": 65, "gamma": "1.1"},
-    "book_card": {"max_dim": 900, "quality": 60, "gamma": "1.05"},
-    "engraving": {"max_dim": 900, "quality": 60, "gamma": None},   # Keep crisp ink contrast
+    "book_card": {"max_dim": 760, "quality": 48, "gamma": "1.05"},
+    "engraving": {"max_dim": 800, "quality": 48, "gamma": None},   # Keep crisp ink contrast
     "panorama":  {"max_dim": 960, "quality": 55, "gamma": "1.1"},  # Prevent tiny squashed strips
     "portrait":  {"max_dim": 600, "quality": 55, "gamma": "1.1"},
     "scene":     {"max_dim": 600, "quality": 55, "gamma": "1.1"},
@@ -123,16 +123,33 @@ def classify_image(input_path, norm_key):
       4. panorama   (max(w/h, h/w) >= 1.85)
       5. engraving  (mean RGB spread < 6.0)
       6. scene      (fallback)
-    Returns (rule, has_alpha, mean_sat, width, height).
+    Returns (rule, has_alpha, mean_sat, is_ink, width, height).
+    `is_ink` is True only for monochrome high-frequency crosshatch/ink linework
+    (99th-pct saturation <= 12 and mean edge gradient >= 25), keeping muted-color
+    paintings and soft tonal illustrations out of posterization.
     """
     with Image.open(input_path) as im:
         w, h = im.size
         has_alpha = "A" in im.mode
         rgb = im.convert("RGB")
+        rgb256 = rgb.copy()
         if max(w, h) > 256:
-            rgb.thumbnail((256, 256), Image.Resampling.BILINEAR)
-        arr = np.asarray(rgb, dtype=np.float32)
+            rgb256.thumbnail((256, 256), Image.Resampling.BILINEAR)
+        arr = np.asarray(rgb256, dtype=np.float32)
         sat = float((arr.max(axis=2) - arr.min(axis=2)).mean())
+
+        is_ink = False
+        if sat < 6.0:
+            rgb512 = rgb
+            if max(w, h) > 512:
+                rgb512 = rgb.copy()
+                rgb512.thumbnail((512, 512), Image.Resampling.BILINEAR)
+            arr512 = np.asarray(rgb512, dtype=np.float32)
+            sat_map = arr512.max(axis=2) - arr512.min(axis=2)
+            sat_p99 = float(np.percentile(sat_map, 99))
+            g = np.asarray(rgb512.convert("L"), dtype=np.float32)
+            grad = float(np.abs(np.diff(g, axis=1)).mean() + np.abs(np.diff(g, axis=0)).mean())
+            is_ink = (sat_p99 <= 12.0) and (grad >= 25.0)
 
     ar = max(w / max(h, 1), h / max(w, 1))
     if norm_key in LOCKED:
@@ -148,7 +165,7 @@ def classify_image(input_path, norm_key):
     else:
         rule = "scene"
 
-    return rule, has_alpha, sat, w, h
+    return rule, has_alpha, sat, is_ink, w, h
 
 
 def file_sha256_prefix(path, length=16):
@@ -206,12 +223,16 @@ def process_image_suite(args):
                 "has_alpha": cached_entry["has_alpha"],
             }
 
-        rule, has_alpha, _sat, _w, _h = classify_image(input_path, norm_key)
+        rule, has_alpha, _sat, is_ink, _w, _h = classify_image(input_path, norm_key)
 
         d_cfg = DEFAULT_RULES[rule]
         d_max = d_cfg["max_dim"]
         d_q = OVERRIDES.get(norm_key, d_cfg["quality"])
+        if rule == "engraving":
+            # Cap tonal/muted-color engraving overrides so they don't bloat EPUB size
+            d_q = min(d_q, d_cfg["quality"])
         d_syuv = d_cfg["sharp_yuv"] or (rule == "locked" and "/book/" in norm_key)
+        use_ink_p4 = (rule == "engraving") and is_ink
 
         l_cfg = LEGACY_RULES[rule]
         l_max = l_cfg["max_dim"]
@@ -223,6 +244,7 @@ def process_image_suite(args):
             "rule": rule,
             "webp_q": d_q,
             "has_alpha": has_alpha,
+            "is_ink": is_ink,
         }
 
         os.makedirs(os.path.dirname(webp_path), exist_ok=True)
@@ -236,11 +258,24 @@ def process_image_suite(args):
             "(",
             "+clone",
             "-resize", f"{d_max}x{d_max}>",
-            "-quality", str(d_q),
-            "-define", "webp:method=6",
         ]
-        if d_syuv:
-            cmd += ["-define", "webp:use-sharp-yuv=true"]
+        if use_ink_p4:
+            # 4-level lossless gray WebP keeps crosshatched ink razor-sharp at ~1/3 the size
+            cmd += [
+                "-colorspace", "gray",
+                "-level", "5%,95%",
+                "+dither",
+                "-posterize", "4",
+                "-define", "webp:lossless=true",
+                "-define", "webp:method=6",
+            ]
+        else:
+            cmd += [
+                "-quality", str(d_q),
+                "-define", "webp:method=6",
+            ]
+            if d_syuv:
+                cmd += ["-define", "webp:use-sharp-yuv=true"]
         cmd += ["-strip", "-write", webp_path, "+delete", ")"]
 
         if has_alpha:
