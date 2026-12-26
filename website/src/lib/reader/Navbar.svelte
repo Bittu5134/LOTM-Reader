@@ -92,19 +92,30 @@
     );
   });
 
+  function closeModals() {
+    modals.chapter?.close();
+    modals.settings?.close();
+    modals.edit?.close();
+  }
+
   function toggleFullscreen() {
     if (!document.fullscreenElement) {
-      modals.chapter?.close();
-      modals.settings?.close();
-      modals.edit?.close();
+      closeModals();
       document.documentElement.requestFullscreen().catch(console.error);
     } else {
-      document.exitFullscreen();
+      document.exitFullscreen().catch(console.error);
     }
   }
 
   // Exports
+  export const closeAllModals = closeModals;
+
   export const openTOC = () => {
+    if (modals.chapter?.open) {
+      modals.chapter.close();
+      return;
+    }
+    closeModals();
     modals.chapter?.showModal();
     setTimeout(() => {
       modals.chapter
@@ -112,8 +123,22 @@
         ?.scrollIntoView({ block: "center" });
     }, 0);
   };
-  export const openSettings = () => modals.settings?.showModal();
-  export const openEdit = () => modals.edit?.showModal();
+  export const openSettings = () => {
+    if (modals.settings?.open) {
+      modals.settings.close();
+      return;
+    }
+    closeModals();
+    modals.settings?.showModal();
+  };
+  export const openEdit = () => {
+    if (modals.edit?.open) {
+      modals.edit.close();
+      return;
+    }
+    closeModals();
+    modals.edit?.showModal();
+  };
 </script>
 
 {#if prefs.config.navbarVisible}
@@ -182,7 +207,7 @@
   </button>
 {/if}
 
-<dialog bind:this={modals.chapter} class="modal modal-bottom sm:modal-middle">
+<dialog bind:this={modals.chapter} data-navbar-modal class="modal modal-bottom sm:modal-middle">
   <div
     class="modal-box bg-base-100 p-0 rounded-t-2xl sm:rounded-box max-h-[80vh] flex flex-col"
   >
@@ -232,7 +257,7 @@
   <form method="dialog" class="modal-backdrop"><button>close</button></form>
 </dialog>
 
-<dialog bind:this={modals.settings} class="modal sm:modal-middle modal-bottom">
+<dialog bind:this={modals.settings} data-navbar-modal class="modal sm:modal-middle modal-bottom">
   <div class="modal-box bg-base-100 rounded-box">
     <div
       class="flex justify-between items-center mb-6 border-b border-base-content/10 pb-4"
@@ -448,7 +473,7 @@
   <form method="dialog" class="modal-backdrop"><button>close</button></form>
 </dialog>
 
-<dialog bind:this={modals.edit} class="modal modal-bottom sm:modal-middle">
+<dialog bind:this={modals.edit} data-navbar-modal class="modal modal-bottom sm:modal-middle">
   <div class="modal-box bg-base-100 rounded-box">
     <form method="dialog">
       <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2"

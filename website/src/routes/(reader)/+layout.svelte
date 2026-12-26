@@ -391,34 +391,65 @@
 
   function toggleFullscreen() {
     if (!document.fullscreenElement) {
+      navbarRef?.closeAllModals?.();
       document.documentElement.requestFullscreen().catch(console.error);
     } else {
-      document.exitFullscreen();
+      document.exitFullscreen().catch(console.error);
     }
   }
 
+  function isEditableTarget(target: EventTarget | null): boolean {
+    if (!(target instanceof Element)) return false;
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) return true;
+    return target instanceof HTMLElement && target.isContentEditable;
+  }
+
   function handleKeydown(event: KeyboardEvent) {
-    if (["INPUT", "TEXTAREA"].includes((event.target as HTMLElement).tagName))
+    if (
+      event.defaultPrevented ||
+      event.isComposing ||
+      event.repeat ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.altKey ||
+      event.shiftKey
+    ) {
       return;
+    }
+
+    if (isEditableTarget(event.target)) return;
+
+    const openDialog = document.querySelector("dialog[open]");
+    const isNavbarDialog = Boolean(
+      openDialog?.hasAttribute("data-navbar-modal"),
+    );
+    if (openDialog && !isNavbarDialog) return;
 
     // Use derived URL chapter for navigation
     const slug = currentChapter;
     const key = event.key.toLowerCase();
 
     switch (key) {
-      case "h":
-        goto(`/book/${bookSlug}`);
-        break;
-      case "e":
-        navbarRef?.openEdit();
-        break;
       case "t":
+        event.preventDefault();
         navbarRef?.openTOC();
         break;
       case "s":
+        event.preventDefault();
         navbarRef?.openSettings();
         break;
+      case "e":
+        event.preventDefault();
+        navbarRef?.openEdit();
+        break;
+      case "h":
+        if (openDialog) return;
+        event.preventDefault();
+        goto(`/book/${bookSlug}`);
+        break;
       case "c":
+        if (openDialog || !prefs.config.showComments) return;
+        event.preventDefault();
         if (!commentsOpen) {
           revealComments();
         }
@@ -427,18 +458,24 @@
           ?.scrollIntoView({ behavior: "smooth" });
         break;
       case "f":
+        if (openDialog) return;
+        event.preventDefault();
         toggleFullscreen();
         break;
       case "n":
       case "arrowright":
+        if (openDialog) return;
         // Check if it's the last chapter before navigating
         if (slug < totalChapters) {
+          event.preventDefault();
           goto(`/read/${bookSlug}/${currentTL}/${slug + 1}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
       case "p":
       case "arrowleft":
+        if (openDialog) return;
         if (slug > 1) {
+          event.preventDefault();
           goto(`/read/${bookSlug}/${currentTL}/${slug - 1}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
