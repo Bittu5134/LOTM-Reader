@@ -24,15 +24,15 @@ def gh_log(msg, type="info"):
 # ============================================================
 # UTILS
 # ============================================================
-def get_clean_filename(filename, existing_names=None):
+def get_clean_filename(filename, existing_names=None, max_len=64):
     """
     1. Strip extension.
     2. Remove non-alphanumeric chars (keep underscores).
-    3. Truncate to 30 chars (leaving room for collision suffix if needed).
+    3. Truncate to max_len chars (leaving room for collision suffix if needed).
     4. Force .webp extension without silently overwriting existing files.
     """
     name_no_ext = os.path.splitext(filename)[0]
-    clean_name = re.sub(r"[^a-zA-Z0-9_]", "", name_no_ext)[:30]
+    clean_name = re.sub(r"[^a-zA-Z0-9_]", "", name_no_ext)[:max_len]
     if not clean_name:
         clean_name = "img"
 
@@ -43,7 +43,7 @@ def get_clean_filename(filename, existing_names=None):
     n = 2
     while candidate.lower() in existing_names:
         suffix = f"_{n}"
-        candidate = f"{clean_name[:30 - len(suffix)]}{suffix}.webp"
+        candidate = f"{clean_name[:max_len - len(suffix)]}{suffix}.webp"
         n += 1
     return candidate
 
@@ -121,10 +121,11 @@ def run_pipeline():
     for root, _, files in os.walk(SOURCE_DIR):
         candidates = sorted(f for f in files if f.lower().endswith(valid_exts))
         dir_reserved = set()
-        # Pass 1: keep already-clean WebP names untouched
+        # Pass 1: keep already-clean WebP names untouched (never break chapter links)
         assigned = {}
         for file in candidates:
-            if file.lower().endswith(".webp") and file == get_clean_filename(file):
+            stem, ext = os.path.splitext(file)
+            if ext.lower() == ".webp" and re.fullmatch(r"[a-zA-Z0-9_]+", stem):
                 assigned[file] = file
                 dir_reserved.add(file.lower())
         # Pass 2: assign clean unique names to dirty/non-WebP files
