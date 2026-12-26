@@ -1,7 +1,5 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
-  import { onMount } from "svelte";
-  import { render } from "svelte/server";
   import { page } from "$app/state";
 
   // State
@@ -281,7 +279,7 @@
         </p>
         <div class="mt-2 flex gap-2">
           <a
-            href="https://discord.gg/lordofthemysteries"
+            href="https://discord.gg/XmzJVsyuTQ"
             target="_blank"
             class="link link-hover text-xs font-bold flex items-center gap-1"
           >

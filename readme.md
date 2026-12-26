@@ -91,7 +91,7 @@ The content is sourced from fan translations and online communities, including:
 
 [![Fandom Wiki](https://img.shields.io/badge/WIKI-%23032133?style=for-the-badge&logo=fandom&logoColor=fff)](https://lordofthemysteries.fandom.com/wiki/Lord_of_the_Mysteries_Wiki)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/LordofTheMysteries/)
-[![Discord](https://img.shields.io/badge/Official%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/lordofthemysteries)
+[![Discord](https://img.shields.io/badge/Official%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XmzJVsyuTQ)
 
 ---
 
