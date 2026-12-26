@@ -24,42 +24,42 @@ def gh_log(msg, type="info"):
 # ============================================================
 # UTILS
 # ============================================================
-def get_clean_filename(filename):
+def get_clean_filename(filename, existing_names=None):
     """
     1. Strip extension.
     2. Remove non-alphanumeric chars (keep underscores).
-    3. Truncate to 30 chars.
-    4. Force .webp extension.
+    3. Truncate to 30 chars (leaving room for collision suffix if needed).
+    4. Force .webp extension without silently overwriting existing files.
     """
     name_no_ext = os.path.splitext(filename)[0]
-
-    # Regex: Replace anything that is NOT a-z, A-Z, 0-9, or _ with empty string
-    clean_name = re.sub(r"[^a-zA-Z0-9_]", "", name_no_ext)
-
-    # Truncate to 30 chars
-    clean_name = clean_name[:30]
-
-    # Handle empty strings (fallback)
+    clean_name = re.sub(r"[^a-zA-Z0-9_]", "", name_no_ext)[:30]
     if not clean_name:
         clean_name = "img"
 
-    return f"{clean_name}.webp"
+    candidate = f"{clean_name}.webp"
+    if not existing_names:
+        return candidate
+
+    n = 2
+    while candidate.lower() in existing_names:
+        suffix = f"_{n}"
+        candidate = f"{clean_name[:30 - len(suffix)]}{suffix}.webp"
+        n += 1
+    return candidate
 
 
 # ============================================================
 # IMAGE PROCESSOR
 # ============================================================
-def process_image(file_path):
+def process_image(args):
     """
     In-place processing:
-    - If WebP: Rename it (if name is dirty).
-    - If Other: Convert to WebP -> Delete Original.
+    - If WebP: Rename it (if name is dirty), never silently overwriting.
+    - If Other: Convert to high-quality WebP (q92 m6, no resize) -> Delete Original.
     """
+    file_path, new_filename = args
     directory = os.path.dirname(file_path)
     original_filename = os.path.basename(file_path)
-
-    # Generate the new clean filename
-    new_filename = get_clean_filename(original_filename)
     output_path = os.path.join(directory, new_filename)
 
     try:
@@ -67,34 +67,30 @@ def process_image(file_path):
 
         # CASE 1: Input is ALREADY WebP
         if ext.lower() == ".webp":
-            # If the name is already clean/correct, do nothing
             if file_path == output_path:
                 return f"✨ Skipped (Already clean): {original_filename}"
-
-            # Just Rename (Move)
-            # This effectively "deletes" the old name and keeps the new one
+            if os.path.exists(output_path):
+                return f"❌ ERROR collision: {original_filename} -> {new_filename} already exists"
             os.rename(file_path, output_path)
             return f"✏️ Renamed: {original_filename} -> {new_filename}"
 
         # CASE 2: Input is NOT WebP (jpg, png, etc.)
-        # 1. Convert to WebP
+        # Use q92 m6 (no resize) so images/ stays near-master quality for the website
+        # and minimizes Stage 2 generation loss when building EPUBs.
+        if os.path.exists(output_path):
+            return f"❌ ERROR collision: {original_filename} -> {new_filename} already exists"
         cmd = [
             "magick",
             file_path,
             "-quality",
-            "85",
+            "92",
             "-define",
             "webp:method=6",
             "-strip",
             output_path,
         ]
 
-        # Check if we are overwriting a file that already exists (rare edge case)
-        # We proceed anyway as per standard conversion logic
-
         subprocess.run(cmd, check=True, capture_output=True)
-
-        # 2. Delete the original source file only after successful conversion
         os.remove(file_path)
 
         return f"✅ Converted & Deleted Original: {original_filename} -> {new_filename}"
@@ -121,11 +117,25 @@ def run_pipeline():
         return
 
     print(f"Scanning {SOURCE_DIR}...")
+    # Two-pass collision-free naming per directory: reserve already-clean WebPs first
     for root, _, files in os.walk(SOURCE_DIR):
-        for file in files:
-            if file.lower().endswith(valid_exts):
-                full_path = os.path.join(root, file)
-                tasks.append(full_path)
+        candidates = sorted(f for f in files if f.lower().endswith(valid_exts))
+        dir_reserved = set()
+        # Pass 1: keep already-clean WebP names untouched
+        assigned = {}
+        for file in candidates:
+            if file.lower().endswith(".webp") and file == get_clean_filename(file):
+                assigned[file] = file
+                dir_reserved.add(file.lower())
+        # Pass 2: assign clean unique names to dirty/non-WebP files
+        for file in candidates:
+            if file in assigned:
+                continue
+            new_name = get_clean_filename(file, dir_reserved)
+            assigned[file] = new_name
+            dir_reserved.add(new_name.lower())
+        for file in candidates:
+            tasks.append((os.path.join(root, file), assigned[file]))
 
     if not tasks:
         gh_log("No images found.", "info")

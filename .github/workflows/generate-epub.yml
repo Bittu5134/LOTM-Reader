@@ -2,7 +2,7 @@ name: Build & Release EPUBs
 
 on:
   schedule:
-    # Run at 00:00 UTC on the 1st and 15th of every month
+    # Run at 00:00 UTC on the 1st of every month
     - cron: '0 0 1 * *'
   workflow_dispatch:
     # Allow manual trigger via GitHub UI
@@ -29,7 +29,7 @@ jobs:
       # 3. Install Python libraries used in your scripts
       - name: Install Python dependencies
         run: |
-          pip install python-frontmatter pyyaml
+          pip install python-frontmatter pyyaml pillow numpy
 
       # 4. Install Pandoc (Required for epub conversion)
       - name: Install Pandoc
@@ -54,7 +54,23 @@ jobs:
         env:
           PYTHONUTF8: 1
           PYTHONIOENCODING: utf-8
-      # 8. Generate a unique tag for the release (e.g., v2024.03.15)
+
+      # 8. Validate generated EPUBs with EPUBCheck
+      - name: Validate EPUBs with EPUBCheck
+        shell: bash
+        run: |
+          EPUBCHECK_VER="5.4.0"
+          curl -fsSL "https://github.com/w3c/epubcheck/releases/download/v${EPUBCHECK_VER}/epubcheck-${EPUBCHECK_VER}.zip" -o epubcheck.zip
+          unzip -q epubcheck.zip
+          EPUB_JAR="epubcheck-${EPUBCHECK_VER}/epubcheck.jar"
+          for f in epub/*.epub; do
+            echo "::group::EPUBCheck: $f"
+            java -jar "$EPUB_JAR" "$f" --failonwarnings
+            echo "::endgroup::"
+          done
+          rm -rf epubcheck.zip "epubcheck-${EPUBCHECK_VER}"
+
+      # 9. Generate a unique tag for the release (e.g., v2024.03.15)
       - name: Generate Release Tag
         id: tag
         shell: bash
