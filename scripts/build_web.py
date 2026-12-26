@@ -90,8 +90,8 @@ def process_html_images(html_content):
                 w, h = imagesize.get(local_file_path)
                 width_attr = f' width={w}'
                 height_attr = f' height={h}'
-            except:
-                pass  # Fail silently
+            except Exception as e:
+                gh_log(f"::warning::Failed to read image size for {local_file_path}: {e}")
         else:
             # Only warn if we can't find it (helps debug missing folders)
             gh_log(f"::warning::Image not found at expected path: {local_file_path}")
@@ -150,8 +150,14 @@ async def convert_chapter(
         # Cleanup
         final_svelte_content = final_svelte_content.replace("// [IMG_IMPORT]", "")
 
-        with open(output_file, "w", encoding="utf-8") as f:
-            f.write(final_svelte_content)
+        # Only rewrite when content changed to avoid unnecessary Vite HMR churn
+        existing = None
+        if output_file.exists():
+            with open(output_file, "r", encoding="utf-8") as f:
+                existing = f.read()
+        if existing != final_svelte_content:
+            with open(output_file, "w", encoding="utf-8") as f:
+                f.write(final_svelte_content)
 
         completed_count += 1
         if completed_count % 50 == 0 or completed_count == total_tasks:
@@ -174,9 +180,23 @@ async def main():
     with open(TEMPLATE_PATH, "r", encoding="utf-8") as f:
         template_str = f.read()
 
-    if OUTPUT_ROOT.exists():
-        shutil.rmtree(OUTPUT_ROOT)
-        gh_log("Cleaned previous output directory.")
+    # Load existing discussion counts from meta.json so rebuilds don't wipe them
+    existing_discussions = {}
+    if META_OUTPUT_PATH.exists():
+        try:
+            with open(META_OUTPUT_PATH, "r", encoding="utf-8") as f:
+                prev_meta = json.load(f)
+            for b_id, tls in prev_meta.items():
+                for tl_name, items in tls.items():
+                    for item in items:
+                        if "discussions" in item and "slug" in item:
+                            existing_discussions[(b_id, tl_name, str(item["slug"]))] = item["discussions"]
+        except Exception as e:
+            gh_log(f"::warning::Failed to load previous meta.json discussions: {e}")
+
+    # Avoid shutil.rmtree(OUTPUT_ROOT) so a running Vite dev server doesn't drop /read/* routes
+    OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+    expected_dirs = set()
 
     tasks_data = []
     meta_map = {}
@@ -203,7 +223,9 @@ async def main():
         if bookTL not in meta_map[bookID]:
             meta_map[bookID][bookTL] = []
 
-        files = [f for f in os.listdir(path) if f.endswith(".md") and f != "0000.md"]
+        files = sorted(
+            f for f in os.listdir(path) if f.endswith(".md") and f != "0000.md"
+        )
         gh_log(f"Found {len(files)} chapters for {bookID} ({bookTL})")
 
         for file in files:
@@ -216,11 +238,16 @@ async def main():
             if not slug:
                 continue
 
-            meta_map[bookID][bookTL].append(post.metadata)
+            entry_meta = dict(post.metadata)
+            disc_key = (bookID, bookTL, str(slug))
+            if "discussions" not in entry_meta and disc_key in existing_discussions:
+                entry_meta["discussions"] = existing_discussions[disc_key]
+            meta_map[bookID][bookTL].append(entry_meta)
 
             # Ensure path components are strings
             output_dir = OUTPUT_ROOT / str(bookID) / str(bookTL) / str(slug)
             output_dir.mkdir(parents=True, exist_ok=True)
+            expected_dirs.add(output_dir.resolve())
 
             tasks_data.append(
                 {
@@ -229,6 +256,23 @@ async def main():
                     "dest": output_dir / "+page.svelte",
                 }
             )
+
+        meta_map[bookID][bookTL].sort(key=lambda x: int(x.get("index", 0)))
+
+    # Prune only stale generated slug directories no longer present in chapters/
+    pruned = 0
+    for book_dir in list(OUTPUT_ROOT.iterdir()):
+        if not book_dir.is_dir():
+            continue
+        for tl_dir in list(book_dir.iterdir()):
+            if not tl_dir.is_dir():
+                continue
+            for slug_dir in list(tl_dir.iterdir()):
+                if slug_dir.is_dir() and slug_dir.resolve() not in expected_dirs:
+                    shutil.rmtree(slug_dir)
+                    pruned += 1
+    if pruned:
+        gh_log(f"Pruned {pruned} stale chapter output directories.")
 
     # Save Meta JSON
     with open(META_OUTPUT_PATH, "w", encoding="utf-8") as f:

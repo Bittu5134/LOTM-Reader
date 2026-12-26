@@ -1,27 +1,44 @@
-img {
+.chapter-content img {
   border-radius: 0.5em;
   max-height: 85vh;
+  max-width: 100%;
   width: auto;
+  height: auto;
   margin: auto;
 }
 
-figcaption {
+.chapter-content figure {
+  margin: 1.25em auto;
+  text-align: center;
+}
+
+/* Safe light backing for transparent cutout artifact sheets so dark mode keeps ink visible */
+.chapter-content img[src*="dream_charm"],
+.chapter-content img[src*="flaring_sun_charm"],
+.chapter-content img[src*="0_08_quill"],
+.chapter-content img.plate-cutout {
+  background-color: #f5f5f5;
+  padding: 0.5rem;
+}
+
+.chapter-content figcaption {
   font-size: medium;
   margin-top: 0.5em;
   text-align: center;
+  opacity: 0.85;
 }
-img.hidden-caption + figcaption {
+.chapter-content img.hidden-caption + figcaption {
   display: none;
 }
-.hidden-caption + figcaption {
+.chapter-content .hidden-caption + figcaption {
   display: none;
 }
-figure:has(.hidden-caption) figcaption {
+.chapter-content figure:has(.hidden-caption) figcaption {
   display: none;
 }
-h1,
-h2,
-h3 {
+.chapter-content h1,
+.chapter-content h2,
+.chapter-content h3 {
   text-align: center;
   position: relative;
   padding-bottom: 0.5em;
@@ -29,9 +46,9 @@ h3 {
   font-variant: small-caps;
 }
 
-h1::after,
-h2::after,
-h3::after {
+.chapter-content h1::after,
+.chapter-content h2::after,
+.chapter-content h3::after {
   content: "";
   position: absolute;
   bottom: 0;
@@ -43,7 +60,7 @@ h3::after {
   border-radius: 2px;
 }
 
-hr {
+.chapter-content hr {
   border: none;
   border-top: 0.1em solid currentColor;
   overflow: visible;
@@ -52,7 +69,7 @@ hr {
   margin: 2rem 0;
 }
 
-hr::after {
+.chapter-content hr::after {
   content: "✟";
   display: inline-block;
   position: relative;
