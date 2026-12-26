@@ -157,10 +157,23 @@
         {/if}
       </a>
 
+      {#if bookSlug === "lotm"}
+        <a
+          href="../../gallery"
+          class="btn btn-soft {book.button_secondary} btn-square shadow-lg"
+          aria-label="Image Gallery"
+          title="Image Gallery"
+          data-sveltekit-preload-data
+        >
+          <Icon icon="material-symbols:imagesmode-outline" class="size-6" />
+        </a>
+      {/if}
+
       <a
         href="../../download"
         class="btn {book.button_secondary} btn-square shadow-lg"
         aria-label="Download"
+        title="Download EPUB"
       >
         <Icon icon="material-symbols:download" class="size-6" />
       </a>
