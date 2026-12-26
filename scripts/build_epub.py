@@ -55,7 +55,7 @@ def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format)
 
     for line in md_text.splitlines():
         s = line.strip()
-        if s.startswith("## Image Gallery"):
+        if s.startswith("## Image Gallery") or s.startswith("## Misc: Gallery"):
             in_gallery = True
             out_lines.append(line)
             continue

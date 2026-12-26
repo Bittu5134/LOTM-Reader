@@ -80,7 +80,7 @@ def scan_placements() -> dict[str, list[dict]]:
 
             for idx, line in enumerate(lines):
                 s = line.strip()
-                if s.startswith("## Image Gallery"):
+                if s.startswith("## Image Gallery") or s.startswith("## Misc: Gallery"):
                     in_gallery = True
                     gallery_section = ""
                     continue
