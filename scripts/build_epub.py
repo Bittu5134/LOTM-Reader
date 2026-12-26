@@ -15,30 +15,6 @@ os.makedirs("./epub", exist_ok=True)
 today = datetime.date.today().strftime("%B %d, %Y")
 
 
-def strip_body_images(content):
-    """Remove all markdown and HTML images from chapter text for Text-Only editions."""
-    # Remove markdown images ![alt](url)
-    content = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", content)
-    # Remove HTML <img ...> tags
-    content = re.sub(r"<img\b[^>]*>", "", content, flags=re.IGNORECASE)
-    # Remove gallery and pathways-guide sections that become empty in Text-Only builds
-    content = re.sub(
-        r"^## (?:Image Gallery|Pathways Guide)[^\n]*\n(?:.*?(?=^## |^# |^___\s*$|\Z))",
-        "",
-        content,
-        flags=re.MULTILINE | re.DOTALL,
-    )
-    # Remove empty Synopsis image heading if blank
-    content = re.sub(
-        r"^# Synopsis[^\n]*\n\s*(?=^# |\Z)",
-        "",
-        content,
-        flags=re.MULTILINE,
-    )
-    content = re.sub(r"\n{3,}", "\n\n", content)
-    return content
-
-
 for path in paths:
     print(f"{'='*100}\n\n{'-'*10} Starting build for: {path} {'-'*10}")
     files = [f for f in os.listdir(path) if f.endswith(".md") and f != "0000.md"]
@@ -77,38 +53,30 @@ ___
 
     print(f"{'-'*5}> Producing Epubs")
 
-    for build_type in ["Default", "Legacy", "Text-Only"]:
+    for build_type in ["Default", "Legacy"]:
         if build_type == "Default":
             img_folder = "./images_default"
             img_format = ".webp"
             epub_version = "epub3"
-        elif build_type == "Legacy":
+        else:
             img_folder = "./images_legacy"
             img_format = ".jpg"
             epub_version = "epub2"
-        else:  # Text-Only (EPUB3, cover only, no body/gallery images)
-            img_folder = "./images_default"
-            img_format = ".webp"
-            epub_version = "epub3"
 
         current_content = masterMD.content
         current_content = current_content.replace("{{TYPE}}", build_type)
-
-        if build_type == "Text-Only":
-            current_content = strip_body_images(current_content)
-        else:
-            current_content = current_content.replace("../../../images", img_folder)
-            # Targeted regexes so prose text containing ".png"/".jpg"/".webp" is never altered
-            current_content = re.sub(
-                r"(\!\[[^\]]*\]\([^)]*)\.(jpe?g|png|webp)(\))",
-                rf"\1{img_format}\3",
-                current_content,
-            )
-            current_content = re.sub(
-                r'(<img[^>]+src="[^"]*)\.(jpe?g|png|webp)(")',
-                rf"\1{img_format}\3",
-                current_content,
-            )
+        current_content = current_content.replace("../../../images", img_folder)
+        # Targeted regexes so prose text containing ".png"/".jpg"/".webp" is never altered
+        current_content = re.sub(
+            r"(\!\[[^\]]*\]\([^)]*)\.(jpe?g|png|webp)(\))",
+            rf"\1{img_format}\3",
+            current_content,
+        )
+        current_content = re.sub(
+            r'(<img[^>]+src="[^"]*)\.(jpe?g|png|webp)(")',
+            rf"\1{img_format}\3",
+            current_content,
+        )
 
         epub_filename = f"{bookTitle} - {bookTL} [{build_type}].epub"
         md_filename = f"{bookID}_{bookTL}_{build_type}.md"
