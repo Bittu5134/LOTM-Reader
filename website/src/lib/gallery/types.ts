@@ -3,6 +3,7 @@ export type GalleryCategory =
   | "characters"
   | "artworks"
   | "locations"
+  | "artifacts"
   | "pathways";
 
 export interface GalleryItem {
@@ -28,13 +29,18 @@ export interface GalleryVolume {
   items: GalleryItem[];
 }
 
+export type GalleryBookId = "lotm" | "coi";
+
+export interface GalleryBook {
+  id: GalleryBookId;
+  shortTitle: string;
+  title: string;
+  cover?: string;
+  volumes: GalleryVolume[];
+}
+
 export interface GalleryData {
-  books: {
-    lotm: {
-      title: string;
-      volumes: GalleryVolume[];
-    };
-  };
+  books: Record<GalleryBookId, GalleryBook>;
 }
 
 export interface CategoryMeta {
@@ -68,6 +74,12 @@ export const CATEGORY_LIST: CategoryMeta[] = [
     label: "Locations",
     icon: "material-symbols:landscape-outline-rounded",
     badgeClass: "badge-info",
+  },
+  {
+    id: "artifacts",
+    label: "Artifacts",
+    icon: "material-symbols:auto-awesome-outline-rounded",
+    badgeClass: "badge-success",
   },
   {
     id: "pathways",

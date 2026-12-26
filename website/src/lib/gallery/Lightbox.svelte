@@ -1,17 +1,31 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
   import { fade, scale } from "svelte/transition";
-  import { CATEGORY_MAP, type GalleryItem, type GalleryVolume } from "./types";
+  import { CATEGORY_MAP, type GalleryBookId, type GalleryItem, type GalleryVolume } from "./types";
 
   interface Props {
+    bookId: GalleryBookId;
     items: GalleryItem[];
     activeIndex: number | null;
-    volume: GalleryVolume;
+    volume: GalleryVolume | null;
+    getVolumeLabel?: (item: GalleryItem) => string;
+    isBlurred?: (item: GalleryItem) => boolean;
+    onReveal?: (item: GalleryItem) => void;
     onClose: () => void;
     onNavigate: (index: number) => void;
   }
 
-  let { items, activeIndex, volume, onClose, onNavigate }: Props = $props();
+  let {
+    bookId,
+    items,
+    activeIndex,
+    volume,
+    getVolumeLabel,
+    isBlurred,
+    onReveal,
+    onClose,
+    onNavigate,
+  }: Props = $props();
 
   let zoomed = $state(false);
 
@@ -19,6 +33,16 @@
     activeIndex !== null && activeIndex >= 0 && activeIndex < items.length
       ? items[activeIndex]
       : null
+  );
+
+  const currentVolumeLabel = $derived(
+    currentItem
+      ? (getVolumeLabel ? getVolumeLabel(currentItem) : (volume?.label ?? ""))
+      : ""
+  );
+
+  const currentBlurred = $derived(
+    currentItem && isBlurred ? isBlurred(currentItem) : false
   );
 
   const hasPrev = $derived(activeIndex !== null && activeIndex > 0);
@@ -43,15 +67,33 @@
 
   function handleKeydown(e: KeyboardEvent) {
     if (activeIndex === null) return;
+    if (
+      e.defaultPrevented ||
+      e.isComposing ||
+      e.ctrlKey ||
+      e.metaKey ||
+      e.altKey ||
+      e.shiftKey
+    ) {
+      return;
+    }
+
     if (e.key === "Escape") {
+      if (e.repeat) return;
       e.preventDefault();
       onClose();
     } else if (e.key === "ArrowLeft" && hasPrev) {
+      if (e.repeat) return;
       e.preventDefault();
       onNavigate(activeIndex - 1);
     } else if (e.key === "ArrowRight" && hasNext) {
+      if (e.repeat) return;
       e.preventDefault();
       onNavigate(activeIndex + 1);
+    } else if (e.key.toLowerCase() === "z" && !currentBlurred) {
+      if (e.repeat) return;
+      e.preventDefault();
+      zoomed = !zoomed;
     }
   }
 </script>
@@ -64,7 +106,7 @@
     class="fixed inset-0 z-[100] flex flex-col bg-black/90 backdrop-blur-md"
     role="dialog"
     aria-modal="true"
-    aria-label={currentItem.caption}
+    aria-label={currentBlurred ? "Hidden spoiler illustration" : currentItem.caption}
     transition:fade={{ duration: 160 }}
   >
     <!-- Top bar -->
@@ -79,33 +121,35 @@
           {catMeta.label}
         </span>
         <span class="text-xs font-mono opacity-60 shrink-0">
-          {volume.label} · {activeIndex + 1} / {items.length}
+          {currentVolumeLabel ? `${currentVolumeLabel} · ` : ""}{activeIndex + 1} / {items.length}
         </span>
       </div>
 
       <div class="flex items-center gap-2 shrink-0">
-        <button
-          type="button"
-          class="btn btn-sm btn-ghost btn-square"
-          onclick={() => (zoomed = !zoomed)}
-          aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
-          title={zoomed ? "Fit to screen" : "Zoom in"}
-        >
-          <Icon
-            icon={zoomed
-              ? "material-symbols:zoom-out-rounded"
-              : "material-symbols:zoom-in-rounded"}
-            class="size-5"
-          />
-        </button>
+        {#if !currentBlurred}
+          <button
+            type="button"
+            class="btn btn-sm btn-ghost size-9 rounded-lg p-0"
+            onclick={() => (zoomed = !zoomed)}
+            aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
+            title={zoomed ? "Fit to screen (Z)" : "Zoom in (Z)"}
+          >
+            <Icon
+              icon={zoomed
+                ? "material-symbols:zoom-out-rounded"
+                : "material-symbols:zoom-in-rounded"}
+              class="size-5"
+            />
+          </button>
+        {/if}
 
         <button
           type="button"
-          class="btn btn-sm btn-ghost btn-circle"
+          class="btn btn-sm btn-ghost size-9 rounded-lg p-0"
           onclick={onClose}
           aria-label="Close lightbox"
         >
-          <Icon icon="material-symbols:close-rounded" class="size-6" />
+          <Icon icon="material-symbols:close-rounded" class="size-5" />
         </button>
       </div>
     </div>
@@ -121,44 +165,86 @@
       {#if hasPrev}
         <button
           type="button"
-          class="fixed left-3 md:left-6 top-1/2 -translate-y-1/2 z-10 btn btn-circle bg-base-300/80 border border-white/15 hover:bg-base-300 shadow-xl"
+          class="fixed left-3 md:left-6 top-1/2 -translate-y-1/2 z-10 btn btn-circle size-10 bg-base-300/80 border border-white/15 hover:bg-base-300 shadow-xl"
           onclick={() => onNavigate(activeIndex - 1)}
           aria-label="Previous illustration"
         >
-          <Icon icon="material-symbols:chevron-left-rounded" class="size-7" />
+          <Icon icon="material-symbols:chevron-left-rounded" class="size-6" />
         </button>
       {/if}
 
       {#key currentItem.id}
-        <button
-          type="button"
-          class="p-0 m-0 border-0 bg-transparent flex items-center justify-center focus-visible:outline-2 focus-visible:outline-primary rounded-xl {zoomed
-            ? 'cursor-zoom-out'
-            : 'max-h-full max-w-full cursor-zoom-in'}"
-          onclick={() => (zoomed = !zoomed)}
-          aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
-        >
-          <img
-            src={currentItem.src}
-            alt={currentItem.caption}
-            width={currentItem.width || undefined}
-            height={currentItem.height || undefined}
-            class="rounded-xl shadow-2xl border border-white/10 transition-transform duration-200 select-none {zoomed
-              ? 'max-w-none w-auto h-auto max-h-none'
-              : 'max-h-[calc(100dvh-11rem)] max-w-full object-contain'}"
+        {#if currentBlurred}
+          <div
+            class="relative flex items-center justify-center rounded-xl overflow-hidden border border-white/10 shadow-2xl max-h-[calc(100dvh-11rem)] max-w-full"
             in:scale={{ start: 0.97, duration: 160 }}
-          />
-        </button>
+          >
+            <img
+              src={currentItem.src}
+              alt="Hidden spoiler illustration"
+              width={currentItem.width || undefined}
+              height={currentItem.height || undefined}
+              class="max-h-[calc(100dvh-11rem)] max-w-full object-contain blur-2xl scale-110 brightness-50 saturate-50 select-none"
+            />
+            <div
+              class="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center bg-black/40 backdrop-blur-xs"
+            >
+              <div
+                class="p-3 rounded-full bg-base-300/85 border border-white/15 text-primary shadow-lg"
+              >
+                <Icon
+                  icon="material-symbols:visibility-off-outline-rounded"
+                  class="size-6"
+                />
+              </div>
+              <p class="text-sm font-mono uppercase tracking-widest font-bold text-white/90">
+                {currentItem.spoiler
+                  ? "Lore Spoiler"
+                  : currentVolumeLabel
+                    ? `${currentVolumeLabel} Spoiler`
+                    : "Spoiler"}
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-primary gap-1.5"
+                onclick={() => onReveal?.(currentItem)}
+              >
+                <Icon icon="material-symbols:visibility-outline-rounded" class="size-4" />
+                Reveal Illustration
+              </button>
+            </div>
+          </div>
+        {:else}
+          <button
+            type="button"
+            class="p-0 m-0 border-0 bg-transparent flex items-center justify-center focus-visible:outline-2 focus-visible:outline-primary rounded-xl {zoomed
+              ? 'cursor-zoom-out'
+              : 'max-h-full max-w-full cursor-zoom-in'}"
+            onclick={() => (zoomed = !zoomed)}
+            aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
+          >
+            <img
+              src={currentItem.src}
+              alt={currentItem.caption}
+              width={currentItem.width || undefined}
+              height={currentItem.height || undefined}
+              class="rounded-xl shadow-2xl border border-white/10 transition-transform duration-200 select-none {zoomed
+                ? 'max-w-none w-auto h-auto max-h-none'
+                : 'max-h-[calc(100dvh-11rem)] max-w-full object-contain'}"
+              in:scale={{ start: 0.97, duration: 160 }}
+            />
+          </button>
+        {/if}
       {/key}
 
       {#if hasNext}
         <button
           type="button"
-          class="fixed right-3 md:right-6 top-1/2 -translate-y-1/2 z-10 btn btn-circle bg-base-300/80 border border-white/15 hover:bg-base-300 shadow-xl"
+          class="fixed right-3 md:right-6 top-1/2 -translate-y-1/2 z-10 btn btn-circle size-10 bg-base-300/80 border border-white/15 hover:bg-base-300 shadow-xl"
           onclick={() => onNavigate(activeIndex + 1)}
           aria-label="Next illustration"
         >
-          <Icon icon="material-symbols:chevron-right-rounded" class="size-7" />
+          <Icon icon="material-symbols:chevron-right-rounded" class="size-6" />
         </button>
       {/if}
     </div>
@@ -168,10 +254,14 @@
       class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-4 py-3.5 md:px-6 border-t border-white/10 bg-base-300/75 shrink-0"
     >
       <div class="min-w-0">
-        <p class="text-base md:text-lg font-semibold leading-snug text-base-content">
-          {currentItem.caption}
+        <p
+          class="text-base md:text-lg font-semibold leading-snug {currentBlurred
+            ? 'blur-xs select-none opacity-45'
+            : 'text-base-content'}"
+        >
+          {currentBlurred ? "Spoiler caption hidden until revealed" : currentItem.caption}
         </p>
-        {#if currentItem.chapterSlug > 0}
+        {#if currentItem.chapterSlug > 0 && !currentBlurred}
           <p class="text-xs font-mono opacity-60 mt-0.5">
             Chapter {currentItem.chapterSlug}{currentItem.chapterTitle
               ? ` · ${currentItem.chapterTitle}`
@@ -180,10 +270,10 @@
         {/if}
       </div>
 
-      {#if currentItem.chapterSlug > 0}
+      {#if currentItem.chapterSlug > 0 && !currentBlurred}
         <a
-          href="/read/lotm/webnovel/{currentItem.chapterSlug}"
-          class="btn btn-sm btn-primary btn-soft shrink-0 gap-1.5"
+          href="/read/{bookId}/webnovel/{currentItem.chapterSlug}"
+          class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft shrink-0 gap-1.5 text-xs font-bold"
         >
           <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
           Read Chapter {currentItem.chapterSlug}

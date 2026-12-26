@@ -5,9 +5,23 @@ import struct
 from pathlib import Path
 
 IMAGES_ROOT = Path("images")
-CHAPTERS_DIR = Path("chapters/lotm/webnovel")
+LOTM_CHAPTERS_DIR = Path("chapters/lotm/webnovel")
+COI_CHAPTERS_DIR = Path("chapters/coi/webnovel")
 GALLERY_OUTPUT_PATH = Path("website/src/lib/gallery.json")
 IMG_PUBLIC_PREFIX = "/assets/images"
+
+# Known volume cover images (used when markdown omits "Cover Image" alt text)
+VOLUME_COVERS = {
+    "lotm/book/0003.webp",  # Volume 1
+    "lotm/book/0019.webp",  # Volume 2
+    "lotm/book/0030.webp",  # Volume 3
+    "lotm/book/0043.webp",  # Volume 4
+    "lotm/book/0053.webp",  # Volume 5
+    "lotm/book/0064.webp",  # Volume 6
+    "lotm/book/0072.webp",  # Volume 7
+    "lotm/book/0078.webp",  # Volume 8
+    "lotm/book/0087.webp",  # Side Stories & Bonus
+}
 
 # Decorative book divider banners that should not appear as gallery items
 EXCLUDED_IMAGES = {
@@ -29,7 +43,7 @@ CAPTION_OVERRIDES = {
     "lotm/book/0042.webp": "Records of Groselle's Travels",
 }
 
-VOLUME_DEFS = [
+LOTM_VOLUME_DEFS = [
     {"id": "vol1", "number": 1, "roman": "I", "label": "Volume 1", "title": "Clown", "categories": {"Volume 1"}},
     {"id": "vol2", "number": 2, "roman": "II", "label": "Volume 2", "title": "Faceless", "categories": {"Volume 2"}},
     {"id": "vol3", "number": 3, "roman": "III", "label": "Volume 3", "title": "Traveler", "categories": {"Volume 3"}},
@@ -48,11 +62,45 @@ VOLUME_DEFS = [
     },
 ]
 
-CATEGORY_TO_VOL = {
-    cat: vdef["id"]
-    for vdef in VOLUME_DEFS
-    for cat in vdef["categories"]
-}
+COI_VOLUME_DEFS = [
+    {"id": "vol1", "number": 1, "roman": "I", "label": "Volume 1", "title": "Nightmare", "categories": {"Volume 1"}},
+    {"id": "vol2", "number": 2, "roman": "II", "label": "Volume 2", "title": "Lightseeker", "categories": {"Volume 2"}},
+    {"id": "vol3", "number": 3, "roman": "III", "label": "Volume 3", "title": "Conspirer", "categories": {"Volume 3"}},
+    {"id": "vol4", "number": 4, "roman": "IV", "label": "Volume 4", "title": "Sinner", "categories": {"Volume 4"}},
+    {"id": "vol5", "number": 5, "roman": "V", "label": "Volume 5", "title": "Demoness", "categories": {"Volume 5"}},
+    {"id": "vol6", "number": 6, "roman": "VI", "label": "Volume 6", "title": "Dreamweaver", "categories": {"Volume 6"}},
+    {"id": "vol7", "number": 7, "roman": "VII", "label": "Volume 7", "title": "The Second Law", "categories": {"Volume 7"}},
+    {"id": "vol8", "number": 8, "roman": "VIII", "label": "Volume 8", "title": "Eternal Aeon", "categories": {"Volume 8"}},
+    {
+        "id": "bonus",
+        "number": 9,
+        "roman": "Extra",
+        "label": "Side Story",
+        "title": "Daily Life in Cordu",
+        "categories": {"Side Story", "One Shot", "Audio Drama", "Bonus Chapter"},
+    },
+]
+
+BOOK_DEFS = [
+    {
+        "id": "lotm",
+        "shortTitle": "LOTM",
+        "title": "Lord of the Mysteries",
+        "chapters_dir": LOTM_CHAPTERS_DIR,
+        "volume_defs": LOTM_VOLUME_DEFS,
+        "cover_rel": "lotm/book/0003.webp",
+        "include_empty_volumes": False,
+    },
+    {
+        "id": "coi",
+        "shortTitle": "COI",
+        "title": "Circle of Inevitability",
+        "chapters_dir": COI_CHAPTERS_DIR,
+        "volume_defs": COI_VOLUME_DEFS,
+        "cover_rel": "coi/cover.webp",
+        "include_empty_volumes": True,
+    },
+]
 
 
 def get_webp_dimensions(file_path: Path) -> tuple[int, int]:
@@ -98,7 +146,9 @@ def parse_frontmatter(text: str) -> tuple[dict, str]:
             continue
         key, val = line.split(":", 1)
         key = key.strip()
-        val = val.strip().strip("'\"")
+        val = val.strip()
+        if len(val) >= 2 and val[0] == val[-1] and val[0] in ("'", '"'):
+            val = val[1:-1]
         if val.isdigit():
             meta[key] = int(val)
         else:
@@ -128,11 +178,18 @@ def normalize_image_rel(raw_src: str) -> str:
     return Path(rel).with_suffix(".webp").as_posix()
 
 
-def build_gallery(
-    chapters_dir: Path = CHAPTERS_DIR,
-    images_root: Path = IMAGES_ROOT,
-    output_path: Path = GALLERY_OUTPUT_PATH,
-) -> dict:
+def build_book_volumes(
+    book_id: str,
+    chapters_dir: Path,
+    images_root: Path,
+    volume_defs: list[dict],
+    include_empty_volumes: bool = False,
+) -> list[dict]:
+    category_to_vol = {
+        cat: vdef["id"]
+        for vdef in volume_defs
+        for cat in vdef["categories"]
+    }
     volumes_map = {
         vdef["id"]: {
             "id": vdef["id"],
@@ -144,8 +201,11 @@ def build_gallery(
             "chapterRange": [None, None],
             "items": [],
         }
-        for vdef in VOLUME_DEFS
+        for vdef in volume_defs
     }
+
+    if not chapters_dir.exists():
+        return []
 
     seen_global = set()
     md_files = sorted(
@@ -159,10 +219,10 @@ def build_gallery(
         slug = meta.get("slug")
         ch_title = str(meta.get("title", "")).strip()
 
-        if cat not in CATEGORY_TO_VOL or slug is None:
+        if cat not in category_to_vol or slug is None:
             continue
 
-        vol_id = CATEGORY_TO_VOL[cat]
+        vol_id = category_to_vol[cat]
         vol = volumes_map[vol_id]
 
         # Track chapter range per volume
@@ -186,16 +246,29 @@ def build_gallery(
             elif stripped.startswith("### "):
                 cur_h3 = stripped[4:].split("{")[0].strip().lower()
 
-            for match in re.finditer(r"!\[([^\]]*)\]\(([^)]+)\)", line):
-                raw_alt, raw_src = match.group(1), match.group(2)
+            for match in re.finditer(r"!\[([^\]]*)\]\(([^)]+)\)(\{[^}]*\})?", line):
+                raw_alt, raw_src, attrs = (
+                    match.group(1),
+                    match.group(2),
+                    match.group(3) or "",
+                )
                 rel = normalize_image_rel(raw_src)
 
                 if rel in EXCLUDED_IMAGES:
                     continue
 
                 # Volume cover images
-                if raw_alt.strip().lower() == "cover image":
-                    if not vol["cover"]:
+                is_cover = (
+                    raw_alt.strip().lower() == "cover image"
+                    or rel in VOLUME_COVERS
+                    or (
+                        rel.startswith(f"{book_id}/book/")
+                        and "hidden-caption" in attrs
+                        and "fetchpriority" in attrs
+                    )
+                )
+                if is_cover:
+                    if not vol["cover"] and (images_root / rel).exists():
                         vol["cover"] = f"{IMG_PUBLIC_PREFIX}/{rel}"
                     continue
 
@@ -204,13 +277,21 @@ def build_gallery(
                     continue
 
                 # Determine gallery category
-                if "pathways" in cur_h2:
+                if "pathways" in cur_h2 or "pathways" in cur_h3:
                     item_category = "pathways"
                 elif cur_h3 == "characters" or "/characters/" in f"/{rel}":
                     item_category = "characters"
-                elif cur_h3 == "locations" or "/backgrounds/" in f"/{rel}":
+                elif cur_h3 in {"locations", "places"} or "/backgrounds/" in f"/{rel}":
                     item_category = "locations"
-                elif cur_h3 == "artworks" or cur_h2 == "artworks" or "/miscellaneous/" in f"/{rel.lower()}":
+                elif cur_h3 == "artifacts & concept art":
+                    item_category = "artifacts"
+                elif cur_h3 == "scenes":
+                    item_category = "scenes"
+                elif (
+                    cur_h3 in {"artworks", "art"}
+                    or cur_h2 == "artworks"
+                    or "/miscellaneous/" in f"/{rel.lower()}"
+                ):
                     item_category = "artworks"
                 elif "/vol_" in f"/{rel}":
                     item_category = "scenes"
@@ -246,7 +327,7 @@ def build_gallery(
                 )
 
                 entry = {
-                    "id": f"{vol_id}-{len(vol['items']) + 1:03d}",
+                    "id": f"{book_id}-{vol_id}-{len(vol['items']) + 1:03d}",
                     "src": f"{IMG_PUBLIC_PREFIX}/{rel}",
                     "caption": caption,
                     "category": item_category,
@@ -267,9 +348,11 @@ def build_gallery(
 
     # Number generic Pathway Cards and untitled Artworks per volume cleanly
     volumes_list = []
-    for vdef in VOLUME_DEFS:
+    for vdef in volume_defs:
         vol = volumes_map[vdef["id"]]
-        if not vol["items"]:
+        if not vol["items"] and not include_empty_volumes:
+            continue
+        if vol["chapterRange"] == [None, None]:
             continue
 
         pathway_idx = 0
@@ -284,21 +367,49 @@ def build_gallery(
 
         volumes_list.append(vol)
 
-    data = {
-        "books": {
-            "lotm": {
-                "title": "Lord of the Mysteries",
-                "volumes": volumes_list,
-            }
+    return volumes_list
+
+
+def build_gallery(
+    images_root: Path = IMAGES_ROOT,
+    output_path: Path = GALLERY_OUTPUT_PATH,
+) -> dict:
+    books_out = {}
+    summary_parts = []
+
+    for bdef in BOOK_DEFS:
+        volumes_list = build_book_volumes(
+            book_id=bdef["id"],
+            chapters_dir=bdef["chapters_dir"],
+            images_root=images_root,
+            volume_defs=bdef["volume_defs"],
+            include_empty_volumes=bdef["include_empty_volumes"],
+        )
+        cover_rel = bdef.get("cover_rel", "")
+        book_cover = (
+            f"{IMG_PUBLIC_PREFIX}/{cover_rel}"
+            if cover_rel and (images_root / cover_rel).exists()
+            else ""
+        )
+        books_out[bdef["id"]] = {
+            "id": bdef["id"],
+            "shortTitle": bdef["shortTitle"],
+            "title": bdef["title"],
+            "cover": book_cover,
+            "volumes": volumes_list,
         }
-    }
+        total_items = sum(len(v["items"]) for v in volumes_list)
+        summary_parts.append(
+            f"{bdef['shortTitle']}: {len(volumes_list)} volumes / {total_items} illustrations"
+        )
+
+    data = {"books": books_out}
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
-    total_items = sum(len(v["items"]) for v in volumes_list)
-    print(f"Generated {output_path} with {len(volumes_list)} volumes and {total_items} illustrations.")
+    print(f"Generated {output_path} ({'; '.join(summary_parts)}).")
     return data
 
 
