@@ -46,12 +46,12 @@ DEFAULT_RULES = {
 # Rule-aware parameters for Legacy EPUB2 grayscale progressive JPEG (lean 6" e-ink)
 # Keeps gothic text cards, engravings, comics, and panoramas legible while minimizing size
 LEGACY_RULES = {
-    "locked":    {"max_dim": 1024, "quality": 75, "gamma": "1.1"},
-    "book_card": {"max_dim": 1024, "quality": 72, "gamma": "1.05"},
-    "engraving": {"max_dim": 1024, "quality": 72, "gamma": None},   # Keep crisp ink contrast
-    "panorama":  {"max_dim": 1080, "quality": 62, "gamma": "1.1"},  # Prevent tiny squashed strips
-    "portrait":  {"max_dim": 700,  "quality": 62, "gamma": "1.1"},
-    "scene":     {"max_dim": 700,  "quality": 62, "gamma": "1.1"},
+    "locked":    {"max_dim": 960, "quality": 65, "gamma": "1.1"},
+    "book_card": {"max_dim": 900, "quality": 60, "gamma": "1.05"},
+    "engraving": {"max_dim": 900, "quality": 60, "gamma": None},   # Keep crisp ink contrast
+    "panorama":  {"max_dim": 960, "quality": 55, "gamma": "1.1"},  # Prevent tiny squashed strips
+    "portrait":  {"max_dim": 600, "quality": 55, "gamma": "1.1"},
+    "scene":     {"max_dim": 600, "quality": 55, "gamma": "1.1"},
 }
 
 
