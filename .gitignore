@@ -155,3 +155,5 @@ vite.config.ts.timestamp-*
 misc/discussions.py
 __pycache__/
 *.py[cod]
+.venv/
+venv/
