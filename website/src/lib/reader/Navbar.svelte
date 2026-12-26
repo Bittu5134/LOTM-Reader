@@ -82,6 +82,18 @@
     "Courier New",
   ];
 
+  const KEYBINDS = [
+    { keys: ["N", "→"], label: "Next Chapter" },
+    { keys: ["P", "←"], label: "Previous Chapter" },
+    { keys: ["T"], label: "Contents" },
+    { keys: ["S"], label: "Settings" },
+    { keys: ["E"], label: "Edit Chapter" },
+    { keys: ["C"], label: "Comments" },
+    { keys: ["F"], label: "Fullscreen" },
+    { keys: ["H"], label: "Book Home" },
+    { keys: ["Esc"], label: "Close Modal" },
+  ];
+
   // Logic
   const chapterList = $derived.by(() => {
     const chapters = bookData[bookSlug]?.[navState.selectedTL] || [];
@@ -152,6 +164,7 @@
       <a
         href="/book/{bookSlug}"
         class="btn btn-ghost btn-sm btn-square rounded-btn"
+        aria-label="Home"
       >
         <Icon icon="material-symbols:home-outline-rounded" class="size-6" />
       </a>
@@ -168,6 +181,7 @@
             ?.scrollIntoView({ behavior: "smooth" });
         }}
         class="btn btn-ghost btn-sm btn-square rounded-btn"
+        aria-label="Comments"
       >
         <Icon icon="iconamoon:comment" class="size-6" />
       </button>
@@ -184,6 +198,7 @@
       <button
         onclick={openEdit}
         class="btn btn-ghost btn-sm btn-square rounded-btn"
+        aria-label="Edit chapter"
       >
         <Icon icon="material-symbols:edit-outline-rounded" class="size-6" />
       </button>
@@ -193,6 +208,7 @@
       <button
         onclick={openSettings}
         class="btn btn-ghost btn-sm btn-square rounded-btn"
+        aria-label="Settings"
       >
         <Icon icon="material-symbols:settings-outline-rounded" class="size-6" />
       </button>
@@ -202,6 +218,8 @@
   <button
     class="fixed top-4 right-4 z-50 btn btn-circle btn-ghost bg-base-100 shadow-md"
     onclick={() => (prefs.config.navbarVisible = true)}
+    aria-label="Show navigation bar"
+    title="Show navigation bar"
   >
     <Icon icon="material-symbols:menu-rounded" class="size-6" />
   </button>
@@ -239,19 +257,23 @@
     </div>
 
     <div class="overflow-y-auto p-2">
-      {#each chapterList as ch}
-        <a
-          href="/read/{bookSlug}/{navState.selectedTL}/{ch.slug}"
-          class="btn btn-sm justify-start w-full font-normal border-none mb-1 rounded-btn {readerState
-            .ch_meta.slug == ch.slug
-            ? 'btn-primary btn-soft'
-            : 'btn-ghost'}"
-          onclick={() => modals.chapter?.close()}
-        >
-          <span class="w-10 font-mono text-xs opacity-50">#{ch.slug}</span>
-          <span class="truncate">{ch.title}</span>
-        </a>
-      {/each}
+      {#if chapterList.length > 0}
+        {#each chapterList as ch}
+          <a
+            href="/read/{bookSlug}/{navState.selectedTL}/{ch.slug}"
+            class="btn btn-sm justify-start w-full font-normal border-none mb-1 rounded-btn {readerState
+              .ch_meta.slug == ch.slug
+              ? 'btn-primary btn-soft'
+              : 'btn-ghost'}"
+            onclick={() => modals.chapter?.close()}
+          >
+            <span class="w-10 font-mono text-xs opacity-50">#{ch.slug}</span>
+            <span class="truncate">{ch.title}</span>
+          </a>
+        {/each}
+      {:else}
+        <p class="py-10 text-center text-sm opacity-50">No matching chapters found.</p>
+      {/if}
     </div>
   </div>
   <form method="dialog" class="modal-backdrop"><button>close</button></form>
@@ -283,8 +305,9 @@
         </h4>
 
         <div class="form-control">
-          <label class="label"><span class="label-text">Theme</span></label>
+          <label for="reader-theme-select" class="label"><span class="label-text">Theme</span></label>
           <select
+            id="reader-theme-select"
             class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
             bind:value={prefs.config.theme}
           >
@@ -306,8 +329,9 @@
         </div>
 
         <div class="form-control">
-          <label class="label"><span class="label-text">Font</span></label>
+          <label for="reader-font-select" class="label"><span class="label-text">Font</span></label>
           <select
+            id="reader-font-select"
             class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
             bind:value={prefs.config.font}
           >
@@ -334,6 +358,26 @@
             <span class="label-text">Solid Background</span>
           </label>
         </div>
+
+        <div class="hidden md:block">
+          <div class="divider my-2"></div>
+          <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest mb-2">
+            Keyboard Shortcuts
+          </h4>
+          <div class="space-y-1.5 text-xs">
+            {#each KEYBINDS as kb}
+              <div class="flex items-center justify-between gap-2">
+                <span class="opacity-75">{kb.label}</span>
+                <span class="inline-flex items-center gap-1 shrink-0 font-mono">
+                  {#each kb.keys as k, i}
+                    {#if i > 0}<span class="opacity-40">/</span>{/if}
+                    <kbd class="kbd kbd-xs">{k}</kbd>
+                  {/each}
+                </span>
+              </div>
+            {/each}
+          </div>
+        </div>
       </div>
 
       <div class="space-y-4">
@@ -342,9 +386,10 @@
         </h4>
         <div class="grid grid-cols-2 gap-4">
           <div class="form-control">
-            <label class="label text-xs">Size ({prefs.config.fontSize}px)</label
+            <label for="reader-font-size" class="label text-xs">Size ({prefs.config.fontSize}px)</label
             >
             <input
+              id="reader-font-size"
               type="range"
               min="12"
               max="32"
@@ -353,10 +398,11 @@
             />
           </div>
           <div class="form-control">
-            <label class="label text-xs"
+            <label for="reader-line-height" class="label text-xs"
               >Height ({prefs.config.lineHeight})</label
             >
             <input
+              id="reader-line-height"
               type="range"
               min="1.2"
               max="2.5"
@@ -367,9 +413,10 @@
           </div>
         </div>
         <div class="form-control">
-          <label class="label text-xs">Weight ({prefs.config.fontWeight})</label
+          <label for="reader-font-weight" class="label text-xs">Weight ({prefs.config.fontWeight})</label
           >
           <input
+            id="reader-font-weight"
             type="range"
             min="300"
             max="900"
@@ -384,6 +431,8 @@
               class="join-item btn btn-xs grow {prefs.config.textAlign === align
                 ? 'btn-primary'
                 : 'btn-ghost bg-base-200'}"
+              aria-label="Align text {align}"
+              title="Align {align}"
               onclick={() => (prefs.config.textAlign = align)}
             >
               <Icon icon="material-symbols:format-align-{align}" />
