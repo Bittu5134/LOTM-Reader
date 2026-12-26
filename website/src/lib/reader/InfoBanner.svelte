@@ -191,10 +191,10 @@
     </p>
     <div class="flex flex-wrap justify-center gap-3 text-xs font-mono">
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">N</kbd> Next
+        <kbd class="kbd kbd-xs">N</kbd> / <kbd class="kbd kbd-xs">→</kbd> Next
       </div>
       <div class="flex items-center gap-1">
-        <kbd class="kbd kbd-xs">P</kbd> Prev
+        <kbd class="kbd kbd-xs">P</kbd> / <kbd class="kbd kbd-xs">←</kbd> Prev
       </div>
       <div class="flex items-center gap-1">
         <kbd class="kbd kbd-xs">F</kbd> Fullscreen
@@ -207,6 +207,12 @@
       </div>
       <div class="flex items-center gap-1">
         <kbd class="kbd kbd-xs">C</kbd> Comments
+      </div>
+      <div class="flex items-center gap-1">
+        <kbd class="kbd kbd-xs">H</kbd> Home
+      </div>
+      <div class="flex items-center gap-1">
+        <kbd class="kbd kbd-xs">E</kbd> Edit
       </div>
     </div>
   </div>
