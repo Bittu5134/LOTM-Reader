@@ -118,6 +118,7 @@
   const prefs = new UserPreferences();
   let mainContainer: HTMLDivElement;
   let navbarRef: any;
+  let scrollProgress = $state(0);
 
   // --- Giscus Lazy Loading & Error Mitigation State ---
   let giscusLoggedIn = $state<boolean>(
@@ -337,6 +338,7 @@
         left: 0,
         behavior: "auto",
       });
+      scrollProgress = 0;
     });
   }
 
@@ -361,14 +363,25 @@
     }
   });
 
+  function updateScrollProgress() {
+    const doc = document.documentElement;
+    const maxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
+    scrollProgress = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+  }
+
   onMount(async () => {
     if (browser) {
-      const lastRead = JSON.parse(localStorage.getItem("lastRead") || "{}");
-      // Check if saved position matches current URL
-      if (lastRead.slug == currentChapter && lastRead.book === bookSlug) {
-        window.scrollTo({ top: lastRead.scroll, behavior: "instant" });
+      try {
+        const lastRead = JSON.parse(localStorage.getItem("lastRead") || "{}");
+        // Check if saved position matches current URL
+        if (lastRead.slug == currentChapter && lastRead.book === bookSlug) {
+          window.scrollTo({ top: lastRead.scroll, behavior: "instant" });
+        }
+      } catch {
+        // Ignore malformed localStorage entry
       }
-      window.addEventListener("scroll", handleScroll);
+      updateScrollProgress();
+      window.addEventListener("scroll", handleScroll, { passive: true });
     }
   });
 
@@ -377,6 +390,7 @@
   });
 
   function handleScroll() {
+    updateScrollProgress();
     localStorage.setItem(
       "lastRead",
       JSON.stringify({
@@ -511,6 +525,12 @@
     --card-bg-opacity: {prefs.config.solidBackground ? 1 : 0};
   "
 >
+  <div
+    class="fixed top-0 left-0 h-[2px] bg-primary/80 z-[60] pointer-events-none transition-[width] duration-75"
+    style="width: {scrollProgress}%;"
+    aria-hidden="true"
+  ></div>
+
   <Navbar bind:this={navbarRef} {prefs} {bookSlug} {bookData} bind:navState />
 
   <main class="mx-auto my-3 max-w-4xl w-full px-6 py-12 md:px-12 z-0 relative">
@@ -562,19 +582,18 @@
   {#if prefs.config.showComments}
   <div id="comments" class="sm:mx-auto mx-0 max-w-3xl sm:px-6 px-4 pb-12 scroll-mt-20">
     {#if !commentsOpen}
-      <div id="show-discussion-container" class="my-4 flex flex-col items-center gap-2">
+      <div id="show-discussion-container" class="my-6 text-center max-w-xl mx-auto px-2">
         <button
           id="show-discussion-btn"
           onclick={() => revealComments()}
-          class="btn btn-sm sm:btn-md h-auto min-h-10 py-2.5 px-6 rounded-full bg-base-200/80 hover:bg-base-200 border border-base-content/12 hover:border-primary/40 text-base-content hover:text-primary font-medium text-sm gap-2.5 shadow-xs transition-all duration-200 cursor-pointer"
+          class="w-full sm:w-auto min-w-[280px] min-h-[56px] py-4 px-8 btn btn-primary rounded-xl font-bold text-base md:text-lg shadow-md hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 mx-auto cursor-pointer"
         >
-          <Icon icon="iconamoon:comment" class="size-4.5 opacity-80" />
-          <span>{commentCount !== null && commentCount > 0 ? "Show Comments" : "Load Chapter Comments"}</span>
-          {#if commentCount !== null && commentCount > 0}
-            <span class="badge badge-sm bg-primary/15 text-primary border-0 font-mono font-semibold px-2">
-              {commentCount}
-            </span>
-          {/if}
+          <Icon icon="iconamoon:comment-bold" class="size-6" />
+          <span>
+            {commentCount !== null && commentCount > 0
+              ? `Show Comments (${commentCount})`
+              : "Show Comments"}
+          </span>
         </button>
       </div>
     {:else}
@@ -650,7 +669,7 @@
             repo="bittu5134/lotm-reader"
             repoId="R_kgDORObHsw"
             category={bookSlug.toUpperCase()}
-            categoryId={bookSlug === "LOTM"
+            categoryId={bookSlug.toLowerCase() === "lotm"
               ? "DIC_kwDORObHs84C2RKd"
               : "DIC_kwDORObHs84C2RKe"}
             mapping="number"

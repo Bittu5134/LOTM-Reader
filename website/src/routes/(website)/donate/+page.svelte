@@ -4,13 +4,14 @@
   let btc = "bc1qu3vqcvfgzhwagpsyqcgcqs94vtymm6eagm2sw3";
   let eth = "0x9Ed0416c9083E836aB3C855e08b54BE77eff6c7B";
   let sol = "BEXMTBvrN9zC52LqR8rLxnMSWRhL52kSUiWx7ePnCDQE";
+  let copiedCoin = $state<string | null>(null);
 
-  async function copy(text: string, e: MouseEvent) {
-    const target = e.currentTarget as HTMLElement;
-    const originalText = target.innerText;
+  async function copy(label: string, text: string) {
     await navigator.clipboard.writeText(text);
-    target.innerText = "Copied to Clipboard!";
-    setTimeout(() => (target.innerText = originalText), 1500);
+    copiedCoin = label;
+    setTimeout(() => {
+      if (copiedCoin === label) copiedCoin = null;
+    }, 1500);
   }
 </script>
 
@@ -144,14 +145,18 @@
                 {coin.label}
               </p>
               <button
-                onclick={(e) => copy(coin.val, e)}
-                class="w-full text-left font-mono text-[10px] md:text-xs p-4 bg-black/40 rounded-lg hover:bg-black/60 border border-white/5 hover:border-primary/50 transition-all break-all group"
+                type="button"
+                onclick={() => copy(coin.label, coin.val)}
+                class="w-full text-left font-mono text-[10px] md:text-xs p-4 bg-black/40 rounded-lg hover:bg-black/60 border border-white/5 hover:border-primary/50 transition-all break-all group cursor-pointer"
               >
-                {coin.val}
+                <span class="block">{coin.val}</span>
                 <span
-                  class="block text-[10px] text-primary mt-2 opacity-0 group-hover:opacity-100 transition-opacity"
-                  >Click to copy address</span
+                  class="block text-[10px] mt-2 transition-opacity {copiedCoin === coin.label
+                    ? 'text-success opacity-100'
+                    : 'text-primary opacity-0 group-hover:opacity-100'}"
                 >
+                  {copiedCoin === coin.label ? "Copied to Clipboard!" : "Click to copy address"}
+                </span>
               </button>
             </div>
           {/each}

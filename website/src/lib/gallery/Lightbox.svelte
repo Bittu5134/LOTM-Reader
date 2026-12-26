@@ -51,9 +51,15 @@
   );
 
   $effect(() => {
-    // Reset zoom whenever the displayed image changes
-    const _ = activeIndex;
+    // Reset zoom whenever the displayed image changes & preload neighbors
+    if (activeIndex === null) return;
     zoomed = false;
+    const neighbors = [items[activeIndex - 1], items[activeIndex + 1]];
+    for (const neighbor of neighbors) {
+      if (!neighbor || (isBlurred && isBlurred(neighbor))) continue;
+      const img = new Image();
+      img.src = neighbor.src;
+    }
   });
 
   $effect(() => {
@@ -127,6 +133,17 @@
 
       <div class="flex items-center gap-2 shrink-0">
         {#if !currentBlurred}
+          <a
+            href={currentItem.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-ghost size-9 rounded-lg p-0"
+            aria-label="Open original image"
+            title="Open original image"
+          >
+            <Icon icon="material-symbols:open-in-new-rounded" class="size-4.5" />
+          </a>
+
           <button
             type="button"
             class="btn btn-sm btn-ghost size-9 rounded-lg p-0"
@@ -270,15 +287,22 @@
         {/if}
       </div>
 
-      {#if currentItem.chapterSlug > 0 && !currentBlurred}
-        <a
-          href="/read/{bookId}/webnovel/{currentItem.chapterSlug}"
-          class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft shrink-0 gap-1.5 text-xs font-bold"
-        >
-          <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
-          Read Chapter {currentItem.chapterSlug}
-        </a>
-      {/if}
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono opacity-45">
+          <kbd class="kbd kbd-xs">←</kbd><kbd class="kbd kbd-xs">→</kbd>
+          <kbd class="kbd kbd-xs">Z</kbd> Zoom
+          <kbd class="kbd kbd-xs">Esc</kbd>
+        </span>
+        {#if currentItem.chapterSlug > 0 && !currentBlurred}
+          <a
+            href="/read/{bookId}/webnovel/{currentItem.chapterSlug}"
+            class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft shrink-0 gap-1.5 text-xs font-bold"
+          >
+            <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
+            Read Chapter {currentItem.chapterSlug}
+          </a>
+        {/if}
+      </div>
     </div>
   </div>
 {/if}

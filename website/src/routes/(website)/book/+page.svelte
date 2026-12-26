@@ -32,7 +32,7 @@
     <figure class="md:w-80 w-60 rounded-2xl">
       <enhanced:img
         src={imgCOI}
-        alt="Conspiracy of the Infinite Book Cover"
+        alt="Circle of Inevitability Book Cover"
         fetchpriority="high"
       />
     </figure>

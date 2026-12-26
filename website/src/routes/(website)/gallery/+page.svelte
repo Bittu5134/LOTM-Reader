@@ -44,6 +44,7 @@
   let lightboxIndex = $state<number | null>(null);
   let coverDialog: HTMLDialogElement | null = null;
   let columnCount = $state<number>(4);
+  let showScrollTop = $state<boolean>(false);
 
   // --- Derived Values ---
   const activeBook = $derived(galleryData.books[selectedBookId]);
@@ -358,8 +359,15 @@
     mqLg.addEventListener("change", syncColumns);
     mqSm.addEventListener("change", syncColumns);
 
+    const onScroll = () => {
+      showScrollTop = window.scrollY > 600;
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
     return () => {
       window.removeEventListener("hashchange", applyHash);
+      window.removeEventListener("scroll", onScroll);
       mqXl.removeEventListener("change", syncColumns);
       mqLg.removeEventListener("change", syncColumns);
       mqSm.removeEventListener("change", syncColumns);
@@ -1053,6 +1061,20 @@
     </footer>
   </section>
 </main>
+
+<!-- Scroll-to-top helper for large archives -->
+{#if showScrollTop}
+  <button
+    type="button"
+    onclick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+    class="fixed bottom-5 right-5 z-40 btn btn-circle size-10 border border-white/15 bg-base-300/80 backdrop-blur-md hover:bg-base-300 shadow-lg"
+    aria-label="Scroll to top"
+    title="Scroll to top"
+    transition:fade={{ duration: 150 }}
+  >
+    <Icon icon="material-symbols:arrow-upward-rounded" class="size-5" />
+  </button>
+{/if}
 
 <!-- Full-screen Lightbox -->
 <Lightbox
