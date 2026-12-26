@@ -1,6 +1,9 @@
+import hashlib
 import json
 import os
+import shutil
 import subprocess
+import sys
 import time
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor, as_completed
@@ -17,6 +20,8 @@ SOURCE_DIR = "./images"
 WEBP_DIR = "./images_default"
 # Output for Legacy EPUB2 (e-ink grayscale progressive JPEG)
 JPEG_DIR = "./images_legacy"
+# Stored inside images_default/ so it stays gitignored and rides with actions/cache
+CACHE_MANIFEST_PATH = os.path.join(WEBP_DIR, ".cache_manifest.json")
 # Optional per-image quality overrides from offline SSIMULACRA2 tuning
 OVERRIDES_PATH = os.path.join(os.path.dirname(__file__), "epub_image_overrides.json")
 
@@ -55,6 +60,22 @@ LEGACY_RULES = {
 }
 
 
+def detect_magick():
+    """Supports ImageMagick 7 (`magick`) on Windows/Linux and IM6 (`convert`) on older Ubuntu."""
+    exe = shutil.which("magick") or shutil.which("convert")
+    if not exe:
+        raise RuntimeError("Neither 'magick' nor 'convert' (ImageMagick) found on PATH.")
+    return exe
+
+
+def get_magick_version(magick_bin):
+    try:
+        out = subprocess.check_output([magick_bin, "-version"], text=True, stderr=subprocess.STDOUT)
+        return out.splitlines()[0].strip() if out else "unknown"
+    except Exception:
+        return "unknown"
+
+
 def load_overrides():
     if os.path.exists(OVERRIDES_PATH):
         with open(OVERRIDES_PATH, "r", encoding="utf-8") as f:
@@ -63,7 +84,22 @@ def load_overrides():
     return {}
 
 
-OVERRIDES = load_overrides()
+def load_cache():
+    if os.path.exists(CACHE_MANIFEST_PATH):
+        try:
+            with open(CACHE_MANIFEST_PATH, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+
+def save_cache(cache):
+    os.makedirs(WEBP_DIR, exist_ok=True)
+    tmp = CACHE_MANIFEST_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cache, f, sort_keys=True)
+    os.replace(tmp, CACHE_MANIFEST_PATH)
 
 
 def gh_log(msg, log_type="info"):
@@ -92,7 +128,6 @@ def classify_image(input_path, norm_key):
     with Image.open(input_path) as im:
         w, h = im.size
         has_alpha = "A" in im.mode
-        # Downsample lightly for fast, deterministic saturation check
         rgb = im.convert("RGB")
         if max(w, h) > 256:
             rgb.thumbnail((256, 256), Image.Resampling.BILINEAR)
@@ -116,12 +151,28 @@ def classify_image(input_path, norm_key):
     return rule, has_alpha, sat, w, h
 
 
+def file_sha256_prefix(path, length=16):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()[:length]
+
+
+# Hash of this script ensures ANY change to encoding flags/rules auto-busts every cache entry
+SCRIPT_HASH = file_sha256_prefix(__file__, length=12)
+OVERRIDES = load_overrides()
+
+
 # ============================================================
 # WORKER FUNCTION
 # ============================================================
-def process_image_suite(paths):
-    """Processes a master WebP into Default (5-rule WebP) and Legacy (e-ink JPEG)."""
-    input_path, relative_path = paths
+def process_image_suite(args):
+    """
+    Processes a master WebP into Default (5-rule WebP) and Legacy (e-ink JPEG).
+    Skips re-encoding on cache hit; otherwise encodes both outputs in ONE magick call.
+    """
+    input_path, relative_path, magick_bin, magick_ver, cached_entry = args
     filename = os.path.basename(input_path)
     norm_rel = relative_path.replace("\\", "/")
     norm_key = f"images/{norm_rel}"
@@ -129,59 +180,94 @@ def process_image_suite(paths):
     webp_path = os.path.join(WEBP_DIR, relative_path)
     jpeg_path = os.path.join(JPEG_DIR, os.path.splitext(relative_path)[0] + ".jpg")
 
-    os.makedirs(os.path.dirname(webp_path), exist_ok=True)
-    os.makedirs(os.path.dirname(jpeg_path), exist_ok=True)
-
     try:
         src_bytes = os.path.getsize(input_path)
-        rule, has_alpha, sat, w, h = classify_image(input_path, norm_key)
+        src_hash = file_sha256_prefix(input_path)
+        fast_key = f"{SCRIPT_HASH}|{src_hash}|{OVERRIDES.get(norm_key, '')}|{magick_ver}"
 
-        # 1. Default EPUB3 WebP (5-rule, never crops/trims/unsharp/pass=10)
+        # Fast cache hit: avoid Pillow WebP decode/numpy saturation check entirely on warm cache
+        if (
+            cached_entry
+            and cached_entry.get("fast_key") == fast_key
+            and os.path.exists(webp_path)
+            and os.path.exists(jpeg_path)
+        ):
+            return {
+                "status": "success",
+                "cached": True,
+                "file": norm_key,
+                "cache_entry": cached_entry,
+                "rule": cached_entry["rule"],
+                "src_bytes": src_bytes,
+                "webp_bytes": os.path.getsize(webp_path),
+                "jpeg_bytes": os.path.getsize(jpeg_path),
+                "webp_q": cached_entry["webp_q"],
+                "override": norm_key in OVERRIDES,
+                "has_alpha": cached_entry["has_alpha"],
+            }
+
+        rule, has_alpha, _sat, _w, _h = classify_image(input_path, norm_key)
+
         d_cfg = DEFAULT_RULES[rule]
         d_max = d_cfg["max_dim"]
         d_q = OVERRIDES.get(norm_key, d_cfg["quality"])
         d_syuv = d_cfg["sharp_yuv"] or (rule == "locked" and "/book/" in norm_key)
 
-        cmd_webp = [
-            "magick",
+        l_cfg = LEGACY_RULES[rule]
+        l_max = l_cfg["max_dim"]
+        l_q = l_cfg["quality"]
+        l_gamma = l_cfg["gamma"]
+
+        cache_entry = {
+            "fast_key": fast_key,
+            "rule": rule,
+            "webp_q": d_q,
+            "has_alpha": has_alpha,
+        }
+
+        os.makedirs(os.path.dirname(webp_path), exist_ok=True)
+        os.makedirs(os.path.dirname(jpeg_path), exist_ok=True)
+
+        # Single ImageMagick call: decode source once, write Default WebP from clone, then Legacy JPEG
+        cmd = [
+            magick_bin,
+            "-respect-parentheses",
             input_path,
+            "(",
+            "+clone",
             "-resize", f"{d_max}x{d_max}>",
             "-quality", str(d_q),
             "-define", "webp:method=6",
         ]
         if d_syuv:
-            cmd_webp += ["-define", "webp:use-sharp-yuv=true"]
-        cmd_webp += ["-strip", webp_path]
-        subprocess.run(cmd_webp, check=True, capture_output=True)
+            cmd += ["-define", "webp:use-sharp-yuv=true"]
+        cmd += ["-strip", "-write", webp_path, "+delete", ")"]
 
-        # 2. Legacy EPUB2 Grayscale Progressive JPEG (rule-aware for e-ink)
-        l_cfg = LEGACY_RULES[rule]
-        l_max = l_cfg["max_dim"]
-        l_q = l_cfg["quality"]
-        cmd_jpeg = ["magick", input_path]
         if has_alpha:
             # Flatten transparent cutouts onto white so JPEG never renders black backgrounds
-            cmd_jpeg += ["-background", "white", "-alpha", "remove", "-alpha", "off"]
-        cmd_jpeg += ["-resize", f"{l_max}x{l_max}>", "-colorspace", "gray"]
-        if l_cfg["gamma"]:
-            cmd_jpeg += ["-gamma", l_cfg["gamma"]]
-        cmd_jpeg += [
+            cmd += ["-background", "white", "-alpha", "remove", "-alpha", "off"]
+        cmd += ["-resize", f"{l_max}x{l_max}>", "-colorspace", "gray"]
+        if l_gamma:
+            cmd += ["-gamma", l_gamma]
+        cmd += [
             "-interlace", "plane",
             "-quality", str(l_q),
             "-strip",
             jpeg_path,
         ]
-        subprocess.run(cmd_jpeg, check=True, capture_output=True)
+
+        subprocess.run(cmd, check=True, capture_output=True)
 
         return {
             "status": "success",
+            "cached": False,
             "file": norm_key,
+            "cache_entry": cache_entry,
             "rule": rule,
             "src_bytes": src_bytes,
             "webp_bytes": os.path.getsize(webp_path),
             "jpeg_bytes": os.path.getsize(jpeg_path),
             "webp_q": d_q,
-            "webp_dim": d_max,
             "override": norm_key in OVERRIDES,
             "has_alpha": has_alpha,
         }
@@ -198,21 +284,25 @@ def process_image_suite(paths):
 # ============================================================
 def run_pipeline():
     start_time = time.time()
-    gh_log("🚀 Starting EPUB Image Suite Generation (5-Rule Default + Legacy)", "group")
-
-    valid_exts = ".webp"
-    tasks = []
+    gh_log("🚀 Starting EPUB Image Suite Generation (Cached Single-Call)", "group")
 
     if not os.path.exists(SOURCE_DIR):
         gh_log(f"Source directory {SOURCE_DIR} not found.", "error")
         return
 
+    magick_bin = detect_magick()
+    magick_ver = get_magick_version(magick_bin)
+    no_cache = "--no-cache" in sys.argv
+    old_cache = {} if no_cache else load_cache()
+    tasks = []
+
     for root, _, files in os.walk(SOURCE_DIR):
         for file in sorted(files):
-            if file.lower().endswith(valid_exts):
+            if file.lower().endswith(".webp"):
                 full_path = os.path.join(root, file)
                 rel_path = os.path.relpath(full_path, SOURCE_DIR)
-                tasks.append((full_path, rel_path))
+                norm_key = f"images/{rel_path.replace(os.sep, '/')}"
+                tasks.append((full_path, rel_path, magick_bin, magick_ver, old_cache.get(norm_key)))
 
     if not tasks:
         gh_log("No WebP images found in source.", "info")
@@ -220,14 +310,16 @@ def run_pipeline():
         return
 
     print(
-        f"Found {len(tasks)} master images | Loaded {len(OVERRIDES)} SS2 overrides | "
-        f"Processing with {os.cpu_count()} cores..."
+        f"Found {len(tasks)} master images | {len(OVERRIDES)} SS2 overrides | "
+        f"{len(old_cache)} cached entries | {os.cpu_count()} cores | {magick_ver}"
     )
     gh_log("", "endgroup")
 
     gh_log(f"Generating Suite for {len(tasks)} Images...", "group")
     success_count = 0
+    cached_count = 0
     error_count = 0
+    new_cache = {}
     stats = defaultdict(lambda: {"n": 0, "src": 0, "webp": 0, "jpeg": 0, "ovr": 0, "alpha": 0})
     totals = {"src": 0, "webp": 0, "jpeg": 0}
 
@@ -238,6 +330,8 @@ def run_pipeline():
             result = future.result()
             if result["status"] == "success":
                 success_count += 1
+                cached_count += int(result["cached"])
+                new_cache[result["file"]] = result["cache_entry"]
                 s = stats[result["rule"]]
                 s["n"] += 1
                 s["src"] += result["src_bytes"]
@@ -248,23 +342,25 @@ def run_pipeline():
                 totals["src"] += result["src_bytes"]
                 totals["webp"] += result["webp_bytes"]
                 totals["jpeg"] += result["jpeg_bytes"]
-                if (i + 1) % 50 == 0 or (i + 1) == len(tasks):
+                if (i + 1) % 100 == 0 or (i + 1) == len(tasks):
                     print(
-                        f"[{i+1}/{len(tasks)}] ✅ Processed (last: {result['rule']} "
-                        f"q{result['webp_q']} -> {result['file']})",
+                        f"[{i+1}/{len(tasks)}] ✅ Done ({cached_count} cached, "
+                        f"{success_count - cached_count} encoded)",
                         flush=True,
                     )
             else:
                 error_count += 1
                 gh_log(f"❌ Failed: {result['file']} -> {result['msg']}", "error")
 
+    save_cache(new_cache)
     gh_log("", "endgroup")
 
     duration = time.time() - start_time
     gh_log("📊 Suite Generation Summary", "group")
     mb = 1024 * 1024
     print(
-        f"Total Time: {duration:.2f}s | Success: {success_count} | Failed: {error_count}"
+        f"Total Time: {duration:.2f}s | Success: {success_count} "
+        f"(Encoded: {success_count - cached_count}, Cached: {cached_count}) | Failed: {error_count}"
     )
     if totals["src"] > 0:
         dw = (totals["webp"] / totals["src"] - 1) * 100
