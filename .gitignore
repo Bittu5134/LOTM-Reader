@@ -154,3 +154,6 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 misc/discussions.py
 misc/discussions.py
+scripts/__pycache__/build_epub.cpython-314.pyc
+scripts/__pycache__/images_epub.cpython-314.pyc
+scripts/__pycache__/optimize_images.cpython-314.pyc
