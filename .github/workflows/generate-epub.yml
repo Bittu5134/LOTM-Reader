@@ -9,7 +9,7 @@ on:
 
 jobs:
   build-and-release:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: write # Required to create releases
 
@@ -31,24 +31,32 @@ jobs:
         run: |
           pip install python-frontmatter pyyaml pillow numpy
 
-      # 4. Install Pandoc (Required for epub conversion)
-      - name: Install Pandoc
-        run: choco install pandoc --no-progress
+      # 4. Install Pandoc, ImageMagick, and Java (for EPUBCheck)
+      - name: Install system tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pandoc imagemagick default-jre-headless curl unzip
 
-      # 5. Install ImageMagick (Required for 'magick' command)
-      - name: Install ImageMagick
-        run: choco install imagemagick --no-progress
+      # 5. Restore cached EPUB image outputs so unchanged images skip re-encoding
+      - name: Cache processed EPUB images
+        uses: actions/cache@v4
+        with:
+          path: |
+            images_default
+            images_legacy
+          key: epub-images-${{ runner.os }}-${{ hashFiles('scripts/images_epub.py', 'scripts/epub_image_overrides.json') }}
+          restore-keys: |
+            epub-images-${{ runner.os }}-
 
       # 6. Run your Image Manipulator Script
-      #    This creates ./images_default and ./images_legacy
+      #    Creates/updates ./images_default and ./images_legacy (single-call, cached)
       - name: Process Images
         run: python scripts/images_epub.py
         env:
           PYTHONUTF8: 1
           PYTHONIOENCODING: utf-8
 
-      # 7. Run your EPUB Builder Script
-      #    This reads the processed images and creates .epub files in ./epub
+      # 7. Run your EPUB Builder Script (parallel Pandoc builds -> ./epub)
       - name: Build EPUBs
         run: python scripts/build_epub.py
         env:
@@ -76,7 +84,7 @@ jobs:
         shell: bash
         run: echo "date=$(date +'%Y.%m.%d')" >> $GITHUB_OUTPUT
 
-      # 9. Create GitHub Release and Upload Assets
+      # 10. Create GitHub Release and Upload Assets
       - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
