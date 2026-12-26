@@ -61,10 +61,10 @@
     class="flex justify-center pb-8 px-4 opacity-75 hover:opacity-100 transition-all duration-300"
   >
     <div
-      class="w-full max-w-3xl rounded-box border bg-base-200 p-5 {activeId ===
+      class="w-full max-w-3xl rounded-box border bg-base-200/80 px-5 py-4 {activeId ===
       'ratioyt'
         ? 'border-red-500/40 shadow-sm shadow-red-500/10'
-        : 'border-amber-50/10'}"
+        : 'border-base-content/10'}"
     >
       {#if activeId === "ratioyt"}
         {@render ratioytBanner()}
@@ -109,9 +109,10 @@
       href="https://discord.gg/XmzJVsyuTQ"
       target="_blank"
       rel="noopener noreferrer"
-      class="btn btn-sm bg-[#5865F2] hover:bg-[#4752C4] text-white border-0 min-w-30"
+      class="btn btn-sm gap-2 px-4 rounded-lg bg-[#5865F2]/90 hover:bg-[#5865F2] text-white border-0 shadow-xs hover:shadow-sm transition-all whitespace-nowrap shrink-0"
     >
-      Join Server
+      <Icon icon="ic:baseline-discord" class="size-4" />
+      <span>Join Server</span>
     </a>
   </div>
 {/snippet}
