@@ -3,10 +3,12 @@ import os
 import re
 import subprocess
 import time
+import zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import frontmatter
+from PIL import Image
 
 paths = [
     "./chapters/lotm/webnovel/",
@@ -16,12 +18,208 @@ paths = [
 os.makedirs("./epub", exist_ok=True)
 today = datetime.date.today().strftime("%B %d, %Y")
 
+# Cache of transparent cutout image paths (auto-detected once per build)
+_ALPHA_CACHE = {}
+
+
+def is_cutout_image(abs_path):
+    """Returns True if the image has a significant transparent cutout background (>=15% alpha)."""
+    if abs_path in _ALPHA_CACHE:
+        return _ALPHA_CACHE[abs_path]
+    result = False
+    if os.path.exists(abs_path):
+        try:
+            with Image.open(abs_path) as im:
+                if "A" in im.mode:
+                    small = im.getchannel("A")
+                    if max(small.size) > 128:
+                        small = small.resize((128, 128))
+                    px = list(small.getdata())
+                    result = (sum(1 for a in px if a < 200) / max(len(px), 1)) >= 0.15
+        except Exception:
+            result = False
+    _ALPHA_CACHE[abs_path] = result
+    return result
+
+
+def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format):
+    """
+    Rewrites ../../../images/... URLs cleanly (collapsing double slashes),
+    targets only image paths so prose isn't altered, adds:
+      - `.plate-cutout` on transparent cutout sheets (dark-mode safe backing)
+      - `.gallery-plate` on images inside `## Image Gallery` (1 plate per page)
+    """
+    out_lines = []
+    in_gallery = False
+    md_img_rx = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)(?:\{([^}]*)\})?$")
+
+    for line in md_text.splitlines():
+        s = line.strip()
+        if s.startswith("## Image Gallery"):
+            in_gallery = True
+            out_lines.append(line)
+            continue
+        if in_gallery and (s.startswith("# ") or s.startswith("## ")):
+            in_gallery = False
+
+        m = md_img_rx.match(s)
+        if m:
+            alt, url, attrs = m.group(1), m.group(2), m.group(3) or ""
+            # Normalize accidental double slashes like vol_1//Miscellaneous/
+            url_norm = re.sub(r"/{2,}", "/", url)
+            if "../../../images" in url_norm:
+                rel_after = url_norm.split("../../../images/", 1)[-1]
+                src_abs = os.path.join(src_img_root, rel_after)
+                new_url = f"{img_folder}/{rel_after}"
+            else:
+                src_abs = ""
+                new_url = url_norm
+            new_url = re.sub(r"\.(jpe?g|png|webp)$", img_format, new_url, flags=re.IGNORECASE)
+
+            classes = attrs.split()
+            if in_gallery and ".gallery-plate" not in classes:
+                classes.append(".gallery-plate")
+            if src_abs and is_cutout_image(src_abs) and ".plate-cutout" not in classes:
+                classes.append(".plate-cutout")
+
+            attr_str = f"{{{' '.join(classes)}}}" if classes else ""
+            out_lines.append(f"![{alt}]({new_url}){attr_str}")
+            continue
+
+        # Fallback for inline HTML <img src="..."> tags
+        if "<img" in line and "../../../images" in line:
+            line = re.sub(r"/{2,}", "/", line)
+            line = line.replace("../../../images", img_folder)
+            line = re.sub(
+                r'(<img[^>]+src="[^"]*)\.(jpe?g|png|webp)(")',
+                rf"\1{img_format}\3",
+                line,
+            )
+        out_lines.append(line)
+
+    return "\n".join(out_lines)
+
+
+def wrap_gallery_figures_and_volume_covers(epub_path, is_legacy):
+    """
+    Post-process generated XHTML inside the EPUB zip cleanly:
+      1. Copy `.gallery-plate` class from <img> onto its parent <figure> so
+         `page-break-before: always` applies cleanly on every e-reader.
+      2. Upgrade volume titlepages (`epub:type="titlepage"`) to full-bleed
+         centered SVG wrappers on EPUB 3 (`Default`) so covers fill any screen
+         with zero clipping and zero blank overflow page.
+    """
+    tmp_path = epub_path + ".pp.tmp"
+    with zipfile.ZipFile(epub_path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
+        # Read image dimensions once for SVG viewBox
+        img_dims = {}
+        for info in zin.infolist():
+            if info.filename.startswith("EPUB/media/") and info.filename.lower().endswith((".webp", ".jpg", ".jpeg", ".png")):
+                try:
+                    import io
+                    with Image.open(io.BytesIO(zin.read(info.filename))) as im:
+                        img_dims[os.path.basename(info.filename)] = im.size
+                except Exception:
+                    pass
+
+        # Write mimetype first, uncompressed, per OCF spec
+        for info in zin.infolist():
+            if info.filename == "mimetype":
+                mi = zipfile.ZipInfo("mimetype")
+                mi.compress_type = zipfile.ZIP_STORED
+                zout.writestr(mi, zin.read("mimetype"))
+                break
+
+        # Track XHTML files where we injected inline <svg> so EPUB/content.opf declares properties="svg"
+        svg_hrefs = set()
+        opf_entry = None
+
+        for info in zin.infolist():
+            if info.filename == "mimetype":
+                continue
+            data = zin.read(info.filename)
+            if info.filename == "EPUB/content.opf" and not is_legacy:
+                opf_entry = (info, data)
+                continue
+            if info.filename.endswith(".xhtml") and info.filename.startswith("EPUB/text/"):
+                txt = data.decode("utf-8")
+
+                # 1. Promote img.gallery-plate onto enclosing <figure>
+                txt = re.sub(
+                    r"<figure>\s*(<img[^>]*class=\"[^\"]*gallery-plate[^\"]*\"[^>]*>)",
+                    r'<figure class="gallery-plate">\n\1',
+                    txt,
+                )
+
+                # 2. EPUB 3 full-bleed SVG volume titlepage cover
+                if not is_legacy and 'epub:type="titlepage"' in txt:
+                    m = re.search(
+                        r'<(?:figure|p)>\s*<img[^>]*src="([^"]+)"[^>]*class="[^"]*hidden-caption[^"]*"[^>]*/?>\s*(?:<figcaption[^>]*>.*?</figcaption>\s*)?</(?:figure|p)>',
+                        txt,
+                        flags=re.DOTALL,
+                    )
+                    if not m:
+                        m = re.search(
+                            r'<(?:figure|p)>\s*<img[^>]*src="([^"]+)"[^>]*alt="Cover Image"[^>]*/?>\s*(?:<figcaption[^>]*>.*?</figcaption>\s*)?</(?:figure|p)>',
+                            txt,
+                            flags=re.DOTALL,
+                        )
+                    if m:
+                        href = m.group(1)
+                        w, h = img_dims.get(os.path.basename(href), (1414, 2000))
+                        svg_block = (
+                            f'<div class="vol-cover-wrap">'
+                            f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+                            f'version="1.1" width="100%" height="100%" viewBox="0 0 {w} {h}" '
+                            f'preserveAspectRatio="xMidYMid meet">'
+                            f'<image width="{w}" height="{h}" xlink:href="{href}" href="{href}"/>'
+                            f'</svg></div>'
+                        )
+                        txt = txt.replace(m.group(0), svg_block)
+                        svg_hrefs.add(info.filename.removeprefix("EPUB/"))
+
+                data = txt.encode("utf-8")
+
+            zi = zipfile.ZipInfo(info.filename, date_time=info.date_time)
+            zi.external_attr = info.external_attr
+            zi.compress_type = info.compress_type
+            zout.writestr(zi, data)
+
+        # Update EPUB/content.opf manifest entries for inline SVG volume covers (fixes EPUBCheck OPF-014)
+        if opf_entry is not None:
+            info, data = opf_entry
+            if svg_hrefs:
+                opf_txt = data.decode("utf-8")
+                for rel_href in sorted(svg_hrefs):
+                    def _add_svg_prop(match):
+                        tag = match.group(0)
+                        pm = re.search(r'properties="([^"]*)"', tag)
+                        if pm:
+                            props = pm.group(1).split()
+                            if "svg" not in props:
+                                props.append("svg")
+                            return tag[:pm.start()] + f'properties="{" ".join(props)}"' + tag[pm.end():]
+                        return re.sub(r"\s*/?>$", lambda end: f' properties="svg"{end.group(0)}', tag)
+                    opf_txt = re.sub(
+                        rf'<item\b[^>]*\bhref="{re.escape(rel_href)}"[^>]*/>',
+                        _add_svg_prop,
+                        opf_txt,
+                    )
+                data = opf_txt.encode("utf-8")
+            zi = zipfile.ZipInfo(info.filename, date_time=info.date_time)
+            zi.external_attr = info.external_attr
+            zi.compress_type = info.compress_type
+            zout.writestr(zi, data)
+
+    os.replace(tmp_path, epub_path)
+
 
 def run_pandoc_job(job):
-    """Run one Pandoc conversion subprocess and return timing + size info."""
+    """Run one Pandoc conversion subprocess + XHTML post-process."""
     t0 = time.time()
     build_type, epub_version, img_folder, epub_path, cmd = job
     subprocess.run(cmd, check=True, capture_output=True)
+    wrap_gallery_figures_and_volume_covers(epub_path, is_legacy=(build_type == "Legacy"))
     dt = time.time() - t0
     size_mb = os.path.getsize(epub_path) / (1024 * 1024)
     return (build_type, epub_version, img_folder, epub_path, size_mb, dt)
@@ -60,11 +258,13 @@ def main():
             for chapter in chapters[section]:
                 chapter_content = chapter["content"].strip()
                 discussion_id = chapter["discussion"]
+                # Compact gothic divider + inline footer instead of bulky 2-bullet list
                 content += f"""{chapter_content}
 
-___
-- [Read Comments](https://github.com/Bittu5134/LOTM-Reader/discussions/{discussion_id})
-- [Discord](https://discord.gg/XmzJVsyuTQ)
+```{{=html}}
+<p class="epub-sep">&#10015;</p>
+<p class="epub-footer"><a href="https://github.com/Bittu5134/LOTM-Reader/discussions/{discussion_id}">Read Comments</a> &#183; <a href="https://discord.gg/XmzJVsyuTQ">Discord</a></p>
+```
 
 """
             masterMD.content = masterMD.content.replace(f"<!-- [{section}] -->", content)
@@ -74,24 +274,16 @@ ___
                 img_folder = "./images_default"
                 img_format = ".webp"
                 epub_version = "epub3"
+                css_file = "./scripts/epub.css"
             else:
                 img_folder = "./images_legacy"
                 img_format = ".jpg"
                 epub_version = "epub2"
+                css_file = "./scripts/epub_legacy.css"
 
-            current_content = masterMD.content
-            current_content = current_content.replace("{{TYPE}}", build_type)
-            current_content = current_content.replace("../../../images", img_folder)
-            # Targeted regexes so prose text containing ".png"/".jpg"/".webp" is never altered
-            current_content = re.sub(
-                r"(\!\[[^\]]*\]\([^)]*)\.(jpe?g|png|webp)(\))",
-                rf"\1{img_format}\3",
-                current_content,
-            )
-            current_content = re.sub(
-                r'(<img[^>]+src="[^"]*)\.(jpe?g|png|webp)(")',
-                rf"\1{img_format}\3",
-                current_content,
+            current_content = masterMD.content.replace("{{TYPE}}", build_type)
+            current_content = normalize_and_annotate_images(
+                current_content, "./images", img_folder, img_format
             )
 
             epub_filename = f"{bookTitle} - {bookTL} [{build_type}].epub"
@@ -115,9 +307,9 @@ ___
                 epub_path,
                 f"--to={epub_version}",
                 "--css",
-                "./scripts/epub.css",
+                css_file,
                 "--toc",
-                "--toc-depth=3",
+                "--toc-depth=2",
                 "--split-level=2",
                 f"--epub-cover-image={img_folder}/{bookID}/cover{img_format}",
                 "--epub-title-page=false",
