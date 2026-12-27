@@ -42,6 +42,12 @@ def is_cutout_image(abs_path):
     return result
 
 
+WEB_GALLERY_NOTE = (
+    "Misc and non-canon artwork is not included in this EPUB. "
+    "Browse it online at [beyonder.pages.dev/gallery](https://beyonder.pages.dev/gallery/)."
+)
+
+
 def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format):
     """
     Rewrites ../../../images/... URLs cleanly (collapsing double slashes),
@@ -58,6 +64,9 @@ def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format)
         if s.startswith("## Image Gallery") or s.startswith("## Misc: Gallery"):
             in_gallery = True
             out_lines.append(line)
+            out_lines.append("")
+            out_lines.append(WEB_GALLERY_NOTE)
+            out_lines.append("")
             continue
         if in_gallery and (s.startswith("# ") or s.startswith("## ")):
             in_gallery = False

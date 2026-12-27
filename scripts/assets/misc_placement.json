@@ -1,0 +1,452 @@
+{
+ "_about": "Placement for images/misc (web-only, non-canon). volume = LOTM volume number (null = unplaced, goes to bonus). chapter = chapter number (0 = volume-level only). Derived from git history paths, filename chapter prefixes and temp/image_context/fn_to_visual_note.json.",
+ "images": {
+  "0164_they_were_cold_and_ruthle.webp": {
+   "volume": 1,
+   "chapter": 164
+  },
+  "0209_he_looked_down_to_see_a_s.webp": {
+   "volume": 1,
+   "chapter": 209
+  },
+  "0648_giant_kings_court.webp": {
+   "volume": 3,
+   "chapter": 648
+  },
+  "1117_the_five_figures_on_the_l.webp": {
+   "volume": 5,
+   "chapter": 1117
+  },
+  "Amanises.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Amon.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Aucuses Crop.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Frank Lee.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Gehrman Sparrow.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Leodero Crop.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Reinette Tinekerr.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Roselle Gustav.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Salted Fish.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Sasrir Crop.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "Sharon.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "The Fool.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "city_of_silver_1280x589_old.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_Volume_1_b2bc158d-5c17-45f4-bb49-c30c08453fe1.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_1_c12940b8-bb97-453a-aff0-cb9adf12c257.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_3_74091a9a-1494-4343-a7dd-2edcfdad51a4.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_3_images (2).webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_3_lotm (2).webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_3_让兴趣，更有趣 (6).webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_4_Dwayne Dantès (Lord Of the Mysteries).webp": {
+   "volume": 4,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_4_Leonard (Lord of the Mysteries).webp": {
+   "volume": 4,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_5_RDT_20250319_2021404897903577021537042.webp": {
+   "volume": 5,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_5_Trissy LOTM.webp": {
+   "volume": 5,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_8_89986754-d00c-4ed3-b78c-a3c2c3653ebd.webp": {
+   "volume": 8,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_8_Klein Moretti.webp": {
+   "volume": 8,
+   "chapter": 0
+  },
+  "gdrive_reddit_Volume_8_RDT_20250307_2056036236035021571793482.webp": {
+   "volume": 8,
+   "chapter": 0
+  },
+  "gdrive_reddit_general_(most_are_no_0a117e08-0fe3-47ef-8bdb-122f55d8f1eb.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_750455c9-eded-40e7-bd8f-b155930220ae.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_Lord Of The Mysteries_诡秘之主_➤ Artist_Cre_on pic (1).webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_Lord of the Mysteries Klein.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_RDT_20250321_0127424617956375108433758.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_fa109ec8-dc92-424d-a37e-a5de641ae698.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "gdrive_reddit_general_(most_are_no_让兴趣，更有趣 (4).webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "klein_moretti_nighthawk.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-001.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-112.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-127.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-128.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-136.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-151.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-153.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-155.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-173.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-182.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-195.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-197.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-204.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-205.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-213.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-221.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-223.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-235.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-238.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-239.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-249.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-253.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-254.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-257.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-261.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-263.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-269.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-275.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-277.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "mega_epub_IMG-286.webp": {
+   "volume": null,
+   "chapter": 0,
+   "note": "unplaced: no volume evidence"
+  },
+  "v1_02_klein_moretti_falling_ab.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_10_audrey_hall_hat_portrait.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_11_audrey_hall_with_parasol.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_17_dunn_smith_full_body.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_19_dunn_smith_framed_card.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_20_dunn_smith_with_pipe.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v1_22_audrey_seated_gentleman.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "v2_08_sharron_standing_full_bo.webp": {
+   "volume": 2,
+   "chapter": 0
+  },
+  "v3_09_reinette_tinekerr.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "v3_14_fors_wall_falling_hair.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "v3_21_cattleya_monochrome_sket.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "v3_23_cattleya.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "v3_25_gehrman_sparrow_on_the_o.webp": {
+   "volume": 3,
+   "chapter": 0
+  },
+  "v4_02_azik_eggers_klein_morett.webp": {
+   "volume": 4,
+   "chapter": 0
+  },
+  "v5_03_trissy_and_serpents.webp": {
+   "volume": 5,
+   "chapter": 0
+  },
+  "v5_06_ouroboros_will_auceptin.webp": {
+   "volume": 5,
+   "chapter": 0
+  },
+  "v7_05_bethel_abraham_mr_door.webp": {
+   "volume": 7,
+   "chapter": 0
+  },
+  "v7_08_merlin_hermes_embracing.webp": {
+   "volume": 7,
+   "chapter": 0
+  },
+  "v7_19_earth_mother_lilith.webp": {
+   "volume": 7,
+   "chapter": 0
+  },
+  "v8_15_evernight_goddess.webp": {
+   "volume": 8,
+   "chapter": 0
+  },
+  "v8_17_evernight_goddess_klein.webp": {
+   "volume": 8,
+   "chapter": 0
+  },
+  "vol1_0213_clown_card.webp": {
+   "volume": 1,
+   "chapter": 213
+  },
+  "vol1_audrey_hall_card.webp": {
+   "volume": 1,
+   "chapter": 0
+  },
+  "vol2_0482_gallery_02.webp": {
+   "volume": 2,
+   "chapter": 482
+  },
+  "vol4_0837_cathedral_alt.webp": {
+   "volume": 4,
+   "chapter": 837
+  },
+  "vol5_1117_rose_redemp_alt.webp": {
+   "volume": 5,
+   "chapter": 1117
+  },
+  "vol6_1266_gallery_05.webp": {
+   "volume": 6,
+   "chapter": 1266
+  },
+  "vol7_1353_blasphemer_key.webp": {
+   "volume": 7,
+   "chapter": 1353
+  },
+  "vol8_1363_audrey_tea_bw.webp": {
+   "volume": 8,
+   "chapter": 1363
+  },
+  "vol8_1394_ending_tribute.webp": {
+   "volume": 8,
+   "chapter": 1394
+  },
+  "vol8_mother_tree_of_desire.webp": {
+   "volume": 8,
+   "chapter": 0
+  }
+ }
+}

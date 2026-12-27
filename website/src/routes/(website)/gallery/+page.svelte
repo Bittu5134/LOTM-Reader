@@ -915,12 +915,22 @@
                     <!-- Card footer metadata -->
                     <div class="p-3 space-y-1.5 bg-base-200/40">
                       <div class="flex items-center justify-between gap-2">
-                        <span
-                          class="badge badge-xs h-4 px-1.5 badge-soft {catMeta.badgeClass} gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
-                        >
-                          <Icon icon={catMeta.icon} class="size-3" />
-                          {catMeta.label}
-                        </span>
+                        <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                          <span
+                            class="badge badge-xs h-4 px-1.5 badge-soft {catMeta.badgeClass} gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
+                          >
+                            <Icon icon={catMeta.icon} class="size-3" />
+                            {catMeta.label}
+                          </span>
+                          {#if item.misc}
+                            <span
+                              class="badge badge-xs h-4 px-1.5 badge-soft badge-warning gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
+                              title="Misc artwork. Not canon."
+                            >
+                              Misc · non-canon
+                            </span>
+                          {/if}
+                        </div>
 
                         <span class="text-[10px] font-mono tabular-nums opacity-60 shrink-0">
                           {#if isAllVolumes}

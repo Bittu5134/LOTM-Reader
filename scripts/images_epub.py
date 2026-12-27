@@ -331,7 +331,10 @@ def run_pipeline():
     old_cache = {} if no_cache else load_cache()
     tasks = []
 
-    for root, _, files in os.walk(SOURCE_DIR):
+    for root, dirs, files in os.walk(SOURCE_DIR):
+        # Misc artwork is web-only: never encode it for the EPUB.
+        if os.path.normpath(root) == os.path.normpath(SOURCE_DIR):
+            dirs[:] = [d for d in dirs if d != "misc"]
         for file in sorted(files):
             if file.lower().endswith(".webp"):
                 full_path = os.path.join(root, file)
