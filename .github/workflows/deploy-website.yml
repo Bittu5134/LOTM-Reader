@@ -2,7 +2,7 @@ name: Build & Deploy Website
 
 on:
   schedule:
-    - cron: '0 0 1,15 * *'
+    - cron: "0 0 1,15 * *"
   workflow_dispatch:
 
 concurrency:
@@ -27,7 +27,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: "3.x"
 
       # 3. Install Python Dependencies
       - name: Install Python dependencies
@@ -61,7 +61,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: 'npm'
+          cache: "npm"
           cache-dependency-path: website/package-lock.json
 
       # 9. Install NPM Dependencies

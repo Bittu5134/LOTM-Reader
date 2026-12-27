@@ -251,308 +251,334 @@
   </button>
 {/if}
 
-<dialog bind:this={modals.chapter} data-navbar-modal class="modal modal-bottom sm:modal-middle" onclose={() => (tocOpen = false)}>
+<dialog
+  bind:this={modals.chapter}
+  data-navbar-modal
+  class="modal modal-bottom sm:modal-middle"
+  onclose={() => (tocOpen = false)}
+>
   <div
     class="modal-box bg-base-100 p-0 rounded-t-2xl sm:rounded-box max-h-[80vh] flex flex-col"
   >
-{#if rendered.chapter}
-    <div
-      class="sticky top-0 z-10 bg-base-100/95 backdrop-blur border-b border-base-content/10 p-4 space-y-3"
-    >
-      <div class="flex justify-between items-center">
-        <h3 class="font-bold text-lg text-primary">Contents</h3>
-        <form method="dialog">
-          <button class="btn btn-sm btn-circle btn-ghost">✕</button>
-        </form>
-      </div>
-      <div class="flex gap-2">
-        <input
-          type="search"
-          bind:value={navState.searchQuery}
-          placeholder="Search..."
-          class="input input-bordered input-sm grow rounded-btn focus:input-primary"
-        />
-        <select
-          class="select select-bordered select-sm rounded-btn focus:select-primary"
-          bind:value={navState.selectedTL}
-        >
-          {#each tls as tl}
-            <option value={tl}>{tl.toUpperCase()}</option>
-          {/each}
-        </select>
-      </div>
-    </div>
-
-    <div class="overflow-y-auto p-2">
-      {#if chapterList.length > 0}
-        {#each chapterList as ch}
-          <a
-            href="/read/{bookSlug}/{navState.selectedTL}/{ch.slug}"
-            class="btn btn-sm justify-start w-full font-normal border-none mb-1 rounded-btn {chapterSlug ==
-              ch.slug
-              ? 'btn-primary btn-soft'
-              : 'btn-ghost'}"
-            onclick={() => modals.chapter?.close()}
+    {#if rendered.chapter}
+      <div
+        class="sticky top-0 z-10 bg-base-100/95 backdrop-blur border-b border-base-content/10 p-4 space-y-3"
+      >
+        <div class="flex justify-between items-center">
+          <h3 class="font-bold text-lg text-primary">Contents</h3>
+          <form method="dialog">
+            <button class="btn btn-sm btn-circle btn-ghost">✕</button>
+          </form>
+        </div>
+        <div class="flex gap-2">
+          <input
+            type="search"
+            bind:value={navState.searchQuery}
+            placeholder="Search..."
+            class="input input-bordered input-sm grow rounded-btn focus:input-primary"
+          />
+          <select
+            class="select select-bordered select-sm rounded-btn focus:select-primary"
+            bind:value={navState.selectedTL}
           >
-            <span class="w-10 font-mono text-xs opacity-50">#{ch.slug}</span>
-            <span class="truncate">{ch.title}</span>
-          </a>
-        {/each}
-      {:else}
-        <p class="py-10 text-center text-sm opacity-50">No matching chapters found.</p>
-      {/if}
-    </div>
-{/if}
+            {#each tls as tl}
+              <option value={tl}>{tl.toUpperCase()}</option>
+            {/each}
+          </select>
+        </div>
+      </div>
+
+      <div class="overflow-y-auto p-2">
+        {#if chapterList.length > 0}
+          {#each chapterList as ch}
+            <a
+              href="/read/{bookSlug}/{navState.selectedTL}/{ch.slug}"
+              class="btn btn-sm justify-start w-full font-normal border-none mb-1 rounded-btn {chapterSlug ==
+              ch.slug
+                ? 'btn-primary btn-soft'
+                : 'btn-ghost'}"
+              onclick={() => modals.chapter?.close()}
+            >
+              <span class="w-10 font-mono text-xs opacity-50">#{ch.slug}</span>
+              <span class="truncate">{ch.title}</span>
+            </a>
+          {/each}
+        {:else}
+          <p class="py-10 text-center text-sm opacity-50">
+            No matching chapters found.
+          </p>
+        {/if}
+      </div>
+    {/if}
   </div>
   <form method="dialog" class="modal-backdrop"><button>close</button></form>
 </dialog>
 
-<dialog bind:this={modals.settings} data-navbar-modal class="modal sm:modal-middle modal-bottom">
+<dialog
+  bind:this={modals.settings}
+  data-navbar-modal
+  class="modal sm:modal-middle modal-bottom"
+>
   <div class="modal-box bg-base-100 rounded-box">
-{#if rendered.settings}
-    <div
-      class="flex justify-between items-center mb-6 border-b border-base-content/10 pb-4"
-    >
-      <h3 class="font-bold text-lg flex items-center gap-2 text-primary">
-        <Icon icon="material-symbols:settings-outline-rounded" /> Settings
-      </h3>
-      <div class="flex gap-2">
-        <button
-          class="btn btn-xs btn-ghost text-error rounded-btn"
-          onclick={() => prefs.reset()}>Reset</button
-        >
-        <form method="dialog">
-          <button class="btn btn-sm btn-circle btn-ghost">✕</button>
-        </form>
+    {#if rendered.settings}
+      <div
+        class="flex justify-between items-center mb-6 border-b border-base-content/10 pb-4"
+      >
+        <h3 class="font-bold text-lg flex items-center gap-2 text-primary">
+          <Icon icon="material-symbols:settings-outline-rounded" /> Settings
+        </h3>
+        <div class="flex gap-2">
+          <button
+            class="btn btn-xs btn-ghost text-error rounded-btn"
+            onclick={() => prefs.reset()}>Reset</button
+          >
+          <form method="dialog">
+            <button class="btn btn-sm btn-circle btn-ghost">✕</button>
+          </form>
+        </div>
       </div>
-    </div>
 
-    <div class="grid md:grid-cols-2 gap-8">
-      <div class="space-y-4">
-        <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Appearance
-        </h4>
-
-        <div class="form-control">
-          <label for="reader-theme-select" class="label"><span class="label-text">Theme</span></label>
-          <select
-            id="reader-theme-select"
-            class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
-            bind:value={prefs.config.theme}
-          >
-            <optgroup label="Recommended">
-              {#each PRIORITY_THEMES as t}
-                <option value={t}
-                  >{t.charAt(0).toUpperCase() + t.slice(1)}</option
-                >
-              {/each}
-            </optgroup>
-            <optgroup label="Other Themes">
-              {#each MISC_THEMES as t}
-                <option value={t}
-                  >{t.charAt(0).toUpperCase() + t.slice(1)}</option
-                >
-              {/each}
-            </optgroup>
-          </select>
-        </div>
-
-        <div class="form-control">
-          <label for="reader-font-select" class="label"><span class="label-text">Font</span></label>
-          <select
-            id="reader-font-select"
-            class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
-            bind:value={prefs.config.font}
-          >
-            <optgroup label="Book Fonts">
-              {#each BOOK_FONTS as f}
-                <option value={f} style="font-family: {f}">{f}</option>
-              {/each}
-            </optgroup>
-            <optgroup label="System Fonts">
-              {#each SYSTEM_FONTS as f}
-                <option value={f} style="font-family: {f}">{f}</option>
-              {/each}
-            </optgroup>
-          </select>
-        </div>
-
-        <div class="form-control">
-          <label class="label cursor-pointer justify-start gap-3">
-            <input
-              type="checkbox"
-              class="toggle toggle-primary toggle-sm"
-              bind:checked={prefs.config.solidBackground}
-            />
-            <span class="label-text">Solid Background</span>
-          </label>
-        </div>
-
-        <div class="hidden md:block">
-          <div class="divider my-2"></div>
-          <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest mb-2">
-            Keyboard Shortcuts
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
+            Appearance
           </h4>
-          <div class="space-y-1.5 text-xs">
-            {#each KEYBINDS as kb}
-              <div class="flex items-center justify-between gap-2">
-                <span class="opacity-75">{kb.label}</span>
-                <span class="inline-flex items-center gap-1 shrink-0 font-mono">
-                  {#each kb.keys as k, i}
-                    {#if i > 0}<span class="opacity-40">/</span>{/if}
-                    <kbd class="kbd kbd-xs">{k}</kbd>
-                  {/each}
-                </span>
-              </div>
-            {/each}
-          </div>
-        </div>
-      </div>
 
-      <div class="space-y-4">
-        <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Readability
-        </h4>
-        <div class="grid grid-cols-2 gap-4">
           <div class="form-control">
-            <label for="reader-font-size" class="label text-xs">Size ({prefs.config.fontSize}px)</label
+            <label for="reader-theme-select" class="label"
+              ><span class="label-text">Theme</span></label
             >
-            <input
-              id="reader-font-size"
-              type="range"
-              min="12"
-              max="32"
-              class="range range-xs range-primary"
-              bind:value={prefs.config.fontSize}
-            />
+            <select
+              id="reader-theme-select"
+              class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
+              bind:value={prefs.config.theme}
+            >
+              <optgroup label="Recommended">
+                {#each PRIORITY_THEMES as t}
+                  <option value={t}
+                    >{t.charAt(0).toUpperCase() + t.slice(1)}</option
+                  >
+                {/each}
+              </optgroup>
+              <optgroup label="Other Themes">
+                {#each MISC_THEMES as t}
+                  <option value={t}
+                    >{t.charAt(0).toUpperCase() + t.slice(1)}</option
+                  >
+                {/each}
+              </optgroup>
+            </select>
           </div>
+
           <div class="form-control">
-            <label for="reader-line-height" class="label text-xs"
-              >Height ({prefs.config.lineHeight})</label
+            <label for="reader-font-select" class="label"
+              ><span class="label-text">Font</span></label
             >
-            <input
-              id="reader-line-height"
-              type="range"
-              min="1.2"
-              max="2.5"
-              step="0.1"
-              class="range range-xs range-secondary"
-              bind:value={prefs.config.lineHeight}
-            />
+            <select
+              id="reader-font-select"
+              class="select select-bordered select-sm w-full rounded-btn focus:select-primary"
+              bind:value={prefs.config.font}
+            >
+              <optgroup label="Book Fonts">
+                {#each BOOK_FONTS as f}
+                  <option value={f} style="font-family: {f}">{f}</option>
+                {/each}
+              </optgroup>
+              <optgroup label="System Fonts">
+                {#each SYSTEM_FONTS as f}
+                  <option value={f} style="font-family: {f}">{f}</option>
+                {/each}
+              </optgroup>
+            </select>
           </div>
-        </div>
-        <div class="form-control">
-          <label for="reader-font-weight" class="label text-xs">Weight ({prefs.config.fontWeight})</label
-          >
-          <input
-            id="reader-font-weight"
-            type="range"
-            min="300"
-            max="900"
-            step="25"
-            class="range range-xs range-accent"
-            bind:value={prefs.config.fontWeight}
-          />
-        </div>
-        <div class="join w-full">
-          {#each ["left", "center", "right", "justify"] as align}
-            <button
-              class="join-item btn btn-xs grow {prefs.config.textAlign === align
-                ? 'btn-primary'
-                : 'btn-ghost bg-base-200'}"
-              aria-label="Align text {align}"
-              title="Align {align}"
-              onclick={() => (prefs.config.textAlign = align)}
-            >
-              <Icon icon="material-symbols:format-align-{align}" />
-            </button>
-          {/each}
-        </div>
-        <div class="flex flex-col gap-1 pt-2">
+
           <div class="form-control">
             <label class="label cursor-pointer justify-start gap-3">
               <input
                 type="checkbox"
                 class="toggle toggle-primary toggle-sm"
-                bind:checked={prefs.config.indent}
+                bind:checked={prefs.config.solidBackground}
               />
-              <span class="label-text">Indent Paragraphs</span>
+              <span class="label-text">Solid Background</span>
             </label>
           </div>
-          <div class="form-control">
-            <label class="label cursor-pointer justify-start gap-3">
-              <input
-                type="checkbox"
-                class="toggle toggle-secondary toggle-sm"
-                bind:checked={prefs.config.hyphens}
-              />
-              <span class="label-text">Auto-Hyphenation</span>
-            </label>
+
+          <div class="hidden md:block">
+            <div class="divider my-2"></div>
+            <h4
+              class="text-xs font-bold opacity-50 uppercase tracking-widest mb-2"
+            >
+              Keyboard Shortcuts
+            </h4>
+            <div class="space-y-1.5 text-xs">
+              {#each KEYBINDS as kb}
+                <div class="flex items-center justify-between gap-2">
+                  <span class="opacity-75">{kb.label}</span>
+                  <span
+                    class="inline-flex items-center gap-1 shrink-0 font-mono"
+                  >
+                    {#each kb.keys as k, i}
+                      {#if i > 0}<span class="opacity-40">/</span>{/if}
+                      <kbd class="kbd kbd-xs">{k}</kbd>
+                    {/each}
+                  </span>
+                </div>
+              {/each}
+            </div>
           </div>
         </div>
 
-        <div class="divider my-2"></div>
-        <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
-          Interface
-        </h4>
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
+            Readability
+          </h4>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="form-control">
+              <label for="reader-font-size" class="label text-xs"
+                >Size ({prefs.config.fontSize}px)</label
+              >
+              <input
+                id="reader-font-size"
+                type="range"
+                min="12"
+                max="32"
+                class="range range-xs range-primary"
+                bind:value={prefs.config.fontSize}
+              />
+            </div>
+            <div class="form-control">
+              <label for="reader-line-height" class="label text-xs"
+                >Height ({prefs.config.lineHeight})</label
+              >
+              <input
+                id="reader-line-height"
+                type="range"
+                min="1.2"
+                max="2.5"
+                step="0.1"
+                class="range range-xs range-secondary"
+                bind:value={prefs.config.lineHeight}
+              />
+            </div>
+          </div>
+          <div class="form-control">
+            <label for="reader-font-weight" class="label text-xs"
+              >Weight ({prefs.config.fontWeight})</label
+            >
+            <input
+              id="reader-font-weight"
+              type="range"
+              min="300"
+              max="900"
+              step="25"
+              class="range range-xs range-accent"
+              bind:value={prefs.config.fontWeight}
+            />
+          </div>
+          <div class="join w-full">
+            {#each ["left", "center", "right", "justify"] as align}
+              <button
+                class="join-item btn btn-xs grow {prefs.config.textAlign ===
+                align
+                  ? 'btn-primary'
+                  : 'btn-ghost bg-base-200'}"
+                aria-label="Align text {align}"
+                title="Align {align}"
+                onclick={() => (prefs.config.textAlign = align)}
+              >
+                <Icon icon="material-symbols:format-align-{align}" />
+              </button>
+            {/each}
+          </div>
+          <div class="flex flex-col gap-1 pt-2">
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-primary toggle-sm"
+                  bind:checked={prefs.config.indent}
+                />
+                <span class="label-text">Indent Paragraphs</span>
+              </label>
+            </div>
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-secondary toggle-sm"
+                  bind:checked={prefs.config.hyphens}
+                />
+                <span class="label-text">Auto-Hyphenation</span>
+              </label>
+            </div>
+          </div>
 
-        <button
-          class="btn btn-outline btn-primary btn-sm w-full rounded-btn"
-          onclick={toggleFullscreen}
-        >
-          <Icon icon="material-symbols:fullscreen" class="size-5" /> Toggle Fullscreen
-        </button>
+          <div class="divider my-2"></div>
+          <h4 class="text-xs font-bold opacity-50 uppercase tracking-widest">
+            Interface
+          </h4>
 
-        <div class="flex flex-col gap-1">
-          <div class="form-control">
-            <label class="label cursor-pointer justify-start gap-3">
-              <input
-                type="checkbox"
-                class="toggle toggle-sm toggle-accent"
-                bind:checked={prefs.config.navbarSticky}
-              />
-              <span class="label-text">Sticky Navbar</span>
-            </label>
-          </div>
-          <div class="form-control">
-            <label class="label cursor-pointer justify-start gap-3">
-              <input
-                type="checkbox"
-                class="toggle toggle-sm toggle-accent"
-                bind:checked={prefs.config.navbarVisible}
-              />
-              <span class="label-text">Show Navbar</span>
-            </label>
-          </div>
-          <div class="form-control">
-            <label class="label cursor-pointer justify-start gap-3">
-              <input
-                type="checkbox"
-                class="toggle toggle-sm toggle-accent"
-                bind:checked={prefs.config.showBottomBanner}
-              />
-              <span class="label-text">Info Banner</span>
-            </label>
-          </div>
-          <div class="form-control">
-            <label class="label cursor-pointer justify-start gap-3">
-              <input
-                type="checkbox"
-                class="toggle toggle-sm toggle-accent"
-                bind:checked={prefs.config.showComments}
-              />
-              <span class="label-text">Show Comments</span>
-            </label>
+          <button
+            class="btn btn-outline btn-primary btn-sm w-full rounded-btn"
+            onclick={toggleFullscreen}
+          >
+            <Icon icon="material-symbols:fullscreen" class="size-5" /> Toggle Fullscreen
+          </button>
+
+          <div class="flex flex-col gap-1">
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-sm toggle-accent"
+                  bind:checked={prefs.config.navbarSticky}
+                />
+                <span class="label-text">Sticky Navbar</span>
+              </label>
+            </div>
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-sm toggle-accent"
+                  bind:checked={prefs.config.navbarVisible}
+                />
+                <span class="label-text">Show Navbar</span>
+              </label>
+            </div>
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-sm toggle-accent"
+                  bind:checked={prefs.config.showBottomBanner}
+                />
+                <span class="label-text">Info Banner</span>
+              </label>
+            </div>
+            <div class="form-control">
+              <label class="label cursor-pointer justify-start gap-3">
+                <input
+                  type="checkbox"
+                  class="toggle toggle-sm toggle-accent"
+                  bind:checked={prefs.config.showComments}
+                />
+                <span class="label-text">Show Comments</span>
+              </label>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-{/if}
+    {/if}
   </div>
   <form method="dialog" class="modal-backdrop"><button>close</button></form>
 </dialog>
 
-<dialog bind:this={modals.edit} data-navbar-modal class="modal modal-bottom sm:modal-middle">
+<dialog
+  bind:this={modals.edit}
+  data-navbar-modal
+  class="modal modal-bottom sm:modal-middle"
+>
   <div class="modal-box bg-base-100 rounded-box">
     <form method="dialog">
       <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2"
@@ -569,7 +595,9 @@
         <Icon icon="mdi:book-open-page-variant" class="size-5 mr-2" /> Read Guide
       </a>
       <a
-        href="https://github.com/Bittu5134/LOTM-Reader/blob/main/chapters/{bookSlug}/{navState.selectedTL}/{String(chapterSlug).padStart(4, '0')}.md"
+        href="https://github.com/Bittu5134/LOTM-Reader/blob/main/chapters/{bookSlug}/{navState.selectedTL}/{String(
+          chapterSlug,
+        ).padStart(4, '0')}.md"
         target="_blank"
         class="btn btn-secondary w-full rounded-btn"
       >

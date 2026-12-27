@@ -3,8 +3,8 @@ name: Image Optimizer
 on:
   push:
     paths:
-      - 'images/**' 
-  workflow_dispatch: 
+      - "images/**"
+  workflow_dispatch:
 
 jobs:
   optimize:
@@ -16,12 +16,12 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: "3.x"
 
       - name: Install ImageMagick
         run: choco install imagemagick --no-progress
@@ -36,4 +36,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: auto-optimize images to webp [skip ci]"
-          file_pattern: 'images/**'
+          file_pattern: "images/**"

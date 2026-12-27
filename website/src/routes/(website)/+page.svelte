@@ -3,8 +3,6 @@
   import imgTheFool from "$lib/assets/web-the-fool.jpg?enhanced&w=9999";
 </script>
 
-
-
 <main
   class="flex min-h-dvh flex-col items-center justify-center gap-10 p-8 md:flex-row md:justify-around"
 >
@@ -25,24 +23,34 @@
     <div></div>
     <div></div>
   </div>
-  <div
-    class="flex flex-col items-center md:items-start"
-  >
+  <div class="flex flex-col items-center md:items-start">
     <div class="max-w-md text-center">
-      <h1 class="lg:text-5xl text-3xl font-bold text-primary filter drop-shadow-[0_0_10px_#c47f0a] w-full block md:text-left">
+      <h1
+        class="lg:text-5xl text-3xl font-bold text-primary filter drop-shadow-[0_0_10px_#c47f0a] w-full block md:text-left"
+      >
         Lord of the Mysteries
       </h1>
-      <p class="py-6 lg:text-2xl text-lg lg:w-full md:w-4/5 w-full brightness-95 md:text-left">
-        “The Fool that doesn’t belong to this era, <br>
-        the mysterious ruler above the gray fog; <br>
+      <p
+        class="py-6 lg:text-2xl text-lg lg:w-full md:w-4/5 w-full brightness-95 md:text-left"
+      >
+        “The Fool that doesn’t belong to this era, <br />
+        the mysterious ruler above the gray fog; <br />
         the King of Yellow and Black who wields good luck…”
       </p>
     </div>
 
     <div class="flex flex-wrap justify-center md:justify-start gap-3 sm:gap-4">
-      <a class="btn btn-lg btn-soft btn-primary" href="/book" data-sveltekit-preload-data>Read Now</a>
+      <a
+        class="btn btn-lg btn-soft btn-primary"
+        href="/book"
+        data-sveltekit-preload-data>Read Now</a
+      >
       <a class="btn btn-lg btn-soft btn-secondary" href="/download">Download</a>
-      <a class="btn btn-lg btn-soft btn-accent" href="/gallery" data-sveltekit-preload-data>Gallery</a>
+      <a
+        class="btn btn-lg btn-soft btn-accent"
+        href="/gallery"
+        data-sveltekit-preload-data>Gallery</a
+      >
     </div>
   </div>
 

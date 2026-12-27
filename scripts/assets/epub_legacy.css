@@ -13,7 +13,12 @@ body {
   padding: 0;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   width: auto;
   max-width: 92%;
   text-indent: 0;
@@ -40,7 +45,9 @@ h3 {
   font-size: 1.2em;
 }
 
-h4, h5, h6 {
+h4,
+h5,
+h6 {
   border-bottom: none;
   font-size: 1.05em;
 }

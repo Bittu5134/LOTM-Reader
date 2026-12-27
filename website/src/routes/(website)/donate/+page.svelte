@@ -36,7 +36,6 @@
     </header>
 
     <div class="space-y-6 relative z-10">
-      
       <section
         class="bg-[#ffb74d]/10 p-6 rounded-xl border border-[#ffb74d]/30 shadow-[0_4px_20px_rgba(255,183,77,0.1)] relative overflow-hidden"
       >
@@ -45,7 +44,8 @@
           <h2 class="text-xl font-semibold text-[#ffb74d]">Patreon</h2>
         </div>
         <p class="text-sm text-base-content/80 mb-5">
-          Support the project directly on Patreon to help with server costs and get exclusive updates.
+          Support the project directly on Patreon to help with server costs and
+          get exclusive updates.
         </p>
         <a
           href="https://www.patreon.com/cw/LazyBittu"
@@ -95,14 +95,19 @@
             </a>
           </li>
         </ul>
-        <p class="mt-5 font-light text-sm">You can also send other things besides gift cards — feel free to discuss it with me on Discord or email.</p>
+        <p class="mt-5 font-light text-sm">
+          You can also send other things besides gift cards — feel free to
+          discuss it with me on Discord or email.
+        </p>
       </section>
-      
+
       <section
         class="bg-black/20 p-6 rounded-xl border border-white/5 flex flex-col md:flex-row justify-around items-center gap-6 text-center md:text-left"
       >
         <div class="flex flex-col gap-1">
-          <p class="text-[10px] uppercase tracking-widest opacity-50">Steam Identity</p>
+          <p class="text-[10px] uppercase tracking-widest opacity-50">
+            Steam Identity
+          </p>
           <a
             href="https://steamcommunity.com/id/BittuX"
             class="flex items-center gap-2 text-sm text-primary hover:underline"
@@ -151,11 +156,14 @@
               >
                 <span class="block">{coin.val}</span>
                 <span
-                  class="block text-[10px] mt-2 transition-opacity {copiedCoin === coin.label
+                  class="block text-[10px] mt-2 transition-opacity {copiedCoin ===
+                  coin.label
                     ? 'text-success opacity-100'
                     : 'text-primary opacity-0 group-hover:opacity-100'}"
                 >
-                  {copiedCoin === coin.label ? "Copied to Clipboard!" : "Click to copy address"}
+                  {copiedCoin === coin.label
+                    ? "Copied to Clipboard!"
+                    : "Click to copy address"}
                 </span>
               </button>
             </div>

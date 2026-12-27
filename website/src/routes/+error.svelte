@@ -4,12 +4,8 @@
 </script>
 
 <div class="fixed inset-0 -z-10 overflow-hidden">
-  <enhanced:img 
-    src={imgBG} 
-    alt="" 
-    class="w-full h-full object-cover" 
-  />
-  
+  <enhanced:img src={imgBG} alt="" class="w-full h-full object-cover" />
+
   <div class="absolute inset-0 bg-black/50 backdrop-blur-xs"></div>
 </div>
 

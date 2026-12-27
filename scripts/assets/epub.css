@@ -4,9 +4,33 @@
   margin: 10px;
 }
 
-html, body, div, span, h1, h2, h3, h4, h5, h6,
-p, blockquote, pre, a, em, img, strong, sub, sup,
-ol, ul, li, figure, figcaption, section, header, nav {
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+em,
+img,
+strong,
+sub,
+sup,
+ol,
+ul,
+li,
+figure,
+figcaption,
+section,
+header,
+nav {
   margin: 0;
   padding: 0;
   border: 0;
@@ -30,7 +54,12 @@ sub {
 }
 
 /* Headings: centered small-caps matching the website */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   width: auto;
   max-width: 90%;
   text-indent: 0;
@@ -64,7 +93,9 @@ h3 {
   margin-top: 1.4em;
 }
 
-h4, h5, h6 {
+h4,
+h5,
+h6 {
   border-bottom: none;
   font-size: 1.1em;
 }
@@ -76,11 +107,14 @@ p {
   line-height: 1.5;
 }
 
-em, em em em, em em em em em {
+em,
+em em em,
+em em em em em {
   font-style: italic;
 }
 
-em em, em em em em {
+em em,
+em em em em {
   font-style: normal;
 }
 
@@ -88,7 +122,8 @@ q {
   quotes: "“" "”" "‘" "’";
 }
 
-ol, ul {
+ol,
+ul {
   margin: 0.9em 0 0.9em 1.7em;
 }
 
@@ -113,7 +148,8 @@ table {
   width: 100%;
 }
 
-th, td {
+th,
+td {
   padding: 0.25em 0.5em;
 }
 

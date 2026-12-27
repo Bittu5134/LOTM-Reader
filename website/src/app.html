@@ -15,8 +15,13 @@
           if (location.pathname.indexOf("/read/") === -1) return;
           var s = JSON.parse(localStorage.getItem("readerSettings") || "null");
           if (!s) return;
-          var num = function (v, d) { v = Number(v); return isFinite(v) ? v : d; };
-          var word = function (v, d, re) { return typeof v === "string" && re.test(v) ? v : d; };
+          var num = function (v, d) {
+            v = Number(v);
+            return isFinite(v) ? v : d;
+          };
+          var word = function (v, d, re) {
+            return typeof v === "string" && re.test(v) ? v : d;
+          };
           var theme = word(s.theme, "sunset", /^[a-z]{2,20}$/);
           var font = word(s.font, "Alegreya", /^[A-Za-z][A-Za-z ]{0,40}$/);
           var align = word(s.textAlign, "justify", /^[a-z]{2,10}$/);
@@ -35,7 +40,9 @@
           // !important so these beat the server-rendered inline style until
           // the layout mounts and removes this element.
           var body = vars
-            .map(function (v) { return v[0] + ":" + v[1] + " !important"; })
+            .map(function (v) {
+              return v[0] + ":" + v[1] + " !important";
+            })
             .join(";");
           var style = document.createElement("style");
           style.id = "pref-boot";

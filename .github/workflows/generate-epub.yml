@@ -3,7 +3,7 @@ name: Build & Release EPUBs
 on:
   schedule:
     # Run at 00:00 UTC on the 1st of every month
-    - cron: '0 0 1 * *'
+    - cron: "0 0 1 * *"
   workflow_dispatch:
     # Allow manual trigger via GitHub UI
 
@@ -22,7 +22,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: "3.x"
         env:
           PYTHONUTF8: 1
 

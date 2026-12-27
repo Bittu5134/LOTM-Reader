@@ -40,9 +40,8 @@
     nord;
 }
 
-
 body {
-  font-family: 'Alegreya';
+  font-family: "Alegreya";
   -webkit-font-smoothing: antialiased;
 }
 
@@ -61,7 +60,8 @@ body {
 
 @font-face {
   font-family: "EB Garamond";
-  src: url("./lib/fonts/EBGaramond-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/EBGaramond-Italic-Variable.woff2")
+    format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -81,7 +81,8 @@ body {
 
 @font-face {
   font-family: "Crimson Pro";
-  src: url("./lib/fonts/CrimsonPro-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/CrimsonPro-Italic-Variable.woff2")
+    format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -100,7 +101,8 @@ body {
 }
 @font-face {
   font-family: "Alegreya";
-  src: url("./lib/fonts/Alegreya-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/Alegreya-Italic-Variable.woff2")
+    format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -111,7 +113,7 @@ body {
 /* Regular (Weight 400) */
 @font-face {
   font-family: "Bookerly";
-  src: 
+  src:
     local("Bookerly"),
     local("Bookerly Regular"),
     url("./lib/fonts/Bookerly.woff2") format("woff2");
@@ -123,7 +125,7 @@ body {
 /* Italic (Weight 400) */
 @font-face {
   font-family: "Bookerly";
-  src: 
+  src:
     local("Bookerly Italic"),
     url("./lib/fonts/Bookerly-Italic.woff2") format("woff2");
   font-weight: 400;
@@ -134,7 +136,7 @@ body {
 /* Bold (Weight 700) */
 @font-face {
   font-family: "Bookerly";
-  src: 
+  src:
     local("Bookerly Bold"),
     url("./lib/fonts/Bookerly-Bold.woff2") format("woff2");
   font-weight: 700;
@@ -145,7 +147,7 @@ body {
 /* Bold Italic (Weight 700) */
 @font-face {
   font-family: "Bookerly";
-  src: 
+  src:
     local("Bookerly Bold Italic"),
     url("./lib/fonts/Bookerly-BoldItalic.woff2") format("woff2");
   font-weight: 700;

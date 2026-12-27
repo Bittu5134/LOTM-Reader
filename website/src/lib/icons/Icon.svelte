@@ -5,7 +5,10 @@
   // api.iconify.design and no icon markup repeated in the page HTML.
   import { ICON_NAMES } from "./registry";
 
-  let { icon, ...rest }: { icon: string; class?: string; [key: string]: unknown } = $props();
+  let {
+    icon,
+    ...rest
+  }: { icon: string; class?: string; [key: string]: unknown } = $props();
 
   const symbolId = $derived(icon.replace(":", "--"));
 

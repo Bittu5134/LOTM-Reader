@@ -74,27 +74,27 @@
     let lo = Infinity;
     let hi = 0;
     for (const vol of volumes) {
-      if (vol.chapterRange[0] && vol.chapterRange[0] < lo) lo = vol.chapterRange[0];
-      if (vol.chapterRange[1] && vol.chapterRange[1] > hi) hi = vol.chapterRange[1];
+      if (vol.chapterRange[0] && vol.chapterRange[0] < lo)
+        lo = vol.chapterRange[0];
+      if (vol.chapterRange[1] && vol.chapterRange[1] > hi)
+        hi = vol.chapterRange[1];
     }
     return [lo === Infinity ? 1 : lo, hi || 1];
   });
 
   const activeVolumeIndex = $derived(
-    isAllVolumes
-      ? -1
-      : volumes.findIndex((v) => v.id === selectedVolumeId)
+    isAllVolumes ? -1 : volumes.findIndex((v) => v.id === selectedVolumeId),
   );
   const activeVolume = $derived(
-    !isAllVolumes && activeVolumeIndex >= 0 ? volumes[activeVolumeIndex] : null
+    !isAllVolumes && activeVolumeIndex >= 0 ? volumes[activeVolumeIndex] : null,
   );
   const prevVolume = $derived(
-    activeVolumeIndex > 0 ? volumes[activeVolumeIndex - 1] : null
+    activeVolumeIndex > 0 ? volumes[activeVolumeIndex - 1] : null,
   );
   const nextVolume = $derived(
     activeVolumeIndex >= 0 && activeVolumeIndex < volumes.length - 1
       ? volumes[activeVolumeIndex + 1]
-      : null
+      : null,
   );
 
   const scopedEntries = $derived(
@@ -102,20 +102,21 @@
       ? allEntries
       : activeVolume
         ? allEntries.filter((e) => e.volId === activeVolume.id)
-        : allEntries
+        : allEntries,
   );
 
   const isVolumeLocked = $derived(
     activeVolume !== null &&
       activeVolume.items.length > 0 &&
       safeVolumeLimit < ALL_UNLOCKED &&
-      activeVolume.number > safeVolumeLimit
+      activeVolume.number > safeVolumeLimit,
   );
 
   const lockedVolumeCountInAll = $derived(
     safeVolumeLimit < ALL_UNLOCKED
-      ? allEntries.filter((e) => isEntryVolumeLocked(e) && !revealedItems[e.id]).length
-      : 0
+      ? allEntries.filter((e) => isEntryVolumeLocked(e) && !revealedItems[e.id])
+          .length
+      : 0,
   );
 
   const hasLockedVolumesInAll = $derived(lockedVolumeCountInAll > 0);
@@ -129,7 +130,7 @@
   });
 
   const availableCategories = $derived(
-    CATEGORY_LIST.filter((cat) => (categoryCounts[cat.id] ?? 0) > 0)
+    CATEGORY_LIST.filter((cat) => (categoryCounts[cat.id] ?? 0) > 0),
   );
 
   const filteredItems = $derived.by(() => {
@@ -164,7 +165,7 @@
     const count = Math.max(1, columnCount);
     const cols: Array<Array<{ item: GalleryEntry; idx: number }>> = Array.from(
       { length: count },
-      () => []
+      () => [],
     );
     const heights = new Array<number>(count).fill(0);
 
@@ -190,7 +191,8 @@
   function isItemBlurred(item: GalleryItem): boolean {
     if (revealedItems[item.id]) return false;
     const entry = item as GalleryEntry;
-    if (entry.volNumber !== undefined && isEntryVolumeLocked(entry)) return true;
+    if (entry.volNumber !== undefined && isEntryVolumeLocked(entry))
+      return true;
     if (isVolumeLocked) return true;
     if (safeVolumeLimit < ALL_UNLOCKED && item.spoiler) {
       return true;
@@ -203,7 +205,11 @@
   }
 
   function isVolumeCoverVeiled(volNumber: number, itemCount: number): boolean {
-    return itemCount > 0 && safeVolumeLimit < ALL_UNLOCKED && volNumber > safeVolumeLimit;
+    return (
+      itemCount > 0 &&
+      safeVolumeLimit < ALL_UNLOCKED &&
+      volNumber > safeVolumeLimit
+    );
   }
 
   function updateHash(bookId: GalleryBookId, volId: string) {
@@ -250,7 +256,10 @@
     }
   }
 
-  function selectBook(bookId: GalleryBookId, targetVolId: string = ALL_VOLUMES) {
+  function selectBook(
+    bookId: GalleryBookId,
+    targetVolId: string = ALL_VOLUMES,
+  ) {
     const bookVols = galleryData.books[bookId].volumes;
     const nextVolId =
       targetVolId === ALL_VOLUMES || bookVols.some((v) => v.id === targetVolId)
@@ -289,10 +298,7 @@
     lightboxIndex = index;
   }
 
-  function detectVolumeFromChapter(
-    slug: number,
-    bookVols = volumes
-  ): number {
+  function detectVolumeFromChapter(slug: number, bookVols = volumes): number {
     for (const vol of bookVols) {
       const [lo, hi] = vol.chapterRange;
       if (lo && hi && slug >= lo && slug <= hi) {
@@ -302,7 +308,9 @@
     return 1;
   }
 
-  function parseHash(rawHash: string): { bookId: GalleryBookId; volId: string } | null {
+  function parseHash(
+    rawHash: string,
+  ): { bookId: GalleryBookId; volId: string } | null {
     const hash = rawHash.replace(/^#/, "").toLowerCase();
     if (!hash) return null;
     if (hash === ALL_VOLUMES) return { bookId: "lotm", volId: ALL_VOLUMES };
@@ -313,7 +321,10 @@
       const prefix = `${bookId}-`;
       if (hash.startsWith(prefix)) {
         const volId = hash.slice(prefix.length);
-        if (volId === ALL_VOLUMES || galleryData.books[bookId].volumes.some((v) => v.id === volId)) {
+        if (
+          volId === ALL_VOLUMES ||
+          galleryData.books[bookId].volumes.some((v) => v.id === volId)
+        ) {
           return { bookId, volId };
         }
         return { bookId, volId: ALL_VOLUMES };
@@ -396,7 +407,8 @@
         >
           <Icon icon="mdi:star-four-points" class="size-3.5" />
           <span class="tabular-nums">
-            {activeBook.title} · {totalIllustrations} {totalIllustrations === 1 ? "Illustration" : "Illustrations"}
+            {activeBook.title} · {totalIllustrations}
+            {totalIllustrations === 1 ? "Illustration" : "Illustrations"}
           </span>
         </div>
         <h1
@@ -443,7 +455,10 @@
             class="btn btn-sm h-9 px-3.5 rounded-xl btn-ghost border border-white/10 bg-base-300/40 hover:bg-base-300/70 gap-1.5 text-xs font-bold"
             data-sveltekit-preload-data
           >
-            <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
+            <Icon
+              icon="material-symbols:menu-book-outline-rounded"
+              class="size-4"
+            />
             Browse Chapters
           </a>
         </div>
@@ -453,7 +468,9 @@
       <div
         class="flex flex-col sm:flex-row sm:items-center gap-2.5 px-3 py-2.5 rounded-2xl bg-base-300/60 border border-white/10 backdrop-blur-md shrink-0"
       >
-        <div class="inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-wider text-base-content/70 px-1 whitespace-nowrap">
+        <div
+          class="inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-wider text-base-content/70 px-1 whitespace-nowrap"
+        >
           <Icon
             icon={safeVolumeLimit >= ALL_UNLOCKED
               ? "material-symbols:visibility-outline-rounded"
@@ -470,7 +487,9 @@
           aria-label="Spoiler-safe reading progress"
           value={safeVolumeLimit}
           onchange={(e) =>
-            handleSpoilerLimitChange(Number.parseInt(e.currentTarget.value, 10))}
+            handleSpoilerLimitChange(
+              Number.parseInt(e.currentTarget.value, 10),
+            )}
         >
           {#each volumes as vol}
             <option value={vol.number}>
@@ -487,7 +506,10 @@
         class="mt-2.5 text-xs text-base-content/55 flex items-center gap-1.5"
         transition:fade={{ duration: 200 }}
       >
-        <Icon icon="material-symbols:auto-awesome-outline-rounded" class="size-3.5 text-primary" />
+        <Icon
+          icon="material-symbols:auto-awesome-outline-rounded"
+          class="size-3.5 text-primary"
+        />
         Spoiler guard synced to your reading progress (Volume {safeVolumeLimit}).
       </p>
     {/if}
@@ -519,14 +541,20 @@
               class="w-full h-full object-cover opacity-35 blur-[2px] scale-105 transition-all duration-300 group-hover:opacity-50"
             />
           {/if}
-          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20"></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20"
+          ></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <Icon
               icon="material-symbols:grid-view-outline-rounded"
-              class="size-8 {isAllVolumes ? 'text-primary' : 'text-white/60'} transition-colors"
+              class="size-8 {isAllVolumes
+                ? 'text-primary'
+                : 'text-white/60'} transition-colors"
             />
           </div>
-          <div class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1">
+          <div
+            class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1"
+          >
             <span
               class="h-5 px-1.5 rounded-md inline-flex items-center text-[10px] font-mono font-bold tracking-wider uppercase backdrop-blur-md {isAllVolumes
                 ? 'bg-primary text-primary-content'
@@ -539,7 +567,10 @@
                 class="h-5 px-1.5 rounded-md inline-flex items-center gap-0.5 bg-error/85 text-error-content text-[10px] font-mono tabular-nums shadow-sm"
                 title="{lockedVolumeCountInAll} illustrations veiled by Spoiler Guard"
               >
-                <Icon icon="material-symbols:visibility-off-outline-rounded" class="size-3" />
+                <Icon
+                  icon="material-symbols:visibility-off-outline-rounded"
+                  class="size-3"
+                />
                 {totalIllustrations}
               </span>
             {:else}
@@ -557,7 +588,9 @@
             >
               All Volumes
             </p>
-            <p class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate">
+            <p
+              class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate"
+            >
               Ch. {bookChapterRange[0]}–{bookChapterRange[1]}
             </p>
           </div>
@@ -609,7 +642,9 @@
             ></div>
 
             <!-- Top badges -->
-            <div class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1">
+            <div
+              class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1"
+            >
               <span
                 class="h-5 px-1.5 rounded-md inline-flex items-center text-[10px] font-mono font-bold tracking-wider uppercase backdrop-blur-md {isActive
                   ? 'bg-primary text-primary-content'
@@ -623,7 +658,10 @@
                   class="h-5 px-1.5 rounded-md inline-flex items-center bg-error/85 text-error-content shadow-sm"
                   title="Beyond your spoiler-safe volume"
                 >
-                  <Icon icon="material-symbols:visibility-off-outline-rounded" class="size-3" />
+                  <Icon
+                    icon="material-symbols:visibility-off-outline-rounded"
+                    class="size-3"
+                  />
                 </span>
               {:else}
                 <span
@@ -642,7 +680,9 @@
               >
                 {vol.title}
               </p>
-              <p class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate">
+              <p
+                class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate"
+              >
                 {vol.chapterRange[0] === vol.chapterRange[1]
                   ? `Ch. ${vol.chapterRange[0]}`
                   : `Ch. ${vol.chapterRange[0]}–${vol.chapterRange[1]}`}
@@ -674,21 +714,27 @@
                 }
               }}
               class="relative w-11 aspect-[2/3] rounded-lg overflow-hidden border border-white/15 shrink-0 group cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
-              title={isVolumeLocked ? "Reveal volume cover" : "View Volume Cover"}
+              title={isVolumeLocked
+                ? "Reveal volume cover"
+                : "View Volume Cover"}
               aria-label={isVolumeLocked
                 ? `Reveal ${activeVolume.label} cover artwork`
                 : `Inspect ${activeVolume.label} cover artwork`}
             >
               <img
                 src={activeVolume.cover}
-                alt={isVolumeLocked ? "Hidden volume cover" : `${activeVolume.label} cover`}
+                alt={isVolumeLocked
+                  ? "Hidden volume cover"
+                  : `${activeVolume.label} cover`}
                 class="w-full h-full object-cover transition-transform duration-200 group-hover:scale-110 {isVolumeLocked
                   ? 'blur-sm brightness-75'
                   : ''}"
               />
             </button>
           {:else if activeBook.cover}
-            <div class="w-11 aspect-[2/3] rounded-lg overflow-hidden border border-white/10 shrink-0 opacity-80">
+            <div
+              class="w-11 aspect-[2/3] rounded-lg overflow-hidden border border-white/10 shrink-0 opacity-80"
+            >
               <img
                 src={activeBook.cover}
                 alt="{activeBook.title} cover"
@@ -746,12 +792,15 @@
         <button
           type="button"
           onclick={() => (selectedCategory = "all")}
-          class="btn btn-sm h-8 min-h-8 px-3 rounded-full gap-1.5 text-xs transition-all {selectedCategory === 'all'
+          class="btn btn-sm h-8 min-h-8 px-3 rounded-full gap-1.5 text-xs transition-all {selectedCategory ===
+          'all'
             ? 'btn-primary shadow-sm'
             : 'btn-ghost bg-base-300/50 border border-white/10 hover:bg-base-300'}"
         >
           <span>All</span>
-          <span class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none">
+          <span
+            class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none"
+          >
             {categoryCounts.all ?? 0}
           </span>
         </button>
@@ -767,7 +816,9 @@
           >
             <Icon icon={cat.icon} class="size-4" />
             <span>{cat.label}</span>
-            <span class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none">
+            <span
+              class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none"
+            >
               {categoryCounts[cat.id] ?? 0}
             </span>
           </button>
@@ -782,15 +833,21 @@
         transition:fade={{ duration: 180 }}
       >
         <div class="flex items-start gap-3">
-          <div class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center">
-            <Icon icon="material-symbols:visibility-off-outline-rounded" class="size-5" />
+          <div
+            class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center"
+          >
+            <Icon
+              icon="material-symbols:visibility-off-outline-rounded"
+              class="size-5"
+            />
           </div>
           <div>
             <h3 class="font-bold text-sm sm:text-base text-base-content">
               Spoiler Guard Active for {activeVolume.label}: {activeVolume.title}
             </h3>
             <p class="text-xs text-base-content/75 mt-0.5 leading-relaxed">
-              Currently set up to Volume {safeVolumeLimit}. Click any card to peek, or unlock up to {activeVolume.label}.
+              Currently set up to Volume {safeVolumeLimit}. Click any card to
+              peek, or unlock up to {activeVolume.label}.
             </p>
           </div>
         </div>
@@ -800,7 +857,10 @@
           onclick={() => handleSpoilerLimitChange(activeVolume.number)}
           class="btn btn-sm h-9 px-3.5 rounded-lg btn-error btn-soft gap-1.5 text-xs font-bold shrink-0"
         >
-          <Icon icon="material-symbols:visibility-outline-rounded" class="size-4" />
+          <Icon
+            icon="material-symbols:visibility-outline-rounded"
+            class="size-4"
+          />
           Unlock {activeVolume.label}
         </button>
       </div>
@@ -810,8 +870,13 @@
         transition:fade={{ duration: 180 }}
       >
         <div class="flex items-start gap-3">
-          <div class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center">
-            <Icon icon="material-symbols:visibility-off-outline-rounded" class="size-5" />
+          <div
+            class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center"
+          >
+            <Icon
+              icon="material-symbols:visibility-off-outline-rounded"
+              class="size-5"
+            />
           </div>
           <div>
             <h3 class="font-bold text-sm sm:text-base text-base-content">
@@ -819,7 +884,9 @@
             </h3>
             <p class="text-xs text-base-content/75 mt-0.5 leading-relaxed">
               Showing up to Volume {safeVolumeLimit} — {lockedVolumeCountInAll}
-              later {lockedVolumeCountInAll === 1 ? "illustration is" : "illustrations are"}
+              later {lockedVolumeCountInAll === 1
+                ? "illustration is"
+                : "illustrations are"}
               blurred. Click any card to peek, or show everything.
             </p>
           </div>
@@ -830,7 +897,10 @@
           onclick={() => handleSpoilerLimitChange(ALL_UNLOCKED)}
           class="btn btn-sm h-9 px-3.5 rounded-lg btn-error btn-soft gap-1.5 text-xs font-bold shrink-0"
         >
-          <Icon icon="material-symbols:visibility-outline-rounded" class="size-4" />
+          <Icon
+            icon="material-symbols:visibility-outline-rounded"
+            class="size-4"
+          />
           Show Everything
         </button>
       </div>
@@ -850,7 +920,9 @@
                 {@const blurred = isItemBlurred(item)}
                 {@const catMeta = CATEGORY_MAP[item.category]}
                 {@const cardRatio = getCardAspectRatio(item)}
-                {@const isPortrait = Boolean(item.width && item.height && item.height > item.width)}
+                {@const isPortrait = Boolean(
+                  item.width && item.height && item.height > item.width,
+                )}
                 <article
                   class="group relative rounded-xl overflow-hidden bg-base-200/65 border border-white/10 shadow-md hover:border-primary/45 hover:shadow-xl transition-all duration-200"
                 >
@@ -868,12 +940,16 @@
                     >
                       <img
                         src={item.src}
-                        alt={blurred ? "Hidden spoiler illustration" : item.caption}
+                        alt={blurred
+                          ? "Hidden spoiler illustration"
+                          : item.caption}
                         width={item.width || undefined}
                         height={item.height || undefined}
                         loading="lazy"
                         decoding="async"
-                        class="w-full h-full object-cover {isPortrait ? 'object-top' : 'object-center'} transition-all duration-300 {blurred
+                        class="w-full h-full object-cover {isPortrait
+                          ? 'object-top'
+                          : 'object-center'} transition-all duration-300 {blurred
                           ? 'blur-2xl scale-110 brightness-50 saturate-50'
                           : 'group-hover:scale-[1.03]'}"
                       />
@@ -893,7 +969,9 @@
                           <span
                             class="text-[11px] font-mono uppercase tracking-wider font-bold text-white/90"
                           >
-                            {item.spoiler ? "Lore Spoiler" : `${item.volLabel} Spoiler`}
+                            {item.spoiler
+                              ? "Lore Spoiler"
+                              : `${item.volLabel} Spoiler`}
                           </span>
                           <span class="text-[10px] text-white/65">
                             Click to reveal
@@ -915,7 +993,9 @@
                     <!-- Card footer metadata -->
                     <div class="p-3 space-y-1.5 bg-base-200/40">
                       <div class="flex items-center justify-between gap-2">
-                        <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                        <div
+                          class="flex flex-wrap items-center gap-1.5 min-w-0"
+                        >
                           <span
                             class="badge badge-xs h-4 px-1.5 badge-soft {catMeta.badgeClass} gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
                           >
@@ -932,9 +1012,13 @@
                           {/if}
                         </div>
 
-                        <span class="text-[10px] font-mono tabular-nums opacity-60 shrink-0">
+                        <span
+                          class="text-[10px] font-mono tabular-nums opacity-60 shrink-0"
+                        >
                           {#if isAllVolumes}
-                            V{item.volRoman}{item.chapterSlug > 0 ? ` · Ch. ${item.chapterSlug}` : ""}
+                            V{item.volRoman}{item.chapterSlug > 0
+                              ? ` · Ch. ${item.chapterSlug}`
+                              : ""}
                           {:else if item.chapterSlug > 0}
                             Ch. {item.chapterSlug}
                           {/if}
@@ -962,21 +1046,30 @@
       <div
         class="flex flex-col items-center justify-center py-16 px-4 text-center rounded-2xl bg-base-200/40 border border-white/10"
       >
-        <Icon icon="material-symbols:imagesmode-outline" class="size-12 opacity-25 mb-3" />
+        <Icon
+          icon="material-symbols:imagesmode-outline"
+          class="size-12 opacity-25 mb-3"
+        />
         <p class="text-base font-bold opacity-80">
-          No illustrations yet for {activeBook.shortTitle}{activeVolume ? ` — ${activeVolume.label}` : ""}
+          No illustrations yet for {activeBook.shortTitle}{activeVolume
+            ? ` — ${activeVolume.label}`
+            : ""}
         </p>
         <p class="text-xs sm:text-sm opacity-60 mt-1 max-w-md leading-relaxed">
-          {activeBook.title} currently doesn't have curated illustrations in the
-          repository. Images added to its chapters are indexed automatically
-          during build.
+          {activeBook.title} currently doesn't have curated illustrations in the repository.
+          Images added to its chapters are indexed automatically during build.
         </p>
         <div class="flex flex-wrap justify-center gap-2.5 mt-5">
           <a
-            href="/read/{selectedBookId}/webnovel/{activeVolume ? activeVolume.chapterRange[0] : bookChapterRange[0]}"
+            href="/read/{selectedBookId}/webnovel/{activeVolume
+              ? activeVolume.chapterRange[0]
+              : bookChapterRange[0]}"
             class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft gap-1.5 text-xs font-bold"
           >
-            <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
+            <Icon
+              icon="material-symbols:menu-book-outline-rounded"
+              class="size-4"
+            />
             Read {activeVolume ? activeVolume.label : activeBook.shortTitle}
           </a>
           {#if selectedBookId !== "lotm"}
@@ -997,7 +1090,9 @@
         <Icon icon="tabler:ghost" class="size-12 opacity-30 mb-3" />
         <p class="text-base font-bold opacity-75">No matching illustrations</p>
         <p class="text-xs sm:text-sm opacity-55 mt-1">
-          Try clearing your search or switching categories{activeVolume ? ` in ${activeVolume.label}` : ""}.
+          Try clearing your search or switching categories{activeVolume
+            ? ` in ${activeVolume.label}`
+            : ""}.
         </p>
         {#if searchQuery || selectedCategory !== "all"}
           <button
@@ -1029,10 +1124,19 @@
             }}
             class="btn btn-outline border-white/15 hover:border-primary/50 h-auto min-h-14 py-2.5 px-4 rounded-xl w-full sm:w-auto justify-start gap-2.5"
           >
-            <Icon icon="material-symbols:arrow-back-rounded" class="size-4 shrink-0" />
+            <Icon
+              icon="material-symbols:arrow-back-rounded"
+              class="size-4 shrink-0"
+            />
             <div class="text-left">
-              <div class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1">Previous</div>
-              <div class="text-sm font-bold leading-tight">{prevVolume.label}: {prevVolume.title}</div>
+              <div
+                class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1"
+              >
+                Previous
+              </div>
+              <div class="text-sm font-bold leading-tight">
+                {prevVolume.label}: {prevVolume.title}
+              </div>
             </div>
           </button>
         {:else}
@@ -1049,10 +1153,19 @@
             class="btn btn-outline border-white/15 hover:border-primary/50 h-auto min-h-14 py-2.5 px-4 rounded-xl w-full sm:w-auto justify-end gap-2.5"
           >
             <div class="text-right">
-              <div class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1">Next</div>
-              <div class="text-sm font-bold leading-tight">{nextVolume.label}: {nextVolume.title}</div>
+              <div
+                class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1"
+              >
+                Next
+              </div>
+              <div class="text-sm font-bold leading-tight">
+                {nextVolume.label}: {nextVolume.title}
+              </div>
             </div>
-            <Icon icon="material-symbols:arrow-forward-rounded" class="size-4 shrink-0" />
+            <Icon
+              icon="material-symbols:arrow-forward-rounded"
+              class="size-4 shrink-0"
+            />
           </button>
         {/if}
       </nav>
@@ -1106,9 +1219,13 @@
 <dialog
   bind:this={coverDialog}
   class="modal modal-middle"
-  aria-label={activeVolume ? `${activeVolume.label}: ${activeVolume.title} cover` : "Volume cover"}
+  aria-label={activeVolume
+    ? `${activeVolume.label}: ${activeVolume.title} cover`
+    : "Volume cover"}
 >
-  <div class="modal-box bg-transparent shadow-none max-w-lg p-0 overflow-visible flex flex-col items-center gap-3">
+  <div
+    class="modal-box bg-transparent shadow-none max-w-lg p-0 overflow-visible flex flex-col items-center gap-3"
+  >
     {#if activeVolume?.cover}
       <form method="dialog" class="absolute -top-3 -right-3 z-10">
         <button

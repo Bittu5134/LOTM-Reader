@@ -152,36 +152,40 @@
 {/snippet}
 
 {#snippet donateBanner()}
-<div class="flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6">
-  <div class="text-center md:text-left">
-    <p class="text-base font-bold flex items-center justify-center md:justify-start gap-2">
-      <Icon icon="mdi:heart" class="text-orange-500 size-5" />
-      Support the Project
-    </p>
-    <p class="text-xs opacity-60 mt-1">
-      Enjoying the reader? Consider supporting to keep the servers running.
-    </p>
-  </div>
+  <div
+    class="flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6"
+  >
+    <div class="text-center md:text-left">
+      <p
+        class="text-base font-bold flex items-center justify-center md:justify-start gap-2"
+      >
+        <Icon icon="mdi:heart" class="text-orange-500 size-5" />
+        Support the Project
+      </p>
+      <p class="text-xs opacity-60 mt-1">
+        Enjoying the reader? Consider supporting to keep the servers running.
+      </p>
+    </div>
 
-  <div class="flex flex-wrap justify-center gap-3">
-    <a
-      href="https://www.patreon.com/cw/LazyBittu"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn-sm bg-[#ffb74d] hover:bg-[#ffa726] text-[#1a1a2e] border-0 min-w-32"
-    >
-      <Icon icon="mdi:patreon" class="size-4" /> Patreon
-    </a>
+    <div class="flex flex-wrap justify-center gap-3">
+      <a
+        href="https://www.patreon.com/cw/LazyBittu"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-sm bg-[#ffb74d] hover:bg-[#ffa726] text-[#1a1a2e] border-0 min-w-32"
+      >
+        <Icon icon="mdi:patreon" class="size-4" /> Patreon
+      </a>
 
-    <a
-      href="/donate"
-      target="_blank"
-      class="btn btn-sm bg-orange-500 hover:bg-orange-600 text-white border-0 min-w-32"
-    >
-      <Icon icon="mdi:coffee" class="size-4" /> Donate
-    </a>
+      <a
+        href="/donate"
+        target="_blank"
+        class="btn btn-sm bg-orange-500 hover:bg-orange-600 text-white border-0 min-w-32"
+      >
+        <Icon icon="mdi:coffee" class="size-4" /> Donate
+      </a>
+    </div>
   </div>
-</div>
 {/snippet}
 
 {#snippet keybindsBanner()}
@@ -395,12 +399,12 @@
         Want a change of pace?
       </p>
       <p class="text-sm opacity-70 mt-1">
-        Start your next journey with <b>Omniscient Reader's Viewpoint</b>. 
-        Read it now on the sister site: <b>orv.pages.dev</b>.
+        Start your next journey with <b>Omniscient Reader's Viewpoint</b>. Read
+        it now on the sister site: <b>orv.pages.dev</b>.
       </p>
     </div>
     <a
-      href="https://orv.pages.dev" 
+      href="https://orv.pages.dev"
       target="_blank"
       rel="noopener noreferrer"
       class="btn btn-sm bg-sky-600 hover:bg-sky-700 text-white border-0 min-w-30"

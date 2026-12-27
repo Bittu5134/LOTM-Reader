@@ -7,8 +7,13 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const registry = readFileSync(resolve(root, "src/lib/icons/registry.ts"), "utf8");
-const names = [...registry.matchAll(/"([a-z0-9-]+:[a-z0-9-]+)"/g)].map((m) => m[1]);
+const registry = readFileSync(
+  resolve(root, "src/lib/icons/registry.ts"),
+  "utf8",
+);
+const names = [...registry.matchAll(/"([a-z0-9-]+:[a-z0-9-]+)"/g)].map(
+  (m) => m[1],
+);
 if (names.length === 0) throw new Error("No icon names found in registry.ts");
 
 const setCache = new Map();
@@ -29,11 +34,14 @@ function resolveIcon(name) {
   if (!entry && data.aliases?.[icon]) {
     const alias = data.aliases[icon];
     if (alias.rotate || alias.hFlip || alias.vFlip) {
-      throw new Error(`Alias ${name} uses a transform; not supported by the sprite builder`);
+      throw new Error(
+        `Alias ${name} uses a transform; not supported by the sprite builder`,
+      );
     }
     entry = data.icons[alias.parent];
   }
-  if (!entry) throw new Error(`Icon "${name}" not found in @iconify-json/${set}`);
+  if (!entry)
+    throw new Error(`Icon "${name}" not found in @iconify-json/${set}`);
   const w = entry.width ?? source.width ?? 24;
   const h = entry.height ?? source.height ?? 24;
   const left = entry.left ?? 0;
@@ -55,4 +63,6 @@ const sprite =
 const outDir = resolve(root, "static/icons");
 mkdirSync(outDir, { recursive: true });
 writeFileSync(resolve(outDir, "sprite.svg"), sprite);
-console.log(`[icons] wrote ${names.length} icons to static/icons/sprite.svg (${sprite.length} bytes)`);
+console.log(
+  `[icons] wrote ${names.length} icons to static/icons/sprite.svg (${sprite.length} bytes)`,
+);

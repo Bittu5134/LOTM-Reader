@@ -146,7 +146,7 @@
     if (!id || id <= 0) return;
     try {
       const res = await fetch(
-        `https://api.github.com/repos/bittu5134/lotm-reader/discussions/${id}`
+        `https://api.github.com/repos/bittu5134/lotm-reader/discussions/${id}`,
       );
       if (!res.ok) return;
       const data = await res.json();
@@ -345,7 +345,10 @@
   function updateScrollProgress() {
     const doc = document.documentElement;
     const maxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
-    scrollProgress = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+    scrollProgress =
+      maxScroll > 0
+        ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100))
+        : 0;
   }
 
   onMount(async () => {
@@ -461,7 +464,9 @@
         if (openDialog) return;
         if (nextSlug) {
           event.preventDefault();
-          goto(`/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? '?comments=1' : ''}`);
+          goto(
+            `/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? "?comments=1" : ""}`,
+          );
         }
         break;
       case "p":
@@ -469,7 +474,9 @@
         if (openDialog) return;
         if (prevSlug) {
           event.preventDefault();
-          goto(`/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? '?comments=1' : ''}`);
+          goto(
+            `/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? "?comments=1" : ""}`,
+          );
         }
         break;
     }
@@ -477,15 +484,37 @@
 </script>
 
 <svelte:head>
-  <title>{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}</title>
-  <meta name="description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <title
+    >{bookSlug.toUpperCase()}
+    {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}</title
+  >
+  <meta
+    name="description"
+    content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`}
+  />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="LOTM Reader" />
-  <meta property="og:title" content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}" />
-  <meta property="og:description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <meta
+    property="og:title"
+    content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle
+      ? ` — ${chapterTitle}`
+      : ''}"
+  />
+  <meta
+    property="og:description"
+    content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`}
+  />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle ? ` — ${chapterTitle}` : ""}" />
-  <meta name="twitter:description" content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`} />
+  <meta
+    name="twitter:title"
+    content="{bookSlug.toUpperCase()} {chapterSlug}{chapterTitle
+      ? ` — ${chapterTitle}`
+      : ''}"
+  />
+  <meta
+    name="twitter:description"
+    content={`Read ${bookSlug.toUpperCase()} Chapter ${chapterSlug}${chapterTitle ? `: ${chapterTitle}` : ""} online.`}
+  />
 </svelte:head>
 
 <svelte:window onkeydown={handleKeydown} />
@@ -511,7 +540,14 @@
     aria-hidden="true"
   ></div>
 
-  <Navbar bind:this={navbarRef} {prefs} {bookSlug} {tls} {chapterSlug} bind:navState />
+  <Navbar
+    bind:this={navbarRef}
+    {prefs}
+    {bookSlug}
+    {tls}
+    {chapterSlug}
+    bind:navState
+  />
 
   <main class="mx-auto my-3 max-w-4xl w-full px-6 py-12 md:px-12 z-0 relative">
     <div
@@ -525,15 +561,20 @@
       {@render children()}
     </article>
 
-    <div class="mt-16 flex items-center justify-between border-t border-base-content/10 pt-8">
+    <div
+      class="mt-16 flex items-center justify-between border-t border-base-content/10 pt-8"
+    >
       <a
         href={!prevSlug
-            ? `/book/${bookSlug}`
-            : `/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? '?comments=1' : ''}`}
+          ? `/book/${bookSlug}`
+          : `/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? "?comments=1" : ""}`}
         class="btn btn-soft btn-sm gap-2"
         aria-label={!prevSlug ? "Go Home" : "Previous Chapter"}
       >
-        <Icon icon={!prevSlug ? "iconamoon:home-light" : "mage:previous"} class="size-5" />
+        <Icon
+          icon={!prevSlug ? "iconamoon:home-light" : "mage:previous"}
+          class="size-5"
+        />
         <span class="hidden sm:inline">{!prevSlug ? "Home" : "Prev"}</span>
       </a>
 
@@ -543,14 +584,17 @@
 
       <a
         href={!nextSlug
-            ? `/book/${bookSlug}`
-            : `/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? '?comments=1' : ''}`}
+          ? `/book/${bookSlug}`
+          : `/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? "?comments=1" : ""}`}
         class="btn btn-soft btn-sm gap-2"
         aria-label={!nextSlug ? "Go Home" : "Next Chapter"}
         data-sveltekit-preload-data="viewport"
       >
         <span class="hidden sm:inline">{!nextSlug ? "Home" : "Next"}</span>
-        <Icon icon={!nextSlug ? "iconamoon:home-light" : "mage:next"} class="size-5" />
+        <Icon
+          icon={!nextSlug ? "iconamoon:home-light" : "mage:next"}
+          class="size-5"
+        />
       </a>
     </div>
   </main>
@@ -560,113 +604,136 @@
   {/if}
 
   {#if prefs.config.showComments}
-  <div id="comments" class="sm:mx-auto mx-0 max-w-3xl sm:px-6 px-4 pb-12 scroll-mt-20">
-    {#if !commentsOpen}
-      <div id="show-discussion-container" class="my-6 text-center max-w-xl mx-auto px-2">
-        <button
-          id="show-discussion-btn"
-          onclick={() => revealComments()}
-          class="w-full sm:w-auto min-w-[280px] min-h-[56px] py-4 px-8 btn btn-primary rounded-xl font-bold text-base md:text-lg shadow-md hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 mx-auto cursor-pointer"
+    <div
+      id="comments"
+      class="sm:mx-auto mx-0 max-w-3xl sm:px-6 px-4 pb-12 scroll-mt-20"
+    >
+      {#if !commentsOpen}
+        <div
+          id="show-discussion-container"
+          class="my-6 text-center max-w-xl mx-auto px-2"
         >
-          <Icon icon="iconamoon:comment-bold" class="size-6" />
-          <span>
-            {commentCount !== null && commentCount > 0
-              ? `Show Comments (${commentCount})`
-              : "Show Comments"}
-          </span>
-        </button>
-      </div>
-    {:else}
-      {#if giscusStatus === "error"}
-        <div class="rounded-box bg-warning/5 border border-warning/30 text-base-content p-5 my-4 max-w-xl mx-auto text-center flex flex-col items-center gap-3">
-          <div class="size-10 bg-warning/15 text-warning rounded-full flex items-center justify-center">
-            <Icon icon="heroicons:exclamation-triangle-solid" class="size-5" />
-          </div>
-          <div class="space-y-1 max-w-md">
-            <h3 class="text-sm sm:text-base font-semibold text-warning">
-              GitHub Rate Limit Reached
-            </h3>
-            <p class="text-xs sm:text-sm opacity-75 leading-relaxed">
-              Sign in with GitHub to use your personal quota, or open the discussion thread directly.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-2 justify-center items-center pt-1">
-            <a
-              href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
-                browser ? window.location.href : ""
-              )}#comments`}
-              class="btn btn-warning btn-sm rounded-lg font-medium gap-1.5"
-            >
-              <Icon icon="material-symbols:login-rounded" class="size-4" />
-              <span>Log In with GitHub</span>
-            </a>
-            <a
-              href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-ghost btn-sm border border-warning/30 hover:bg-warning/10 rounded-lg font-medium gap-1.5"
-            >
-              <Icon icon="material-symbols:open-in-new" class="size-4" />
-              <span>Open Thread</span>
-            </a>
-          </div>
+          <button
+            id="show-discussion-btn"
+            onclick={() => revealComments()}
+            class="w-full sm:w-auto min-w-[280px] min-h-[56px] py-4 px-8 btn btn-primary rounded-xl font-bold text-base md:text-lg shadow-md hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 mx-auto cursor-pointer"
+          >
+            <Icon icon="iconamoon:comment-bold" class="size-6" />
+            <span>
+              {commentCount !== null && commentCount > 0
+                ? `Show Comments (${commentCount})`
+                : "Show Comments"}
+            </span>
+          </button>
         </div>
-      {:else if !giscusLoggedIn}
-        <div class="rounded-box bg-base-200/60 border border-base-content/10 text-base-content px-4 py-3 mb-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5 text-center sm:text-left">
-            <Icon icon="iconamoon:information-circle" class="size-4.5 opacity-60 shrink-0 hidden sm:block" />
-            <p class="text-xs sm:text-sm opacity-75">
-              Having trouble loading comments? Sign in or view the thread on GitHub.
-            </p>
-          </div>
-          <div class="flex items-center gap-2 shrink-0">
-            <a
-              href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
-                browser ? window.location.href : ""
-              )}#comments`}
-              class="btn btn-primary btn-xs rounded-md font-medium gap-1.5 px-3 whitespace-nowrap"
+      {:else}
+        {#if giscusStatus === "error"}
+          <div
+            class="rounded-box bg-warning/5 border border-warning/30 text-base-content p-5 my-4 max-w-xl mx-auto text-center flex flex-col items-center gap-3"
+          >
+            <div
+              class="size-10 bg-warning/15 text-warning rounded-full flex items-center justify-center"
             >
-              <Icon icon="mdi:github" class="size-3.5" />
-              <span>Sign In</span>
-            </a>
-            <a
-              href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-ghost btn-xs border border-base-content/15 hover:border-base-content/30 rounded-md font-medium gap-1 px-3 whitespace-nowrap"
-            >
-              <span>GitHub</span>
-              <Icon icon="material-symbols:open-in-new" class="size-3.5 opacity-70" />
-            </a>
+              <Icon
+                icon="heroicons:exclamation-triangle-solid"
+                class="size-5"
+              />
+            </div>
+            <div class="space-y-1 max-w-md">
+              <h3 class="text-sm sm:text-base font-semibold text-warning">
+                GitHub Rate Limit Reached
+              </h3>
+              <p class="text-xs sm:text-sm opacity-75 leading-relaxed">
+                Sign in with GitHub to use your personal quota, or open the
+                discussion thread directly.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 justify-center items-center pt-1">
+              <a
+                href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
+                  browser ? window.location.href : "",
+                )}#comments`}
+                class="btn btn-warning btn-sm rounded-lg font-medium gap-1.5"
+              >
+                <Icon icon="material-symbols:login-rounded" class="size-4" />
+                <span>Log In with GitHub</span>
+              </a>
+              <a
+                href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm border border-warning/30 hover:bg-warning/10 rounded-lg font-medium gap-1.5"
+              >
+                <Icon icon="material-symbols:open-in-new" class="size-4" />
+                <span>Open Thread</span>
+              </a>
+            </div>
           </div>
-        </div>
-      {/if}
+        {:else if !giscusLoggedIn}
+          <div
+            class="rounded-box bg-base-200/60 border border-base-content/10 text-base-content px-4 py-3 mb-5 flex flex-col sm:flex-row items-center justify-between gap-3"
+          >
+            <div class="flex items-center gap-2.5 text-center sm:text-left">
+              <Icon
+                icon="iconamoon:information-circle"
+                class="size-4.5 opacity-60 shrink-0 hidden sm:block"
+              />
+              <p class="text-xs sm:text-sm opacity-75">
+                Having trouble loading comments? Sign in or view the thread on
+                GitHub.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <a
+                href={`https://giscus.app/api/oauth/authorize?redirect_uri=${encodeURIComponent(
+                  browser ? window.location.href : "",
+                )}#comments`}
+                class="btn btn-primary btn-xs rounded-md font-medium gap-1.5 px-3 whitespace-nowrap"
+              >
+                <Icon icon="mdi:github" class="size-3.5" />
+                <span>Sign In</span>
+              </a>
+              <a
+                href={`https://github.com/bittu5134/lotm-reader/discussions/${githubID}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-xs border border-base-content/15 hover:border-base-content/30 rounded-md font-medium gap-1 px-3 whitespace-nowrap"
+              >
+                <span>GitHub</span>
+                <Icon
+                  icon="material-symbols:open-in-new"
+                  class="size-3.5 opacity-70"
+                />
+              </a>
+            </div>
+          </div>
+        {/if}
 
-      {#if giscusStatus !== "error"}
-        <div>
-          {#await import("@giscus/svelte") then { default: Giscus }}
-            <Giscus
-              id="comments-giscus"
-              repo="bittu5134/lotm-reader"
-              repoId="R_kgDORObHsw"
-              category={bookSlug.toUpperCase()}
-              categoryId={bookSlug.toLowerCase() === "lotm"
-                ? "DIC_kwDORObHs84C2RKd"
-                : "DIC_kwDORObHs84C2RKe"}
-              mapping="number"
-              term={String(githubID)}
-              reactionsEnabled="1"
-              emitMetadata="1"
-              inputPosition="top"
-              theme={getGiscusTheme(prefs.config.theme)}
-              lang="en"
-              loading="lazy"
-            />
-          {/await}
-        </div>
+        {#if giscusStatus !== "error"}
+          <div>
+            {#await import("@giscus/svelte") then { default: Giscus }}
+              <Giscus
+                id="comments-giscus"
+                repo="bittu5134/lotm-reader"
+                repoId="R_kgDORObHsw"
+                category={bookSlug.toUpperCase()}
+                categoryId={bookSlug.toLowerCase() === "lotm"
+                  ? "DIC_kwDORObHs84C2RKd"
+                  : "DIC_kwDORObHs84C2RKe"}
+                mapping="number"
+                term={String(githubID)}
+                reactionsEnabled="1"
+                emitMetadata="1"
+                inputPosition="top"
+                theme={getGiscusTheme(prefs.config.theme)}
+                lang="en"
+                loading="lazy"
+              />
+            {/await}
+          </div>
+        {/if}
       {/if}
-    {/if}
-  </div>
+    </div>
   {/if}
 </div>
 

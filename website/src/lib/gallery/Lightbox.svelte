@@ -1,7 +1,12 @@
 <script lang="ts">
   import Icon from "$lib/icons/Icon.svelte";
   import { fade, scale } from "svelte/transition";
-  import { CATEGORY_MAP, type GalleryBookId, type GalleryItem, type GalleryVolume } from "./types";
+  import {
+    CATEGORY_MAP,
+    type GalleryBookId,
+    type GalleryItem,
+    type GalleryVolume,
+  } from "./types";
 
   interface Props {
     bookId: GalleryBookId;
@@ -32,22 +37,24 @@
   const currentItem = $derived(
     activeIndex !== null && activeIndex >= 0 && activeIndex < items.length
       ? items[activeIndex]
-      : null
+      : null,
   );
 
   const currentVolumeLabel = $derived(
     currentItem
-      ? (getVolumeLabel ? getVolumeLabel(currentItem) : (volume?.label ?? ""))
-      : ""
+      ? getVolumeLabel
+        ? getVolumeLabel(currentItem)
+        : (volume?.label ?? "")
+      : "",
   );
 
   const currentBlurred = $derived(
-    currentItem && isBlurred ? isBlurred(currentItem) : false
+    currentItem && isBlurred ? isBlurred(currentItem) : false,
   );
 
   const hasPrev = $derived(activeIndex !== null && activeIndex > 0);
   const hasNext = $derived(
-    activeIndex !== null && activeIndex < items.length - 1
+    activeIndex !== null && activeIndex < items.length - 1,
   );
 
   $effect(() => {
@@ -112,7 +119,9 @@
     class="fixed inset-0 z-[100] flex flex-col bg-black/90 backdrop-blur-md"
     role="dialog"
     aria-modal="true"
-    aria-label={currentBlurred ? "Hidden spoiler illustration" : currentItem.caption}
+    aria-label={currentBlurred
+      ? "Hidden spoiler illustration"
+      : currentItem.caption}
     transition:fade={{ duration: 160 }}
   >
     <!-- Top bar -->
@@ -127,12 +136,15 @@
           {catMeta.label}
         </span>
         {#if currentItem.misc}
-          <span class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[10px]">
+          <span
+            class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[10px]"
+          >
             Misc · non-canon
           </span>
         {/if}
         <span class="text-xs font-mono opacity-60 shrink-0">
-          {currentVolumeLabel ? `${currentVolumeLabel} · ` : ""}{activeIndex + 1} / {items.length}
+          {currentVolumeLabel ? `${currentVolumeLabel} · ` : ""}{activeIndex +
+            1} / {items.length}
         </span>
       </div>
 
@@ -146,7 +158,10 @@
             aria-label="Open original image"
             title="Open original image"
           >
-            <Icon icon="material-symbols:open-in-new-rounded" class="size-4.5" />
+            <Icon
+              icon="material-symbols:open-in-new-rounded"
+              class="size-4.5"
+            />
           </a>
 
           <button
@@ -219,7 +234,9 @@
                   class="size-6"
                 />
               </div>
-              <p class="text-sm font-mono uppercase tracking-widest font-bold text-white/90">
+              <p
+                class="text-sm font-mono uppercase tracking-widest font-bold text-white/90"
+              >
                 {currentItem.spoiler
                   ? "Lore Spoiler"
                   : currentVolumeLabel
@@ -231,7 +248,10 @@
                 class="btn btn-sm btn-primary gap-1.5"
                 onclick={() => onReveal?.(currentItem)}
               >
-                <Icon icon="material-symbols:visibility-outline-rounded" class="size-4" />
+                <Icon
+                  icon="material-symbols:visibility-outline-rounded"
+                  class="size-4"
+                />
                 Reveal Illustration
               </button>
             </div>
@@ -281,7 +301,9 @@
             ? 'blur-xs select-none opacity-45'
             : 'text-base-content'}"
         >
-          {currentBlurred ? "Spoiler caption hidden until revealed" : currentItem.caption}
+          {currentBlurred
+            ? "Spoiler caption hidden until revealed"
+            : currentItem.caption}
         </p>
         {#if currentItem.chapterSlug > 0 && !currentBlurred}
           <p class="text-xs font-mono opacity-60 mt-0.5">
@@ -293,7 +315,9 @@
       </div>
 
       <div class="flex items-center gap-3 shrink-0">
-        <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono opacity-45">
+        <span
+          class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono opacity-45"
+        >
           <kbd class="kbd kbd-xs">←</kbd><kbd class="kbd kbd-xs">→</kbd>
           <kbd class="kbd kbd-xs">Z</kbd> Zoom
           <kbd class="kbd kbd-xs">Esc</kbd>
@@ -303,7 +327,10 @@
             href="/read/{bookId}/webnovel/{currentItem.chapterSlug}"
             class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft shrink-0 gap-1.5 text-xs font-bold"
           >
-            <Icon icon="material-symbols:menu-book-outline-rounded" class="size-4" />
+            <Icon
+              icon="material-symbols:menu-book-outline-rounded"
+              class="size-4"
+            />
             Read Chapter {currentItem.chapterSlug}
           </a>
         {/if}
