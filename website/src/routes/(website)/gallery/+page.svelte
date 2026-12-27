@@ -38,6 +38,7 @@
 
   // Spoiler protection state
   let safeVolumeLimit = $state<number>(1);
+  let readerChapter = $state<number>(0);
   let detectedFromHistory = $state<boolean>(false);
   let revealedItems = $state<Record<string, boolean>>({});
 
@@ -197,7 +198,29 @@
     if (safeVolumeLimit < ALL_UNLOCKED && item.spoiler) {
       return true;
     }
+    // Misc with a chapter stay blurred until the reader reaches that chapter.
+    if (
+      item.misc &&
+      item.chapterSlug > readerChapter &&
+      safeVolumeLimit < ALL_UNLOCKED
+    ) {
+      return true;
+    }
     return false;
+  }
+
+  function readReaderChapter(bookId: GalleryBookId): number {
+    if (typeof window === "undefined") return 0;
+    try {
+      const parsed = JSON.parse(localStorage.getItem("lastRead") ?? "null");
+      if (parsed?.book === bookId) {
+        const ch = Number.parseInt(String(parsed.slug), 10);
+        return Number.isNaN(ch) ? 0 : ch;
+      }
+    } catch {
+      // Ignore malformed history
+    }
+    return 0;
   }
 
   function getItemVolumeLabel(item: GalleryItem): string {
@@ -229,6 +252,7 @@
   function loadSpoilerLimitForBook(bookId: GalleryBookId) {
     if (typeof window === "undefined") return;
     detectedFromHistory = false;
+    readerChapter = readReaderChapter(bookId);
     const bookVols = galleryData.books[bookId].volumes;
     const savedLimit = localStorage.getItem(spoilerStorageKey(bookId));
     if (savedLimit !== null) {
@@ -1021,6 +1045,8 @@
                               : ""}
                           {:else if item.chapterSlug > 0}
                             Ch. {item.chapterSlug}
+                          {:else if item.misc}
+                            Unplaced
                           {/if}
                         </span>
                       </div>

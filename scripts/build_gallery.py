@@ -169,6 +169,7 @@ def clean_caption(raw: str) -> str:
     text = raw.strip()
     text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
     text = re.sub(r"\*(.*?)\*", r"\1", text)
+    text = re.sub(r"(?<!\w)_{1,2}(?=\S)(.*?)(?<=\S)_{1,2}(?!\w)", r"\1", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
@@ -398,7 +399,8 @@ def load_misc_placement() -> dict:
 
 
 def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str) -> None:
-    """Place misc artwork in its volume (and chapter, when known), tagged misc (non-canon) and spoiler-blurred.
+    """Place misc artwork in its volume (and chapter, when known), tagged misc (non-canon).
+    Misc with a chapter blur until the reader reaches it; misc with no volume are spoilers until the end.
     Placement comes from MISC_PLACEMENT_FILE; unmapped images go to the fallback volume at volume level."""
     if not misc_dir.exists():
         return
@@ -425,7 +427,7 @@ def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_v
             "chapterTitle": "",
             "width": w,
             "height": h,
-            "spoiler": True,
+            "spoiler": volume_number is None,
             "misc": True,
         })
 
