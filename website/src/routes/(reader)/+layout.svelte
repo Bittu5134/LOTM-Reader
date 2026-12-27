@@ -5,8 +5,7 @@
   import { page } from "$app/state";
   import { goto, afterNavigate } from "$app/navigation";
   import "./reader.css";
-  import Icon from "@iconify/svelte";
-  import Giscus from "@giscus/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
 
   // Components
   import Navbar from "$lib/reader/Navbar.svelte";
@@ -350,6 +349,9 @@
   }
 
   onMount(async () => {
+    // Remove the pre-paint preference stylesheet from src/app.html; the inline
+    // styles on the root element are authoritative from here on.
+    document.getElementById("pref-boot")?.remove();
     if (browser) {
       try {
         const lastRead = JSON.parse(localStorage.getItem("lastRead") || "{}");
@@ -490,6 +492,7 @@
 
 <div
   bind:this={mainContainer}
+  data-reader-root
   class="min-h-screen w-full bg-base-100 text-base-content relative transition-colors duration-200"
   style="
     --chapter-font: {prefs.config.font}, serif; 
@@ -611,7 +614,7 @@
       {:else if !giscusLoggedIn}
         <div class="rounded-box bg-base-200/60 border border-base-content/10 text-base-content px-4 py-3 mb-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div class="flex items-center gap-2.5 text-center sm:text-left">
-            <Icon icon="iconamoon:info-circle" class="size-4.5 opacity-60 shrink-0 hidden sm:block" />
+            <Icon icon="iconamoon:information-circle" class="size-4.5 opacity-60 shrink-0 hidden sm:block" />
             <p class="text-xs sm:text-sm opacity-75">
               Having trouble loading comments? Sign in or view the thread on GitHub.
             </p>
@@ -641,23 +644,25 @@
 
       {#if giscusStatus !== "error"}
         <div>
-          <Giscus
-            id="comments-giscus"
-            repo="bittu5134/lotm-reader"
-            repoId="R_kgDORObHsw"
-            category={bookSlug.toUpperCase()}
-            categoryId={bookSlug.toLowerCase() === "lotm"
-              ? "DIC_kwDORObHs84C2RKd"
-              : "DIC_kwDORObHs84C2RKe"}
-            mapping="number"
-            term={String(githubID)}
-            reactionsEnabled="1"
-            emitMetadata="1"
-            inputPosition="top"
-            theme={getGiscusTheme(prefs.config.theme)}
-            lang="en"
-            loading="lazy"
-          />
+          {#await import("@giscus/svelte") then { default: Giscus }}
+            <Giscus
+              id="comments-giscus"
+              repo="bittu5134/lotm-reader"
+              repoId="R_kgDORObHsw"
+              category={bookSlug.toUpperCase()}
+              categoryId={bookSlug.toLowerCase() === "lotm"
+                ? "DIC_kwDORObHs84C2RKd"
+                : "DIC_kwDORObHs84C2RKe"}
+              mapping="number"
+              term={String(githubID)}
+              reactionsEnabled="1"
+              emitMetadata="1"
+              inputPosition="top"
+              theme={getGiscusTheme(prefs.config.theme)}
+              lang="en"
+              loading="lazy"
+            />
+          {/await}
         </div>
       {/if}
     {/if}

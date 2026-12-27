@@ -1,8 +1,43 @@
 @import "tailwindcss";
 @import "littlefoot/dist/littlefoot.css";
 @plugin "@tailwindcss/typography";
+/* Only the themes the reader settings menu offers (Navbar.svelte ALL_THEMES).
+   sunset is the default, so it is the only one marked --default.
+   Adding a theme here AND to ALL_THEMES is required for it to appear. */
 @plugin "daisyui" {
-  themes: all;
+  themes:
+    sunset --default,
+    light,
+    dark,
+    cupcake,
+    bumblebee,
+    emerald,
+    corporate,
+    synthwave,
+    retro,
+    cyberpunk,
+    valentine,
+    halloween,
+    garden,
+    forest,
+    aqua,
+    lofi,
+    pastel,
+    fantasy,
+    wireframe,
+    black,
+    luxury,
+    dracula,
+    cmyk,
+    autumn,
+    business,
+    acid,
+    lemonade,
+    night,
+    coffee,
+    winter,
+    dim,
+    nord;
 }
 
 
@@ -18,7 +53,7 @@ body {
     local("EB Garamond Regular"),
     local("EBGaramond-Regular"),
     local("EB Garamond"),
-    url("/fonts/EBGaramond-Variable.woff2") format("woff2-variations");
+    url("./lib/fonts/EBGaramond-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -26,7 +61,7 @@ body {
 
 @font-face {
   font-family: "EB Garamond";
-  src: url("/fonts/EBGaramond-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/EBGaramond-Italic-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -38,7 +73,7 @@ body {
   src:
     local("Crimson Pro"),
     local("CrimsonPro-Regular"),
-    url("/fonts/CrimsonPro-Variable.woff2") format("woff2-variations");
+    url("./lib/fonts/CrimsonPro-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -46,7 +81,7 @@ body {
 
 @font-face {
   font-family: "Crimson Pro";
-  src: url("/fonts/CrimsonPro-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/CrimsonPro-Italic-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -58,14 +93,14 @@ body {
   src:
     local("Alegreya"),
     local("Alegreya-Regular"),
-    url("/fonts/Alegreya-Variable.woff2") format("woff2-variations");
+    url("./lib/fonts/Alegreya-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Alegreya";
-  src: url("/fonts/Alegreya-Italic-Variable.woff2") format("woff2-variations");
+  src: url("./lib/fonts/Alegreya-Italic-Variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -79,7 +114,7 @@ body {
   src: 
     local("Bookerly"),
     local("Bookerly Regular"),
-    url("/fonts/Bookerly.woff") format("woff");
+    url("./lib/fonts/Bookerly.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -90,7 +125,7 @@ body {
   font-family: "Bookerly";
   src: 
     local("Bookerly Italic"),
-    url("/fonts/Bookerly-Italic.woff") format("woff");
+    url("./lib/fonts/Bookerly-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -101,7 +136,7 @@ body {
   font-family: "Bookerly";
   src: 
     local("Bookerly Bold"),
-    url("/fonts/Bookerly-Bold.woff") format("woff");
+    url("./lib/fonts/Bookerly-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -112,7 +147,7 @@ body {
   font-family: "Bookerly";
   src: 
     local("Bookerly Bold Italic"),
-    url("/fonts/Bookerly-BoldItalic.woff") format("woff");
+    url("./lib/fonts/Bookerly-BoldItalic.woff2") format("woff2");
   font-weight: 700;
   font-style: italic;
   font-display: swap;

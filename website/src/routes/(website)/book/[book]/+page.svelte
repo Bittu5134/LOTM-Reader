@@ -1,7 +1,8 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { onMount } from "svelte";
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
+  import { loadToc, type TocEntry } from "$lib/toc";
   import imgLotmCover from "$lib/assets/web-lotm-cover.jpg?enhanced&w=9999";
   import imgCoiCover from "$lib/assets/web-coi-cover.jpg?enhanced&w=9999";
   import type { PageData } from "./$types";
@@ -40,7 +41,13 @@
 
   // State
   let searchQuery = $state("");
-  let selectedTL = $state("webnovel");
+  // The initial value is used for prerendering. The effect below handles
+  // switching to another book, which reuses this component.
+  // svelte-ignore state_referenced_locally
+  let selectedTL = $state(data.defaultTL);
+  $effect(() => {
+    selectedTL = data.defaultTL;
+  });
   let isReversed = $state(false);
   let continueData = $state(null); // State to store lastRead data
 
@@ -48,8 +55,22 @@
   let synopsisModal: HTMLDialogElement;
   let tlSelectionModal: HTMLDialogElement;
 
-  const availableTLs = $derived(Object.keys(data.chapters));
-  const chapters = $derived(data.chapters[selectedTL] || []);
+  // Chapter lists: the default translation ships with the page. Others are
+  // fetched the first time they are selected, then kept.
+  let loadedTLs = $state<Record<string, TocEntry[]>>({});
+
+  const availableTLs = $derived(data.tls);
+  const chapters = $derived(
+    selectedTL === data.defaultTL ? data.chapters : (loadedTLs[selectedTL] ?? []),
+  );
+
+  $effect(() => {
+    const tl = selectedTL;
+    if (tl === data.defaultTL || loadedTLs[tl]) return;
+    loadToc(bookSlug, tl).then((rows) => {
+      loadedTLs[tl] = rows;
+    });
+  });
 
   const filteredChapters = $derived(() => {
     const list = chapters.filter(

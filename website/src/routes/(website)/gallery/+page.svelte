@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
   import { fade } from "svelte/transition";
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
   import Lightbox from "$lib/gallery/Lightbox.svelte";
   import type { PageData } from "./$types";
   import {

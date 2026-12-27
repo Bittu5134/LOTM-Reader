@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
   import { fade, fly } from "svelte/transition";
 
   // --- Data Structure ---
@@ -175,7 +175,7 @@
                       class="font-bold flex items-center gap-2 text-base-content/90"
                     >
                       Legacy Edition
-                      <Icon icon="mdi:e-reader" class="size-4 opacity-50" />
+                      <Icon icon="mdi:tablet" class="size-4 opacity-50" />
                     </div>
                     <div class="text-[10px] opacity-60 font-normal">
                       B&W Images • EPUB2 • Old Devices

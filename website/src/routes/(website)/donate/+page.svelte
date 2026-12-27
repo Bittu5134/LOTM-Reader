@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
 
   let btc = "bc1qu3vqcvfgzhwagpsyqcgcqs94vtymm6eagm2sw3";
   let eth = "0x9Ed0416c9083E836aB3C855e08b54BE77eff6c7B";

@@ -1,5 +1,5 @@
 <script>
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
   import imgTheFool from "$lib/assets/web-the-fool.jpg?enhanced&w=9999";
 </script>
 
