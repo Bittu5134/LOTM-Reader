@@ -17,8 +17,8 @@ const config = {
     }),
 
     prerender: {
-      concurrency: 5,
-      crawl: true,
+      concurrency: 16,
+      crawl: false,
       handleHttpError: "warn",
     },
 
