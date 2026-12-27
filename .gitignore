@@ -153,3 +153,10 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# Stray copies of generated files (untracked; real ones are under website/content and website/src/lib/generated)
+website/website/
+
+# OS metadata
+.DS_Store
+Thumbs.db
