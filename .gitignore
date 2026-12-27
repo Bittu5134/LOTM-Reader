@@ -160,3 +160,22 @@ website/website/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# ---- website (SvelteKit) ----
+# Dependencies, build output and caches
+website/node_modules/
+website/.svelte-kit/
+website/build/
+website/.output/
+website/.vercel/
+website/.netlify/
+website/.wrangler/
+
+# Environment files: only examples and test defaults are tracked
+website/.env
+website/.env.*
+!website/.env.example
+!website/.env.test
+
+# Generated at build time by website/scripts/build-icon-sprite.mjs
+website/static/icons/sprite.svg
