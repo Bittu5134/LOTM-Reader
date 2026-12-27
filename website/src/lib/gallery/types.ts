@@ -122,7 +122,7 @@ export const KIND_MAP: Record<ArtKind, KindMeta> = Object.fromEntries(
   KIND_LIST.map((k) => [k.id, k]),
 ) as Record<ArtKind, KindMeta>;
 
-/** The tags the gallery uses. Anything else in art_metadata.json fails the build. */
+/** The tags the gallery uses. Anything else in images/image_context.json "art" blocks fails the build. */
 export const TAGS: Record<string, string> = {
   non_canon: "Non-canon",
   promo: "Promo",

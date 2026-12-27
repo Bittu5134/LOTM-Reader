@@ -7,9 +7,10 @@ Usage (run from the repository root):
 The inbox is a downloaded folder tree (e.g. the Drive folder unzipped). Each image becomes
 images/art/<folder-slug>/<clean-name>.webp, capped at MAX_EDGE px on its long side.
 
-Metadata: for every new image a stub is appended to scripts/assets/art_metadata.json with a
-suggested kind, book, volume and tags taken from its folder name. Existing entries are never
-overwritten. Review the stubs and fill in artist and source before publishing; the page shows
+Metadata: for every new image an "art" stub is added to its record in images/image_context.json
+(a minimal record is created; run scripts/tools/build_image_context.py --sync to fill in the rest),
+with a suggested kind, book, volume and tags taken from its folder name. Existing "art" blocks are
+never overwritten. Review the stubs and fill in artist and source before publishing; the page shows
 "Artist unknown" for blanks, and artist names must never be guessed.
 """
 
@@ -22,7 +23,7 @@ from PIL import Image
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 ART_DIR = REPO_ROOT / "images" / "art"
-METADATA_FILE = REPO_ROOT / "scripts" / "assets" / "art_metadata.json"
+CONTEXT_FILE = REPO_ROOT / "images" / "image_context.json"
 SOURCE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"}
 MAX_EDGE = 2000
 WEBP_QUALITY = 88
@@ -91,9 +92,9 @@ def main() -> None:
     if not inbox.is_dir():
         raise SystemExit(f"Not a folder: {inbox}")
 
-    data = json.loads(METADATA_FILE.read_text(encoding="utf-8"))
-    items = data.setdefault("items", {})
-    taken = set(items)
+    data = json.loads(CONTEXT_FILE.read_text(encoding="utf-8"))
+    records = {r["path"]: r for r in data.setdefault("images", [])}
+    taken = {p.removeprefix("images/") for p in records}
     if ART_DIR.exists():
         taken |= {p.relative_to(REPO_ROOT / "images").as_posix() for p in ART_DIR.rglob("*.webp")}
     plans = plan_imports(inbox, taken)
@@ -104,17 +105,23 @@ def main() -> None:
     for plan in plans:
         out_rel = plan["rel"]
         print(f"{plan['src'].relative_to(inbox)} -> images/{out_rel}")
-        if out_rel not in items:
+        path = f"images/{out_rel}"
+        if not records.get(path, {}).get("art"):
             new_stubs += 1
         if args.apply:
-            size = convert(plan["src"], REPO_ROOT / "images" / out_rel)
+            size = convert(plan["src"], REPO_ROOT / path)
             print(f"    wrote {size[0]}x{size[1]}")
-            items.setdefault(out_rel, {**plan["stub"], "artist": "", "source": "", "title": ""})
+            rec = records.get(path)
+            if rec is None:
+                rec = records[path] = {"path": path, "filename": Path(out_rel).name}
+                data["images"].append(rec)
+            rec.setdefault("art", {**plan["stub"], "artist": "", "source": "", "title": ""})
 
     print(f"\n{len(plans)} image(s), {new_stubs} new metadata stub(s).")
     if args.apply:
-        METADATA_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"Updated {METADATA_FILE.relative_to(REPO_ROOT)}. Fill in artist and source, then run scripts/build_gallery.py.")
+        CONTEXT_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Updated {CONTEXT_FILE.relative_to(REPO_ROOT)}. Run scripts/tools/build_image_context.py --sync, "
+              "fill in artist and source, then run scripts/build_gallery.py.")
     else:
         print("Dry run: nothing written. Re-run with --apply.")
 
