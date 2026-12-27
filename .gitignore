@@ -2,10 +2,6 @@
 
 images_default
 images_legacy
-scripts/misc/_misc/
-scripts/misc/_misc2/
-scripts/misc/_misc3/
-scripts/misc/discussions1.py
 website/src/routes/(reader)/read/**
 epub
 website/static/assets/images/**
@@ -152,7 +148,6 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-misc/discussions.py
 __pycache__/
 *.py[cod]
 .venv/
