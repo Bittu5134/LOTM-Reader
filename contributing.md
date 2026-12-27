@@ -124,7 +124,7 @@ Edit only `"art"`; the other fields are rebuilt by `python scripts/tools/build_i
 *   `artist`: leave `""` if unknown. Never guess a credit.
 *   `credit_basis`: optional note on where the credit came from (a watermark on the image, the artist's post, and so on), so others can check it.
 *   `source`: link to the original post or page, when known.
-*   `tags`: only from this list: `non_canon`, `promo`, `concept_art`, `cover`, `tribute`, `alternate`, `ship`, `chibi`, `comic`, `meme`, `sketch`, `monochrome`. Any other tag fails the build. Web-only images get `non_canon` automatically, and words in the file name or caption (such as `chibi`, `poster`, `concept`, `alt`, `bw`) add tags too.
+*   `tags`: only from this list: `non_canon`, `promo`, `concept_art`, `cover`, `tribute`, `alternate`, `ship`, `chibi`, `comic`, `meme`, `sketch`, `monochrome`. Any other tag fails the build. `non_canon` is only for art showing things that never happen in the story (gag comics, AUs, April Fools art); an alternate or redrawn version of a canon scene gets `alternate` instead. Words in the file name or caption (such as `chibi`, `poster`, `concept`, `alt`, `bw`) add tags too.
 *   `title` and `category` (`scenes`, `characters`, `artworks`, `locations`, `artifacts`, `pathways`) replace the derived caption and type.
 *   `characters`: who is in the picture, as slugs from `scripts/assets/characters.json` (e.g. `["audrey_hall"]`). Characters are also found from names in the file name, the caption and the record's `visual.characters`; add an alias to `characters.json` to catch a new spelling, or use `no_characters` to drop a wrong match.
 

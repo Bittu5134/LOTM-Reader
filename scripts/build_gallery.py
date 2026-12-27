@@ -11,7 +11,7 @@ COI_CHAPTERS_DIR = Path("chapters/coi/webnovel")
 GALLERY_OUTPUT_PATH = Path("website/src/lib/gallery.json")
 IMG_PUBLIC_PREFIX = "/assets/images"
 
-# Misc (non-canon) artwork: web gallery only. Excluded from the EPUB and image optimiser.
+# Misc artwork (web-only, not chapter illustrations): web gallery only. Excluded from the EPUB and image optimiser.
 MISC_DIR = IMAGES_ROOT / "misc"
 MISC_PUBLIC_PREFIX = "/assets/images/misc"
 MISC_PLACEMENT_FILE = Path("scripts/assets/misc_placement.json")
@@ -573,7 +573,8 @@ def _add_loose_entry(target, book_id, rel, file_path, caption, chapter, spoiler,
         "height": h,
         "spoiler": spoiler,
         "misc": True,
-        **_with_tag(item_meta_fields(rel, store), "non_canon"),
+        # Web-only is not the same as non-canon: most of this art shows canon scenes
+        **item_meta_fields(rel, store),
     })
 
 
@@ -584,7 +585,7 @@ def _with_tag(fields: dict, tag: str) -> dict:
 
 
 def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str, store: dict) -> None:
-    """Place misc artwork in its volume (and chapter, when known), tagged misc (non-canon).
+    """Place misc artwork in its volume (and chapter, when known), tagged misc (web-only).
     Misc with a chapter blur until the reader reaches it; misc with no volume are spoilers until the end.
     Placement comes from MISC_PLACEMENT_FILE; unmapped images go to the fallback volume at volume level."""
     if not misc_dir.exists():
