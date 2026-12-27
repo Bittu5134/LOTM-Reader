@@ -5,6 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LOTM-Reader</title>
     <link rel="icon" href="/assets/seer.webp" />
+    <script>
+      // Reader only: apply the saved theme and reading settings before first
+      // paint, so reloading a chapter does not flash the default theme or
+      // shift the text. Values are validated because they come from storage.
+      // The temporary #pref-boot style is removed on mount in the reader layout.
+      (function () {
+        try {
+          if (location.pathname.indexOf("/read/") === -1) return;
+          var s = JSON.parse(localStorage.getItem("readerSettings") || "null");
+          if (!s) return;
+          var num = function (v, d) { v = Number(v); return isFinite(v) ? v : d; };
+          var word = function (v, d, re) { return typeof v === "string" && re.test(v) ? v : d; };
+          var theme = word(s.theme, "sunset", /^[a-z]{2,20}$/);
+          var font = word(s.font, "Alegreya", /^[A-Za-z][A-Za-z ]{0,40}$/);
+          var align = word(s.textAlign, "justify", /^[a-z]{2,10}$/);
+          document.documentElement.setAttribute("data-theme", theme);
+          // Same variables and values the reader layout sets inline.
+          var vars = [
+            ["--chapter-font", font + ", serif"],
+            ["--chapter-size", num(s.fontSize, 25) + "px"],
+            ["--chapter-weight", num(s.fontWeight, 450)],
+            ["--chapter-lh", num(s.lineHeight, 1.8)],
+            ["--chapter-indent", s.indent ? "1.5em" : "0"],
+            ["--chapter-align", align],
+            ["--chapter-hyphens", s.hyphens ? "auto" : "none"],
+            ["--card-bg-opacity", s.solidBackground === false ? 0 : 1],
+          ];
+          // !important so these beat the server-rendered inline style until
+          // the layout mounts and removes this element.
+          var body = vars
+            .map(function (v) { return v[0] + ":" + v[1] + " !important"; })
+            .join(";");
+          var style = document.createElement("style");
+          style.id = "pref-boot";
+          style.textContent = "[data-reader-root]{" + body + "}";
+          document.head.appendChild(style);
+        } catch (e) {}
+      })();
+    </script>
     %sveltekit.head%
   </head>
   <body data-sveltekit-preload-data="hover">

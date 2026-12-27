@@ -1,6 +1,6 @@
 <script lang="ts">
   import imgBG from "$lib/assets/web-bg.jpg?enhanced";
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
   import "../../app.css";
   import { page } from "$app/state";
   import { goto } from "$app/navigation";
@@ -36,14 +36,14 @@
     property="og:description"
     content="The Fool that doesn’t belong to this era, the mysterious ruler above the gray fog; the King of Yellow and Black who wields good luck…"
   />
-  <meta property="og:image" content="http://beyonder.pages.dev{imgMeta}" />
+  <meta property="og:image" content="https://beyonder.pages.dev{imgMeta}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LOTM-Reader" />
   <meta
     name="twitter:description"
     content="The Fool that doesn’t belong to this era, the mysterious ruler above the gray fog; the King of Yellow and Black who wields good luck…"
   />
-  <meta name="twitter:image" content="http://beyonder.pages.dev{imgMeta}" />
+  <meta name="twitter:image" content="https://beyonder.pages.dev{imgMeta}" />
 </svelte:head>
 
 <div class="fixed inset-0 -z-10 overflow-hidden">

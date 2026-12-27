@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/icons/Icon.svelte";
   import { fade, scale } from "svelte/transition";
   import { CATEGORY_MAP, type GalleryBookId, type GalleryItem, type GalleryVolume } from "./types";
 
