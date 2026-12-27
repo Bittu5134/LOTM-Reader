@@ -150,8 +150,9 @@
         {#if currentItem.misc}
           <span
             class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[11px]"
+            title="Not one of the book's chapter illustrations"
           >
-            Non-canon
+            Web-only
           </span>
         {/if}
         <span class="text-xs font-mono opacity-80 shrink-0">

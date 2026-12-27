@@ -13,7 +13,7 @@ export interface GalleryItem {
   width: number;
   height: number;
   spoiler: boolean;
-  /** Web-only misc artwork, not canon. Shown with a non-canon badge; never in the EPUB. */
+  /** Web-only art (not a chapter illustration). Shown with a web-only badge; never in the EPUB. Canon-ness is the non_canon tag. */
   misc?: boolean;
   /** Who made it: the official publisher/author art, community fan art, or not yet classified. */
   kind: ArtKind;

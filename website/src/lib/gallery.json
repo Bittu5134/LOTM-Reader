@@ -8,52 +8,77 @@
       "characters": {
         "adam": "Adam",
         "alger_wilson": "Alger Wilson",
+        "alista_tudor": "Alista Tudor",
         "amon": "Amon",
         "ancient_sun_god": "Ancient Sun God",
+        "anderson_hood": "Anderson Hood",
         "antigonus": "Antigonus",
         "aucuses": "Aucuses",
         "audrey_hall": "Audrey Hall",
         "azik_eggers": "Azik Eggers",
+        "badheil": "Badheil",
         "benson_moretti": "Benson Moretti",
         "bernadette_gustav": "Bernadette Gustav",
         "bethel_abraham": "Bethel Abraham",
         "cattleya": "Cattleya",
+        "celestial_worthy": "Celestial Worthy of Heaven and Earth for Blessings",
+        "cohinem": "Cohinem",
         "colin_iliad": "Colin Iliad",
         "cynthia": "Cynthia",
         "daly_simone": "Daly Simone",
         "danitz": "Danitz",
         "derrick_berg": "Derrick Berg",
+        "dorian_gray_abraham": "Dorian Gray Abraham",
         "dunn_smith": "Dunn Smith",
         "dwayne_dantes": "Dwayne Dantès",
         "earth_mother": "Earth Mother",
         "edwina_edwards": "Edwina Edwards",
+        "elland": "Elland",
         "emlyn_white": "Emlyn White",
         "evernight_goddess": "Evernight Goddess",
+        "father_utravsky": "Father Utravsky",
         "fors_wall": "Fors Wall",
         "frank_lee": "Frank Lee",
         "gehrman_sparrow": "Gehrman Sparrow",
+        "george_augustus_iii": "George Augustus III",
+        "groselle": "Groselle",
+        "hazel_macht": "Hazel Macht",
         "herabergen": "Herabergen",
         "ince_zangwill": "Ince Zangwill",
+        "kalvetua": "Kalvetua",
         "klein_moretti": "Klein Moretti",
+        "lanevus": "Lanevus",
         "leodero": "Leodero",
         "leonard_mitchell": "Leonard Mitchell",
+        "leticia_dolera": "Leticia Dolera",
+        "lovia": "Lovia",
         "sauron_einhorn_medici": "Medici",
         "melissa_moretti": "Melissa Moretti",
         "merlin_hermes": "Merlin Hermes",
+        "mike_joseph": "Mike Joseph",
+        "mobet_zoroast": "Mobet Zoroast",
+        "mother_tree_of_desire": "Mother Tree of Desire",
+        "mr_a": "Mr. A",
+        "old_kohler": "Old Kohler",
         "old_neil": "Old Neil",
+        "omebella": "Omebella",
         "ouroboros": "Ouroboros",
         "reinette_tinekerr": "Reinette Tinekerr",
         "roselle_gustav": "Roselle Gustav",
+        "rozanne": "Rozanne",
         "sasrir": "Sasrir",
         "selena_wood": "Selena Wood",
         "sharron": "Sharron",
         "sherlock_moriarty": "Sherlock Moriarty",
+        "siatas": "Siatas",
         "susie": "Susie",
         "the_fool": "The Fool",
+        "tracy": "Tracy",
         "trissy": "Trissy",
         "true_creator": "True Creator",
         "will_auceptin": "Will Auceptin",
         "xio_derecha": "Xio Derecha",
+        "zaratul": "Zaratul",
         "zhou_mingrui": "Zhou Mingrui"
       },
       "volumes": [
@@ -99,7 +124,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-003",
@@ -185,7 +212,9 @@
               "artist": "Akumon0v0",
               "source": "https://akumon0v0.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-008",
@@ -197,8 +226,8 @@
               "width": 1000,
               "height": 2244,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -215,8 +244,8 @@
               "width": 1000,
               "height": 2195,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -233,8 +262,8 @@
               "width": 690,
               "height": 1624,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -255,7 +284,10 @@
               "artist": "moyhconan",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dunn_smith",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-012",
@@ -287,8 +319,8 @@
               "width": 689,
               "height": 1562,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -345,7 +377,9 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-017",
@@ -362,7 +396,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "old_neil"
+                "old_neil",
+                "klein_moretti"
               ]
             },
             {
@@ -414,7 +449,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "roselle_gustav"
+                "roselle_gustav",
+                "zaratul"
               ]
             },
             {
@@ -449,7 +485,11 @@
               "artist": "maikelaien",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "benson_moretti",
+                "klein_moretti",
+                "melissa_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-023",
@@ -483,7 +523,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "derrick_berg"
+              ]
             },
             {
               "id": "lotm-vol1-025",
@@ -500,7 +542,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "leonard_mitchell"
+                "leonard_mitchell",
+                "klein_moretti"
               ]
             },
             {
@@ -517,7 +560,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-027",
@@ -533,7 +578,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dunn_smith",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-028",
@@ -551,12 +599,15 @@
               "tags": [
                 "alternate"
               ],
-              "characters": []
+              "characters": [
+                "dunn_smith",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-misc-091",
               "src": "/assets/images/misc/0164_they_were_cold_and_ruthle.webp",
-              "caption": "0164 they were cold and ruthle",
+              "caption": "Chapter 164: They Were Cold and Ruthless Eyes",
               "category": "scenes",
               "chapterSlug": 164,
               "chapterTitle": "",
@@ -567,9 +618,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -598,8 +647,8 @@
               "width": 1896,
               "height": 1080,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -656,7 +705,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dunn_smith"
+              ]
             },
             {
               "id": "lotm-vol1-034",
@@ -672,7 +723,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dunn_smith"
+              ]
             },
             {
               "id": "lotm-vol1-035",
@@ -688,7 +741,9 @@
               "artist": "zszero",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-036",
@@ -723,9 +778,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -742,7 +795,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "ince_zangwill"
+              ]
             },
             {
               "id": "lotm-vol1-038",
@@ -759,7 +814,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "melissa_moretti"
+                "melissa_moretti",
+                "leonard_mitchell"
               ]
             },
             {
@@ -796,7 +852,10 @@
               "tags": [
                 "tribute"
               ],
-              "characters": []
+              "characters": [
+                "dunn_smith",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-041",
@@ -850,13 +909,14 @@
               "tags": [],
               "characters": [
                 "benson_moretti",
-                "melissa_moretti"
+                "melissa_moretti",
+                "klein_moretti"
               ]
             },
             {
               "id": "lotm-vol1-044",
               "src": "/assets/images/lotm/book/0006.webp",
-              "caption": "Volume 1 · Pathway Card 1",
+              "caption": "Twilight Giant Pathway Card",
               "category": "pathways",
               "chapterSlug": 213,
               "chapterTitle": "Another Look",
@@ -872,7 +932,7 @@
             {
               "id": "lotm-vol1-045",
               "src": "/assets/images/lotm/book/0007.webp",
-              "caption": "Volume 1 · Pathway Card 2",
+              "caption": "Death Pathway Card",
               "category": "pathways",
               "chapterSlug": 213,
               "chapterTitle": "Another Look",
@@ -888,7 +948,7 @@
             {
               "id": "lotm-vol1-046",
               "src": "/assets/images/lotm/book/0008.webp",
-              "caption": "Volume 1 · Pathway Card 3",
+              "caption": "Darkness Pathway Card",
               "category": "pathways",
               "chapterSlug": 213,
               "chapterTitle": "Another Look",
@@ -911,12 +971,13 @@
               "width": 1000,
               "height": 2077,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool"
+                "the_fool",
+                "klein_moretti"
               ]
             },
             {
@@ -929,8 +990,8 @@
               "width": 1000,
               "height": 2249,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -947,8 +1008,8 @@
               "width": 689,
               "height": 1572,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -965,8 +1026,8 @@
               "width": 1414,
               "height": 2000,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -1077,7 +1138,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "george_augustus_iii"
+              ]
             },
             {
               "id": "lotm-vol1-057",
@@ -1227,7 +1290,11 @@
               "artist": "IcosahedralRedDie",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "benson_moretti",
+                "melissa_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-065",
@@ -1419,7 +1486,13 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dunn_smith",
+                "klein_moretti",
+                "leonard_mitchell",
+                "old_neil",
+                "rozanne"
+              ]
             },
             {
               "id": "lotm-vol1-075",
@@ -1455,7 +1528,12 @@
               "artist": "Coco渣 (cocozha)",
               "source": "https://cocozha.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "dunn_smith",
+                "leonard_mitchell",
+                "rozanne"
+              ]
             },
             {
               "id": "lotm-vol1-077",
@@ -1730,9 +1808,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "dunn_smith"
               ]
@@ -1751,9 +1827,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -1770,9 +1844,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "klein_moretti"
               ]
@@ -1791,9 +1863,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "audrey_hall"
               ]
@@ -1812,9 +1882,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "audrey_hall"
               ]
@@ -1833,9 +1901,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "dunn_smith"
               ]
@@ -1854,9 +1920,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "dunn_smith"
               ]
@@ -1875,9 +1939,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "dunn_smith"
               ]
@@ -1896,9 +1958,7 @@
               "kind": "fan",
               "artist": "十一月nomeatttttt (xinjinjumin782630960240)",
               "source": "https://xinjinjumin782630960240.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "audrey_hall"
               ]
@@ -1918,7 +1978,7 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon"
+                "alternate"
               ],
               "characters": []
             },
@@ -1936,9 +1996,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "audrey_hall"
               ]
@@ -1967,8 +2025,8 @@
               "width": 1000,
               "height": 2243,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2055,7 +2113,9 @@
               "artist": "rednote 295235090",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "sharron"
+              ]
             },
             {
               "id": "lotm-vol2-007",
@@ -2071,7 +2131,10 @@
               "artist": "fawanwenjiupao75017",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "sharron"
+              ]
             },
             {
               "id": "lotm-vol2-008",
@@ -2103,7 +2166,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "mike_joseph"
+              ]
             },
             {
               "id": "lotm-vol2-010",
@@ -2135,7 +2200,10 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "lanevus"
+              ]
             },
             {
               "id": "lotm-vol2-012",
@@ -2152,7 +2220,8 @@
               "source": "https://kajiihanatsuji.lofter.com/",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "lanevus"
               ]
             },
             {
@@ -2169,7 +2238,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "lanevus"
+              ]
             },
             {
               "id": "lotm-vol2-014",
@@ -2237,7 +2308,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol2-018",
@@ -2253,7 +2326,9 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol2-019",
@@ -2270,7 +2345,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty"
+                "sherlock_moriarty",
+                "old_kohler",
+                "mike_joseph"
               ]
             },
             {
@@ -2283,8 +2360,8 @@
               "width": 689,
               "height": 1628,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2301,8 +2378,8 @@
               "width": 1000,
               "height": 2246,
               "spoiler": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2323,7 +2400,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "leonard_mitchell"
+              ]
             },
             {
               "id": "lotm-vol2-023",
@@ -2339,7 +2418,9 @@
               "artist": "moyhconan",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "leonard_mitchell"
+              ]
             },
             {
               "id": "lotm-vol2-024",
@@ -2371,7 +2452,9 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol2-026",
@@ -2387,7 +2470,9 @@
               "artist": "正是在下赵英俊 (zhaohaixing)",
               "source": "https://zhaohaixing.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol2-027",
@@ -2419,7 +2504,9 @@
               "artist": "btt59",
               "source": "https://btt59.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "mr_a"
+              ]
             },
             {
               "id": "lotm-vol2-029",
@@ -2538,7 +2625,9 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "old_kohler"
+              ]
             },
             {
               "id": "lotm-vol2-036",
@@ -2554,7 +2643,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "old_kohler"
+              ]
             },
             {
               "id": "lotm-vol2-037",
@@ -2586,7 +2677,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol2-039",
@@ -2609,7 +2702,7 @@
             {
               "id": "lotm-vol2-040",
               "src": "/assets/images/lotm/book/0021.webp",
-              "caption": "Volume 2 · Pathway Card 1",
+              "caption": "Mother Pathway Card",
               "category": "pathways",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
@@ -2625,7 +2718,7 @@
             {
               "id": "lotm-vol2-041",
               "src": "/assets/images/lotm/book/0022.webp",
-              "caption": "Volume 2 · Pathway Card 2",
+              "caption": "Moon Pathway Card",
               "category": "pathways",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
@@ -2648,8 +2741,8 @@
               "width": 1000,
               "height": 2304,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2666,8 +2759,8 @@
               "width": 1000,
               "height": 2341,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2685,8 +2778,8 @@
               "width": 689,
               "height": 1504,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2703,8 +2796,8 @@
               "width": 701,
               "height": 1172,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2721,8 +2814,8 @@
               "width": 690,
               "height": 1575,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -2743,7 +2836,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "dorian_gray_abraham"
+              ]
             },
             {
               "id": "lotm-vol2-048",
@@ -2854,7 +2949,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty"
+                "sherlock_moriarty",
+                "klein_moretti"
               ]
             },
             {
@@ -2890,7 +2986,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "emlyn_white"
+                "emlyn_white",
+                "father_utravsky"
               ]
             },
             {
@@ -2908,7 +3005,8 @@
               "source": "https://jueqinunique.lofter.com/",
               "tags": [],
               "characters": [
-                "emlyn_white"
+                "emlyn_white",
+                "father_utravsky"
               ]
             },
             {
@@ -3034,7 +3132,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty"
+                "sherlock_moriarty",
+                "klein_moretti"
               ]
             },
             {
@@ -3052,7 +3151,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty"
+                "sherlock_moriarty",
+                "klein_moretti"
               ]
             },
             {
@@ -3083,8 +3183,8 @@
               "width": 1920,
               "height": 1053,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": []
@@ -3207,9 +3307,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "sharron"
               ]
@@ -3229,7 +3327,6 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "comic"
               ],
               "characters": []
@@ -3258,12 +3355,13 @@
               "width": 1000,
               "height": 2308,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -3294,8 +3392,8 @@
               "width": 690,
               "height": 1551,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3316,7 +3414,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "kalvetua"
+              ]
             },
             {
               "id": "lotm-vol3-005",
@@ -3332,7 +3432,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "elland",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-006",
@@ -3366,7 +3469,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "reinette_tinekerr"
+              ]
             },
             {
               "id": "lotm-vol3-008",
@@ -3416,7 +3521,9 @@
               "artist": "yinyoushirenmaotouying",
               "source": "https://yinyoushirenmaotouying.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-011",
@@ -3464,7 +3571,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-014",
@@ -3498,7 +3607,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-016",
@@ -3514,7 +3625,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-017",
@@ -3526,8 +3639,8 @@
               "width": 689,
               "height": 1567,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3564,9 +3677,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -3583,7 +3694,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "anderson_hood"
+              ]
             },
             {
               "id": "lotm-vol3-020",
@@ -3611,8 +3724,8 @@
               "width": 689,
               "height": 1556,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3649,7 +3762,9 @@
               "artist": "雀家池掌柜的",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol3-024",
@@ -3699,7 +3814,9 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "groselle"
+              ]
             },
             {
               "id": "lotm-vol3-027",
@@ -3716,7 +3833,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "edwina_edwards"
+                "edwina_edwards",
+                "klein_moretti",
+                "groselle"
               ]
             },
             {
@@ -3733,7 +3852,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "edwina_edwards"
+              ]
             },
             {
               "id": "lotm-vol3-029",
@@ -3790,7 +3912,7 @@
             {
               "id": "lotm-vol3-032",
               "src": "/assets/images/lotm/book/0032.webp",
-              "caption": "Volume 3 · Pathway Card 1",
+              "caption": "Black Emperor Pathway Card",
               "category": "pathways",
               "chapterSlug": 732,
               "chapterTitle": "Destination",
@@ -3806,7 +3928,7 @@
             {
               "id": "lotm-vol3-033",
               "src": "/assets/images/lotm/book/0033.webp",
-              "caption": "Volume 3 · Pathway Card 2",
+              "caption": "Justiciar Pathway Card",
               "category": "pathways",
               "chapterSlug": 732,
               "chapterTitle": "Destination",
@@ -3829,8 +3951,8 @@
               "width": 1000,
               "height": 2253,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3847,8 +3969,8 @@
               "width": 689,
               "height": 1429,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3865,8 +3987,8 @@
               "width": 1000,
               "height": 2056,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -3883,12 +4005,13 @@
               "width": 689,
               "height": 1534,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
-                "cynthia"
+                "cynthia",
+                "mother_tree_of_desire"
               ]
             },
             {
@@ -3905,7 +4028,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "anderson_hood"
+              ]
             },
             {
               "id": "lotm-vol3-039",
@@ -3940,7 +4065,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "leticia_dolera"
+              ]
             },
             {
               "id": "lotm-vol3-041",
@@ -3957,7 +4084,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -3996,7 +4124,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "danitz"
+                "danitz",
+                "groselle",
+                "cohinem"
               ]
             },
             {
@@ -4035,7 +4165,8 @@
               "characters": [
                 "gehrman_sparrow",
                 "azik_eggers",
-                "reinette_tinekerr"
+                "reinette_tinekerr",
+                "klein_moretti"
               ]
             },
             {
@@ -4054,7 +4185,10 @@
               "tags": [
                 "monochrome"
               ],
-              "characters": []
+              "characters": [
+                "badheil",
+                "omebella"
+              ]
             },
             {
               "id": "lotm-vol3-047",
@@ -4070,7 +4204,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "tracy"
+              ]
             },
             {
               "id": "lotm-vol3-048",
@@ -4086,7 +4222,9 @@
               "artist": "Cazycode",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "groselle"
+              ]
             },
             {
               "id": "lotm-vol3-049",
@@ -4138,7 +4276,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -4156,7 +4295,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -4175,7 +4315,8 @@
               "tags": [],
               "characters": [
                 "gehrman_sparrow",
-                "danitz"
+                "danitz",
+                "klein_moretti"
               ]
             },
             {
@@ -4193,7 +4334,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -4210,7 +4352,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "gehrman_sparrow",
+                "klein_moretti",
+                "danitz",
+                "edwina_edwards",
+                "cattleya",
+                "anderson_hood"
+              ]
             },
             {
               "id": "lotm-vol3-056",
@@ -4387,8 +4536,8 @@
               "width": 1200,
               "height": 708,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "awrne_",
               "source": "",
               "tags": [],
               "characters": [
@@ -4517,7 +4666,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "groselle"
+              ]
             },
             {
               "id": "lotm-vol3-073",
@@ -4605,9 +4756,7 @@
               "kind": "unsorted",
               "artist": "嗳雪Ai-snow (aisnow432)",
               "source": "https://aisnow432.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "alger_wilson"
               ]
@@ -4626,9 +4775,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -4645,9 +4792,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "edwina_edwards"
               ]
@@ -4688,7 +4833,6 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "monochrome"
               ],
               "characters": [
@@ -4709,9 +4853,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "fors_wall"
               ]
@@ -4731,7 +4873,6 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "monochrome",
                 "sketch"
               ],
@@ -4753,9 +4894,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "cattleya"
               ]
@@ -4774,9 +4913,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "gehrman_sparrow"
               ]
@@ -4805,12 +4942,13 @@
               "width": 1000,
               "height": 2289,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
-                "dwayne_dantes"
+                "dwayne_dantes",
+                "klein_moretti"
               ]
             },
             {
@@ -4859,7 +4997,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "hazel_macht"
+              ]
             },
             {
               "id": "lotm-vol4-005",
@@ -4928,7 +5068,6 @@
               "artist": "nayannayan",
               "source": "",
               "tags": [
-                "non_canon",
                 "alternate"
               ],
               "characters": []
@@ -4949,7 +5088,9 @@
               "tags": [
                 "alternate"
               ],
-              "characters": []
+              "characters": [
+                "mr_a"
+              ]
             },
             {
               "id": "lotm-vol4-009",
@@ -4966,7 +5107,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty"
+                "sherlock_moriarty",
+                "klein_moretti"
               ]
             },
             {
@@ -5001,7 +5143,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol4-012",
@@ -5035,7 +5179,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "azik_eggers"
+              ]
             },
             {
               "id": "lotm-vol4-014",
@@ -5085,7 +5231,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "sauron_einhorn_medici"
+              ]
             },
             {
               "id": "lotm-vol4-017",
@@ -5101,7 +5249,9 @@
               "artist": "rednote 2620732032",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol4-018",
@@ -5155,7 +5305,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "daly_simone"
+                "daly_simone",
+                "dunn_smith",
+                "leonard_mitchell"
               ]
             },
             {
@@ -5172,12 +5324,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol4-022",
               "src": "/assets/images/lotm/book/0045.webp",
-              "caption": "Volume 4 · Pathway Card 1",
+              "caption": "Paragon Pathway Card",
               "category": "pathways",
               "chapterSlug": 946,
               "chapterTitle": "A Bestowment Or A Curse",
@@ -5193,7 +5347,7 @@
             {
               "id": "lotm-vol4-023",
               "src": "/assets/images/lotm/book/0046.webp",
-              "caption": "Volume 4 · Pathway Card 2",
+              "caption": "Hermit Pathway Card",
               "category": "pathways",
               "chapterSlug": 946,
               "chapterTitle": "A Bestowment Or A Curse",
@@ -5216,8 +5370,8 @@
               "width": 1000,
               "height": 2166,
               "spoiler": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -5234,8 +5388,8 @@
               "width": 1000,
               "height": 2232,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -5252,8 +5406,8 @@
               "width": 997,
               "height": 2129,
               "spoiler": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -5329,7 +5483,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sauron_einhorn_medici"
+                "sauron_einhorn_medici",
+                "alista_tudor"
               ]
             },
             {
@@ -5429,7 +5584,9 @@
               "tags": [
                 "alternate"
               ],
-              "characters": []
+              "characters": [
+                "mr_a"
+              ]
             },
             {
               "id": "lotm-vol4-036",
@@ -5613,7 +5770,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "dwayne_dantes"
+                "dwayne_dantes",
+                "klein_moretti"
               ]
             },
             {
@@ -5631,7 +5789,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -5718,9 +5877,7 @@
               "kind": "fan",
               "artist": "流放元间 (exile403)",
               "source": "https://exile403.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "dwayne_dantes"
               ]
@@ -5739,9 +5896,7 @@
               "kind": "fan",
               "artist": "_花椒鱼丸",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "leonard_mitchell"
               ]
@@ -5760,9 +5915,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "azik_eggers",
                 "klein_moretti"
@@ -5796,7 +5949,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "audrey_hall"
+              ]
             },
             {
               "id": "lotm-vol5-002",
@@ -5812,7 +5967,10 @@
               "artist": "OSOT",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "leonard_mitchell",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-003",
@@ -5828,7 +5986,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-004",
@@ -5845,7 +6005,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "dwayne_dantes"
+                "dwayne_dantes",
+                "klein_moretti"
               ]
             },
             {
@@ -5878,7 +6039,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "amon",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-007",
@@ -5894,7 +6058,9 @@
               "artist": "一棵包治百病的三七 (orion37)",
               "source": "https://orion37.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "hazel_macht"
+              ]
             },
             {
               "id": "lotm-vol5-008",
@@ -5910,7 +6076,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-009",
@@ -5926,7 +6094,9 @@
               "artist": "yinyoushirenmaotouying",
               "source": "https://yinyoushirenmaotouying.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-010",
@@ -5942,7 +6112,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "audrey_hall",
+                "susie"
+              ]
             },
             {
               "id": "lotm-vol5-011",
@@ -5958,7 +6131,11 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "leonard_mitchell",
+                "audrey_hall"
+              ]
             },
             {
               "id": "lotm-vol5-012",
@@ -5991,7 +6168,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "leonard_mitchell"
+                "leonard_mitchell",
+                "siatas",
+                "mobet_zoroast"
               ]
             },
             {
@@ -6042,7 +6221,11 @@
               "artist": "zhongzhixian",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "audrey_hall",
+                "klein_moretti",
+                "leonard_mitchell"
+              ]
             },
             {
               "id": "lotm-vol5-017",
@@ -6058,7 +6241,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol5-018",
@@ -6074,7 +6259,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "colin_iliad",
+                "derrick_berg"
+              ]
             },
             {
               "id": "lotm-vol5-019",
@@ -6090,7 +6278,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "evernight_goddess",
+                "aucuses",
+                "sauron_einhorn_medici",
+                "ouroboros",
+                "earth_mother",
+                "badheil"
+              ]
             },
             {
               "id": "lotm-vol5-misc-055",
@@ -6106,9 +6301,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -6126,7 +6319,6 @@
               "artist": "renshengruxi310",
               "source": "https://renshengruxi310.lofter.com/",
               "tags": [
-                "non_canon",
                 "alternate"
               ],
               "characters": []
@@ -6145,7 +6337,9 @@
               "artist": "yinyoushirenmaotouying",
               "source": "https://yinyoushirenmaotouying.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "audrey_hall"
+              ]
             },
             {
               "id": "lotm-vol5-021",
@@ -6179,12 +6373,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "trissy"
+              ]
             },
             {
               "id": "lotm-vol5-023",
               "src": "/assets/images/lotm/book/0055.webp",
-              "caption": "Volume 5 · Pathway Card 1",
+              "caption": "Red Priest Pathway Card",
               "category": "pathways",
               "chapterSlug": 1150,
               "chapterTitle": "Mad Dash",
@@ -6195,12 +6391,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "sauron_einhorn_medici"
+              ]
             },
             {
               "id": "lotm-vol5-024",
               "src": "/assets/images/lotm/book/0056.webp",
-              "caption": "Volume 5 · Pathway Card 2",
+              "caption": "Demoness Pathway Card",
               "category": "pathways",
               "chapterSlug": 1150,
               "chapterTitle": "Mad Dash",
@@ -6223,8 +6421,8 @@
               "width": 1000,
               "height": 2220,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -6241,8 +6439,8 @@
               "width": 1000,
               "height": 2231,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -6259,8 +6457,8 @@
               "width": 689,
               "height": 1551,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -6277,8 +6475,8 @@
               "width": 689,
               "height": 1563,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -6295,8 +6493,8 @@
               "width": 690,
               "height": 1566,
               "spoiler": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -6353,7 +6551,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "george_augustus_iii"
+              ]
             },
             {
               "id": "lotm-vol5-033",
@@ -6369,7 +6569,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "george_augustus_iii"
+              ]
             },
             {
               "id": "lotm-vol5-034",
@@ -6407,7 +6609,8 @@
                 "monochrome"
               ],
               "characters": [
-                "dwayne_dantes"
+                "dwayne_dantes",
+                "klein_moretti"
               ]
             },
             {
@@ -6425,7 +6628,8 @@
               "source": "https://cloudriver1998.lofter.com/",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -6478,7 +6682,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "cohinem"
+              ]
             },
             {
               "id": "lotm-vol5-040",
@@ -6526,7 +6732,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "siatas",
+                "mobet_zoroast"
+              ]
             },
             {
               "id": "lotm-vol5-043",
@@ -6766,7 +6975,6 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "comic"
               ],
               "characters": [
@@ -6787,9 +6995,7 @@
               "kind": "fan",
               "artist": "CRAZY5ONE",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "trissy"
               ]
@@ -6808,9 +7014,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "ouroboros",
                 "will_auceptin"
@@ -6844,7 +7048,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "amon"
+              ]
             },
             {
               "id": "lotm-vol6-002",
@@ -6876,7 +7082,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "amon",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-004",
@@ -6892,7 +7101,10 @@
               "artist": "gaural",
               "source": "https://gaural.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "amon"
+              ]
             },
             {
               "id": "lotm-vol6-005",
@@ -6908,7 +7120,10 @@
               "artist": "丰羽 (jinnyz)",
               "source": "https://jinnyz.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "amon"
+              ]
             },
             {
               "id": "lotm-vol6-006",
@@ -6960,7 +7175,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-009",
@@ -7013,7 +7230,9 @@
               "artist": "yinyoushirenmaotouying",
               "source": "https://yinyoushirenmaotouying.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-012",
@@ -7061,7 +7280,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "amon"
+              ]
             },
             {
               "id": "lotm-vol6-015",
@@ -7077,7 +7299,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "derrick_berg"
+              ]
             },
             {
               "id": "lotm-vol6-016",
@@ -7093,7 +7317,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-017",
@@ -7163,7 +7389,9 @@
               "artist": "beikejiedeaimili",
               "source": "https://beikejiedeaimili.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-021",
@@ -7180,7 +7408,8 @@
               "source": "https://btt59.lofter.com/",
               "tags": [],
               "characters": [
-                "gehrman_sparrow"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -7231,7 +7460,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "lovia"
+              ]
             },
             {
               "id": "lotm-vol6-025",
@@ -7265,7 +7496,11 @@
               "artist": "yinyoushirenmaotouying",
               "source": "https://yinyoushirenmaotouying.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "colin_iliad",
+                "derrick_berg",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol6-027",
@@ -7315,7 +7550,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "derrick_berg"
+              ]
             },
             {
               "id": "lotm-vol6-030",
@@ -7331,12 +7568,14 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "derrick_berg"
+              ]
             },
             {
               "id": "lotm-vol6-031",
               "src": "/assets/images/lotm/book/0066.webp",
-              "caption": "Volume 6 · Pathway Card 1",
+              "caption": "Wheel of Fortune Pathway Card",
               "category": "pathways",
               "chapterSlug": 1266,
               "chapterTitle": "Light",
@@ -7359,8 +7598,8 @@
               "width": 1000,
               "height": 2153,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -7449,8 +7688,8 @@
               "width": 690,
               "height": 1437,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -7471,7 +7710,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "lovia"
+              ]
             },
             {
               "id": "lotm-vol6-039",
@@ -7565,7 +7806,8 @@
               "characters": [
                 "gehrman_sparrow",
                 "derrick_berg",
-                "colin_iliad"
+                "colin_iliad",
+                "lovia"
               ]
             },
             {
@@ -7582,7 +7824,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "cohinem"
+              ]
             },
             {
               "id": "lotm-vol6-045",
@@ -7598,7 +7842,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "mother_tree_of_desire"
+              ]
             },
             {
               "id": "lotm-vol6-046",
@@ -7669,7 +7915,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "badheil",
+                "omebella"
+              ]
             },
             {
               "id": "lotm-vol6-050",
@@ -7723,7 +7972,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "lovia"
+              ]
             },
             {
               "id": "lotm-vol6-053",
@@ -7923,7 +8174,12 @@
               "source": "",
               "tags": [],
               "characters": [
-                "ancient_sun_god"
+                "ancient_sun_god",
+                "aucuses",
+                "ouroboros",
+                "sasrir",
+                "sauron_einhorn_medici",
+                "amon"
               ]
             },
             {
@@ -8029,7 +8285,6 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "comic"
               ],
               "characters": []
@@ -8080,7 +8335,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-003",
@@ -8097,7 +8354,8 @@
               "source": "https://biezhifeng.lofter.com/",
               "tags": [],
               "characters": [
-                "leonard_mitchell"
+                "leonard_mitchell",
+                "klein_moretti"
               ]
             },
             {
@@ -8110,12 +8368,13 @@
               "width": 1000,
               "height": 2281,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8132,7 +8391,9 @@
               "artist": "cloudddddddd",
               "source": "https://cloudddddddd.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-006",
@@ -8148,7 +8409,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-007",
@@ -8164,7 +8427,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "roselle_gustav",
+                "bernadette_gustav"
+              ]
             },
             {
               "id": "lotm-vol7-008",
@@ -8216,7 +8482,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "roselle_gustav",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-011",
@@ -8232,7 +8501,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-012",
@@ -8280,7 +8551,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-015",
@@ -8296,7 +8569,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "xio_derecha"
+              ]
             },
             {
               "id": "lotm-vol7-016",
@@ -8330,7 +8605,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol7-018",
@@ -8365,7 +8642,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "adam"
+                "adam",
+                "klein_moretti"
               ]
             },
             {
@@ -8383,7 +8661,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "adam"
+                "adam",
+                "klein_moretti"
               ]
             },
             {
@@ -8407,7 +8686,7 @@
             {
               "id": "lotm-vol7-022",
               "src": "/assets/images/lotm/book/0074.webp",
-              "caption": "Volume 7 · Pathway Card 1",
+              "caption": "Hanged Man Pathway Card",
               "category": "pathways",
               "chapterSlug": 1353,
               "chapterTitle": "Sacrificial Victim",
@@ -8423,7 +8702,7 @@
             {
               "id": "lotm-vol7-023",
               "src": "/assets/images/lotm/book/0075.webp",
-              "caption": "Volume 7 · Pathway Card 2",
+              "caption": "Visionary Pathway Card",
               "category": "pathways",
               "chapterSlug": 1353,
               "chapterTitle": "Sacrificial Victim",
@@ -8487,7 +8766,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8505,7 +8785,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8523,7 +8804,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8541,7 +8823,11 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "sherlock_moriarty",
+                "gehrman_sparrow",
+                "merlin_hermes",
+                "dwayne_dantes"
               ]
             },
             {
@@ -8581,7 +8867,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -8598,7 +8885,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "celestial_worthy"
+              ]
             },
             {
               "id": "lotm-vol7-033",
@@ -8615,7 +8904,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8633,7 +8923,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8669,7 +8960,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8687,7 +8979,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool"
+                "the_fool",
+                "klein_moretti"
               ]
             },
             {
@@ -8705,7 +8998,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes"
+                "merlin_hermes",
+                "klein_moretti"
               ]
             },
             {
@@ -8866,9 +9160,7 @@
               "kind": "fan",
               "artist": "荆羽尘星 (thornfeather)",
               "source": "https://thornfeather.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "bethel_abraham"
               ]
@@ -8887,9 +9179,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "merlin_hermes"
               ]
@@ -8909,7 +9199,6 @@
               "artist": "明烛风西",
               "source": "",
               "tags": [
-                "non_canon",
                 "sketch"
               ],
               "characters": [
@@ -8930,9 +9219,7 @@
               "kind": "fan",
               "artist": "七十一 (catuncle123)",
               "source": "https://catuncle123.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             }
           ]
@@ -8963,7 +9250,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "ouroboros"
+              ]
             },
             {
               "id": "lotm-vol8-002",
@@ -8980,7 +9269,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "evernight_goddess"
               ]
             },
             {
@@ -9016,7 +9306,10 @@
               "artist": "人工蜉蝣 (rengongfuyou)",
               "source": "https://rengongfuyou.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "benson_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-005",
@@ -9034,7 +9327,8 @@
               "tags": [],
               "characters": [
                 "gehrman_sparrow",
-                "audrey_hall"
+                "audrey_hall",
+                "klein_moretti"
               ]
             },
             {
@@ -9052,7 +9346,6 @@
               "artist": "xiangxiangzi77945",
               "source": "https://xiangxiangzi77945.lofter.com/",
               "tags": [
-                "non_canon",
                 "monochrome"
               ],
               "characters": [
@@ -9073,7 +9366,11 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "benson_moretti",
+                "melissa_moretti",
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-007",
@@ -9089,7 +9386,9 @@
               "artist": "jiqisnow",
               "source": "https://jiqisnow.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-008",
@@ -9123,7 +9422,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-010",
@@ -9139,7 +9440,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "amon"
+              ]
             },
             {
               "id": "lotm-vol8-011",
@@ -9173,7 +9476,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-013",
@@ -9190,7 +9495,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool"
+                "the_fool",
+                "klein_moretti"
               ]
             },
             {
@@ -9226,7 +9532,8 @@
               "source": "https://x.com/valyne_",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "amon"
               ]
             },
             {
@@ -9280,7 +9587,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "audrey_hall"
+                "audrey_hall",
+                "klein_moretti"
               ]
             },
             {
@@ -9332,7 +9640,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-022",
@@ -9348,7 +9658,9 @@
               "artist": "Heimeng13",
               "source": "https://heimeng13.lofter.com/",
               "tags": [],
-              "characters": []
+              "characters": [
+                "audrey_hall"
+              ]
             },
             {
               "id": "lotm-vol8-023",
@@ -9424,7 +9736,7 @@
             {
               "id": "lotm-vol8-027",
               "src": "/assets/images/lotm/book/0080.webp",
-              "caption": "Volume 8 · Pathway Card 1",
+              "caption": "Lord of the Mysteries — Sefirah Castle Card",
               "category": "pathways",
               "chapterSlug": 1394,
               "chapterTitle": "A New Journey",
@@ -9440,7 +9752,7 @@
             {
               "id": "lotm-vol8-028",
               "src": "/assets/images/lotm/book/0081.webp",
-              "caption": "Volume 8 · Pathway Card 2",
+              "caption": "Fool Pathway Card",
               "category": "pathways",
               "chapterSlug": 1394,
               "chapterTitle": "A New Journey",
@@ -9456,7 +9768,7 @@
             {
               "id": "lotm-vol8-029",
               "src": "/assets/images/lotm/book/0082.webp",
-              "caption": "Volume 8 · Pathway Card 3",
+              "caption": "Door Pathway Card",
               "category": "pathways",
               "chapterSlug": 1394,
               "chapterTitle": "A New Journey",
@@ -9472,7 +9784,7 @@
             {
               "id": "lotm-vol8-030",
               "src": "/assets/images/lotm/book/0083.webp",
-              "caption": "Volume 8 · Pathway Card 4",
+              "caption": "Error Pathway Card",
               "category": "pathways",
               "chapterSlug": 1394,
               "chapterTitle": "A New Journey",
@@ -9495,8 +9807,8 @@
               "width": 1414,
               "height": 2000,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -9559,7 +9871,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "zhou_mingrui"
               ]
             },
             {
@@ -9707,7 +10020,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "zhou_mingrui"
+                "zhou_mingrui",
+                "celestial_worthy",
+                "klein_moretti"
               ]
             },
             {
@@ -9744,7 +10059,9 @@
               "tags": [
                 "tribute"
               ],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol8-045",
@@ -9818,7 +10135,10 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "the_fool"
+              ]
             },
             {
               "id": "lotm-vol8-049",
@@ -9853,7 +10173,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool"
+                "the_fool",
+                "klein_moretti"
               ]
             },
             {
@@ -9890,7 +10211,13 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "zhou_mingrui",
+                "sherlock_moriarty",
+                "gehrman_sparrow",
+                "dwayne_dantes",
+                "merlin_hermes",
+                "the_fool"
               ]
             },
             {
@@ -10049,7 +10376,9 @@
               "artist": "rednote 63816535570",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "celestial_worthy"
+              ]
             },
             {
               "id": "lotm-vol8-062",
@@ -10180,9 +10509,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -10200,7 +10527,6 @@
               "artist": "fandasiren",
               "source": "https://fandasiren.lofter.com/",
               "tags": [
-                "non_canon",
                 "comic"
               ],
               "characters": [
@@ -10221,9 +10547,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -10240,9 +10564,7 @@
               "kind": "fan",
               "artist": "零玖w (wanwan252)",
               "source": "https://wanwan252.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "evernight_goddess"
               ]
@@ -10261,9 +10583,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "evernight_goddess",
                 "klein_moretti"
@@ -10284,7 +10604,6 @@
               "artist": "无心之雀 (m188758771131)",
               "source": "https://m188758771131.lofter.com/",
               "tags": [
-                "non_canon",
                 "tribute"
               ],
               "characters": []
@@ -10303,10 +10622,10 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
-              "characters": []
+              "tags": [],
+              "characters": [
+                "mother_tree_of_desire"
+              ]
             }
           ]
         },
@@ -10343,7 +10662,7 @@
             {
               "id": "lotm-bonus-002",
               "src": "/assets/images/lotm/book/0089.webp",
-              "caption": "Side Stories & Bonus · Pathway Card 1",
+              "caption": "Father of Devils — Tenebrous World Card",
               "category": "pathways",
               "chapterSlug": 1435,
               "chapterTitle": "That Corner (2)",
@@ -10359,7 +10678,7 @@
             {
               "id": "lotm-bonus-003",
               "src": "/assets/images/lotm/book/0090.webp",
-              "caption": "Side Stories & Bonus · Pathway Card 2",
+              "caption": "Chained Pathway Card",
               "category": "pathways",
               "chapterSlug": 1435,
               "chapterTitle": "That Corner (2)",
@@ -10375,7 +10694,7 @@
             {
               "id": "lotm-bonus-004",
               "src": "/assets/images/lotm/book/0091.webp",
-              "caption": "Side Stories & Bonus · Pathway Card 3",
+              "caption": "Abyss Pathway Card",
               "category": "pathways",
               "chapterSlug": 1435,
               "chapterTitle": "That Corner (2)",
@@ -10398,11 +10717,13 @@
               "width": 1080,
               "height": 1920,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-006",
@@ -10414,11 +10735,13 @@
               "width": 1080,
               "height": 1920,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-007",
@@ -10430,11 +10753,13 @@
               "width": 1080,
               "height": 1920,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-008",
@@ -10450,7 +10775,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-009",
@@ -10466,7 +10793,11 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "benson_moretti",
+                "melissa_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-010",
@@ -10482,7 +10813,10 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti",
+                "evernight_goddess"
+              ]
             },
             {
               "id": "lotm-bonus-011",
@@ -10498,7 +10832,9 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-bonus-misc-012",
@@ -10514,9 +10850,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -10533,9 +10867,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "amon"
               ]
@@ -10554,9 +10886,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "aucuses"
               ]
@@ -10575,9 +10905,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "frank_lee"
               ]
@@ -10596,9 +10924,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "gehrman_sparrow"
               ]
@@ -10617,9 +10943,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "leodero"
               ]
@@ -10638,9 +10962,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "reinette_tinekerr"
               ]
@@ -10659,9 +10981,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "roselle_gustav"
               ]
@@ -10700,9 +11020,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "sasrir"
               ]
@@ -10721,9 +11039,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "sharron"
               ]
@@ -10742,9 +11058,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "the_fool"
               ]
@@ -10764,7 +11078,7 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon"
+                "alternate"
               ],
               "characters": []
             },
@@ -10783,7 +11097,6 @@
               "artist": "呐咔嘛啦Gsk (nkmrgsk)",
               "source": "https://nkmrgsk.lofter.com/",
               "tags": [
-                "non_canon",
                 "promo"
               ],
               "characters": []
@@ -10803,7 +11116,6 @@
               "artist": "rentan煤球",
               "source": "",
               "tags": [
-                "non_canon",
                 "monochrome"
               ],
               "characters": []
@@ -10822,9 +11134,7 @@
               "kind": "fan",
               "artist": "NianY (yn365tianmoyu)",
               "source": "https://yn365tianmoyu.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -10841,9 +11151,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "klein_moretti"
               ]
@@ -10862,9 +11170,7 @@
               "kind": "fan",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -10923,9 +11229,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "klein_moretti"
               ]
@@ -10945,7 +11249,6 @@
               "artist": "Webnovel (official English edition)",
               "source": "",
               "tags": [
-                "non_canon",
                 "cover"
               ],
               "characters": []
@@ -10964,9 +11267,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "audrey_hall"
               ]
@@ -10985,9 +11286,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11004,9 +11303,7 @@
               "kind": "fan",
               "artist": "WENYU",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11023,9 +11320,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11042,9 +11337,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries animation (Tencent Video)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "derrick_berg"
               ]
@@ -11063,9 +11356,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11082,9 +11373,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11101,9 +11390,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "zhou_mingrui"
               ]
@@ -11123,7 +11410,6 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [
-                "non_canon",
                 "promo"
               ],
               "characters": []
@@ -11142,9 +11428,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11161,9 +11445,7 @@
               "kind": "fan",
               "artist": "rednote 5430856422",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11180,9 +11462,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11200,7 +11480,6 @@
               "artist": "SMM Publishing (Thai edition)",
               "source": "",
               "tags": [
-                "non_canon",
                 "cover"
               ],
               "characters": []
@@ -11219,9 +11498,7 @@
               "kind": "fan",
               "artist": "白鸦糖人_sugarman (ciafer)",
               "source": "https://ciafer.lofter.com/",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11238,9 +11515,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "bethel_abraham"
               ]
@@ -11259,9 +11534,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "daly_simone"
               ]
@@ -11280,9 +11553,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11300,7 +11571,6 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [
-                "non_canon",
                 "cover"
               ],
               "characters": []
@@ -11319,9 +11589,7 @@
               "kind": "official",
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11338,9 +11606,7 @@
               "kind": "fan",
               "artist": "TIN",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11357,9 +11623,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11376,9 +11640,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11395,9 +11657,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11414,9 +11674,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11433,9 +11691,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11452,9 +11708,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11472,7 +11726,6 @@
               "artist": "SMM Publishing (Thai edition)",
               "source": "",
               "tags": [
-                "non_canon",
                 "cover"
               ],
               "characters": []
@@ -11491,9 +11744,7 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": []
             },
             {
@@ -11510,9 +11761,7 @@
               "kind": "fan",
               "artist": "一个什么也发不出去的大寄院",
               "source": "",
-              "tags": [
-                "non_canon"
-              ],
+              "tags": [],
               "characters": [
                 "ince_zangwill",
                 "trissy"
