@@ -21,3 +21,6 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Generated icon sprite (scripts/build-icon-sprite.mjs)
+/static/icons/sprite.svg
