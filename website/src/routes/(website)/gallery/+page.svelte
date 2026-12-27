@@ -634,14 +634,16 @@
           aria-pressed={isActive}
         >
           <div class="relative aspect-[2/3] w-full overflow-hidden bg-base-300">
-            {#if vol.cover}
+            {#if veiled && vol.cover}
+              <!-- Veiled volume: never request its artwork -->
+              <div class="absolute inset-0 bg-base-300"></div>
+            {:else if vol.cover}
               <img
                 src={vol.cover}
                 alt="{vol.label}: {vol.title}"
                 loading="lazy"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 {veiled
-                  ? 'blur-sm brightness-50 scale-105'
-                  : ''}"
+                decoding="async"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
               />
             {:else if coverSrc}
               <img
@@ -745,15 +747,25 @@
                 ? `Reveal ${activeVolume.label} cover artwork`
                 : `Inspect ${activeVolume.label} cover artwork`}
             >
-              <img
-                src={activeVolume.cover}
-                alt={isVolumeLocked
-                  ? "Hidden volume cover"
-                  : `${activeVolume.label} cover`}
-                class="w-full h-full object-cover transition-transform duration-200 group-hover:scale-110 {isVolumeLocked
-                  ? 'blur-sm brightness-75'
-                  : ''}"
-              />
+              {#if isVolumeLocked}
+                <!-- Locked volume: never request its artwork -->
+                <div
+                  class="w-full h-full bg-base-300 flex items-center justify-center"
+                >
+                  <Icon
+                    icon="material-symbols:visibility-off-outline-rounded"
+                    class="size-4 text-primary"
+                  />
+                </div>
+              {:else}
+                <img
+                  src={activeVolume.cover}
+                  alt="{activeVolume.label} cover"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover transition-transform duration-200 group-hover:scale-110"
+                />
+              {/if}
             </button>
           {:else if activeBook.cover}
             <div
@@ -762,6 +774,8 @@
               <img
                 src={activeBook.cover}
                 alt="{activeBook.title} cover"
+                loading="lazy"
+                decoding="async"
                 class="w-full h-full object-cover"
               />
             </div>
@@ -962,21 +976,27 @@
                       class="relative w-full overflow-hidden bg-base-300/70"
                       style={cardRatio ? `aspect-ratio: ${cardRatio};` : ""}
                     >
-                      <img
-                        src={item.src}
-                        alt={blurred
-                          ? "Hidden spoiler illustration"
-                          : item.caption}
-                        width={item.width || undefined}
-                        height={item.height || undefined}
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full h-full object-cover {isPortrait
-                          ? 'object-top'
-                          : 'object-center'} transition-all duration-300 {blurred
-                          ? 'blur-2xl scale-110 brightness-50 saturate-50'
-                          : 'group-hover:scale-[1.03]'}"
-                      />
+                      {#if blurred}
+                        <!-- Spoiler: the artwork is never requested until revealed -->
+                        <div
+                          class="w-full {cardRatio
+                            ? 'absolute inset-0'
+                            : 'aspect-[4/5]'} bg-base-300/80"
+                          aria-hidden="true"
+                        ></div>
+                      {:else}
+                        <img
+                          src={item.src}
+                          alt={item.caption}
+                          width={item.width || undefined}
+                          height={item.height || undefined}
+                          loading="lazy"
+                          decoding="async"
+                          class="w-full h-full object-cover {isPortrait
+                            ? 'object-top'
+                            : 'object-center'} transition-all duration-300 group-hover:scale-[1.03]"
+                        />
+                      {/if}
 
                       {#if blurred}
                         <div
@@ -1252,7 +1272,7 @@
   <div
     class="modal-box bg-transparent shadow-none max-w-lg p-0 overflow-visible flex flex-col items-center gap-3"
   >
-    {#if activeVolume?.cover}
+    {#if activeVolume?.cover && !isVolumeLocked}
       <form method="dialog" class="absolute -top-3 -right-3 z-10">
         <button
           class="btn btn-sm btn-circle bg-base-300/90 border border-white/15 hover:bg-base-300"
@@ -1264,6 +1284,8 @@
       <img
         src={activeVolume.cover}
         alt="{activeVolume.label}: {activeVolume.title} cover"
+        loading="lazy"
+        decoding="async"
         class="max-h-[82vh] w-auto rounded-2xl shadow-2xl border border-white/15"
       />
       <p class="text-sm font-semibold text-white/90">
