@@ -125,6 +125,21 @@ dist
 # FuseBox cache
 .fusebox/
 
+.claude/
+ai/
+.ai/
+.cursor/
+.windsurf/
+.continue/
+.cline/
+.roo/
+.copilot/
+.gemini/
+.codex/
+.openai/
+.anthropic/
+.aider*
+
 # DynamoDB Local files
 .dynamodb/
 
@@ -179,3 +194,4 @@ website/.env.*
 
 # Generated at build time by website/scripts/build-icon-sprite.mjs
 website/static/icons/sprite.svg
+
