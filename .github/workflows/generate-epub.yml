@@ -44,7 +44,7 @@ jobs:
           path: |
             images_default
             images_legacy
-          key: epub-images-${{ runner.os }}-${{ hashFiles('scripts/images_epub.py', 'scripts/epub_image_overrides.json') }}
+          key: epub-images-${{ runner.os }}-${{ hashFiles('scripts/images_epub.py', 'scripts/assets/epub_image_overrides.json') }}
           restore-keys: |
             epub-images-${{ runner.os }}-
 

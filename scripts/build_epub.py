@@ -274,12 +274,12 @@ def main():
                 img_folder = "./images_default"
                 img_format = ".webp"
                 epub_version = "epub3"
-                css_file = "./scripts/epub.css"
+                css_file = "./scripts/assets/epub.css"
             else:
                 img_folder = "./images_legacy"
                 img_format = ".jpg"
                 epub_version = "epub2"
-                css_file = "./scripts/epub_legacy.css"
+                css_file = "./scripts/assets/epub_legacy.css"
 
             current_content = masterMD.content.replace("{{TYPE}}", build_type)
             current_content = normalize_and_annotate_images(

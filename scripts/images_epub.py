@@ -23,7 +23,7 @@ JPEG_DIR = "./images_legacy"
 # Stored inside images_default/ so it stays gitignored and rides with actions/cache
 CACHE_MANIFEST_PATH = os.path.join(WEBP_DIR, ".cache_manifest.json")
 # Optional per-image quality overrides from offline SSIMULACRA2 tuning
-OVERRIDES_PATH = os.path.join(os.path.dirname(__file__), "epub_image_overrides.json")
+OVERRIDES_PATH = os.path.join(os.path.dirname(__file__), "assets", "epub_image_overrides.json")
 
 # Priority 1: Always preserve covers, synopsis cards, and small comic text
 LOCKED = {
