@@ -5,9 +5,13 @@ on:
     - cron: '0 0 1,15 * *'
   workflow_dispatch:
 
+concurrency:
+  group: deploy-website
+  cancel-in-progress: false
+
 jobs:
   deploy:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       deployments: write
@@ -27,42 +31,61 @@ jobs:
 
       # 3. Install Python Dependencies
       - name: Install Python dependencies
-        run: |
-          pip install python-frontmatter imagesize
+        run: pip install python-frontmatter imagesize
 
-      # 4. Install Pandoc (Required by html.py)
+      # 4. Install Pandoc (Required by build_web.py)
       - name: Install Pandoc
-        run: choco install pandoc --no-progress
+        run: sudo apt-get update && sudo apt-get install -y pandoc
 
       # 5. Copy Images to Static Folder
       - name: Sync Images to Static
         run: |
-          mkdir website\static\assets\images -Force
-          xcopy images\* website\static\assets\images\ /E /I /Y
-        
-      # 6. Run HTML Builder Script
-      - name: Generate Svelte Pages
+          mkdir -p website/static/assets/images
+          cp -r images/. website/static/assets/images/
+
+      # 6. Restore Pandoc output cache (only changed chapters are re-converted)
+      - name: Restore pandoc cache
+        uses: actions/cache@v4
+        with:
+          path: website/content
+          key: pandoc-${{ github.run_id }}
+          restore-keys: |
+            pandoc-
+
+      # 7. Generate chapter fragments, TOC JSON and meta
+      - name: Generate chapter content
         run: python scripts/build_web.py
 
-      # 7. Setup Node.js
+      # 8. Setup Node.js
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
           cache-dependency-path: website/package-lock.json
 
-      # 8. Install NPM Dependencies
+      # 9. Install NPM Dependencies
       - name: Install Node dependencies
         working-directory: ./website
         run: npm ci
 
-      # 9. Build SvelteKit Site
+      # 10. Restore Vite / image optimizer cache
+      - name: Restore build cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            website/node_modules/.vite
+            website/node_modules/.cache
+          key: vite-${{ runner.os }}-${{ hashFiles('website/package-lock.json') }}-${{ github.run_id }}
+          restore-keys: |
+            vite-${{ runner.os }}-${{ hashFiles('website/package-lock.json') }}-
+
+      # 11. Build SvelteKit Site
       - name: Build Website
         working-directory: ./website
         run: npm run build
 
-      # 10. Deploy to Cloudflare Pages
+      # 12. Deploy to Cloudflare Pages
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
         with:

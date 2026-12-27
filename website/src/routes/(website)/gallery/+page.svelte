@@ -2,8 +2,8 @@
   import { onMount } from "svelte";
   import { fade } from "svelte/transition";
   import Icon from "@iconify/svelte";
-  import rawGalleryData from "$lib/gallery.json";
   import Lightbox from "$lib/gallery/Lightbox.svelte";
+  import type { PageData } from "./$types";
   import {
     CATEGORY_LIST,
     CATEGORY_MAP,
@@ -20,7 +20,8 @@
     volRoman: string;
   }
 
-  const galleryData = rawGalleryData as unknown as GalleryData;
+  let { data }: { data: PageData } = $props();
+  const galleryData = $derived(data.galleryData as GalleryData);
   const BOOK_IDS: GalleryBookId[] = ["lotm", "coi"];
   const ALL_UNLOCKED = 99;
   const ALL_VOLUMES = "all";
