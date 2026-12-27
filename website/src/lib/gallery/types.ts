@@ -1,3 +1,5 @@
+export type ArtKind = "official" | "fan" | "unsorted";
+
 export type GalleryCategory =
   "scenes" | "characters" | "artworks" | "locations" | "artifacts" | "pathways";
 
@@ -13,6 +15,16 @@ export interface GalleryItem {
   spoiler: boolean;
   /** Web-only misc artwork, not canon. Shown with a non-canon badge; never in the EPUB. */
   misc?: boolean;
+  /** Who made it: the official publisher/author art, community fan art, or not yet classified. */
+  kind: ArtKind;
+  /** Artist credit. Empty when unknown; never guessed. */
+  artist: string;
+  /** Link to the original post or page, when known. */
+  source: string;
+  /** Characters shown, as slugs (e.g. "klein_moretti"). Names are in GalleryBook.characters. */
+  characters: string[];
+  /** Tags from TAGS (e.g. "non_canon", "promo", "chibi"). */
+  tags: string[];
 }
 
 export interface GalleryVolume {
@@ -33,6 +45,8 @@ export interface GalleryBook {
   shortTitle: string;
   title: string;
   cover?: string;
+  /** Display name for every character slug used by this book's items. */
+  characters: Record<string, string>;
   volumes: GalleryVolume[];
 }
 
@@ -56,13 +70,13 @@ export const CATEGORY_LIST: CategoryMeta[] = [
   },
   {
     id: "characters",
-    label: "Characters",
+    label: "Portraits",
     icon: "material-symbols:person-outline-rounded",
     badgeClass: "badge-secondary",
   },
   {
     id: "artworks",
-    label: "Artworks",
+    label: "Standalone art",
     icon: "material-symbols:palette-outline",
     badgeClass: "badge-accent",
   },
@@ -91,3 +105,40 @@ export const CATEGORY_MAP: Record<GalleryCategory, CategoryMeta> =
     GalleryCategory,
     CategoryMeta
   >;
+
+export interface KindMeta {
+  id: ArtKind;
+  label: string;
+  badgeClass: string;
+}
+
+export const KIND_LIST: KindMeta[] = [
+  { id: "official", label: "Official", badgeClass: "badge-info" },
+  { id: "fan", label: "Fan Art", badgeClass: "badge-secondary" },
+  { id: "unsorted", label: "Unverified", badgeClass: "badge-ghost" },
+];
+
+export const KIND_MAP: Record<ArtKind, KindMeta> = Object.fromEntries(
+  KIND_LIST.map((k) => [k.id, k]),
+) as Record<ArtKind, KindMeta>;
+
+/** The tags the gallery uses. Anything else in art_metadata.json fails the build. */
+export const TAGS: Record<string, string> = {
+  non_canon: "Non-canon",
+  promo: "Promo",
+  concept_art: "Concept art",
+  cover: "Cover",
+  tribute: "Tribute",
+  alternate: "Alternate version",
+  ship: "Ship art",
+  chibi: "Chibi",
+  comic: "Comic",
+  meme: "Meme",
+  sketch: "Sketch",
+  monochrome: "Black & white",
+};
+
+/** Human label for a tag slug, e.g. "non_canon" -> "Non-canon". */
+export function tagLabel(tag: string): string {
+  return TAGS[tag] ?? tag.replace(/_/g, " ");
+}
