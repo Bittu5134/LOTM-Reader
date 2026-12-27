@@ -40,6 +40,16 @@
     nord;
 }
 
+/* Website pages (not the reader): brighter text than sunset's default
+   oklch(77% ...) so copy stays readable over the background artwork.
+   Same hue, so the theme still looks like sunset. */
+.site-ui {
+  display: contents;
+  --color-base-content: oklch(93% 0.018 245);
+  /* body's color was computed from the old value; re-apply it here */
+  color: var(--color-base-content);
+}
+
 body {
   font-family: "Alegreya";
   -webkit-font-smoothing: antialiased;
