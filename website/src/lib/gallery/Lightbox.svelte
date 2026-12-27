@@ -58,15 +58,10 @@
   );
 
   $effect(() => {
-    // Reset zoom whenever the displayed image changes & preload neighbors
+    // Reset zoom whenever the displayed image changes. Neighbours are not
+    // preloaded: each illustration is fetched only when it is actually shown.
     if (activeIndex === null) return;
     zoomed = false;
-    const neighbors = [items[activeIndex - 1], items[activeIndex + 1]];
-    for (const neighbor of neighbors) {
-      if (!neighbor || (isBlurred && isBlurred(neighbor))) continue;
-      const img = new Image();
-      img.src = neighbor.src;
-    }
   });
 
   $effect(() => {
@@ -213,16 +208,18 @@
       {#key currentItem.id}
         {#if currentBlurred}
           <div
-            class="relative flex items-center justify-center rounded-xl overflow-hidden border border-white/10 shadow-2xl max-h-[calc(100dvh-11rem)] max-w-full"
+            class="relative w-[min(90vw,40rem)] max-w-full max-h-[calc(100dvh-11rem)] flex items-center justify-center rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-base-300/80"
+            style={currentItem.width && currentItem.height
+              ? `aspect-ratio: ${currentItem.width} / ${currentItem.height};`
+              : "aspect-ratio: 3 / 4;"}
             in:scale={{ start: 0.97, duration: 160 }}
           >
-            <img
-              src={currentItem.src}
-              alt="Hidden spoiler illustration"
-              width={currentItem.width || undefined}
-              height={currentItem.height || undefined}
-              class="max-h-[calc(100dvh-11rem)] max-w-full object-contain blur-2xl scale-110 brightness-50 saturate-50 select-none"
-            />
+            <!-- Spoiler: the artwork is never requested until revealed -->
+            <div
+              class="absolute inset-0 bg-base-300/80"
+              aria-label="Hidden spoiler illustration"
+              role="img"
+            ></div>
             <div
               class="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center bg-black/40 backdrop-blur-xs"
             >
@@ -270,6 +267,8 @@
               alt={currentItem.caption}
               width={currentItem.width || undefined}
               height={currentItem.height || undefined}
+              loading="lazy"
+              decoding="async"
               class="rounded-xl shadow-2xl border border-white/10 transition-transform duration-200 select-none {zoomed
                 ? 'max-w-none w-auto h-auto max-h-none'
                 : 'max-h-[calc(100dvh-11rem)] max-w-full object-contain'}"

@@ -456,6 +456,8 @@
         <img
           src="https://ratioyt.bittu.dev/logo.png"
           alt="RatioYT logo"
+          loading="lazy"
+          decoding="async"
           class="w-12 h-12 object-contain"
         />
       </a>
