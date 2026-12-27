@@ -18,7 +18,7 @@ MISC_PLACEMENT_FILE = Path("scripts/assets/misc_placement.json")
 
 # Hand-curated art (Drive imports, etc.): web gallery only, tagged misc. kind/artist/source/tags live in metadata.
 ART_DIR = IMAGES_ROOT / "art"
-ART_METADATA_FILE = Path("scripts/assets/art_metadata.json")
+IMAGE_CONTEXT_FILE = Path("images/image_context.json")
 CHARACTERS_FILE = Path("scripts/assets/characters.json")
 ART_KINDS = {"official", "fan", "unsorted"}
 OFFICIAL_CREDIT = "Lord of the Mysteries official (China Literature)"
@@ -418,16 +418,27 @@ def load_misc_placement() -> dict:
 
 
 def load_art_metadata() -> dict:
-    """Hand-curated art metadata (see scripts/assets/art_metadata.json)."""
-    if not ART_METADATA_FILE.exists():
-        return {"defaults": {}, "items": {}}
-    data = json.loads(ART_METADATA_FILE.read_text(encoding="utf-8"))
-    return {"defaults": data.get("defaults", {}), "items": data.get("items", {})}
+    """Per-image records from images/image_context.json, keyed by path under images/.
+
+    items: each record's hand-curated "art" block (see ART_FIELDS in
+    scripts/tools/build_image_context.py). visual: the characters its visual description names.
+    """
+    store = {"defaults": {}, "items": {}, "visual": {}}
+    if not IMAGE_CONTEXT_FILE.exists():
+        return store
+    for rec in json.loads(IMAGE_CONTEXT_FILE.read_text(encoding="utf-8")).get("images", []):
+        rel = rec["path"].removeprefix("images/")
+        if rec.get("art"):
+            store["items"][rel] = rec["art"]
+        names = (rec.get("visual") or {}).get("characters") or []
+        if isinstance(names, list) and names:
+            store["visual"][rel] = names
+    return store
 
 
 def resolve_art_meta(rel: str, store: dict | None) -> dict:
     """Merged metadata for one image. rel is relative to images/, e.g. 'misc/Amon.webp'."""
-    store = store or {"defaults": {}, "items": {}}
+    store = store or {"defaults": {}, "items": {}, "visual": {}}
     merged = {
         "kind": "unsorted",
         "book": "lotm",
@@ -465,6 +476,7 @@ def item_meta_fields(rel: str, store: dict | None) -> dict:
         "tags": tags,
         "_characters": [normalize_tag(c) for c in meta.get("characters", [])],
         "_no_characters": [normalize_tag(c) for c in meta.get("no_characters", [])],
+        "_visual_characters": list((store or {}).get("visual", {}).get(rel, [])),
     }
 
 
@@ -478,7 +490,7 @@ CATEGORIES = {"scenes", "characters", "artworks", "locations", "artifacts", "pat
 
 
 def apply_overrides(volumes: list[dict], store: dict) -> None:
-    """Hand-set title and category from art_metadata.json win over derived ones, for any image."""
+    """Hand-set title and category from each image's "art" block win over derived ones."""
     for vol in volumes:
         for item in vol["items"]:
             rel = unquote(item["src"].split(f"{IMG_PUBLIC_PREFIX}/", 1)[-1])
@@ -498,6 +510,11 @@ def tag_characters(volumes: list[dict], roster: dict) -> dict:
         slug: re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(normalize_tag(a).replace("_", " ")) for a in c["aliases"]) + r")(?![a-z0-9])")
         for slug, c in roster.items()
     }
+    # Names written in image_context.json visual descriptions, matched to roster slugs
+    by_name = {}
+    for slug, c in roster.items():
+        for n in [slug, c["name"], *c["aliases"], *c.get("titles", [])]:
+            by_name.setdefault(normalize_tag(n), slug)
     used = {}
     for vol in volumes:
         for item in vol["items"]:
@@ -507,7 +524,8 @@ def tag_characters(volumes: list[dict], roster: dict) -> dict:
             hand = item.pop("_characters", [])
             blocked = set(item.pop("_no_characters", []))
             found = [s for s, pat in patterns.items() if pat.search(text)]
-            chars = [c for c in dict.fromkeys(hand + found) if c not in blocked]
+            seen = [by_name[n] for n in map(normalize_tag, item.pop("_visual_characters", [])) if n in by_name]
+            chars = [c for c in dict.fromkeys(hand + found + seen) if c not in blocked]
             for c in chars:
                 if c not in roster:
                     raise ValueError(f"{item['src']}: character {c!r} is not in {CHARACTERS_FILE.name}")
