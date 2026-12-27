@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { replaceState } from "$app/navigation";
+  import { afterNavigate, replaceState } from "$app/navigation";
   import Icon from "$lib/icons/Icon.svelte";
   import Lightbox from "$lib/gallery/Lightbox.svelte";
   import FacetGroup, { type FacetOption } from "$lib/gallery/FacetGroup.svelte";
@@ -508,6 +508,12 @@
     if (next !== now) replaceState(next, {});
   });
 
+  // replaceState throws until the router has started, which is after mount;
+  // the first afterNavigate is the earliest safe point to sync the URL.
+  afterNavigate(() => {
+    ready = true;
+  });
+
   onMount(() => {
     const params = new URLSearchParams(window.location.search);
     const b = params.get("book");
@@ -521,7 +527,6 @@
 
     loadSpoilerLimit(bookId);
     applyLegacyHash();
-    ready = true;
 
     // "/" focuses search, as on most image boards
     const onKey = (e: KeyboardEvent) => {
