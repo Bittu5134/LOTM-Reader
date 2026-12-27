@@ -2,7 +2,8 @@
 
 images_default
 images_legacy
-website/src/routes/(reader)/read/**
+website/content/**
+website/src/lib/generated/**
 epub
 website/static/assets/images/**
 sample

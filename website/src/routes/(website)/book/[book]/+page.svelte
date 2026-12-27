@@ -4,7 +4,9 @@
   import Icon from "@iconify/svelte";
   import imgLotmCover from "$lib/assets/web-lotm-cover.jpg?enhanced&w=9999";
   import imgCoiCover from "$lib/assets/web-coi-cover.jpg?enhanced&w=9999";
-  import book_meta from "$lib/meta.json";
+  import type { PageData } from "./$types";
+
+  let { data }: { data: PageData } = $props();
 
   const bookConfigs = {
     lotm: {
@@ -46,8 +48,8 @@
   let synopsisModal: HTMLDialogElement;
   let tlSelectionModal: HTMLDialogElement;
 
-  const availableTLs = $derived(Object.keys(book_meta[bookSlug] || {}));
-  const chapters = $derived(book_meta[bookSlug]?.[selectedTL] || []);
+  const availableTLs = $derived(Object.keys(data.chapters));
+  const chapters = $derived(data.chapters[selectedTL] || []);
 
   const filteredChapters = $derived(() => {
     const list = chapters.filter(

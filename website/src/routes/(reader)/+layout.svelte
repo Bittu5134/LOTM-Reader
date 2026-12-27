@@ -4,16 +4,13 @@
   import { browser } from "$app/environment";
   import { page } from "$app/state";
   import { goto, afterNavigate } from "$app/navigation";
+  import "./reader.css";
   import Icon from "@iconify/svelte";
   import Giscus from "@giscus/svelte";
 
   // Components
   import Navbar from "$lib/reader/Navbar.svelte";
   import InfoBanner from "$lib/reader/InfoBanner.svelte";
-
-  // Data
-  import { readerState } from "$lib/reader.svelte.ts";
-  import bookData from "$lib/meta.json";
 
   let { children } = $props();
 
@@ -287,34 +284,17 @@
     };
   });
 
-  // 1. Parse URL manually (since page.params is empty)
-  const pathSegments = $derived(page.url.pathname.split("/").filter(Boolean));
-
-  // 2. Derive values from URL position
-  const bookSlug = $derived(pathSegments[1] ?? "lotm");
-  const currentTL = $derived(pathSegments[2] ?? "webnovel");
-  const currentChapter = $derived(Number(pathSegments[3]) || 1);
-
-  // Derive chapter metadata directly from meta.json based on URL (ensuring SSR & crawler accuracy)
-  const currentChapterMeta = $derived.by(() => {
-    const chapters = (bookData as any)[bookSlug]?.[currentTL];
-    if (!Array.isArray(chapters)) return null;
-
-    const idx = currentChapter - 1;
-    if (chapters[idx] && Number(chapters[idx].slug) === currentChapter) {
-      return chapters[idx];
-    }
-    return chapters.find((ch: any) => Number(ch.slug) === currentChapter) || chapters[idx] || null;
-  });
-
-  const chapterSlug = $derived(currentChapterMeta?.slug ?? readerState.ch_meta.slug ?? currentChapter);
-  const chapterTitle = $derived(currentChapterMeta?.title || readerState.ch_meta.title || "");
-  const githubID = $derived(currentChapterMeta?.discussion || readerState.ch_meta.discussion || 1);
-
-  // 3. Get Total Chapters for the current TL
-  const totalChapters = $derived(
-    (bookData as any)[bookSlug]?.[currentTL]?.length ?? 1
-  );
+  // Chapter data comes from the route's prerendered load (read/[book]/[tl]/[slug])
+  const bookSlug = $derived(page.data.book as string);
+  const currentTL = $derived(page.data.tl as string);
+  const chapterSlug = $derived(String(page.data.chapter.slug));
+  const currentChapter = $derived(Number(page.data.chapter.slug));
+  const chapterTitle = $derived(page.data.chapter.title as string);
+  const githubID = $derived((page.data.chapter.discussion as number) || 1);
+  const totalChapters = $derived(page.data.total as number);
+  const prevSlug = $derived(page.data.prev as string | null);
+  const nextSlug = $derived(page.data.next as string | null);
+  const tls = $derived(page.data.tls as string[]);
 
   let navState = $state({ searchQuery: "", selectedTL: "webnovel" });
 
@@ -439,8 +419,6 @@
     );
     if (openDialog && !isNavbarDialog) return;
 
-    // Use derived URL chapter for navigation
-    const slug = currentChapter;
     const key = event.key.toLowerCase();
 
     switch (key) {
@@ -479,18 +457,17 @@
       case "n":
       case "arrowright":
         if (openDialog) return;
-        // Check if it's the last chapter before navigating
-        if (slug < totalChapters) {
+        if (nextSlug) {
           event.preventDefault();
-          goto(`/read/${bookSlug}/${currentTL}/${slug + 1}${commentsOpen ? '?comments=1' : ''}`);
+          goto(`/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
       case "p":
       case "arrowleft":
         if (openDialog) return;
-        if (slug > 1) {
+        if (prevSlug) {
           event.preventDefault();
-          goto(`/read/${bookSlug}/${currentTL}/${slug - 1}${commentsOpen ? '?comments=1' : ''}`);
+          goto(`/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? '?comments=1' : ''}`);
         }
         break;
     }
@@ -531,7 +508,7 @@
     aria-hidden="true"
   ></div>
 
-  <Navbar bind:this={navbarRef} {prefs} {bookSlug} {bookData} bind:navState />
+  <Navbar bind:this={navbarRef} {prefs} {bookSlug} {tls} {chapterSlug} bind:navState />
 
   <main class="mx-auto my-3 max-w-4xl w-full px-6 py-12 md:px-12 z-0 relative">
     <div
@@ -547,14 +524,14 @@
 
     <div class="mt-16 flex items-center justify-between border-t border-base-content/10 pt-8">
       <a
-        href={currentChapter <= 1 
-            ? `/book/${bookSlug}` 
-            : `/read/${bookSlug}/${navState.selectedTL}/${currentChapter - 1}${commentsOpen ? '?comments=1' : ''}`}
+        href={!prevSlug
+            ? `/book/${bookSlug}`
+            : `/read/${bookSlug}/${currentTL}/${prevSlug}${commentsOpen ? '?comments=1' : ''}`}
         class="btn btn-soft btn-sm gap-2"
-        aria-label={currentChapter <= 1 ? "Go Home" : "Previous Chapter"}
+        aria-label={!prevSlug ? "Go Home" : "Previous Chapter"}
       >
-        <Icon icon={currentChapter <= 1 ? "iconamoon:home-light" : "mage:previous"} class="size-5" />
-        <span class="hidden sm:inline">{currentChapter <= 1 ? "Home" : "Prev"}</span>
+        <Icon icon={!prevSlug ? "iconamoon:home-light" : "mage:previous"} class="size-5" />
+        <span class="hidden sm:inline">{!prevSlug ? "Home" : "Prev"}</span>
       </a>
 
       <span class="text-xs font-mono font-bold opacity-50 tracking-wider">
@@ -562,15 +539,15 @@
       </span>
 
       <a
-        href={currentChapter >= totalChapters
+        href={!nextSlug
             ? `/book/${bookSlug}`
-            : `/read/${bookSlug}/${navState.selectedTL}/${currentChapter + 1}${commentsOpen ? '?comments=1' : ''}`}
+            : `/read/${bookSlug}/${currentTL}/${nextSlug}${commentsOpen ? '?comments=1' : ''}`}
         class="btn btn-soft btn-sm gap-2"
-        aria-label={currentChapter >= totalChapters ? "Go Home" : "Next Chapter"}
+        aria-label={!nextSlug ? "Go Home" : "Next Chapter"}
         data-sveltekit-preload-data="viewport"
       >
-        <span class="hidden sm:inline">{currentChapter >= totalChapters ? "Home" : "Next"}</span>
-        <Icon icon={currentChapter >= totalChapters ? "iconamoon:home-light" : "mage:next"} class="size-5" />
+        <span class="hidden sm:inline">{!nextSlug ? "Home" : "Next"}</span>
+        <Icon icon={!nextSlug ? "iconamoon:home-light" : "mage:next"} class="size-5" />
       </a>
     </div>
   </main>
