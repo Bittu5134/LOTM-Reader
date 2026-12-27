@@ -48,6 +48,15 @@ WEB_GALLERY_NOTE = (
 )
 
 
+inline_img_rx = re.compile(r"(!\[[^\]]*\]\()[^)\s]*?\.\./\.\./\.\./images/([^)\s]*)(\))")
+
+
+def _inline_img_repl(m, img_folder, img_format):
+    rel = re.sub(r"/{2,}", "/", m.group(2))
+    rel = re.sub(r"\.(jpe?g|png|webp)$", img_format, rel, flags=re.IGNORECASE)
+    return f"{m.group(1)}{img_folder}/{rel}{m.group(3)}"
+
+
 def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format):
     """
     Rewrites ../../../images/... URLs cleanly (collapsing double slashes),
@@ -94,6 +103,11 @@ def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format)
             attr_str = f"{{{' '.join(classes)}}}" if classes else ""
             out_lines.append(f"![{alt}]({new_url}){attr_str}")
             continue
+
+        # Markdown images that share a line with prose, e.g. "![alt](../../../images/x.webp) As Klein"
+        # (the whole-line match above skips these, leaving a path that EPUBCheck rejects)
+        if "../../../images" in line:
+            line = inline_img_rx.sub(lambda mm: _inline_img_repl(mm, img_folder, img_format), line)
 
         # Fallback for inline HTML <img src="..."> tags
         if "<img" in line and "../../../images" in line:
