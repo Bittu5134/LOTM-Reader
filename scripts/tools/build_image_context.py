@@ -155,7 +155,7 @@ def scan_placements() -> dict[str, list[dict]]:
                             "line": idx + 1,
                             "kind": kind,
                             "gallery_section": gallery_section if kind == "gallery" else "",
-                            "alt": re.sub(r"\*\*|\*", "", alt).strip(),
+                            "alt": re.sub(r"\*\*|\*|(?<!\w)_{1,2}(?=\S)|(?<=\S)_{1,2}(?!\w)", "", alt).strip(),
                             "context_before": before_txt,
                             "context_after": after_txt,
                         }
