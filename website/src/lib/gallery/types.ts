@@ -16,6 +16,8 @@ export interface GalleryItem {
   width: number;
   height: number;
   spoiler: boolean;
+  /** Web-only misc artwork, not canon. Shown with a non-canon badge; never in the EPUB. */
+  misc?: boolean;
 }
 
 export interface GalleryVolume {

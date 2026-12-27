@@ -126,6 +126,11 @@
           <Icon icon={catMeta.icon} class="size-3.5" />
           {catMeta.label}
         </span>
+        {#if currentItem.misc}
+          <span class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[10px]">
+            Misc · non-canon
+          </span>
+        {/if}
         <span class="text-xs font-mono opacity-60 shrink-0">
           {currentVolumeLabel ? `${currentVolumeLabel} · ` : ""}{activeIndex + 1} / {items.length}
         </span>

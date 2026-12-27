@@ -3,12 +3,18 @@ import os
 import re
 import struct
 from pathlib import Path
+from urllib.parse import quote
 
 IMAGES_ROOT = Path("images")
 LOTM_CHAPTERS_DIR = Path("chapters/lotm/webnovel")
 COI_CHAPTERS_DIR = Path("chapters/coi/webnovel")
 GALLERY_OUTPUT_PATH = Path("website/src/lib/gallery.json")
 IMG_PUBLIC_PREFIX = "/assets/images"
+
+# Misc (non-canon) artwork: web gallery only. Excluded from the EPUB and image optimiser.
+MISC_DIR = IMAGES_ROOT / "misc"
+MISC_PUBLIC_PREFIX = "/assets/images/misc"
+MISC_PLACEMENT_FILE = Path("scripts/assets/misc_placement.json")
 
 # Known volume cover images (used when markdown omits "Cover Image" alt text)
 VOLUME_COVERS = {
@@ -90,6 +96,8 @@ BOOK_DEFS = [
         "volume_defs": LOTM_VOLUME_DEFS,
         "cover_rel": "lotm/book/0003.webp",
         "include_empty_volumes": False,
+        "misc_dir": MISC_DIR,
+        "misc_volume_id": "bonus",
     },
     {
         "id": "coi",
@@ -370,6 +378,58 @@ def build_book_volumes(
     return volumes_list
 
 
+def insert_by_chapter(items: list[dict], item: dict) -> None:
+    """Insert a gallery item before the first existing item from a later chapter (chapter 0 goes last)."""
+    c = item["chapterSlug"]
+    if c == 0:
+        items.append(item)
+        return
+    for i, existing in enumerate(items):
+        if existing["chapterSlug"] > c:
+            items.insert(i, item)
+            return
+    items.append(item)
+
+
+def load_misc_placement() -> dict:
+    if not MISC_PLACEMENT_FILE.exists():
+        return {}
+    return json.loads(MISC_PLACEMENT_FILE.read_text(encoding="utf-8")).get("images", {})
+
+
+def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str) -> None:
+    """Place misc artwork in its volume (and chapter, when known), tagged misc (non-canon) and spoiler-blurred.
+    Placement comes from MISC_PLACEMENT_FILE; unmapped images go to the fallback volume at volume level."""
+    if not misc_dir.exists():
+        return
+    placement = load_misc_placement()
+    fallback = next((v for v in volumes if v["id"] == fallback_volume_id), None)
+    for img in sorted(misc_dir.glob("*.webp")):
+        name = img.name
+        entry = placement.get(name, {})
+        volume_number = entry.get("volume")
+        chapter = int(entry.get("chapter") or 0)
+        target = next((v for v in volumes if v.get("number") == volume_number), None) if volume_number else None
+        if target and chapter and not (target["chapterRange"][0] <= chapter <= target["chapterRange"][1]):
+            chapter = 0  # chapter outside this volume's range: keep it at volume level
+        target = target or fallback
+        if target is None:
+            continue
+        w, h = get_webp_dimensions(img)
+        insert_by_chapter(target["items"], {
+            "id": f"{book_id}-{target['id']}-misc-{len(target['items']) + 1:03d}",
+            "src": f"{MISC_PUBLIC_PREFIX}/{quote(name)}",
+            "caption": f"Misc · non-canon: {img.stem.replace('_', ' ').strip()}",
+            "category": "scenes" if chapter else "artworks",
+            "chapterSlug": chapter,
+            "chapterTitle": "",
+            "width": w,
+            "height": h,
+            "spoiler": True,
+            "misc": True,
+        })
+
+
 def build_gallery(
     images_root: Path = IMAGES_ROOT,
     output_path: Path = GALLERY_OUTPUT_PATH,
@@ -385,6 +445,8 @@ def build_gallery(
             volume_defs=bdef["volume_defs"],
             include_empty_volumes=bdef["include_empty_volumes"],
         )
+        if bdef.get("misc_dir"):
+            add_misc_items(volumes_list, bdef["id"], bdef["misc_dir"], bdef["misc_volume_id"])
         cover_rel = bdef.get("cover_rel", "")
         book_cover = (
             f"{IMG_PUBLIC_PREFIX}/{cover_rel}"
