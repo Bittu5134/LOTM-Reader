@@ -61,7 +61,9 @@
 
   const availableTLs = $derived(data.tls);
   const chapters = $derived(
-    selectedTL === data.defaultTL ? data.chapters : (loadedTLs[selectedTL] ?? []),
+    selectedTL === data.defaultTL
+      ? data.chapters
+      : (loadedTLs[selectedTL] ?? []),
   );
 
   $effect(() => {
@@ -111,23 +113,14 @@
 
 <svelte:head>
   <title>{book.title}</title>
-  <meta
-    name="description"
-    content={book.synopsis}
-  />
+  <meta name="description" content={book.synopsis} />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="LOTM-Reader" />
-  <meta
-    property="og:description"
-    content={book.synopsis}
-  />
+  <meta property="og:description" content={book.synopsis} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={book.title} />
-  <meta
-    name="twitter:description"
-    content={book.synopsis}
-  />
+  <meta name="twitter:description" content={book.synopsis} />
 </svelte:head>
 
 <main class="flex md:flex-row flex-col min-h-screen">
@@ -291,7 +284,9 @@
           >
             <div class="text-left">
               <div class="font-bold text-base">Old Translation</div>
-              <div class="text-xs opacity-60 font-normal mt-1">Older Webnovel Version</div>
+              <div class="text-xs opacity-60 font-normal mt-1">
+                Older Webnovel Version
+              </div>
             </div>
             <Icon
               icon="material-symbols:history-rounded"

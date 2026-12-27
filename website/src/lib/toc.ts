@@ -17,7 +17,9 @@ export function loadToc(book: string, tl: string): Promise<TocEntry[]> {
     const loader = tocUrls[`./generated/toc-${key}.json`];
     p = loader
       ? loader()
-          .then((url) => fetch(url).then((r) => r.json() as Promise<TocEntry[]>))
+          .then((url) =>
+            fetch(url).then((r) => r.json() as Promise<TocEntry[]>),
+          )
           .catch(() => {
             tocCache.delete(key);
             return [];

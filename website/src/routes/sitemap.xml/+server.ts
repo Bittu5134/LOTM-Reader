@@ -6,7 +6,10 @@ import type { RequestHandler } from "./$types";
 // each book, and every chapter of every translation.
 export const prerender = true;
 
-const books = meta as unknown as Record<string, Record<string, { slug: number }[]>>;
+const books = meta as unknown as Record<
+  string,
+  Record<string, { slug: number }[]>
+>;
 
 export const GET: RequestHandler = () => {
   const paths = ["/", "/book/", "/gallery/", "/download/", "/donate/"];
@@ -17,7 +20,9 @@ export const GET: RequestHandler = () => {
     }
   }
 
-  const urls = paths.map((p) => `  <url><loc>${SITE_ORIGIN}${p}</loc></url>`).join("\n");
+  const urls = paths
+    .map((p) => `  <url><loc>${SITE_ORIGIN}${p}</loc></url>`)
+    .join("\n");
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 
   return new Response(body, {

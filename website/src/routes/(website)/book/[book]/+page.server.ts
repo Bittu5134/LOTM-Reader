@@ -11,11 +11,16 @@ export const entries: EntryGenerator = () =>
 
 export const load: PageServerLoad = ({ params }) => {
   const tls = books[params.book];
-  if (!tls) return { tls: [] as string[], defaultTL: "", chapters: [] as Row[] };
+  if (!tls)
+    return { tls: [] as string[], defaultTL: "", chapters: [] as Row[] };
   // Only the default translation's chapters are sent with the page. Other
   // translations load on demand from their own toc-<book>-<tl>.json file.
   const tlNames = Object.keys(tls);
   const defaultTL = tlNames.includes("webnovel") ? "webnovel" : tlNames[0];
-  const chapters = tls[defaultTL].map(({ slug, title, category }) => ({ slug, title, category }));
+  const chapters = tls[defaultTL].map(({ slug, title, category }) => ({
+    slug,
+    title,
+    category,
+  }));
   return { tls: tlNames, defaultTL, chapters };
 };

@@ -1,10 +1,5 @@
 export type GalleryCategory =
-  | "scenes"
-  | "characters"
-  | "artworks"
-  | "locations"
-  | "artifacts"
-  | "pathways";
+  "scenes" | "characters" | "artworks" | "locations" | "artifacts" | "pathways";
 
 export interface GalleryItem {
   id: string;
@@ -91,6 +86,8 @@ export const CATEGORY_LIST: CategoryMeta[] = [
   },
 ];
 
-export const CATEGORY_MAP: Record<GalleryCategory, CategoryMeta> = Object.fromEntries(
-  CATEGORY_LIST.map((cat) => [cat.id, cat])
-) as Record<GalleryCategory, CategoryMeta>;
+export const CATEGORY_MAP: Record<GalleryCategory, CategoryMeta> =
+  Object.fromEntries(CATEGORY_LIST.map((cat) => [cat.id, cat])) as Record<
+    GalleryCategory,
+    CategoryMeta
+  >;

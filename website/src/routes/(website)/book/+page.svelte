@@ -3,8 +3,6 @@
   import imgCOI from "$lib/assets/web-coi-cover.jpg?enhanced&w=9999";
 </script>
 
-
-
 <main
   class="min-h-dvh flex flex-col items-center justify-center gap-10 p-8 md:flex-row md:justify-evenly"
 >
@@ -27,7 +25,11 @@
     <div></div>
   </a>
 
-  <a class="hover-3d relative cursor-pointer" href="./coi" data-sveltekit-preload-data>
+  <a
+    class="hover-3d relative cursor-pointer"
+    href="./coi"
+    data-sveltekit-preload-data
+  >
     <!-- content -->
     <figure class="md:w-80 w-60 rounded-2xl">
       <enhanced:img
