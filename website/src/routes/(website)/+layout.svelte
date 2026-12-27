@@ -49,14 +49,18 @@
 <div class="fixed inset-0 -z-10 overflow-hidden">
   <enhanced:img src={imgBG} alt="" class="w-full h-full object-cover" />
 
-  <div class="absolute inset-0 bg-black/50 backdrop-blur-xs"></div>
+  <!-- Dim and soften the artwork so text on top of it stays readable -->
+  <div
+    class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/65 to-black/80 backdrop-blur-sm"
+  ></div>
 </div>
 
+<div class="site-ui">
 {#if !isHomePage}
   <div class="fixed top-4 left-4 z-50">
     <button
       onclick={handleBack}
-      class="btn btn-circle btn-ghost bg-base-300/50 backdrop-blur-md hover:bg-base-300 transition-all shadow-lg"
+      class="btn btn-circle btn-ghost bg-base-300/85 border border-white/15 backdrop-blur-md hover:bg-base-300 transition-all shadow-lg"
       aria-label="Go back"
     >
       <Icon icon="material-symbols:arrow-back-rounded" class="size-6" />
@@ -65,3 +69,4 @@
 {/if}
 
 {@render children()}
+</div>
