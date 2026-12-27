@@ -183,7 +183,10 @@ export function facetCounts(
   keysOf: (e: Entry) => string[],
 ): Map<string, number> {
   const counts = new Map<string, number>();
-  for (const e of applyClauses(list, clauses, field)) {
+  // A single-valued field counts as if its own choice were cleared (pick another one);
+  // tags and characters combine with AND, so their counts narrow within the results.
+  const scope = SINGLE_VALUED.has(field) ? applyClauses(list, clauses, field) : applyClauses(list, clauses);
+  for (const e of scope) {
     for (const key of new Set(keysOf(e))) {
       if (key) counts.set(key, (counts.get(key) ?? 0) + 1);
     }
