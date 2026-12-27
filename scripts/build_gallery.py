@@ -21,6 +21,7 @@ ART_DIR = IMAGES_ROOT / "art"
 ART_METADATA_FILE = Path("scripts/assets/art_metadata.json")
 CHARACTERS_FILE = Path("scripts/assets/characters.json")
 ART_KINDS = {"official", "fan", "unsorted"}
+OFFICIAL_CREDIT = "Lord of the Mysteries official (China Literature)"
 # Tags the gallery shows (keep in sync with TAGS in website/src/lib/gallery/types.ts)
 TAGS = {"non_canon", "promo", "concept_art", "cover", "tribute", "alternate",
         "ship", "chibi", "comic", "meme", "sketch", "monochrome"}
@@ -473,6 +474,23 @@ def load_characters(book_id: str) -> dict:
     return json.loads(CHARACTERS_FILE.read_text(encoding="utf-8")).get(book_id, {})
 
 
+CATEGORIES = {"scenes", "characters", "artworks", "locations", "artifacts", "pathways"}
+
+
+def apply_overrides(volumes: list[dict], store: dict) -> None:
+    """Hand-set title and category from art_metadata.json win over derived ones, for any image."""
+    for vol in volumes:
+        for item in vol["items"]:
+            rel = unquote(item["src"].split(f"{IMG_PUBLIC_PREFIX}/", 1)[-1])
+            meta = store["items"].get(rel, {})
+            if meta.get("title"):
+                item["caption"] = meta["title"]
+            if meta.get("category"):
+                if meta["category"] not in CATEGORIES:
+                    raise ValueError(f"{rel}: category must be one of {sorted(CATEGORIES)}")
+                item["category"] = meta["category"]
+
+
 def tag_characters(volumes: list[dict], roster: dict) -> dict:
     """Set each item's characters, and tags implied by TAG_WORDS, from its file name and own
     caption (see characters.json). Returns the display names of the characters used."""
@@ -501,6 +519,8 @@ def tag_characters(volumes: list[dict], roster: dict) -> dict:
                 cap_words = set(normalize_tag(caption).split("_"))
                 if "official" in cap_words:
                     item["kind"] = "official"
+                    if not item["artist"]:
+                        item["artist"] = OFFICIAL_CREDIT
                 elif {"fan", "made"} <= cap_words or "fanart" in cap_words:
                     item["kind"] = "fan"
             for word, tag in TAG_WORDS.items():
@@ -605,6 +625,7 @@ def build_gallery(
         if bdef.get("misc_dir"):
             add_misc_items(volumes_list, bdef["id"], bdef["misc_dir"], bdef["misc_volume_id"], store)
         add_art_items(volumes_list, bdef["id"], ART_DIR, bdef.get("misc_volume_id", "bonus"), store)
+        apply_overrides(volumes_list, store)
         characters = tag_characters(volumes_list, load_characters(bdef["id"]))
         for vol in volumes_list:
             for item in vol["items"]:
