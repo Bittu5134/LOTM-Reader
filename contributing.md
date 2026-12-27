@@ -106,6 +106,28 @@ Want to add or improve an illustration for a chapter or end-of-volume gallery?
 5.  **Sync both editions (LOTM):** Apply the same chapter edit to both `chapters/lotm/webnovel/` and `chapters/lotm/oldtl/`.
 6.  **Add artist credit:** Credit the artist in `license.md` and the book's `0000.md`.
 
+### 🎨 Adding Art to the Explorer (`/gallery`)
+
+The `/gallery` page also lists web-only art from `images/misc/` and `images/art/`. Each image's kind, artist, source link and tags live in `scripts/assets/art_metadata.json`, keyed by the path under `images/`:
+
+The same file also works for chapter illustrations (paths such as `lotm/vol_3/0701_....webp`).
+
+*   `kind`: `official` (publisher or author art), `fan` (community art), or `unsorted` (not yet checked; shown as "Unverified"). A caption that says "Official" or "Fan-made" settles an unverified image automatically.
+*   `artist`: leave `""` if unknown. Never guess a credit.
+*   `credit_basis`: optional note on where the credit came from (a watermark on the image, the artist's post, and so on), so others can check it.
+*   `source`: link to the original post or page, when known.
+*   `tags`: only from this list: `non_canon`, `promo`, `concept_art`, `cover`, `tribute`, `alternate`, `ship`, `chibi`, `comic`, `meme`, `sketch`, `monochrome`. Any other tag fails the build. Web-only images get `non_canon` automatically, and words in the file name or caption (such as `chibi`, `poster`, `concept`, `alt`, `bw`) add tags too.
+*   `characters`: who is in the picture, as slugs from `scripts/assets/characters.json` (e.g. `["audrey_hall"]`). Characters are also found from names in the file name and caption; add an alias to `characters.json` to catch a new spelling, or use `no_characters` to drop a wrong match.
+
+To import a folder of art (for example, a download of a shared art folder), put it in `temp/drive_inbox/` and run a dry run first:
+
+```bash
+python scripts/tools/import_art.py temp/drive_inbox           # preview
+python scripts/tools/import_art.py temp/drive_inbox --apply   # convert to WebP and add stubs
+```
+
+The tool writes WebP files to `images/art/<folder>/` and adds stub entries for new images only. Fill in `artist` and `source` for each stub, then run `python scripts/build_gallery.py`. Files under `images/art/` and `images/misc/` are web-only: the EPUB and image optimiser skip them.
+
 ---
 
 ## ✅ What Should I Fix?

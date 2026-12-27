@@ -1,0 +1,973 @@
+{
+  "_about": "Hand-curated metadata for web gallery art. Keys are paths relative to images/. kind: official | fan | unsorted (unsorted shows only under All). book: lotm (default) | coi. volume/chapter place loose art (images/art/) like misc_placement.json does; volume null = unplaced, spoiler until the end. defaults applies to every path starting with the key (longest match wins); items overrides one image. artist/source are credited on the page; leave blank if unknown, never guess. credit_basis (optional, not shown on the page) records the evidence for a credit, e.g. a watermark read off the image.",
+  "defaults": {},
+  "items": {
+    "lotm/backgrounds/backlund_city.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo",
+      "kind": "official"
+    },
+    "lotm/backgrounds/calderon_city.webp": {
+      "artist": "蓝十三灰",
+      "credit_basis": "watermark: Weibo @蓝十三灰"
+    },
+    "lotm/backgrounds/city_of_silver.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo",
+      "kind": "official"
+    },
+    "lotm/backgrounds/divination_club.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: —OSOT—",
+      "kind": "fan"
+    },
+    "lotm/backgrounds/inverted_mausoleum.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: 阅文集团 and ©2018 上海玄霆娱乐信息技术有限公司",
+      "kind": "official"
+    },
+    "lotm/backgrounds/mind_world.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: 阅文集团 logo",
+      "kind": "official"
+    },
+    "lotm/backgrounds/tingen_city.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo",
+      "kind": "official"
+    },
+    "lotm/vol_1/0001_klein_crimson_moon_desk.webp": {
+      "artist": "rednote 888269526",
+      "credit_basis": "watermark: rednote ID 888269526",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0005_when_his_hand_touched_the.webp": {
+      "artist": "Akumon0v0",
+      "source": "https://akumon0v0.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=54",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0013_the_silhouette_took_off_h.webp": {
+      "artist": "moyhconan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0103_klein_vs_sirius_moon.webp": {
+      "artist": "-混沌原核-",
+      "credit_basis": "watermark: Weibo @-混沌原核-",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0106_moretti_family_dinner.webp": {
+      "artist": "maikelaien",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0137_derrick_berg_fighting.webp": {
+      "artist": "Regasleep",
+      "source": "https://regasleep.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID regasleep",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0209_arm_through_chest_ash.webp": {
+      "artist": "zszero",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0209_ince_holding_klein_hr.webp": {
+      "artist": "天唳互通 (tianlihutong)",
+      "source": "https://tianlihutong.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0212_captain_tribute.webp": {
+      "artist": "WENYU.MEGANE",
+      "credit_basis": "signature on image: WENYU.MEGANE",
+      "kind": "fan"
+    },
+    "lotm/vol_1/0213_melissa_and_benson_looked.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: -OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_03_klein_playing_violin_on.webp": {
+      "artist": "IcosahedralRedDie",
+      "credit_basis": "watermark: Weibo @IcosahedralRedDie",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_04_moretti_siblings_autumn.webp": {
+      "artist": "IcosahedralRedDie",
+      "credit_basis": "watermark: Weibo @IcosahedralRedDie",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_05_klein_benson_melissa_at.webp": {
+      "artist": "-混沌原核-",
+      "credit_basis": "watermark: Weibo @-混沌原核-",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_06_tingen_nighthawks_quarte.webp": {
+      "artist": "Coco渣 (cocozha)",
+      "credit_basis": "watermark: LOFTER ID cocozha",
+      "source": "https://cocozha.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_15_daly_simone_sketch_portr.webp": {
+      "artist": "shaoyun771",
+      "credit_basis": "watermark: ID shaoyun771 (same artist as license.md Danbooru shaoyun771)",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/v1_nighthawks_team_at_desk.webp": {
+      "artist": "TIN (tin-nit)",
+      "credit_basis": "watermark: LOFTER ID tin-nit",
+      "source": "https://tin-nit.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/vol1_0164_eyeballs_alt.webp": {
+      "artist": "renshengruxi310",
+      "source": "https://renshengruxi310.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=15",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/vol1_0209_dunn_smiling.webp": {
+      "artist": "柑柿 (ganshi233)",
+      "source": "https://ganshi233.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID ganshi233",
+      "kind": "fan"
+    },
+    "lotm/vol_1/Miscellaneous/vol1_the_fool_emblem.webp": {
+      "no_characters": [
+        "the_fool"
+      ]
+    },
+    "lotm/vol_1/Miscellaneous/vol1_zhou_mingrui_promo.webp": {
+      "artist": "N酱酱画画太慢了",
+      "credit_basis": "watermark: Weibo @N酱酱画画太慢了",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0222_ian_wright.webp": {
+      "artist": "SMM Publishing (Thai edition)",
+      "credit_basis": "watermark: Thai edition credits (SMM Publishing)",
+      "kind": "official"
+    },
+    "lotm/vol_2/0260_before_he_finished_his_se.webp": {
+      "artist": "rednote 295235090",
+      "credit_basis": "watermark: 小红书 ID 295235090",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0260_it_was_an_extremely_beaut.webp": {
+      "artist": "fawanwenjiupao75017",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0271_isengard_stanton.webp": {
+      "artist": "SMM Publishing (Thai edition)",
+      "credit_basis": "watermark: Thai edition credits (SMM Publishing)",
+      "kind": "official"
+    },
+    "lotm/vol_2/0287_at_the_same_time_he_was_v.webp": {
+      "artist": "OSOT",
+      "kind": "fan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way"
+    },
+    "lotm/vol_2/0288_all_of_a_sudden_klein_rel.webp": {
+      "artist": "梶梶梶花辻 (kajiihanatsuji)",
+      "source": "https://kajiihanatsuji.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID kajiihanatsuji",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0296_even_if_it_s_an_evil_spir.webp": {
+      "artist": "moyhconan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0339_are_you_feeling_lonely_an.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: -OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0365_with_a_grim_look_he_sat_i.webp": {
+      "artist": "moyhconan",
+      "credit_basis": "watermark: …CONAN (partly cut off); moyhconan credited by name elsewhere",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0380_hero_bandit_black_emperor.webp": {
+      "artist": "正是在下赵英俊 (zhaohaixing)",
+      "credit_basis": "watermark: LOFTER ID zhaohaixing",
+      "source": "https://zhaohaixing.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0380_it_was_clad_in_full_black.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: -OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0388_giant_silver_snake.webp": {
+      "artist": "sleepy1292673668",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0401_he_stuffed_the_bloody_fin.webp": {
+      "artist": "btt59",
+      "source": "https://btt59.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0472_azik_and_klein_walking.webp": {
+      "artist": "ganbuganrangwochumeilin",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0476_he_clutched_the_bag_of_ha.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: -OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_2/0482_klein_walked_past_them_wi.webp": {
+      "artist": "OSOT",
+      "kind": "fan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way"
+    },
+    "lotm/vol_2/Miscellaneous/v2_01_emlyn_white_mystical_too.webp": {
+      "artist": "爵钦 (jueqinunique)",
+      "credit_basis": "watermark: jueqinunique.lofter.com",
+      "source": "https://jueqinunique.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_2/Miscellaneous/v2_03_father_utravsky_emlyn_wh.webp": {
+      "artist": "爵钦 (jueqinunique)",
+      "source": "https://jueqinunique.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID jueqinunique",
+      "kind": "fan"
+    },
+    "lotm/vol_2/Miscellaneous/v2_07_sharron_golden_butterfli.webp": {
+      "artist": "-米且-",
+      "credit_basis": "watermark: Weibo @-米且-",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0557_a_shadow_suddenly_appeare.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0559_ship_in_spirit_world.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0664_at_that_moment_the_mermai.webp": {
+      "artist": "nayannayan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=8",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0664_every_bursting_bubble_mad.webp": {
+      "artist": "雀家池掌柜的",
+      "credit_basis": "watermark: Weibo @雀家池掌柜的",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0686_klein_walked_over_one_ste.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=27",
+      "kind": "fan"
+    },
+    "lotm/vol_3/0702_edwina_muttered_softly_as.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_15_fors_wall_holding_a_lant.webp": {
+      "artist": "rednote 5399279668",
+      "credit_basis": "watermark: Xiaohongshu ID 5399279668",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_17_alger_wilson_at_sunset.webp": {
+      "artist": "rednote 95309682728",
+      "credit_basis": "watermark: rednote ID 95309682728",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_18_alger_wilson_close_up.webp": {
+      "artist": "山鬼三台",
+      "credit_basis": "watermark: Weibo @山鬼三台",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_19_cattleya_ix_the_hermit_c.webp": {
+      "artist": "嗳雪Ai-snow (aisnow432)",
+      "source": "https://aisnow432.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID aisnow432",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_22_cattleya_the_future_sail.webp": {
+      "artist": "天唳互通 (tianlihutong)",
+      "source": "https://tianlihutong.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID tianlihutong",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_26_edwina_edwards_xvi_the_t.webp": {
+      "artist": "羽織Haori",
+      "credit_basis": "watermark: Copyright © 羽織Haori",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_28_reinette_tinekerr_in_dar.webp": {
+      "artist": "_对酒当鸽_",
+      "credit_basis": "watermark: Weibo @_对酒当鸽_",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/v3_gehrman_sparrow_frank_lee_mushroom_comic.webp": {
+      "artist": "1809345938",
+      "credit_basis": "watermark: 1809345938.lofter.com",
+      "source": "https://1809345938.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_3/Miscellaneous/vol3_0701_giants_never_ret.webp": {
+      "artist": "Cazycode",
+      "credit_basis": "signature: Cazycode 2020",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0811_one_of_them_had_ripped_of.webp": {
+      "artist": "Nakkiel",
+      "credit_basis": "watermark: Weibo @Nakkiel",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0837_cathedral_of_hangers.webp": {
+      "artist": "mrthersh",
+      "source": "https://mrthersh.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0843_mr_a_mushrooms_alt.webp": {
+      "artist": "咕咕菇",
+      "credit_basis": "watermark: © 咕咕菇 (LOFTER address partly covered)",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0851_sherlock_conspiracy_bd.webp": {
+      "artist": "YAKEXI",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0852_leonard_continued_keeping.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: -OSOT-",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0915_azik_marrying_bride.webp": {
+      "artist": "jiuying535",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0945_amidst_a_gunshot_a_pale_g.webp": {
+      "artist": "rednote 2620732032",
+      "credit_basis": "watermark: Xiaohongshu ID 2620732032",
+      "kind": "fan"
+    },
+    "lotm/vol_4/0945_klein_vs_mutated_ince.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=5",
+      "kind": "fan"
+    },
+    "lotm/vol_4/Miscellaneous/v4_01_azik_eggers_among_skulls.webp": {
+      "artist": "梵不会咕咕·谷君 (fanbuhuigugugujun)",
+      "credit_basis": "watermark: LOFTER ID fanbuhuigugugujun",
+      "source": "https://fanbuhuigugugujun.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_4/Miscellaneous/v4_12_azik_or_roselle_fourth_e.webp": {
+      "artist": "rednote 95309682728",
+      "credit_basis": "watermark: rednote ID 95309682728",
+      "kind": "fan"
+    },
+    "lotm/vol_4/Miscellaneous/vol4_0851_leonard_sherlock.webp": {
+      "artist": "ywmegane",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=46",
+      "kind": "fan"
+    },
+    "lotm/vol_5/0951_flipping_it_over_he_saw_a.webp": {
+      "artist": "OSOT",
+      "credit_basis": "signature: Osot—酒保",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1005_her_mother_ma_am_riana.webp": {
+      "artist": "一棵包治百病的三七 (orion37)",
+      "source": "https://orion37.lofter.com/",
+      "credit_basis": "watermark: orion37.lofter.com",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1006_in_pritz_harbor_a_black_h.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=10",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1070_as_his_voice_echoed_klein.webp": {
+      "artist": "四方无声 (cell40m)",
+      "credit_basis": "watermark: LOFTER ID cell40m",
+      "source": "https://cell40m.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1071_hall_of_truth_murals.webp": {
+      "artist": "zhongzhixian",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1144_this_sentence_carried_an.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=20",
+      "kind": "fan"
+    },
+    "lotm/vol_5/1148_trissy_crimson_moon.webp": {
+      "artist": "summerdaygloom",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_5/Miscellaneous/v5_02_gehrman_sparrow_fleeing.webp": {
+      "artist": "云河小镇 (cloudriver1998)",
+      "source": "https://cloudriver1998.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID cloudriver1998",
+      "kind": "fan"
+    },
+    "lotm/vol_5/Miscellaneous/v5_11_trissy_demoness_shattere.webp": {
+      "artist": "_对酒当鸽_",
+      "credit_basis": "watermark: Weibo @_对酒当鸽_",
+      "kind": "fan"
+    },
+    "lotm/vol_5/Miscellaneous/v5_red_priest_sauron_einhorn_medici.webp": {
+      "artist": "自挂东南一粗枝",
+      "credit_basis": "watermark: Weibo @自挂东南一粗枝",
+      "kind": "fan"
+    },
+    "lotm/vol_5/Miscellaneous/vol5_0996_dwayne_poker_bw.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1157_a_not_so_tall_coffee_tabl.webp": {
+      "artist": "gaural",
+      "source": "https://gaural.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=6",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1158_the_water_was_sloshing_in.webp": {
+      "artist": "丰羽 (jinnyz)",
+      "credit_basis": "watermark: jinnyz.lofter.com, signature Jinny Z",
+      "source": "https://jinnyz.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1205_at_some_point_in_time_pit.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1223_cosmic_wall_of_eyes.webp": {
+      "artist": "gainersphone",
+      "source": "https://gainersphone.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID gainersphone",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1236_in_the_vast_desert_klein.webp": {
+      "artist": "再临 (reloon)",
+      "credit_basis": "watermark: reloon.lofter.com",
+      "source": "https://reloon.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1246_klein_dark_demonic_wf.webp": {
+      "artist": "nooneeverknow",
+      "source": "https://nooneeverknow.lofter.com/",
+      "credit_basis": "watermark: nooneeverknow.lofter.com",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1250_klein_twisting_maggots.webp": {
+      "artist": "liaooooo",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1253_then_the_silver_knight_be.webp": {
+      "artist": "beikejiedeaimili",
+      "source": "https://beikejiedeaimili.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1254_gehrman_pressing_face.webp": {
+      "artist": "btt59",
+      "source": "https://btt59.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1258_audrey_dragon_in_war.webp": {
+      "artist": "btt59",
+      "source": "https://btt59.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1265_evernight_six_arms.webp": {
+      "artist": "wuyanrumeng",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_6/1266_i_know_relative_to_your_a.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/v6_04_true_creator_weeping_cro.webp": {
+      "artist": "女祭司 (wu57908032)",
+      "source": "https://wu57908032.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID wu57908032",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/v6_07_amon_raven_portrait.webp": {
+      "artist": "rednote 572907481",
+      "credit_basis": "watermark: Xiaohongshu ID 572907481",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/v6_08_amon_in_pointed_hat.webp": {
+      "artist": "阿御xxx (zhepohuashiyitiandouhuabuxiaqule)",
+      "source": "https://zhepohuashiyitiandouhuabuxiaqule.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID zhepohuashiyitiandouhuabuxiaqule",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/v6_11_ancient_sun_god_true_cre.webp": {
+      "artist": "好锅煮好饭_",
+      "credit_basis": "watermark: illust by Weibo 好锅煮好饭_",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/vol6_1153_giant_path_alt.webp": {
+      "artist": "云河小镇 (cloudriver1998)",
+      "credit_basis": "watermark: cloudriver1998.lofter.com",
+      "source": "https://cloudriver1998.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_6/Miscellaneous/vol6_1266_lightseeker_fan_cover.webp": {
+      "kind": "fan",
+      "artist": "Silver Traveller",
+      "credit_basis": "curator caption: 'by Silver Traveller'"
+    },
+    "lotm/vol_6/Miscellaneous/vol6_amon_family_emblem.webp": {
+      "no_characters": [
+        "amon"
+      ]
+    },
+    "lotm/vol_7/1272_at_this_moment_leonard_wi.webp": {
+      "artist": "biezhifeng",
+      "source": "https://biezhifeng.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
+      "kind": "fan"
+    },
+    "lotm/vol_7/1276_in_the_square_of_the_city.webp": {
+      "artist": "cloudddddddd",
+      "source": "https://cloudddddddd.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=18",
+      "kind": "fan"
+    },
+    "lotm/vol_7/1304_as_this_thought_flashed_t.webp": {
+      "artist": "osglia",
+      "source": "https://osglia.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=62",
+      "kind": "fan"
+    },
+    "lotm/vol_7/1307_when_roselle_heard_that_h.webp": {
+      "artist": "辰舒 (samuelphelps)",
+      "source": "https://samuelphelps.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID samuelphelps",
+      "kind": "fan"
+    },
+    "lotm/vol_7/1339_klein_wooden_door_wall.webp": {
+      "artist": "Nakkiel",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
+      "kind": "fan"
+    },
+    "lotm/vol_7/1344_adam_given_humanity.webp": {
+      "artist": "amerou",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "lotm/vol_7/Miscellaneous/v7_03_merlin_hermes_on_the_tra.webp": {
+      "artist": "_对酒当鸽_",
+      "credit_basis": "watermark: Weibo @_对酒当鸽_",
+      "kind": "fan"
+    },
+    "lotm/vol_7/Miscellaneous/v7_04_mr_door_looking_out_at_c.webp": {
+      "artist": "UN欧文 (owenun)",
+      "source": "https://owenun.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID owenun",
+      "kind": "fan"
+    },
+    "lotm/vol_7/Miscellaneous/v7_07_merlin_hermes_waving_his.webp": {
+      "artist": "空雪夜星",
+      "credit_basis": "watermark: Weibo @空雪夜星",
+      "kind": "fan"
+    },
+    "lotm/vol_7/Miscellaneous/v7_klein_top_hat_white_doves_summer.webp": {
+      "artist": "Noire",
+      "credit_basis": "watermark: ©Noire All rights reserved",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1360_azik_reading_letter.webp": {
+      "artist": "sinian87938",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=8",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1362_curly_haired_baboon.webp": {
+      "artist": "人工蜉蝣 (rengongfuyou)",
+      "source": "https://rengongfuyou.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID rengongfuyou",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1365_staff_of_stars_monst.webp": {
+      "artist": "jiqisnow",
+      "source": "https://jiqisnow.lofter.com/",
+      "credit_basis": "watermark: jiqisnow.lofter.com",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1373_at_that_moment_his_eyes_w.webp": {
+      "artist": "zhaomaohuabing",
+      "source": "https://zhaomaohuabing.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1385_klein_raised_his_head_to.webp": {
+      "artist": "Valyne_",
+      "source": "https://x.com/valyne_",
+      "credit_basis": "signature: @valyne_ (X, listed in license.md)",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1386_amon_monocle_shatters.webp": {
+      "artist": "泫其华",
+      "credit_basis": "watermark: Weibo @泫其华",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1386_in_amon_s_eyes_that_were.webp": {
+      "artist": "kongzheng504",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1389_yes_mr_fool_derrick.webp": {
+      "artist": "yinyoushirenmaotouying",
+      "source": "https://yinyoushirenmaotouying.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1393_audrey_and_susie_leave.webp": {
+      "artist": "kuidaidai",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
+      "kind": "fan"
+    },
+    "lotm/vol_8/1393_oh_why_are_you_crying_we.webp": {
+      "artist": "Heimeng13",
+      "source": "https://heimeng13.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_01_klein_reading_a_newspape.webp": {
+      "artist": "叶见春和",
+      "credit_basis": "watermark: Weibo @叶见春和",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_02_amon_falling_through_the.webp": {
+      "artist": "但有些東西揮之不去",
+      "credit_basis": "watermark: Weibo @但有些東西揮之不去",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_03_adam_medici_golden_ruins.webp": {
+      "artist": "叉枉",
+      "credit_basis": "watermark: Weibo @叉枉",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_04_evernight_goddess_klein.webp": {
+      "artist": "我头上有犄角 (zastz)",
+      "credit_basis": "watermark: zastz.lofter.com",
+      "source": "https://zastz.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_06_amon_under_the_crimson_m.webp": {
+      "artist": "gaural",
+      "credit_basis": "watermark: gaural.lofter.com",
+      "source": "https://gaural.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_07_all_amon_dinner_parasiti.webp": {
+      "artist": "meg greeny (meggreeny520)",
+      "source": "https://meggreeny520.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID meggreeny520",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_18_evernight_goddess_side_p.webp": {
+      "artist": "零玖w (wanwan252)",
+      "credit_basis": "watermark: LOFTER ID wanwan252",
+      "source": "https://wanwan252.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_23_dreamscape_figure.webp": {
+      "artist": "云河小镇 (cloudriver1998)",
+      "credit_basis": "watermark: LOFTER ID cloudriver1998",
+      "source": "https://cloudriver1998.lofter.com/",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_24_celestial_worthy_inverte.webp": {
+      "artist": "rednote 63816535570",
+      "credit_basis": "watermark: rednote ID 63816535570",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/v8_audrey_klein_cupcake_chibi.webp": {
+      "artist": "unilulu",
+      "source": "https://unilulu.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID unilulu",
+      "kind": "fan"
+    },
+    "lotm/vol_8/Miscellaneous/vol8_pathway_symbols_ed.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: China Literature logo and Weibo @诡秘之主官方微博",
+      "kind": "official"
+    },
+    "lotm/vol_8/Miscellaneous/vol8_pathway_symbols_lotm.webp": {
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: China Literature logo and Weibo @诡秘之主官方微博",
+      "kind": "official"
+    },
+    "misc/Amanises.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Amon.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Frank Lee.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Gehrman Sparrow.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Reinette Tinekerr.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Roselle Gustav.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/Salted Fish.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: collab mark and Weibo @诡秘之主官方微博"
+    },
+    "misc/Sharon.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/The Fool.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: Lord of the Mysteries logo"
+    },
+    "misc/gdrive_reddit_Volume_1_b2bc158d-5c17-45f4-bb49-c30c08453fe1.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: © YUEWEN and 阅文好物 mark"
+    },
+    "misc/gdrive_reddit_Volume_3_74091a9a-1494-4343-a7dd-2edcfdad51a4.webp": {
+      "artist": "嗳雪Ai-snow (aisnow432)",
+      "credit_basis": "watermark: Weibo @嗳雪Ai-snow, MAGICLEADERS CONCEPTDESIGN",
+      "source": "https://aisnow432.lofter.com/"
+    },
+    "misc/gdrive_reddit_Volume_4_Dwayne Dantès (Lord Of the Mysteries).webp": {
+      "artist": "流放元间 (exile403)",
+      "credit_basis": "watermark: exile403.lofter.com (partly covered)",
+      "source": "https://exile403.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/gdrive_reddit_Volume_4_Leonard (Lord of the Mysteries).webp": {
+      "artist": "_花椒鱼丸",
+      "credit_basis": "watermark: Weibo @_花椒鱼丸",
+      "kind": "fan"
+    },
+    "misc/gdrive_reddit_Volume_5_RDT_20250319_2021404897903577021537042.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: © YUEWEN and 阅文好物 mark"
+    },
+    "misc/gdrive_reddit_Volume_8_Klein Moretti.webp": {
+      "artist": "fandasiren",
+      "credit_basis": "watermark: fandasiren.lofter.com",
+      "source": "https://fandasiren.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/gdrive_reddit_general_(most_are_no_0a117e08-0fe3-47ef-8bdb-122f55d8f1eb.webp": {
+      "artist": "呐咔嘛啦Gsk (nkmrgsk)",
+      "source": "https://nkmrgsk.lofter.com/",
+      "credit_basis": "watermark: nkmrgsk.lofter.com",
+      "kind": "fan"
+    },
+    "misc/gdrive_reddit_general_(most_are_no_750455c9-eded-40e7-bd8f-b155930220ae.webp": {
+      "artist": "rentan煤球",
+      "credit_basis": "watermark: Weibo @rentan煤球",
+      "kind": "fan"
+    },
+    "misc/gdrive_reddit_general_(most_are_no_Lord Of The Mysteries_诡秘之主_➤ Artist_Cre_on pic (1).webp": {
+      "artist": "NianY (yn365tianmoyu)",
+      "credit_basis": "watermark: LOFTER ID yn365tianmoyu",
+      "source": "https://yn365tianmoyu.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/klein_moretti_nighthawk.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: ©2018 上海玄霆娱乐信息技术有限公司"
+    },
+    "misc/mega_epub_IMG-001.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-112.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-127.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-128.webp": {
+      "artist": "WENYU",
+      "credit_basis": "signature: WENYU · ARTWORK",
+      "kind": "fan"
+    },
+    "misc/mega_epub_IMG-151.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries animation (Tencent Video)",
+      "credit_basis": "watermark: Tencent Video logo and Weibo @诡秘之主动画官微"
+    },
+    "misc/mega_epub_IMG-153.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-155.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-173.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: © YUEWEN and 阅文好物 mark"
+    },
+    "misc/mega_epub_IMG-182.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: 起点读书 (Qidian) promo text"
+    },
+    "misc/mega_epub_IMG-195.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-197.webp": {
+      "artist": "rednote 5430856422",
+      "credit_basis": "watermark: rednote ID 5430856422",
+      "kind": "fan"
+    },
+    "misc/mega_epub_IMG-205.webp": {
+      "kind": "official",
+      "artist": "SMM Publishing (Thai edition)",
+      "credit_basis": "watermark: SMM Publishing logo, Thai edition credits"
+    },
+    "misc/mega_epub_IMG-213.webp": {
+      "artist": "白鸦糖人_sugarman (ciafer)",
+      "credit_basis": "watermark: ciafer.lofter.com",
+      "source": "https://ciafer.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/mega_epub_IMG-223.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: © YUEWEN and 阅文好物 mark"
+    },
+    "misc/mega_epub_IMG-238.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-239.webp": {
+      "kind": "official"
+    },
+    "misc/mega_epub_IMG-249.webp": {
+      "artist": "TIN",
+      "credit_basis": "watermark: @TIN (LOFTER)",
+      "kind": "fan"
+    },
+    "misc/mega_epub_IMG-275.webp": {
+      "kind": "official",
+      "artist": "SMM Publishing (Thai edition)",
+      "credit_basis": "watermark: SMM Publishing logo, Thai edition credits"
+    },
+    "misc/mega_epub_IMG-286.webp": {
+      "artist": "一个什么也发不出去的大寄院",
+      "credit_basis": "watermark: @一个什么也发不出去的大寄院 (LOFTER ID cut off in the image)",
+      "kind": "fan"
+    },
+    "misc/v1_19_dunn_smith_framed_card.webp": {
+      "kind": "official",
+      "artist": "Lord of the Mysteries official (China Literature)",
+      "credit_basis": "watermark: 阅文 collab mark and Lord of the Mysteries logo"
+    },
+    "misc/v1_22_audrey_seated_gentleman.webp": {
+      "artist": "十一月nomeatttttt (xinjinjumin782630960240)",
+      "credit_basis": "watermark: LOFTER ID xinjinjumin782630960240",
+      "source": "https://xinjinjumin782630960240.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/v5_03_trissy_and_serpents.webp": {
+      "artist": "CRAZY5ONE",
+      "credit_basis": "watermark: Weibo @CRAZY5ONE",
+      "kind": "fan"
+    },
+    "misc/v7_05_bethel_abraham_mr_door.webp": {
+      "artist": "荆羽尘星 (thornfeather)",
+      "credit_basis": "watermark: LOFTER ID thornfeather",
+      "source": "https://thornfeather.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/v7_19_earth_mother_lilith.webp": {
+      "artist": "明烛风西",
+      "credit_basis": "watermark: @明烛风西 (LOFTER)",
+      "kind": "fan"
+    },
+    "misc/v8_15_evernight_goddess.webp": {
+      "artist": "零玖w (wanwan252)",
+      "credit_basis": "watermark: 零玖w, LOFTER ID partly covered; full ID wanwan252 on another image by the same name",
+      "kind": "fan",
+      "source": "https://wanwan252.lofter.com/"
+    },
+    "misc/vol4_0837_cathedral_alt.webp": {
+      "artist": "nayannayan",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
+      "kind": "fan"
+    },
+    "misc/vol5_1117_rose_redemp_alt.webp": {
+      "artist": "renshengruxi310",
+      "source": "https://renshengruxi310.lofter.com/",
+      "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
+      "kind": "fan"
+    },
+    "misc/vol7_1353_blasphemer_key.webp": {
+      "artist": "七十一 (catuncle123)",
+      "source": "https://catuncle123.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID catuncle123",
+      "kind": "fan"
+    },
+    "misc/vol8_1363_audrey_tea_bw.webp": {
+      "artist": "xiangxiangzi77945",
+      "credit_basis": "watermark: LOFTER ID xiangxiangzi77945",
+      "source": "https://xiangxiangzi77945.lofter.com/",
+      "kind": "fan"
+    },
+    "misc/vol8_1394_ending_tribute.webp": {
+      "artist": "无心之雀 (m188758771131)",
+      "source": "https://m188758771131.lofter.com/",
+      "credit_basis": "watermark: LOFTER ID m188758771131",
+      "kind": "fan"
+    }
+  }
+}

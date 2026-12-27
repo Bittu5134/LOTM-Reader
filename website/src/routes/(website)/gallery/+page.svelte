@@ -1,219 +1,439 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { fade } from "svelte/transition";
+  import { replaceState } from "$app/navigation";
   import Icon from "$lib/icons/Icon.svelte";
   import Lightbox from "$lib/gallery/Lightbox.svelte";
-  import type { PageData } from "./$types";
+  import FacetGroup, { type FacetOption } from "$lib/gallery/FacetGroup.svelte";
+  import { clampRatio, justifyRows } from "$lib/gallery/justify";
+  import {
+    activeValues,
+    addClauses,
+    applyClauses,
+    clauseText,
+    clearField,
+    facetCounts,
+    pageNumbers,
+    pageWindow,
+    parseLegacyHash,
+    parseQuery,
+    serializeQuery,
+    sortEntries,
+    volDisplay,
+    volIdToKey,
+    volKey,
+    SORT_MODES,
+    type Clause,
+    type Entry,
+    type Field,
+    type SortMode,
+  } from "$lib/gallery/query";
   import {
     CATEGORY_LIST,
     CATEGORY_MAP,
+    KIND_LIST,
+    KIND_MAP,
+    tagLabel,
+    type ArtKind,
     type GalleryBookId,
     type GalleryCategory,
     type GalleryData,
     type GalleryItem,
   } from "$lib/gallery/types";
-
-  interface GalleryEntry extends GalleryItem {
-    volId: string;
-    volNumber: number;
-    volLabel: string;
-    volRoman: string;
-  }
+  import type { PageData } from "./$types";
 
   let { data }: { data: PageData } = $props();
   const galleryData = $derived(data.galleryData as GalleryData);
+
   const BOOK_IDS: GalleryBookId[] = ["lotm", "coi"];
   const ALL_UNLOCKED = 99;
-  const ALL_VOLUMES = "all";
+  const PAGE_SIZE = 48;
+  const SORT_LABELS: Record<SortMode, string> = {
+    volume: "Volume order",
+    artist: "Artist A–Z",
+    random: "Shuffle",
+  };
+  const FIELD_LABELS: Record<Field, string> = {
+    kind: "Source",
+    vol: "Volume",
+    cat: "Type",
+    char: "Character",
+    artist: "Artist",
+    tag: "Style",
+    word: "Text",
+  };
 
-  function spoilerStorageKey(bookId: GalleryBookId): string {
-    return `${bookId}GallerySpoilerLimit`;
-  }
+  // --- State ---
+  // The query string is the only filter state. Facets, chips and the search box all read and write it.
+  let bookId = $state<GalleryBookId>("lotm");
+  let query = $state("");
+  let draft = $state("");
+  let sortMode = $state<SortMode>("volume");
+  // Rows: whole images in justified rows that fill the width (Flickr, Google Photos).
+  // Grid: even cropped tiles (wallhaven, boorus).
+  let viewMode = $state<"rows" | "grid">("rows");
+  let rowsWidth = $state(0);
+  const ROW_GAP = 10;
+  let shuffleSeed = $state(1);
+  let page = $state(1);
+  let ready = $state(false);
+  let showFilters = $state(false);
+  let searchFocused = $state(false);
+  let highlighted = $state(-1);
+  let searchInput = $state<HTMLInputElement | null>(null);
+  let resultsTop = $state<HTMLElement | null>(null);
 
-  // --- Reactive State ---
-  let selectedBookId = $state<GalleryBookId>("lotm");
-  let selectedVolumeId = $state<string>(ALL_VOLUMES);
-  let selectedCategory = $state<GalleryCategory | "all">("all");
-  let searchQuery = $state("");
+  // Spoiler guard
+  let safeVolumeLimit = $state(1);
+  let readerChapter = $state(0);
+  let detectedFromHistory = $state(false);
+  let revealed = $state<Record<string, boolean>>({});
 
-  // Spoiler protection state
-  let safeVolumeLimit = $state<number>(1);
-  let readerChapter = $state<number>(0);
-  let detectedFromHistory = $state<boolean>(false);
-  let revealedItems = $state<Record<string, boolean>>({});
-
-  // Lightbox state
   let lightboxIndex = $state<number | null>(null);
-  let coverDialog: HTMLDialogElement | null = null;
-  let columnCount = $state<number>(4);
-  let showScrollTop = $state<boolean>(false);
 
-  // --- Derived Values ---
-  const activeBook = $derived(galleryData.books[selectedBookId]);
-  const volumes = $derived(activeBook.volumes);
-  const isAllVolumes = $derived(selectedVolumeId === ALL_VOLUMES);
+  // --- Derived ---
+  const book = $derived(galleryData.books[bookId]);
 
-  const allEntries = $derived.by<GalleryEntry[]>(() => {
-    const out: GalleryEntry[] = [];
-    for (const vol of volumes) {
-      for (const item of vol.items) {
-        out.push({
-          ...item,
-          volId: vol.id,
-          volNumber: vol.number,
-          volLabel: vol.label,
-          volRoman: vol.roman,
-        });
-      }
-    }
-    return out;
-  });
-
-  const totalIllustrations = $derived(allEntries.length);
-
-  const bookChapterRange = $derived.by<[number, number]>(() => {
-    let lo = Infinity;
-    let hi = 0;
-    for (const vol of volumes) {
-      if (vol.chapterRange[0] && vol.chapterRange[0] < lo)
-        lo = vol.chapterRange[0];
-      if (vol.chapterRange[1] && vol.chapterRange[1] > hi)
-        hi = vol.chapterRange[1];
-    }
-    return [lo === Infinity ? 1 : lo, hi || 1];
-  });
-
-  const activeVolumeIndex = $derived(
-    isAllVolumes ? -1 : volumes.findIndex((v) => v.id === selectedVolumeId),
-  );
-  const activeVolume = $derived(
-    !isAllVolumes && activeVolumeIndex >= 0 ? volumes[activeVolumeIndex] : null,
-  );
-  const prevVolume = $derived(
-    activeVolumeIndex > 0 ? volumes[activeVolumeIndex - 1] : null,
-  );
-  const nextVolume = $derived(
-    activeVolumeIndex >= 0 && activeVolumeIndex < volumes.length - 1
-      ? volumes[activeVolumeIndex + 1]
-      : null,
+  const entries = $derived.by<Entry[]>(() =>
+    book.volumes.flatMap((vol) =>
+      vol.items.map((item) => ({
+        ...item,
+        volId: vol.id,
+        volNumber: vol.number,
+        volLabel: vol.label,
+        volRoman: vol.roman,
+      })),
+    ),
   );
 
-  const scopedEntries = $derived(
-    isAllVolumes
-      ? allEntries
-      : activeVolume
-        ? allEntries.filter((e) => e.volId === activeVolume.id)
-        : allEntries,
-  );
+  const clauses = $derived(parseQuery(query));
 
-  const isVolumeLocked = $derived(
-    activeVolume !== null &&
-      activeVolume.items.length > 0 &&
-      safeVolumeLimit < ALL_UNLOCKED &&
-      activeVolume.number > safeVolumeLimit,
-  );
-
-  const lockedVolumeCountInAll = $derived(
-    safeVolumeLimit < ALL_UNLOCKED
-      ? allEntries.filter((e) => isEntryVolumeLocked(e) && !revealedItems[e.id])
-          .length
-      : 0,
-  );
-
-  const hasLockedVolumesInAll = $derived(lockedVolumeCountInAll > 0);
-
-  const categoryCounts = $derived.by(() => {
-    const counts: Record<string, number> = { all: scopedEntries.length };
-    for (const item of scopedEntries) {
-      counts[item.category] = (counts[item.category] ?? 0) + 1;
-    }
-    return counts;
-  });
-
-  const availableCategories = $derived(
-    CATEGORY_LIST.filter((cat) => (categoryCounts[cat.id] ?? 0) > 0),
-  );
-
-  const filteredItems = $derived.by(() => {
-    const q = searchQuery.trim().toLowerCase();
-    return scopedEntries.filter((item) => {
-      if (selectedCategory !== "all" && item.category !== selectedCategory) {
-        return false;
-      }
-      if (!q) return true;
-      return (
-        item.caption.toLowerCase().includes(q) ||
-        item.chapterTitle.toLowerCase().includes(q) ||
-        item.chapterSlug.toString().includes(q) ||
-        item.volLabel.toLowerCase().includes(q)
-      );
-    });
-  });
-
-  // Clamp only extreme outlier aspect ratios in the grid (full image shown in Lightbox)
-  const MIN_CARD_RATIO = 0.55;
-  const MAX_CARD_RATIO = 2.2;
-  const ESTIMATED_FOOTER_RATIO = 0.3;
-
-  function getCardAspectRatio(item: GalleryItem): number | null {
-    if (!item.width || !item.height) return null;
-    const raw = item.width / item.height;
-    return Math.min(MAX_CARD_RATIO, Math.max(MIN_CARD_RATIO, raw));
-  }
-
-  // Shortest-column-first masonry (Pinterest/Unsplash standard): fills width-first while keeping columns balanced
-  const masonryColumns = $derived.by(() => {
-    const count = Math.max(1, columnCount);
-    const cols: Array<Array<{ item: GalleryEntry; idx: number }>> = Array.from(
-      { length: count },
-      () => [],
+  // What is being typed filters live; Enter or Space turns it into a chip.
+  const liveClauses = $derived.by<Clause[]>(() => {
+    const typed = parseQuery(draft).filter(
+      (c) => !(c.field === "word" && c.value.endsWith(":")),
     );
-    const heights = new Array<number>(count).fill(0);
-
-    filteredItems.forEach((item, idx) => {
-      let targetCol = 0;
-      for (let c = 1; c < count; c++) {
-        if (heights[c] < heights[targetCol]) {
-          targetCol = c;
-        }
-      }
-      cols[targetCol].push({ item, idx });
-      const ratio = getCardAspectRatio(item) ?? 1;
-      heights[targetCol] += 1 / ratio + ESTIMATED_FOOTER_RATIO;
-    });
-    return cols;
+    return typed.length ? addClauses(clauses, typed) : clauses;
   });
 
-  // --- Helpers ---
-  function isEntryVolumeLocked(entry: GalleryEntry): boolean {
-    return safeVolumeLimit < ALL_UNLOCKED && entry.volNumber > safeVolumeLimit;
+  const matched = $derived(applyClauses(entries, liveClauses));
+  const ordered = $derived(sortEntries(matched, sortMode, shuffleSeed));
+  const win = $derived(pageWindow(ordered.length, page, PAGE_SIZE));
+  const pageItems = $derived(ordered.slice(win.start, win.end));
+  const pageList = $derived(pageNumbers(win.current, win.pages));
+  const rowTarget = $derived(rowsWidth < 640 ? 150 : rowsWidth < 1024 ? 200 : 240);
+  const rows = $derived(
+    viewMode === "rows" && rowsWidth > 0
+      ? justifyRows(
+          pageItems.map((e) => clampRatio(e.width, e.height)),
+          rowsWidth,
+          rowTarget,
+          ROW_GAP,
+        )
+      : [],
+  );
+  const hiddenCount = $derived(
+    safeVolumeLimit >= ALL_UNLOCKED ? 0 : matched.filter(isItemBlurred).length,
+  );
+  const filterCount = $derived(clauses.filter((c) => c.field !== "word").length);
+
+  // Totals across the whole book, for search suggestions
+  const totals = $derived.by(() => {
+    const kind = new Map<string, number>();
+    const cat = new Map<string, number>();
+    const vol = new Map<string, number>();
+    const tag = new Map<string, number>();
+    const char = new Map<string, number>();
+    const artist = new Map<string, number>();
+    const bump = (m: Map<string, number>, k: string) =>
+      k && m.set(k, (m.get(k) ?? 0) + 1);
+    for (const e of entries) {
+      bump(kind, e.kind);
+      bump(cat, e.category);
+      bump(vol, volKey(e));
+      bump(artist, e.artist);
+      for (const t of e.tags) bump(tag, t);
+      for (const c of e.characters) bump(char, c);
+    }
+    return { kind, cat, vol, tag, char, artist };
+  });
+
+  const hasArtists = $derived(totals.artist.size > 0);
+
+  // --- Facets: each count assumes every other filter stays as it is ---
+  function allCount(field: Field): number {
+    return applyClauses(entries, liveClauses, field).length;
   }
 
+  function byCount(a: FacetOption, b: FacetOption): number {
+    return b.count - a.count || a.label.localeCompare(b.label);
+  }
+
+  const kindOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "kind", (e) => [e.kind]);
+    return KIND_LIST.map((k) => ({
+      value: k.id,
+      label: k.label,
+      count: counts.get(k.id) ?? 0,
+    }));
+  });
+
+  const volOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "vol", (e) => [volKey(e)]);
+    return book.volumes.map((v) => {
+      const key = volIdToKey(v.id);
+      const locked = safeVolumeLimit < ALL_UNLOCKED && v.number > safeVolumeLimit;
+      return {
+        value: key,
+        // Volume titles past the spoiler limit stay hidden
+        label:
+          v.id === "bonus"
+            ? "Side stories"
+            : locked
+              ? v.label
+              : `${v.label} · ${v.title}`,
+        count: counts.get(key) ?? 0,
+        locked,
+      };
+    });
+  });
+
+  const catOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "cat", (e) => [e.category]);
+    return CATEGORY_LIST.map((c) => ({
+      value: c.id,
+      label: c.label,
+      icon: c.icon,
+      count: counts.get(c.id) ?? 0,
+    }));
+  });
+
+  const artistOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "artist", (e) => [e.artist]);
+    return [...counts.entries()]
+      .map(([name, count]) => ({ value: name, label: name, count }))
+      .sort(byCount);
+  });
+
+  const charName = (slug: string) => book.characters[slug] ?? tagLabel(slug);
+
+  const charOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "char", (e) => e.characters);
+    const pinned = clauses.filter((c) => c.field === "char").map((c) => c.value);
+    for (const t of pinned) if (!counts.has(t)) counts.set(t, 0);
+    return [...counts.entries()]
+      .map(([slug, count]) => ({ value: slug, label: charName(slug), count }))
+      .sort(byCount);
+  });
+
+  const tagOptions = $derived.by<FacetOption[]>(() => {
+    const counts = facetCounts(entries, liveClauses, "tag", (e) => e.tags);
+    const pinned = clauses.filter((c) => c.field === "tag").map((c) => c.value);
+    for (const t of pinned) if (!counts.has(t)) counts.set(t, 0);
+    return [...counts.entries()]
+      .map(([tag, count]) => ({ value: tag, label: tagLabel(tag), count }))
+      .sort(byCount);
+  });
+
+  // Artist values may be typed in any case; match them to the facet's spelling
+  const artistActive = $derived(
+    activeValues(clauses, "artist").map(
+      (v) =>
+        artistOptions.find((o) => o.value.toLowerCase() === v.toLowerCase())
+          ?.value ?? v,
+    ),
+  );
+
+  // --- Search suggestions ---
+  interface Suggestion {
+    clause: Clause;
+    label: string;
+    hint: string;
+    count: number;
+  }
+
+  const suggestions = $derived.by<Suggestion[]>(() => {
+    let text = draft.trim().toLowerCase();
+    if (!text) return [];
+    const neg = text.startsWith("-");
+    if (neg) text = text.slice(1);
+    text = text.replace(/"/g, "");
+    const colon = text.indexOf(":");
+    const field = colon > 0 ? text.slice(0, colon) : "";
+    const needle = (colon > 0 ? text.slice(colon + 1) : text)
+      .replace(/_/g, " ")
+      .trim();
+    const wants = (f: Field) => !field || field === f;
+    const hit = (...values: string[]) =>
+      !needle || values.some((s) => s.toLowerCase().includes(needle));
+
+    const out: Suggestion[] = [];
+    const push = (f: Field, value: string, label: string, count: number) => {
+      if (count > 0) {
+        out.push({ clause: { field: f, value, neg }, label, hint: FIELD_LABELS[f], count });
+      }
+    };
+
+    if (wants("kind")) {
+      for (const k of KIND_LIST) {
+        if (hit(k.id, k.label)) push("kind", k.id, k.label, totals.kind.get(k.id) ?? 0);
+      }
+    }
+    if (wants("cat")) {
+      for (const c of CATEGORY_LIST) {
+        if (hit(c.id, c.label)) push("cat", c.id, c.label, totals.cat.get(c.id) ?? 0);
+      }
+    }
+    if (wants("vol")) {
+      for (const v of book.volumes) {
+        const key = volIdToKey(v.id);
+        if (hit(key, v.label)) push("vol", key, v.label, totals.vol.get(key) ?? 0);
+      }
+    }
+    if (wants("artist")) {
+      for (const [name, n] of totals.artist) if (hit(name)) push("artist", name, name, n);
+    }
+    if (wants("char")) {
+      for (const [slug, n] of totals.char) {
+        if (hit(slug, charName(slug))) push("char", slug, charName(slug), n);
+      }
+    }
+    if (wants("tag")) {
+      for (const [tag, n] of totals.tag) if (hit(tagLabel(tag))) push("tag", tag, tagLabel(tag), n);
+    }
+
+    const starts = (s: Suggestion) =>
+      needle && s.label.toLowerCase().startsWith(needle) ? 1 : 0;
+    return out.sort((a, b) => starts(b) - starts(a) || b.count - a.count).slice(0, 8);
+  });
+
+  const suggestOpen = $derived(searchFocused && suggestions.length > 0);
+
+  // --- Query edits ---
+  function setClauses(next: Clause[]) {
+    query = serializeQuery(next);
+    page = 1;
+    lightboxIndex = null;
+  }
+
+  function toggleFacet(field: Field, value: string) {
+    const same = (c: Clause) =>
+      c.field === field && !c.neg && c.value.toLowerCase() === value.toLowerCase();
+    setClauses(
+      clauses.some(same)
+        ? clauses.filter((c) => !same(c))
+        : addClauses(clauses, [{ field, value, neg: false }]),
+    );
+  }
+
+  function toggleExclude(field: Field, value: string) {
+    const same = (c: Clause) => c.field === field && c.value === value;
+    const isOff = clauses.some((c) => same(c) && c.neg);
+    setClauses(
+      isOff
+        ? clauses.filter((c) => !(same(c) && c.neg))
+        : [...clauses.filter((c) => !same(c)), { field, value, neg: true }],
+    );
+  }
+
+  function addFilter(field: Field, value: string) {
+    setClauses(addClauses(clauses, [{ field, value, neg: false }]));
+  }
+
+  function removeClause(index: number) {
+    setClauses(clauses.filter((_, i) => i !== index));
+  }
+
+  function clearAll() {
+    draft = "";
+    setClauses([]);
+  }
+
+  function commitDraft() {
+    const incoming = parseQuery(draft);
+    draft = "";
+    highlighted = -1;
+    if (incoming.length) setClauses(addClauses(clauses, incoming));
+  }
+
+  function applySuggestion(s: Suggestion) {
+    draft = "";
+    highlighted = -1;
+    setClauses(addClauses(clauses, [s.clause]));
+    searchInput?.focus();
+  }
+
+  function quotesBalanced(s: string): boolean {
+    return (s.match(/"/g)?.length ?? 0) % 2 === 0;
+  }
+
+  function onSearchKey(e: KeyboardEvent) {
+    if (e.key === "ArrowDown" && suggestOpen) {
+      e.preventDefault();
+      highlighted = Math.min(suggestions.length - 1, highlighted + 1);
+    } else if (e.key === "ArrowUp" && suggestOpen) {
+      e.preventDefault();
+      highlighted = Math.max(-1, highlighted - 1);
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      const pick = suggestOpen ? suggestions[highlighted] : undefined;
+      if (pick) applySuggestion(pick);
+      else commitDraft();
+    } else if (e.key === " " && draft.trim() && quotesBalanced(draft)) {
+      e.preventDefault();
+      commitDraft();
+    } else if (e.key === "Backspace" && draft === "" && clauses.length > 0) {
+      // Pull the last chip back into the box so it can be edited
+      e.preventDefault();
+      const last = clauses[clauses.length - 1];
+      setClauses(clauses.slice(0, -1));
+      draft = clauseText(last);
+    } else if (e.key === "Escape") {
+      draft = "";
+      highlighted = -1;
+      searchInput?.blur();
+    }
+  }
+
+  function chipLabel(c: Clause): string {
+    switch (c.field) {
+      case "kind":
+        return KIND_MAP[c.value as ArtKind]?.label ?? c.value;
+      case "cat":
+        return CATEGORY_MAP[c.value as GalleryCategory]?.label ?? c.value;
+      case "vol":
+        return c.value === "extra" ? "Side stories" : c.value.toUpperCase();
+      case "tag":
+        return tagLabel(c.value);
+      case "char":
+        return charName(c.value);
+      default:
+        return c.value;
+    }
+  }
+
+  function goPage(p: number) {
+    page = p;
+    resultsTop?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // --- Spoiler guard ---
   function isItemBlurred(item: GalleryItem): boolean {
-    if (revealedItems[item.id]) return false;
-    const entry = item as GalleryEntry;
-    if (entry.volNumber !== undefined && isEntryVolumeLocked(entry))
-      return true;
-    if (isVolumeLocked) return true;
-    if (safeVolumeLimit < ALL_UNLOCKED && item.spoiler) {
-      return true;
-    }
-    // Misc with a chapter stay blurred until the reader reaches that chapter.
-    if (
-      item.misc &&
-      item.chapterSlug > readerChapter &&
-      safeVolumeLimit < ALL_UNLOCKED
-    ) {
-      return true;
-    }
-    return false;
+    if (revealed[item.id] || safeVolumeLimit >= ALL_UNLOCKED) return false;
+    const entry = item as Entry;
+    if (entry.volNumber !== undefined && entry.volNumber > safeVolumeLimit) return true;
+    if (item.spoiler) return true;
+    // Misc art tied to a chapter stays hidden until the reader gets there
+    return Boolean(item.misc && item.chapterSlug > readerChapter);
   }
 
-  function readReaderChapter(bookId: GalleryBookId): number {
-    if (typeof window === "undefined") return 0;
+  function spoilerStorageKey(id: GalleryBookId): string {
+    return `${id}GallerySpoilerLimit`;
+  }
+
+  function readReaderChapter(id: GalleryBookId): number {
     try {
       const parsed = JSON.parse(localStorage.getItem("lastRead") ?? "null");
-      if (parsed?.book === bookId) {
+      if (parsed?.book === id) {
         const ch = Number.parseInt(String(parsed.slug), 10);
         return Number.isNaN(ch) ? 0 : ch;
       }
@@ -223,1080 +443,684 @@
     return 0;
   }
 
-  function getItemVolumeLabel(item: GalleryItem): string {
-    return (item as GalleryEntry).volLabel ?? activeVolume?.label ?? "";
-  }
-
-  function isVolumeCoverVeiled(volNumber: number, itemCount: number): boolean {
-    return (
-      itemCount > 0 &&
-      safeVolumeLimit < ALL_UNLOCKED &&
-      volNumber > safeVolumeLimit
-    );
-  }
-
-  function updateHash(bookId: GalleryBookId, volId: string) {
-    if (typeof window === "undefined") return;
-    let hash = "";
-    if (bookId === "lotm") {
-      hash = volId === ALL_VOLUMES ? "" : `#${volId}`;
-    } else {
-      hash = volId === ALL_VOLUMES ? `#${bookId}` : `#${bookId}-${volId}`;
-    }
-    const nextUrl = hash
-      ? hash
-      : window.location.pathname + window.location.search;
-    window.history.replaceState(null, "", nextUrl);
-  }
-
-  function loadSpoilerLimitForBook(bookId: GalleryBookId) {
-    if (typeof window === "undefined") return;
+  function loadSpoilerLimit(id: GalleryBookId) {
     detectedFromHistory = false;
-    readerChapter = readReaderChapter(bookId);
-    const bookVols = galleryData.books[bookId].volumes;
-    const savedLimit = localStorage.getItem(spoilerStorageKey(bookId));
-    if (savedLimit !== null) {
-      const parsed = Number.parseInt(savedLimit, 10);
-      if (!Number.isNaN(parsed)) {
-        safeVolumeLimit = parsed;
-        return;
-      }
+    readerChapter = readReaderChapter(id);
+    const saved = Number.parseInt(localStorage.getItem(spoilerStorageKey(id)) ?? "", 10);
+    if (!Number.isNaN(saved)) {
+      safeVolumeLimit = saved;
+      return;
     }
     safeVolumeLimit = 1;
-    const lastReadRaw = localStorage.getItem("lastRead");
-    if (lastReadRaw) {
-      try {
-        const parsed = JSON.parse(lastReadRaw);
-        if (parsed?.book === bookId && parsed?.slug) {
-          const chNum = Number.parseInt(String(parsed.slug), 10);
-          if (!Number.isNaN(chNum) && chNum > 0) {
-            safeVolumeLimit = detectVolumeFromChapter(chNum, bookVols);
-            detectedFromHistory = true;
-          }
+    if (readerChapter > 0) {
+      for (const v of galleryData.books[id].volumes) {
+        const [lo, hi] = v.chapterRange;
+        if (lo && hi && readerChapter >= lo && readerChapter <= hi) {
+          safeVolumeLimit = v.number;
+          detectedFromHistory = true;
+          break;
         }
-      } catch {
-        // Ignore malformed history
       }
     }
   }
 
-  function selectBook(
-    bookId: GalleryBookId,
-    targetVolId: string = ALL_VOLUMES,
-  ) {
-    const bookVols = galleryData.books[bookId].volumes;
-    const nextVolId =
-      targetVolId === ALL_VOLUMES || bookVols.some((v) => v.id === targetVolId)
-        ? targetVolId
-        : ALL_VOLUMES;
-    selectedBookId = bookId;
-    selectedVolumeId = nextVolId;
-    selectedCategory = "all";
-    searchQuery = "";
-    lightboxIndex = null;
-    loadSpoilerLimitForBook(bookId);
-    updateHash(bookId, nextVolId);
-  }
-
-  function selectVolume(volId: string) {
-    selectedVolumeId = volId;
-    selectedCategory = "all";
-    searchQuery = "";
-    lightboxIndex = null;
-    updateHash(selectedBookId, volId);
-  }
-
-  function handleSpoilerLimitChange(value: number) {
+  function setSpoilerLimit(value: number) {
     safeVolumeLimit = value;
     detectedFromHistory = false;
-    if (typeof window !== "undefined") {
-      localStorage.setItem(spoilerStorageKey(selectedBookId), String(value));
-    }
+    localStorage.setItem(spoilerStorageKey(bookId), String(value));
   }
 
-  function handleCardClick(item: GalleryItem, index: number) {
+  function setBook(id: GalleryBookId) {
+    bookId = id;
+    page = 1;
+    lightboxIndex = null;
+    loadSpoilerLimit(id);
+  }
+
+  function openCard(item: Entry, index: number) {
     if (isItemBlurred(item)) {
-      revealedItems = { ...revealedItems, [item.id]: true };
+      revealed = { ...revealed, [item.id]: true };
       return;
     }
     lightboxIndex = index;
   }
 
-  function detectVolumeFromChapter(slug: number, bookVols = volumes): number {
-    for (const vol of bookVols) {
-      const [lo, hi] = vol.chapterRange;
-      if (lo && hi && slug >= lo && slug <= hi) {
-        return vol.number;
-      }
-    }
-    return 1;
+  /** Old links such as /gallery#vol3 or #coi-vol2 become ?book=coi&q=vol:2. */
+  function applyLegacyHash() {
+    const legacy = parseLegacyHash(window.location.hash);
+    if (!legacy) return;
+    if (legacy.book !== bookId) setBook(legacy.book);
+    if (legacy.vol) addFilter("vol", legacy.vol);
   }
 
-  function parseHash(
-    rawHash: string,
-  ): { bookId: GalleryBookId; volId: string } | null {
-    const hash = rawHash.replace(/^#/, "").toLowerCase();
-    if (!hash) return null;
-    if (hash === ALL_VOLUMES) return { bookId: "lotm", volId: ALL_VOLUMES };
-    if (hash === "lotm" || hash === "coi") {
-      return { bookId: hash, volId: ALL_VOLUMES };
-    }
-    for (const bookId of BOOK_IDS) {
-      const prefix = `${bookId}-`;
-      if (hash.startsWith(prefix)) {
-        const volId = hash.slice(prefix.length);
-        if (
-          volId === ALL_VOLUMES ||
-          galleryData.books[bookId].volumes.some((v) => v.id === volId)
-        ) {
-          return { bookId, volId };
-        }
-        return { bookId, volId: ALL_VOLUMES };
-      }
-    }
-    if (galleryData.books.lotm.volumes.some((v) => v.id === hash)) {
-      return { bookId: "lotm", volId: hash };
-    }
-    return null;
-  }
+  // Keep the URL shareable: ?book=coi&q=kind:fan+vol:3&sort=artist&page=2
+  $effect(() => {
+    if (!ready) return;
+    const params = new URLSearchParams();
+    if (bookId !== "lotm") params.set("book", bookId);
+    if (query) params.set("q", query);
+    if (sortMode !== "volume") params.set("sort", sortMode);
+    if (viewMode !== "rows") params.set("view", viewMode);
+    if (win.current > 1) params.set("page", String(win.current));
+    const qs = params.toString();
+    const next = `${window.location.pathname}${qs ? `?${qs}` : ""}`;
+    const now = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (next !== now) replaceState(next, {});
+  });
 
   onMount(() => {
-    // 1. Restore book & volume from URL hash if present (e.g. /gallery#vol3 or /gallery#coi-vol2)
-    const applyHash = () => {
-      const parsed = parseHash(window.location.hash);
-      if (!parsed) return;
-      if (parsed.bookId !== selectedBookId) {
-        selectedBookId = parsed.bookId;
-        selectedCategory = "all";
-        searchQuery = "";
-        lightboxIndex = null;
-        loadSpoilerLimitForBook(parsed.bookId);
-      }
-      selectedVolumeId = parsed.volId;
+    const params = new URLSearchParams(window.location.search);
+    const b = params.get("book");
+    if (b === "lotm" || b === "coi") bookId = b;
+    query = serializeQuery(parseQuery(params.get("q") ?? ""));
+    const s = params.get("sort");
+    if (s && (SORT_MODES as readonly string[]).includes(s)) sortMode = s as SortMode;
+    if (params.get("view") === "grid") viewMode = "grid";
+    const p = Number.parseInt(params.get("page") ?? "", 10);
+    if (p > 1) page = p;
+
+    loadSpoilerLimit(bookId);
+    applyLegacyHash();
+    ready = true;
+
+    // "/" focuses search, as on most image boards
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "/" || lightboxIndex !== null) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      e.preventDefault();
+      searchInput?.focus();
     };
 
-    const initialHash = parseHash(window.location.hash);
-    if (initialHash) {
-      applyHash();
-    } else {
-      loadSpoilerLimitForBook(selectedBookId);
-    }
-    window.addEventListener("hashchange", applyHash);
-
-    // 3. Keep masonry column count matched to responsive breakpoints (width-first order)
-    const mqXl = window.matchMedia("(min-width: 1280px)");
-    const mqLg = window.matchMedia("(min-width: 1024px)");
-    const mqSm = window.matchMedia("(min-width: 640px)");
-    const syncColumns = () => {
-      columnCount = mqXl.matches ? 4 : mqLg.matches ? 3 : mqSm.matches ? 2 : 1;
-    };
-    syncColumns();
-    mqXl.addEventListener("change", syncColumns);
-    mqLg.addEventListener("change", syncColumns);
-    mqSm.addEventListener("change", syncColumns);
-
-    const onScroll = () => {
-      showScrollTop = window.scrollY > 600;
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-
+    window.addEventListener("hashchange", applyLegacyHash);
+    window.addEventListener("keydown", onKey);
     return () => {
-      window.removeEventListener("hashchange", applyHash);
-      window.removeEventListener("scroll", onScroll);
-      mqXl.removeEventListener("change", syncColumns);
-      mqLg.removeEventListener("change", syncColumns);
-      mqSm.removeEventListener("change", syncColumns);
+      window.removeEventListener("hashchange", applyLegacyHash);
+      window.removeEventListener("keydown", onKey);
     };
   });
 </script>
 
 <svelte:head>
-  <title>Gallery — {activeBook.title} | LOTM-Reader</title>
+  <title>Gallery — {book.title} | LOTM-Reader</title>
   <meta
     name="description"
-    content="Browse official illustrations, scene artworks, character portraits, locations, artifacts, and Pathway Tarot cards from Lord of the Mysteries and Circle of Inevitability."
+    content="Search official and fan art for Lord of the Mysteries and Circle of Inevitability by source, volume, type, character, artist and tag."
   />
 </svelte:head>
 
-<main class="min-h-dvh pb-16">
-  <!-- Editorial Header -->
-  <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-5">
-    <div
-      class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 border-b border-white/10 pb-5"
+<main class="min-h-dvh pb-20">
+  <div class="mx-auto max-w-[96rem] px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+    <!-- Header: what this is, which book, how much to spoil -->
+    <header
+      class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between pb-5"
     >
-      <div class="space-y-2 max-w-2xl">
-        <div
-          class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-primary/90"
-        >
-          <Icon icon="mdi:star-four-points" class="size-3.5" />
-          <span class="tabular-nums">
-            {activeBook.title} · {totalIllustrations}
-            {totalIllustrations === 1 ? "Illustration" : "Illustrations"}
-          </span>
-        </div>
-        <h1
-          class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-primary drop-shadow-[0_0_10px_#c47f0a]"
-          style="font-family: 'EB Garamond', 'Alegreya', serif;"
-        >
+      <div>
+        <p class="text-xs font-mono uppercase tracking-[0.2em] text-primary/90">
+          Gallery
+        </p>
+        <h1 class="mt-1 text-3xl sm:text-4xl font-bold tracking-tight">
           Visual Archive
         </h1>
-        <p class="text-sm text-base-content/75 leading-relaxed">
-          Scene illustrations, character portraits, artworks, locations,
-          artifacts, and pathway cards — browse all volumes or filter by tome.
+        <p class="mt-1.5 max-w-xl text-sm text-base-content/80">
+          {entries.length} official and fan works for {book.title}. Search, or
+          narrow down with the filters.
         </p>
-        <div class="pt-1.5 flex flex-wrap items-center gap-2.5">
-          <div
-            class="bg-base-300/60 p-1 rounded-xl inline-flex items-center gap-1 border border-white/10 backdrop-blur-sm h-9"
-            role="tablist"
-            aria-label="Select book"
-          >
-            {#each BOOK_IDS as bookId}
-              {@const book = galleryData.books[bookId]}
-              {@const isSelected = selectedBookId === bookId}
-              <button
-                type="button"
-                role="tab"
-                aria-selected={isSelected}
-                onclick={() => selectBook(bookId)}
-                class="h-7 px-3 rounded-lg text-xs font-bold transition-all duration-200 inline-flex items-center gap-1.5 cursor-pointer {isSelected
-                  ? 'bg-primary text-primary-content shadow-sm'
-                  : 'hover:bg-white/5 text-base-content/70'}"
-              >
-                <Icon
-                  icon={bookId === "lotm"
-                    ? "game-icons:book-cover"
-                    : "game-icons:burning-book"}
-                  class="size-4"
-                />
-                {book.shortTitle}
-              </button>
-            {/each}
-          </div>
-
-          <a
-            href="/book/{selectedBookId}"
-            class="btn btn-sm h-9 px-3.5 rounded-xl btn-ghost border border-white/10 bg-base-300/40 hover:bg-base-300/70 gap-1.5 text-xs font-bold"
-            data-sveltekit-preload-data
-          >
-            <Icon
-              icon="material-symbols:menu-book-outline-rounded"
-              class="size-4"
-            />
-            Browse Chapters
-          </a>
-        </div>
       </div>
 
-      <!-- Spoiler Seal Control -->
-      <div
-        class="flex flex-col sm:flex-row sm:items-center gap-2.5 px-3 py-2.5 rounded-2xl bg-base-300/60 border border-white/10 backdrop-blur-md shrink-0"
-      >
+      <div class="flex flex-wrap items-center gap-2">
         <div
-          class="inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-wider text-base-content/70 px-1 whitespace-nowrap"
+          class="inline-flex h-9 items-center gap-1 rounded-lg border border-white/10 bg-base-200/70 p-1"
+          role="radiogroup"
+          aria-label="Book"
         >
-          <Icon
-            icon={safeVolumeLimit >= ALL_UNLOCKED
-              ? "material-symbols:visibility-outline-rounded"
-              : "material-symbols:shield-outline-rounded"}
-            class="size-4 {safeVolumeLimit >= ALL_UNLOCKED
-              ? 'text-success'
-              : 'text-primary'}"
-          />
-          <span>Spoiler Guard</span>
-        </div>
-
-        <select
-          class="select select-sm h-9 min-h-9 rounded-lg select-bordered bg-base-200/80 border-white/15 text-xs font-medium w-full sm:w-56"
-          aria-label="Spoiler-safe reading progress"
-          value={safeVolumeLimit}
-          onchange={(e) =>
-            handleSpoilerLimitChange(
-              Number.parseInt(e.currentTarget.value, 10),
-            )}
-        >
-          {#each volumes as vol}
-            <option value={vol.number}>
-              Safe up to {vol.label}: {vol.title}
-            </option>
-          {/each}
-          <option value={ALL_UNLOCKED}>Off (Show Everything)</option>
-        </select>
-      </div>
-    </div>
-
-    {#if detectedFromHistory}
-      <p
-        class="mt-2.5 text-xs text-base-content/55 flex items-center gap-1.5"
-        transition:fade={{ duration: 200 }}
-      >
-        <Icon
-          icon="material-symbols:auto-awesome-outline-rounded"
-          class="size-3.5 text-primary"
-        />
-        Spoiler guard synced to your reading progress (Volume {safeVolumeLimit}).
-      </p>
-    {/if}
-  </header>
-
-  <!-- Signature Element: Volume Tome Strip -->
-  <section
-    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6"
-    aria-label="Select Volume"
-  >
-    <div
-      class="flex gap-2.5 overflow-x-auto pb-2.5 pt-1 snap-x snap-mandatory custom-scrollbar"
-    >
-      <!-- All Volumes Card -->
-      <button
-        type="button"
-        onclick={() => selectVolume(ALL_VOLUMES)}
-        class="group relative snap-start shrink-0 w-[6.75rem] sm:w-[7.25rem] text-left rounded-xl overflow-hidden border transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary {isAllVolumes
-          ? 'border-primary ring-2 ring-primary/50 shadow-[0_0_20px_rgba(232,156,49,0.25)] -translate-y-0.5 bg-base-200/80'
-          : 'border-white/10 bg-base-300/50 hover:border-white/25 hover:-translate-y-0.5'}"
-        aria-pressed={isAllVolumes}
-      >
-        <div class="relative aspect-[2/3] w-full overflow-hidden bg-base-300">
-          {#if activeBook.cover}
-            <img
-              src={activeBook.cover}
-              alt=""
-              loading="lazy"
-              class="w-full h-full object-cover opacity-35 blur-[2px] scale-105 transition-all duration-300 group-hover:opacity-50"
-            />
-          {/if}
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20"
-          ></div>
-          <div class="absolute inset-0 flex items-center justify-center">
-            <Icon
-              icon="material-symbols:grid-view-outline-rounded"
-              class="size-8 {isAllVolumes
-                ? 'text-primary'
-                : 'text-white/60'} transition-colors"
-            />
-          </div>
-          <div
-            class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1"
-          >
-            <span
-              class="h-5 px-1.5 rounded-md inline-flex items-center text-[10px] font-mono font-bold tracking-wider uppercase backdrop-blur-md {isAllVolumes
-                ? 'bg-primary text-primary-content'
-                : 'bg-black/60 text-white/90 border border-white/10'}"
-            >
-              All
-            </span>
-            {#if hasLockedVolumesInAll}
-              <span
-                class="h-5 px-1.5 rounded-md inline-flex items-center gap-0.5 bg-error/85 text-error-content text-[10px] font-mono tabular-nums shadow-sm"
-                title="{lockedVolumeCountInAll} illustrations veiled by Spoiler Guard"
-              >
-                <Icon
-                  icon="material-symbols:visibility-off-outline-rounded"
-                  class="size-3"
-                />
-                {totalIllustrations}
-              </span>
-            {:else}
-              <span
-                class="h-5 px-1.5 rounded-md inline-flex items-center bg-black/60 text-[10px] font-mono tabular-nums text-white/80 backdrop-blur-md"
-              >
-                {totalIllustrations}
-              </span>
-            {/if}
-          </div>
-          <div class="absolute bottom-2 inset-x-2">
-            <p
-              class="text-[13px] font-bold leading-tight text-white truncate"
-              style="font-family: 'EB Garamond', 'Alegreya', serif;"
-            >
-              All Volumes
-            </p>
-            <p
-              class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate"
-            >
-              Ch. {bookChapterRange[0]}–{bookChapterRange[1]}
-            </p>
-          </div>
-        </div>
-      </button>
-
-      {#each volumes as vol (`${selectedBookId}-${vol.id}`)}
-        {@const isActive = !isAllVolumes && vol.id === activeVolume?.id}
-        {@const veiled = isVolumeCoverVeiled(vol.number, vol.items.length)}
-        {@const coverSrc = vol.cover || activeBook.cover || ""}
-        <button
-          type="button"
-          onclick={() => selectVolume(vol.id)}
-          class="group relative snap-start shrink-0 w-[6.75rem] sm:w-[7.25rem] text-left rounded-xl overflow-hidden border transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary {isActive
-            ? 'border-primary ring-2 ring-primary/50 shadow-[0_0_20px_rgba(232,156,49,0.25)] -translate-y-0.5 bg-base-200/80'
-            : 'border-white/10 bg-base-300/50 hover:border-white/25 hover:-translate-y-0.5'}"
-          aria-pressed={isActive}
-        >
-          <div class="relative aspect-[2/3] w-full overflow-hidden bg-base-300">
-            {#if veiled && vol.cover}
-              <!-- Veiled volume: never request its artwork -->
-              <div class="absolute inset-0 bg-base-300"></div>
-            {:else if vol.cover}
-              <img
-                src={vol.cover}
-                alt="{vol.label}: {vol.title}"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-            {:else if coverSrc}
-              <img
-                src={coverSrc}
-                alt=""
-                loading="lazy"
-                class="w-full h-full object-cover opacity-30 blur-[2px] scale-105 transition-all duration-300 group-hover:opacity-40"
-              />
-              <div class="absolute inset-0 flex items-center justify-center">
-                <span
-                  class="text-2xl font-bold text-primary/45 select-none"
-                  style="font-family: 'EB Garamond', 'Alegreya', serif;"
-                >
-                  {vol.roman}
-                </span>
-              </div>
-            {/if}
-
-            <!-- Dark gradient for legible caption -->
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"
-            ></div>
-
-            <!-- Top badges -->
-            <div
-              class="absolute top-1.5 inset-x-1.5 flex items-center justify-between gap-1"
-            >
-              <span
-                class="h-5 px-1.5 rounded-md inline-flex items-center text-[10px] font-mono font-bold tracking-wider uppercase backdrop-blur-md {isActive
-                  ? 'bg-primary text-primary-content'
-                  : 'bg-black/60 text-white/90 border border-white/10'}"
-              >
-                {vol.roman}
-              </span>
-
-              {#if veiled}
-                <span
-                  class="h-5 px-1.5 rounded-md inline-flex items-center bg-error/85 text-error-content shadow-sm"
-                  title="Beyond your spoiler-safe volume"
-                >
-                  <Icon
-                    icon="material-symbols:visibility-off-outline-rounded"
-                    class="size-3"
-                  />
-                </span>
-              {:else}
-                <span
-                  class="h-5 px-1.5 rounded-md inline-flex items-center bg-black/60 text-[10px] font-mono tabular-nums text-white/80 backdrop-blur-md"
-                >
-                  {vol.items.length}
-                </span>
-              {/if}
-            </div>
-
-            <!-- Bottom volume title -->
-            <div class="absolute bottom-2 inset-x-2">
-              <p
-                class="text-[13px] font-bold leading-tight text-white truncate"
-                style="font-family: 'EB Garamond', 'Alegreya', serif;"
-              >
-                {vol.title}
-              </p>
-              <p
-                class="text-[10px] font-mono tabular-nums text-white/65 mt-0.5 truncate"
-              >
-                {vol.chapterRange[0] === vol.chapterRange[1]
-                  ? `Ch. ${vol.chapterRange[0]}`
-                  : `Ch. ${vol.chapterRange[0]}–${vol.chapterRange[1]}`}
-              </p>
-            </div>
-          </div>
-        </button>
-      {/each}
-    </div>
-  </section>
-
-  <!-- Active Volume Header & Sticky Filter Controls -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div
-      class="rounded-2xl bg-base-200/55 border border-white/10 backdrop-blur-md p-4 mb-6"
-    >
-      <div
-        class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-3.5 border-b border-white/10"
-      >
-        <div class="flex items-center gap-3.5 min-w-0">
-          {#if activeVolume?.cover}
+          {#each BOOK_IDS as id (id)}
+            {@const on = bookId === id}
             <button
               type="button"
-              onclick={() => {
-                if (isVolumeLocked && activeVolume) {
-                  handleSpoilerLimitChange(activeVolume.number);
-                } else {
-                  coverDialog?.showModal();
-                }
-              }}
-              class="relative w-11 aspect-[2/3] rounded-lg overflow-hidden border border-white/15 shrink-0 group cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
-              title={isVolumeLocked
-                ? "Reveal volume cover"
-                : "View Volume Cover"}
-              aria-label={isVolumeLocked
-                ? `Reveal ${activeVolume.label} cover artwork`
-                : `Inspect ${activeVolume.label} cover artwork`}
+              role="radio"
+              aria-checked={on}
+              onclick={() => setBook(id)}
+              class="h-7 rounded-md px-3 text-xs font-bold transition-colors cursor-pointer {on
+                ? 'bg-primary text-primary-content'
+                : 'text-base-content/85 hover:bg-white/5'}"
             >
-              {#if isVolumeLocked}
-                <!-- Locked volume: never request its artwork -->
-                <div
-                  class="w-full h-full bg-base-300 flex items-center justify-center"
-                >
-                  <Icon
-                    icon="material-symbols:visibility-off-outline-rounded"
-                    class="size-4 text-primary"
-                  />
-                </div>
-              {:else}
-                <img
-                  src={activeVolume.cover}
-                  alt="{activeVolume.label} cover"
-                  loading="lazy"
-                  decoding="async"
-                  class="w-full h-full object-cover transition-transform duration-200 group-hover:scale-110"
-                />
-              {/if}
+              {galleryData.books[id].shortTitle}
             </button>
-          {:else if activeBook.cover}
-            <div
-              class="w-11 aspect-[2/3] rounded-lg overflow-hidden border border-white/10 shrink-0 opacity-80"
-            >
-              <img
-                src={activeBook.cover}
-                alt="{activeBook.title} cover"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover"
-              />
-            </div>
-          {/if}
-
-          <div class="min-w-0">
-            <div class="flex flex-wrap items-center gap-1.5">
-              <span
-                class="text-[11px] font-mono uppercase tracking-widest text-primary font-bold"
-              >
-                {activeVolume ? activeVolume.label : activeBook.shortTitle}
-              </span>
-              <span class="text-[11px] font-mono opacity-40">•</span>
-              <span class="text-[11px] font-mono tabular-nums opacity-65">
-                {#if activeVolume}
-                  {activeVolume.chapterRange[0] === activeVolume.chapterRange[1]
-                    ? `Chapter ${activeVolume.chapterRange[0]}`
-                    : `Chapters ${activeVolume.chapterRange[0]}–${activeVolume.chapterRange[1]}`}
-                {:else}
-                  Chapters {bookChapterRange[0]}–{bookChapterRange[1]}
-                {/if}
-              </span>
-            </div>
-            <h2
-              class="text-2xl font-bold text-base-content leading-tight truncate mt-0.5"
-              style="font-family: 'EB Garamond', 'Alegreya', serif;"
-            >
-              {activeVolume ? activeVolume.title : "All Volumes"}
-            </h2>
-          </div>
+          {/each}
         </div>
 
-        <!-- Search input -->
         <label
-          class="input input-sm h-9 min-h-9 rounded-lg input-bordered bg-base-300/60 border-white/10 flex items-center gap-2 w-full md:w-72 shrink-0"
+          class="flex h-9 items-center gap-2 rounded-lg border border-white/10 bg-base-200/70 pl-3 pr-1"
+          title={detectedFromHistory
+            ? "Set from your reading progress"
+            : "Art past this point stays hidden until you click it"}
         >
           <Icon
-            icon="material-symbols:search-rounded"
-            class="size-4 opacity-50 shrink-0"
+            icon="material-symbols:shield-outline-rounded"
+            class="size-4 text-primary/80"
           />
-          <input
-            type="search"
-            bind:value={searchQuery}
-            placeholder="Search caption or chapter..."
-            class="grow min-w-0 text-xs sm:text-sm"
-          />
+          <span
+            class="text-[11px] font-mono uppercase tracking-wider text-base-content/75"
+          >
+            Spoilers
+          </span>
+          <select
+            class="select select-ghost select-sm h-8 min-h-8 w-auto pl-1 text-xs font-medium"
+            value={safeVolumeLimit}
+            onchange={(e) => setSpoilerLimit(Number(e.currentTarget.value))}
+          >
+            {#each book.volumes as v (v.id)}
+              <option value={v.number}>
+                {v.id === "bonus" ? "Up to side stories" : `Up to Volume ${v.number}`}
+              </option>
+            {/each}
+            <option value={ALL_UNLOCKED}>Show everything</option>
+          </select>
         </label>
       </div>
+    </header>
 
-      <!-- Category filter pills -->
-      <div class="flex flex-wrap items-center gap-2 pt-3.5">
-        <button
-          type="button"
-          onclick={() => (selectedCategory = "all")}
-          class="btn btn-sm h-8 min-h-8 px-3 rounded-full gap-1.5 text-xs transition-all {selectedCategory ===
-          'all'
-            ? 'btn-primary shadow-sm'
-            : 'btn-ghost bg-base-300/50 border border-white/10 hover:bg-base-300'}"
-        >
-          <span>All</span>
-          <span
-            class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none"
-          >
-            {categoryCounts.all ?? 0}
-          </span>
-        </button>
-
-        {#each availableCategories as cat}
-          <button
-            type="button"
-            onclick={() => (selectedCategory = cat.id)}
-            class="btn btn-sm h-8 min-h-8 px-3 rounded-full gap-1.5 text-xs transition-all {selectedCategory ===
-            cat.id
-              ? 'btn-primary shadow-sm'
-              : 'btn-ghost bg-base-300/50 border border-white/10 hover:bg-base-300'}"
-          >
-            <Icon icon={cat.icon} class="size-4" />
-            <span>{cat.label}</span>
-            <span
-              class="badge badge-xs h-4 px-1.5 font-mono tabular-nums bg-black/25 border-none text-current leading-none"
-            >
-              {categoryCounts[cat.id] ?? 0}
-            </span>
-          </button>
-        {/each}
-      </div>
-    </div>
-
-    <!-- Volume-Level Spoiler Veil Banner -->
-    {#if isVolumeLocked && activeVolume}
+    <!-- Search: typed text and every active filter, as chips -->
+    <div class="relative">
       <div
-        class="mb-6 p-4 rounded-2xl bg-error/10 border border-error/30 backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-4"
-        transition:fade={{ duration: 180 }}
-      >
-        <div class="flex items-start gap-3">
-          <div
-            class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center"
-          >
-            <Icon
-              icon="material-symbols:visibility-off-outline-rounded"
-              class="size-5"
-            />
-          </div>
-          <div>
-            <h3 class="font-bold text-sm sm:text-base text-base-content">
-              Spoiler Guard Active for {activeVolume.label}: {activeVolume.title}
-            </h3>
-            <p class="text-xs text-base-content/75 mt-0.5 leading-relaxed">
-              Currently set up to Volume {safeVolumeLimit}. Click any card to
-              peek, or unlock up to {activeVolume.label}.
-            </p>
-          </div>
-        </div>
-
-        <button
-          type="button"
-          onclick={() => handleSpoilerLimitChange(activeVolume.number)}
-          class="btn btn-sm h-9 px-3.5 rounded-lg btn-error btn-soft gap-1.5 text-xs font-bold shrink-0"
-        >
-          <Icon
-            icon="material-symbols:visibility-outline-rounded"
-            class="size-4"
-          />
-          Unlock {activeVolume.label}
-        </button>
-      </div>
-    {:else if isAllVolumes && hasLockedVolumesInAll}
-      <div
-        class="mb-6 p-4 rounded-2xl bg-error/10 border border-error/30 backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-4"
-        transition:fade={{ duration: 180 }}
-      >
-        <div class="flex items-start gap-3">
-          <div
-            class="size-9 rounded-lg bg-error/20 text-error shrink-0 inline-flex items-center justify-center"
-          >
-            <Icon
-              icon="material-symbols:visibility-off-outline-rounded"
-              class="size-5"
-            />
-          </div>
-          <div>
-            <h3 class="font-bold text-sm sm:text-base text-base-content">
-              Spoiler Guard Active
-            </h3>
-            <p class="text-xs text-base-content/75 mt-0.5 leading-relaxed">
-              Showing up to Volume {safeVolumeLimit} — {lockedVolumeCountInAll}
-              later {lockedVolumeCountInAll === 1
-                ? "illustration is"
-                : "illustrations are"}
-              blurred. Click any card to peek, or show everything.
-            </p>
-          </div>
-        </div>
-
-        <button
-          type="button"
-          onclick={() => handleSpoilerLimitChange(ALL_UNLOCKED)}
-          class="btn btn-sm h-9 px-3.5 rounded-lg btn-error btn-soft gap-1.5 text-xs font-bold shrink-0"
-        >
-          <Icon
-            icon="material-symbols:visibility-outline-rounded"
-            class="size-4"
-          />
-          Show Everything
-        </button>
-      </div>
-    {/if}
-
-    <!-- Masonry Gallery Grid (width-first / row-wise order) -->
-    {#if filteredItems.length > 0}
-      {#key `${selectedBookId}-${selectedVolumeId}-${selectedCategory}`}
-        <div
-          class="grid gap-4 items-start"
-          style="grid-template-columns: repeat({columnCount}, minmax(0, 1fr));"
-          in:fade={{ duration: 180 }}
-        >
-          {#each masonryColumns as col, colIdx (colIdx)}
-            <div class="flex flex-col gap-4 min-w-0">
-              {#each col as { item, idx } (item.id)}
-                {@const blurred = isItemBlurred(item)}
-                {@const catMeta = CATEGORY_MAP[item.category]}
-                {@const cardRatio = getCardAspectRatio(item)}
-                {@const isPortrait = Boolean(
-                  item.width && item.height && item.height > item.width,
-                )}
-                <article
-                  class="group relative rounded-xl overflow-hidden bg-base-200/65 border border-white/10 shadow-md hover:border-primary/45 hover:shadow-xl transition-all duration-200"
-                >
-                  <button
-                    type="button"
-                    onclick={() => handleCardClick(item, idx)}
-                    class="block w-full text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
-                    aria-label={blurred
-                      ? `Reveal spoiler illustration from ${item.volLabel}`
-                      : `View ${item.caption}`}
-                  >
-                    <div
-                      class="relative w-full overflow-hidden bg-base-300/70"
-                      style={cardRatio ? `aspect-ratio: ${cardRatio};` : ""}
-                    >
-                      {#if blurred}
-                        <!-- Spoiler: the artwork is never requested until revealed -->
-                        <div
-                          class="w-full {cardRatio
-                            ? 'absolute inset-0'
-                            : 'aspect-[4/5]'} bg-base-300/80"
-                          aria-hidden="true"
-                        ></div>
-                      {:else}
-                        <img
-                          src={item.src}
-                          alt={item.caption}
-                          width={item.width || undefined}
-                          height={item.height || undefined}
-                          loading="lazy"
-                          decoding="async"
-                          class="w-full h-full object-cover {isPortrait
-                            ? 'object-top'
-                            : 'object-center'} transition-all duration-300 group-hover:scale-[1.03]"
-                        />
-                      {/if}
-
-                      {#if blurred}
-                        <div
-                          class="absolute inset-0 flex flex-col items-center justify-center gap-1.5 p-3 text-center bg-black/35 backdrop-blur-xs"
-                        >
-                          <div
-                            class="size-9 rounded-full bg-base-300/80 border border-white/15 text-primary shadow-md inline-flex items-center justify-center"
-                          >
-                            <Icon
-                              icon="material-symbols:visibility-off-outline-rounded"
-                              class="size-4"
-                            />
-                          </div>
-                          <span
-                            class="text-[11px] font-mono uppercase tracking-wider font-bold text-white/90"
-                          >
-                            {item.spoiler
-                              ? "Lore Spoiler"
-                              : `${item.volLabel} Spoiler`}
-                          </span>
-                          <span class="text-[10px] text-white/65">
-                            Click to reveal
-                          </span>
-                        </div>
-                      {:else}
-                        <!-- Hover expand indicator -->
-                        <div
-                          class="absolute top-2 right-2 size-7 rounded-lg bg-black/60 text-white/90 opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-sm inline-flex items-center justify-center"
-                        >
-                          <Icon
-                            icon="material-symbols:open-in-full-rounded"
-                            class="size-4"
-                          />
-                        </div>
-                      {/if}
-                    </div>
-
-                    <!-- Card footer metadata -->
-                    <div class="p-3 space-y-1.5 bg-base-200/40">
-                      <div class="flex items-center justify-between gap-2">
-                        <div
-                          class="flex flex-wrap items-center gap-1.5 min-w-0"
-                        >
-                          <span
-                            class="badge badge-xs h-4 px-1.5 badge-soft {catMeta.badgeClass} gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
-                          >
-                            <Icon icon={catMeta.icon} class="size-3" />
-                            {catMeta.label}
-                          </span>
-                          {#if item.misc}
-                            <span
-                              class="badge badge-xs h-4 px-1.5 badge-soft badge-warning gap-1 font-mono uppercase tracking-wider text-[10px] leading-none"
-                              title="Misc artwork. Not canon."
-                            >
-                              Misc · non-canon
-                            </span>
-                          {/if}
-                        </div>
-
-                        <span
-                          class="text-[10px] font-mono tabular-nums opacity-60 shrink-0"
-                        >
-                          {#if isAllVolumes}
-                            V{item.volRoman}{item.chapterSlug > 0
-                              ? ` · Ch. ${item.chapterSlug}`
-                              : ""}
-                          {:else if item.chapterSlug > 0}
-                            Ch. {item.chapterSlug}
-                          {:else if item.misc}
-                            Unplaced
-                          {/if}
-                        </span>
-                      </div>
-
-                      <p
-                        class="text-[13px] font-medium leading-snug line-clamp-2 {blurred
-                          ? 'blur-xs select-none opacity-45'
-                          : 'text-base-content/90'}"
-                      >
-                        {blurred
-                          ? "Spoiler caption hidden until revealed"
-                          : item.caption}
-                      </p>
-                    </div>
-                  </button>
-                </article>
-              {/each}
-            </div>
-          {/each}
-        </div>
-      {/key}
-    {:else if scopedEntries.length === 0}
-      <div
-        class="flex flex-col items-center justify-center py-16 px-4 text-center rounded-2xl bg-base-200/40 border border-white/10"
+        class="flex min-h-12 flex-wrap items-center gap-1.5 rounded-xl border bg-base-200/80 px-3 py-2 backdrop-blur-md transition-colors {searchFocused
+          ? 'border-primary/60'
+          : 'border-white/12'}"
+        onclick={() => searchInput?.focus()}
+        role="presentation"
       >
         <Icon
-          icon="material-symbols:imagesmode-outline"
-          class="size-12 opacity-25 mb-3"
+          icon="material-symbols:search-rounded"
+          class="size-5 shrink-0 text-base-content/75"
         />
-        <p class="text-base font-bold opacity-80">
-          No illustrations yet for {activeBook.shortTitle}{activeVolume
-            ? ` — ${activeVolume.label}`
-            : ""}
-        </p>
-        <p class="text-xs sm:text-sm opacity-60 mt-1 max-w-md leading-relaxed">
-          {activeBook.title} currently doesn't have curated illustrations in the repository.
-          Images added to its chapters are indexed automatically during build.
-        </p>
-        <div class="flex flex-wrap justify-center gap-2.5 mt-5">
-          <a
-            href="/read/{selectedBookId}/webnovel/{activeVolume
-              ? activeVolume.chapterRange[0]
-              : bookChapterRange[0]}"
-            class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft gap-1.5 text-xs font-bold"
+        {#each clauses as c, i (`${clauseText(c)}-${i}`)}
+          <span
+            class="inline-flex max-w-full items-center gap-1 rounded-md py-0.5 pl-2 pr-0.5 text-xs {c.neg
+              ? 'bg-error/15 text-error'
+              : 'bg-primary/15 text-primary'}"
           >
-            <Icon
-              icon="material-symbols:menu-book-outline-rounded"
-              class="size-4"
-            />
-            Read {activeVolume ? activeVolume.label : activeBook.shortTitle}
-          </a>
-          {#if selectedBookId !== "lotm"}
+            {#if c.field !== "word"}
+              <span class="font-mono text-[11px] uppercase tracking-wider opacity-85">
+                {c.neg ? "not " : ""}{FIELD_LABELS[c.field]}
+              </span>
+            {:else if c.neg}
+              <span class="font-mono text-[11px] uppercase tracking-wider opacity-85">not</span>
+            {/if}
+            <span class="truncate font-semibold">{chipLabel(c)}</span>
             <button
               type="button"
-              class="btn btn-sm h-9 px-3.5 rounded-lg btn-ghost border border-white/15 text-xs font-bold"
-              onclick={() => selectBook("lotm")}
+              class="inline-flex size-5 items-center justify-center rounded hover:bg-black/20 cursor-pointer"
+              aria-label="Remove {FIELD_LABELS[c.field]} {chipLabel(c)}"
+              onclick={(e) => {
+                e.stopPropagation();
+                removeClause(i);
+              }}
             >
-              View LOTM Gallery
+              <Icon icon="material-symbols:close-rounded" class="size-3.5" />
             </button>
-          {/if}
-        </div>
-      </div>
-    {:else}
-      <div
-        class="flex flex-col items-center justify-center py-16 px-4 text-center rounded-2xl bg-base-200/40 border border-white/10"
-      >
-        <Icon icon="tabler:ghost" class="size-12 opacity-30 mb-3" />
-        <p class="text-base font-bold opacity-75">No matching illustrations</p>
-        <p class="text-xs sm:text-sm opacity-55 mt-1">
-          Try clearing your search or switching categories{activeVolume
-            ? ` in ${activeVolume.label}`
-            : ""}.
-        </p>
-        {#if searchQuery || selectedCategory !== "all"}
+          </span>
+        {/each}
+        <input
+          bind:this={searchInput}
+          bind:value={draft}
+          oninput={() => {
+            highlighted = -1;
+            page = 1;
+          }}
+          onkeydown={onSearchKey}
+          onfocus={() => (searchFocused = true)}
+          onblur={() => (searchFocused = false)}
+          type="text"
+          role="combobox"
+          aria-label="Search artwork"
+          aria-expanded={suggestOpen}
+          aria-controls="gallery-suggestions"
+          aria-autocomplete="list"
+          aria-activedescendant={highlighted >= 0 ? `suggestion-${highlighted}` : undefined}
+          autocomplete="off"
+          spellcheck="false"
+          placeholder={clauses.length ? "Add more…" : "Search art, tags, artists…"}
+          class="min-w-40 flex-1 bg-transparent py-1 text-sm outline-none placeholder:text-base-content/70"
+        />
+        {#if query || draft}
           <button
             type="button"
-            class="btn btn-sm h-9 px-3.5 rounded-lg btn-primary btn-soft mt-4 text-xs font-bold"
-            onclick={() => {
-              searchQuery = "";
-              selectedCategory = "all";
+            class="btn btn-ghost btn-xs h-7 rounded-md px-2 text-xs"
+            onclick={(e) => {
+              e.stopPropagation();
+              clearAll();
             }}
           >
-            Reset Filters
-          </button>
-        {/if}
-      </div>
-    {/if}
-
-    <!-- Volume Footer Navigation -->
-    {#if activeVolume && (prevVolume || nextVolume)}
-      <nav
-        class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3"
-        aria-label="Volume navigation"
-      >
-        {#if prevVolume}
-          <button
-            type="button"
-            onclick={() => {
-              selectVolume(prevVolume.id);
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }}
-            class="btn btn-outline border-white/15 hover:border-primary/50 h-auto min-h-14 py-2.5 px-4 rounded-xl w-full sm:w-auto justify-start gap-2.5"
-          >
-            <Icon
-              icon="material-symbols:arrow-back-rounded"
-              class="size-4 shrink-0"
-            />
-            <div class="text-left">
-              <div
-                class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1"
-              >
-                Previous
-              </div>
-              <div class="text-sm font-bold leading-tight">
-                {prevVolume.label}: {prevVolume.title}
-              </div>
-            </div>
+            Clear
           </button>
         {:else}
-          <div></div>
+          <kbd class="kbd kbd-xs hidden sm:inline-flex" title="Press / to search">/</kbd>
         {/if}
+      </div>
 
-        {#if nextVolume}
-          <button
-            type="button"
-            onclick={() => {
-              selectVolume(nextVolume.id);
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }}
-            class="btn btn-outline border-white/15 hover:border-primary/50 h-auto min-h-14 py-2.5 px-4 rounded-xl w-full sm:w-auto justify-end gap-2.5"
+      {#if suggestOpen}
+        <ul
+          id="gallery-suggestions"
+          role="listbox"
+          aria-label="Suggestions"
+          class="absolute inset-x-0 top-full z-30 mt-1.5 overflow-hidden rounded-xl border border-white/12 bg-base-200/95 py-1 shadow-2xl backdrop-blur-md"
+        >
+          {#each suggestions as s, i (`${s.clause.field}:${s.clause.value}`)}
+            <li id="suggestion-{i}" role="option" aria-selected={i === highlighted}>
+              <button
+                type="button"
+                tabindex="-1"
+                onmousedown={(e) => {
+                  e.preventDefault();
+                  applySuggestion(s);
+                }}
+                onmouseenter={() => (highlighted = i)}
+                class="flex w-full items-center justify-between gap-3 px-3 py-1.5 text-left text-sm cursor-pointer {i ===
+                highlighted
+                  ? 'bg-primary/15 text-primary'
+                  : 'text-base-content/80'}"
+              >
+                <span class="flex min-w-0 items-center gap-2">
+                  <span
+                    class="w-16 shrink-0 font-mono text-[11px] uppercase tracking-wider opacity-75"
+                  >
+                    {s.clause.neg ? "not " : ""}{s.hint}
+                  </span>
+                  <span class="truncate">{s.label}</span>
+                </span>
+                <span class="font-mono text-xs tabular-nums opacity-75">{s.count}</span>
+              </button>
+            </li>
+          {/each}
+          <li
+            class="border-t border-white/10 px-3 pb-1 pt-1.5 text-xs text-base-content/70"
+            role="presentation"
           >
-            <div class="text-right">
-              <div
-                class="text-[10px] font-mono uppercase opacity-55 leading-none mb-1"
+            ↑↓ to pick · Enter to add · or Enter with nothing picked to search
+            for “{draft.trim()}”
+          </li>
+        </ul>
+      {/if}
+    </div>
+
+    <p class="mt-2 px-1 text-xs leading-relaxed text-base-content/70">
+      Filters can be typed too:
+      <code class="text-base-content/80">kind:fan</code>
+      <code class="text-base-content/80">vol:3</code>
+      <code class="text-base-content/80">char:audrey_hall</code>
+      <code class="text-base-content/80">tag:non_canon</code>
+      <code class="text-base-content/80">artist:"name"</code>. Put
+      <code class="text-base-content/80">-</code> in front to exclude.
+    </p>
+
+    <div class="mt-6 grid gap-6 lg:grid-cols-[15rem_minmax(0,1fr)]">
+      <!-- Facets: the only place to browse by field -->
+      <aside class="{showFilters ? 'block' : 'hidden'} lg:block" aria-label="Filters">
+        <div
+          class="space-y-5 rounded-xl border border-white/10 bg-base-200/80 p-2.5 backdrop-blur-md lg:sticky lg:top-6 lg:max-h-[calc(100dvh-3rem)] lg:overflow-y-auto custom-scrollbar"
+        >
+          <FacetGroup
+            title="Source"
+            options={kindOptions}
+            active={activeValues(clauses, "kind")}
+            allLabel="All sources"
+            allCount={allCount("kind")}
+            onToggle={(v) => toggleFacet("kind", v)}
+            onClear={() => setClauses(clearField(clauses, "kind"))}
+          />
+          <FacetGroup
+            title="Tags"
+            multi
+            options={tagOptions}
+            active={activeValues(clauses, "tag")}
+            excluded={clauses.filter((c) => c.field === "tag" && c.neg).map((c) => c.value)}
+            onExclude={(v) => toggleExclude("tag", v)}
+            limit={15}
+            emptyText="No tags here"
+            onToggle={(v) => toggleFacet("tag", v)}
+            onClear={() => setClauses(clearField(clauses, "tag"))}
+          />
+          <FacetGroup
+            title="Volume"
+            options={volOptions}
+            active={activeValues(clauses, "vol")}
+            allLabel="All volumes"
+            allCount={allCount("vol")}
+            onToggle={(v) => toggleFacet("vol", v)}
+            onClear={() => setClauses(clearField(clauses, "vol"))}
+          />
+          <FacetGroup
+            title="Type"
+            options={catOptions}
+            active={activeValues(clauses, "cat")}
+            allLabel="All types"
+            allCount={allCount("cat")}
+            onToggle={(v) => toggleFacet("cat", v)}
+            onClear={() => setClauses(clearField(clauses, "cat"))}
+          />
+          <FacetGroup
+            title="Characters"
+            multi
+            options={charOptions}
+            active={activeValues(clauses, "char")}
+            excluded={clauses.filter((c) => c.field === "char" && c.neg).map((c) => c.value)}
+            onExclude={(v) => toggleExclude("char", v)}
+            limit={10}
+            emptyText="No characters tagged here"
+            onToggle={(v) => toggleFacet("char", v)}
+            onClear={() => setClauses(clearField(clauses, "char"))}
+          />
+          <FacetGroup
+            title="Artist"
+            options={artistOptions}
+            active={artistActive}
+            allLabel="Any artist"
+            allCount={allCount("artist")}
+            limit={8}
+            emptyText={hasArtists ? "No credited artists here" : "No artist credits added yet"}
+            onToggle={(v) => toggleFacet("artist", v)}
+            onClear={() => setClauses(clearField(clauses, "artist"))}
+          />
+        </div>
+      </aside>
+
+      <section bind:this={resultsTop} class="min-w-0 scroll-mt-6" aria-label="Results">
+        <!-- Toolbar: result count and sort -->
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+            <button
+              type="button"
+              class="btn btn-sm h-8 rounded-lg border border-white/12 bg-base-200/70 px-3 text-xs font-bold lg:hidden"
+              aria-expanded={showFilters}
+              onclick={() => (showFilters = !showFilters)}
+            >
+              <Icon icon="material-symbols:tune-rounded" class="size-4" />
+              Filters{filterCount ? ` (${filterCount})` : ""}
+            </button>
+            <span class="tabular-nums text-base-content/85">
+              {#if ordered.length > 0}
+                {win.start + 1}–{win.end} of {ordered.length}
+              {:else}
+                No results
+              {/if}
+            </span>
+            {#if hiddenCount > 0}
+              <span class="inline-flex items-center gap-1 text-xs text-base-content/75">
+                <Icon icon="material-symbols:visibility-off-outline-rounded" class="size-3.5" />
+                {hiddenCount} hidden by the spoiler limit
+              </span>
+            {/if}
+          </div>
+
+          <div class="flex items-center gap-2">
+            {#if sortMode === "random"}
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm h-8 rounded-lg px-2.5 text-xs"
+                onclick={() => {
+                  shuffleSeed += 1;
+                  page = 1;
+                }}
+              >
+                <Icon icon="material-symbols:shuffle-rounded" class="size-4" />
+                Reshuffle
+              </button>
+            {/if}
+            <div
+              class="inline-flex h-8 items-center gap-0.5 rounded-lg border border-white/12 bg-base-200/70 p-0.5"
+              role="radiogroup"
+              aria-label="Layout"
+            >
+              {#each [["rows", "Rows", "material-symbols:dashboard-rounded"], ["grid", "Grid", "material-symbols:grid-view-rounded"]] as [mode, label, icon] (mode)}
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={viewMode === mode}
+                  title="{label}: {mode === 'grid' ? 'even cropped tiles' : 'whole images in full rows'}"
+                  onclick={() => (viewMode = mode as "rows" | "grid")}
+                  class="inline-flex h-7 items-center gap-1.5 rounded-md px-2 text-xs font-medium cursor-pointer {viewMode ===
+                  mode
+                    ? 'bg-white/10 text-base-content'
+                    : 'text-base-content/75 hover:text-base-content'}"
+                >
+                  <Icon {icon} class="size-4" />
+                  <span class="hidden sm:inline">{label}</span>
+                </button>
+              {/each}
+            </div>
+            <label class="flex items-center gap-2 text-xs text-base-content/75">
+              Sort
+              <select
+                class="select select-sm h-8 min-h-8 w-auto rounded-lg border-white/12 bg-base-200/70 text-xs font-medium text-base-content"
+                value={sortMode}
+                onchange={(e) => {
+                  sortMode = e.currentTarget.value as SortMode;
+                  page = 1;
+                }}
+              >
+                {#each SORT_MODES as mode (mode)}
+                  <option value={mode}>{SORT_LABELS[mode]}</option>
+                {/each}
+              </select>
+            </label>
+          </div>
+        </div>
+
+        {#if entries.length === 0}
+          <div
+            class="flex flex-col items-center rounded-xl border border-white/10 bg-base-200/80 px-4 py-16 text-center"
+          >
+            <Icon icon="material-symbols:imagesmode-outline" class="mb-3 size-12 opacity-25" />
+            <p class="font-bold opacity-80">No art for {book.title} yet</p>
+            <p class="mt-1 max-w-md text-sm opacity-80">
+              Images added to its chapters show up here automatically.
+            </p>
+            {#if bookId !== "lotm"}
+              <button
+                type="button"
+                class="btn btn-primary btn-soft btn-sm mt-5 rounded-lg"
+                onclick={() => setBook("lotm")}
+              >
+                Browse Lord of the Mysteries
+              </button>
+            {/if}
+          </div>
+        {:else if ordered.length === 0}
+          <div
+            class="flex flex-col items-center rounded-xl border border-white/10 bg-base-200/80 px-4 py-16 text-center"
+          >
+            <Icon icon="tabler:ghost" class="mb-3 size-12 opacity-30" />
+            <p class="font-bold opacity-80">Nothing matches</p>
+            <p class="mt-1 text-sm opacity-80">
+              Remove a filter above, or start over.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary btn-soft btn-sm mt-5 rounded-lg"
+              onclick={clearAll}
+            >
+              Clear search
+            </button>
+          </div>
+        {:else}
+          {#snippet tile(item: Entry, i: number, shape: string)}
+            {@const blurred = isItemBlurred(item)}
+            {@const kind = item.kind !== "unsorted" ? KIND_MAP[item.kind] : null}
+            {@const portrait = item.height > item.width}
+                <button
+                  type="button"
+                  onclick={() => openCard(item, win.start + i)}
+                  aria-label={blurred
+                    ? `Reveal hidden ${item.volLabel} artwork`
+                    : `Open ${item.caption}`}
+                  class="group block h-full w-full overflow-hidden rounded-lg bg-base-200/80 text-left ring-1 ring-white/10 transition hover:ring-primary/50 focus-visible:outline-2 focus-visible:outline-primary cursor-pointer"
+                >
+                  <div class="relative overflow-hidden bg-base-300/80 {shape}">
+                    {#if blurred}
+                      <!-- The image is not requested until revealed -->
+                      <div
+                        class="absolute inset-0 flex flex-col items-center justify-center gap-1.5 p-3 text-center"
+                      >
+                        <Icon
+                          icon="material-symbols:visibility-off-outline-rounded"
+                          class="size-5 text-primary/80"
+                        />
+                        <span
+                          class="text-[11px] font-mono uppercase tracking-wider text-base-content/85"
+                        >
+                          {item.spoiler ? "Lore spoiler" : `${volDisplay(volKey(item))} spoiler`}
+                        </span>
+                        <span class="text-[11px] text-base-content/70">Click to reveal</span>
+                      </div>
+                    {:else}
+                      <img
+                        src={item.src}
+                        alt={item.caption}
+                        width={item.width || undefined}
+                        height={item.height || undefined}
+                        loading="lazy"
+                        decoding="async"
+                        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04] {portrait
+                          ? 'object-top'
+                          : 'object-center'}"
+                      />
+                    {/if}
+                    {#if kind}
+                      <span
+                        class="absolute left-1.5 top-1.5 inline-flex items-center gap-1 rounded-md bg-black/65 px-1.5 py-0.5 text-[11px] font-mono uppercase tracking-wider text-white/90 backdrop-blur-sm"
+                      >
+                        <span
+                          class="size-1.5 rounded-full {item.kind === 'official'
+                            ? 'bg-info'
+                            : 'bg-secondary'}"
+                        ></span>
+                        {kind.label}
+                      </span>
+                    {/if}
+                    {#if !blurred}
+                      <div
+                        class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-2.5 pb-2 pt-8 transition-opacity duration-200 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100"
+                      >
+                        <p class="truncate text-xs font-semibold text-white">{item.caption}</p>
+                        <p class="mt-0.5 truncate font-mono text-[11px] text-white/85">
+                          {item.artist || "Artist unknown"} · {volDisplay(volKey(item))}{item.chapterSlug > 0
+                            ? ` · Ch ${item.chapterSlug}`
+                            : ""}
+                        </p>
+                      </div>
+                    {/if}
+                  </div>
+                </button>
+          {/snippet}
+
+          {#if viewMode === "grid"}
+            <ul
+              class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6"
+            >
+              {#each pageItems as item, i (item.id)}
+                <li>{@render tile(item, i, "aspect-[4/5]")}</li>
+              {/each}
+            </ul>
+          {:else}
+            <!-- Justified rows: each row spans the full width; images keep their shape -->
+            <div bind:clientWidth={rowsWidth} class="flex flex-col" style="gap: {ROW_GAP}px;" role="list">
+              {#each rows as row (`${row.start}-${row.end}`)}
+                <div class="flex" style="gap: {ROW_GAP}px; height: {row.height}px;">
+                  {#each pageItems.slice(row.start, row.end) as item, k (item.id)}
+                    {@const ratio = clampRatio(item.width, item.height)}
+                    <div
+                      role="listitem"
+                      class="min-w-0"
+                      style={row.full
+                        ? `flex: ${ratio} 1 0px;`
+                        : `flex: none; width: ${ratio * row.height}px;`}
+                    >
+                      {@render tile(item, row.start + k, "h-full")}
+                    </div>
+                  {/each}
+                </div>
+              {/each}
+            </div>
+          {/if}
+
+          {#if win.pages > 1}
+            <nav class="mt-8 flex flex-wrap items-center justify-center gap-1" aria-label="Pages">
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm h-9 rounded-lg px-3"
+                disabled={win.current === 1}
+                onclick={() => goPage(win.current - 1)}
+              >
+                <Icon icon="material-symbols:chevron-left-rounded" class="size-4" />
+                Prev
+              </button>
+              {#each pageList as p, i (`${p}-${i}`)}
+                {#if p === "gap"}
+                  <span class="px-1.5 text-base-content/70" aria-hidden="true">…</span>
+                {:else}
+                  <button
+                    type="button"
+                    aria-current={p === win.current ? "page" : undefined}
+                    class="btn btn-sm h-9 min-w-9 rounded-lg px-2 tabular-nums {p === win.current
+                      ? 'btn-primary'
+                      : 'btn-ghost'}"
+                    onclick={() => goPage(p)}
+                  >
+                    {p}
+                  </button>
+                {/if}
+              {/each}
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm h-9 rounded-lg px-3"
+                disabled={win.current === win.pages}
+                onclick={() => goPage(win.current + 1)}
               >
                 Next
-              </div>
-              <div class="text-sm font-bold leading-tight">
-                {nextVolume.label}: {nextVolume.title}
-              </div>
-            </div>
-            <Icon
-              icon="material-symbols:arrow-forward-rounded"
-              class="size-4 shrink-0"
-            />
-          </button>
+                <Icon icon="material-symbols:chevron-right-rounded" class="size-4" />
+              </button>
+            </nav>
+          {/if}
         {/if}
-      </nav>
-    {/if}
+      </section>
+    </div>
 
-    <footer class="mt-8 text-center text-xs text-base-content/45">
-      Official artwork &amp; community-curated illustrations. See full artist
-      credits in
+    <footer class="mt-12 text-center text-xs leading-relaxed text-base-content/70">
+      Official artwork and community art. Artist credits are in
       <a
         href="https://github.com/Bittu5134/LOTM-Reader/blob/main/license.md"
         target="_blank"
         rel="noopener noreferrer"
-        class="link link-hover text-primary/80"
-      >
-        license.md
-      </a>.
+        class="link link-hover text-primary/80">license.md</a
+      >. Missing a credit, or want your work removed?
+      <a
+        href="https://github.com/Bittu5134/LOTM-Reader/issues"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="link link-hover text-primary/80">Open an issue</a
+      >.
     </footer>
-  </section>
+  </div>
 </main>
 
-<!-- Scroll-to-top helper for large archives -->
-{#if showScrollTop}
-  <button
-    type="button"
-    onclick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-    class="fixed bottom-5 right-5 z-40 btn btn-circle size-10 border border-white/15 bg-base-300/80 backdrop-blur-md hover:bg-base-300 shadow-lg"
-    aria-label="Scroll to top"
-    title="Scroll to top"
-    transition:fade={{ duration: 150 }}
-  >
-    <Icon icon="material-symbols:arrow-upward-rounded" class="size-5" />
-  </button>
-{/if}
-
-<!-- Full-screen Lightbox -->
 <Lightbox
-  bookId={selectedBookId}
-  items={filteredItems}
+  {bookId}
+  items={ordered}
   activeIndex={lightboxIndex}
-  volume={activeVolume}
-  getVolumeLabel={getItemVolumeLabel}
+  volume={null}
+  getVolumeLabel={(item) => (item as Entry).volLabel ?? ""}
   isBlurred={isItemBlurred}
   onReveal={(item) => {
-    revealedItems = { ...revealedItems, [item.id]: true };
+    revealed = { ...revealed, [item.id]: true };
   }}
+  onFilterTag={(tag) => addFilter("tag", tag)}
+  onFilterCharacter={(slug) => addFilter("char", slug)}
+  characterName={charName}
+  onFilterArtist={(artist) => addFilter("artist", artist)}
   onClose={() => (lightboxIndex = null)}
-  onNavigate={(nextIdx) => (lightboxIndex = nextIdx)}
+  onNavigate={(next) => (lightboxIndex = next)}
 />
-
-<!-- Volume Cover Modal -->
-<dialog
-  bind:this={coverDialog}
-  class="modal modal-middle"
-  aria-label={activeVolume
-    ? `${activeVolume.label}: ${activeVolume.title} cover`
-    : "Volume cover"}
->
-  <div
-    class="modal-box bg-transparent shadow-none max-w-lg p-0 overflow-visible flex flex-col items-center gap-3"
-  >
-    {#if activeVolume?.cover && !isVolumeLocked}
-      <form method="dialog" class="absolute -top-3 -right-3 z-10">
-        <button
-          class="btn btn-sm btn-circle bg-base-300/90 border border-white/15 hover:bg-base-300"
-          aria-label="Close cover preview"
-        >
-          <Icon icon="material-symbols:close-rounded" class="size-5" />
-        </button>
-      </form>
-      <img
-        src={activeVolume.cover}
-        alt="{activeVolume.label}: {activeVolume.title} cover"
-        loading="lazy"
-        decoding="async"
-        class="max-h-[82vh] w-auto rounded-2xl shadow-2xl border border-white/15"
-      />
-      <p class="text-sm font-semibold text-white/90">
-        {activeVolume.label}: {activeVolume.title}
-      </p>
-    {/if}
-  </div>
-  <form method="dialog" class="modal-backdrop bg-black/85 backdrop-blur-md">
-    <button>close</button>
-  </form>
-</dialog>
 
 <style>
   .custom-scrollbar {
