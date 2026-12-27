@@ -51,7 +51,7 @@ def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format)
     """
     out_lines = []
     in_gallery = False
-    md_img_rx = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)(?:\{([^}]*)\})?$")
+    md_img_rx = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)(?:\{([^}]*)\})?")
 
     for line in md_text.splitlines():
         s = line.strip()
@@ -62,28 +62,29 @@ def normalize_and_annotate_images(md_text, src_img_root, img_folder, img_format)
         if in_gallery and (s.startswith("# ") or s.startswith("## ")):
             in_gallery = False
 
-        m = md_img_rx.match(s)
-        if m:
-            alt, url, attrs = m.group(1), m.group(2), m.group(3) or ""
-            # Normalize accidental double slashes like vol_1//Miscellaneous/
-            url_norm = re.sub(r"/{2,}", "/", url)
-            if "../../../images" in url_norm:
-                rel_after = url_norm.split("../../../images/", 1)[-1]
-                src_abs = os.path.join(src_img_root, rel_after)
-                new_url = f"{img_folder}/{rel_after}"
-            else:
-                src_abs = ""
-                new_url = url_norm
-            new_url = re.sub(r"\.(jpe?g|png|webp)$", img_format, new_url, flags=re.IGNORECASE)
+        if md_img_rx.search(line):
+            def replace_md_image(m):
+                alt, url, attrs = m.group(1), m.group(2), m.group(3) or ""
+                url_norm = re.sub(r"/{2,}", "/", url)
+                if "../../../images" in url_norm:
+                    rel_after = url_norm.split("../../../images/", 1)[-1]
+                    src_abs = os.path.join(src_img_root, rel_after)
+                    new_url = f"{img_folder}/{rel_after}"
+                else:
+                    src_abs = ""
+                    new_url = url_norm
+                new_url = re.sub(r"\.(jpe?g|png|webp)$", img_format, new_url, flags=re.IGNORECASE)
 
-            classes = attrs.split()
-            if in_gallery and ".gallery-plate" not in classes:
-                classes.append(".gallery-plate")
-            if src_abs and is_cutout_image(src_abs) and ".plate-cutout" not in classes:
-                classes.append(".plate-cutout")
+                classes = (attrs or "").split()
+                if in_gallery and ".gallery-plate" not in classes:
+                    classes.append(".gallery-plate")
+                if src_abs and is_cutout_image(src_abs) and ".plate-cutout" not in classes:
+                    classes.append(".plate-cutout")
 
-            attr_str = f"{{{' '.join(classes)}}}" if classes else ""
-            out_lines.append(f"![{alt}]({new_url}){attr_str}")
+                attr_str = f"{{{' '.join(classes)}}}" if classes else ""
+                return f"![{alt}]({new_url}){attr_str}"
+
+            out_lines.append(md_img_rx.sub(replace_md_image, line))
             continue
 
         # Fallback for inline HTML <img src="..."> tags
