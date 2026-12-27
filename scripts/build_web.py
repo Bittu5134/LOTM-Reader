@@ -126,10 +126,17 @@ def process_html_images(html_content):
         # 4. Reconstruct Tag
         new_tag = re.sub(r'src=["\'].*?["\']', f'src="{new_src}"', full_tag)
 
+        # Chapter illustrations are below the fold for most readers, so defer them
+        # unless the source already sets a loading policy.
+        lazy_attrs = ""
+        if "loading=" not in new_tag:
+            lazy_attrs = ' loading="lazy" decoding="async"'
+        extra_attrs = f"{width_attr}{height_attr}{lazy_attrs}"
+
         if "/>" in new_tag:
-            new_tag = new_tag.replace("/>", f"{width_attr}{height_attr} />")
+            new_tag = new_tag.replace("/>", f"{extra_attrs} />")
         else:
-            new_tag = new_tag.replace(">", f"{width_attr}{height_attr}>")
+            new_tag = new_tag.replace(">", f"{extra_attrs}>")
 
         return new_tag
 
