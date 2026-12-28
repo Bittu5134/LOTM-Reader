@@ -104,7 +104,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1: Crimson (Scene 2)"
+        "title": "Chapter 1: Crimson (Scene 2)",
+        "artist": "unknown"
       },
       "id": "002"
     },
@@ -149,7 +150,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1: Crimson (Scene 1)"
+        "title": "Chapter 1: Crimson (Scene 1)",
+        "artist": "unknown"
       },
       "id": "003"
     },
@@ -194,7 +196,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 4: Divination"
+        "title": "Chapter 4: Divination",
+        "artist": "unknown"
       },
       "id": "004"
     },
@@ -280,7 +283,8 @@
           "the_fool"
         ],
         "kind": "unsorted",
-        "title": "Chapter 5: Ritual (Scene 2)"
+        "title": "Chapter 5: Ritual (Scene 2)",
+        "artist": "unknown"
       },
       "id": "006"
     },
@@ -609,7 +613,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Dunn Smith, Klein Moretti & Leonard Mitchell"
+        "title": "Dunn Smith, Klein Moretti & Leonard Mitchell",
+        "artist": "unknown"
       },
       "id": "012"
     },
@@ -716,7 +721,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Chapter 17: Special Operations Department"
+        "title": "Chapter 17: Special Operations Department",
+        "artist": "unknown"
       },
       "id": "014"
     },
@@ -862,7 +868,8 @@
           "old_neil"
         ],
         "kind": "unsorted",
-        "title": "Chapter 39: Interesting Trick"
+        "title": "Chapter 39: Interesting Trick",
+        "artist": "unknown"
       },
       "id": "017"
     },
@@ -948,7 +955,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 55: Revelation"
+        "title": "Chapter 55: Revelation",
+        "artist": "unknown"
       },
       "id": "019"
     },
@@ -1000,7 +1008,8 @@
           "zaratul"
         ],
         "kind": "unsorted",
-        "title": "Roselle Gustav & Zaratul"
+        "title": "Roselle Gustav & Zaratul",
+        "artist": "unknown"
       },
       "id": "020"
     },
@@ -1191,7 +1200,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "Chapter 137: City of Silver (Scene 2)"
+        "title": "Chapter 137: City of Silver (Scene 2)",
+        "artist": "unknown"
       },
       "id": "024"
     },
@@ -1244,7 +1254,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Chapter 154: Sharing \"Experience\""
+        "title": "Chapter 154: Sharing \"Experience\"",
+        "artist": "unknown"
       },
       "id": "025"
     },
@@ -1291,7 +1302,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 156: Melissa Who Takes the Long View"
+        "title": "Chapter 156: Melissa Who Takes the Long View",
+        "artist": "unknown"
       },
       "id": "026"
     },
@@ -1338,7 +1350,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 164: Miserable Wretches"
+        "title": "Chapter 164: Miserable Wretches",
+        "artist": "unknown"
       },
       "id": "027"
     },
@@ -1428,7 +1441,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 165: Epitaph"
+        "title": "Chapter 165: Epitaph",
+        "artist": "unknown"
       },
       "id": "029"
     },
@@ -1520,7 +1534,8 @@
           "sharron"
         ],
         "kind": "unsorted",
-        "title": "Madam Sharon"
+        "title": "Madam Sharon",
+        "artist": "unknown"
       },
       "id": "031"
     },
@@ -1722,7 +1737,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "035"
     },
@@ -1775,7 +1791,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "036"
     },
@@ -1825,7 +1842,8 @@
           "ince_zangwill"
         ],
         "kind": "unsorted",
-        "title": "Chapter 210: Story"
+        "title": "Chapter 210: Story",
+        "artist": "unknown"
       },
       "id": "037"
     },
@@ -1876,7 +1894,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 211: Funeral (Scene 1)"
+        "title": "Chapter 211: Funeral (Scene 1)",
+        "artist": "unknown"
       },
       "id": "038"
     },
@@ -2016,7 +2035,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0004"
+        "title": "0004",
+        "artist": "unknown"
       },
       "id": "041"
     },
@@ -2061,7 +2081,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 213: Another Look (Scene 2)"
+        "title": "Chapter 213: Another Look (Scene 2)",
+        "artist": "unknown"
       },
       "id": "042"
     },
@@ -2154,7 +2175,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 213: Another Look (Scene 1)"
+        "title": "Chapter 213: Another Look (Scene 1)",
+        "artist": "unknown"
       },
       "id": "044"
     },
@@ -2259,7 +2281,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 1)"
+        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 1)",
+        "artist": "unknown"
       },
       "id": "046"
     },
@@ -2305,7 +2328,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 2)"
+        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 2)",
+        "artist": "unknown"
       },
       "id": "047"
     },
@@ -2348,7 +2372,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 243: Catching the Adulterous Act"
+        "title": "Chapter 243: Catching the Adulterous Act",
+        "artist": "unknown"
       },
       "id": "048"
     },
@@ -2532,7 +2557,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 262: Dream"
+        "title": "Chapter 262: Dream",
+        "artist": "unknown"
       },
       "id": "052"
     },
@@ -2577,7 +2603,8 @@
           "mike_joseph"
         ],
         "kind": "unsorted",
-        "title": "Mike Joseph"
+        "title": "Mike Joseph",
+        "artist": "unknown"
       },
       "id": "053"
     },
@@ -2620,7 +2647,8 @@
           "monochrome"
         ],
         "kind": "unsorted",
-        "title": "Chapter 285: Midnight Clock Tower"
+        "title": "Chapter 285: Midnight Clock Tower",
+        "artist": "unknown"
       },
       "id": "054"
     },
@@ -2764,7 +2792,8 @@
           "lanevus"
         ],
         "kind": "unsorted",
-        "title": "Chapter 288: A Scene Filled with Symbolism (Scene 2)"
+        "title": "Chapter 288: A Scene Filled with Symbolism (Scene 2)",
+        "artist": "unknown"
       },
       "id": "057"
     },
@@ -2809,7 +2838,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 295: All Ingredients Gathered"
+        "title": "Chapter 295: All Ingredients Gathered",
+        "artist": "unknown"
       },
       "id": "058"
     },
@@ -2855,7 +2885,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 296: Magician (Scene 1)"
+        "title": "Chapter 296: Magician (Scene 1)",
+        "artist": "unknown"
       },
       "id": "059"
     },
@@ -2952,7 +2983,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 322: The Thrilling Night"
+        "title": "Chapter 322: The Thrilling Night",
+        "artist": "unknown"
       },
       "id": "061"
     },
@@ -3054,7 +3086,8 @@
           "sherlock_moriarty"
         ],
         "kind": "unsorted",
-        "title": "Old Kohler, Sherlock Moriarty & Mike Joseph"
+        "title": "Old Kohler, Sherlock Moriarty & Mike Joseph",
+        "artist": "unknown"
       },
       "id": "063"
     },
@@ -3220,7 +3253,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Chapter 364: Cathedral of Serenity"
+        "title": "Chapter 364: Cathedral of Serenity",
+        "artist": "unknown"
       },
       "id": "066"
     },
@@ -3318,7 +3352,8 @@
           "daisy"
         ],
         "kind": "unsorted",
-        "title": "Chapter 380: Curtain Call (Scene 1)"
+        "title": "Chapter 380: Curtain Call (Scene 1)",
+        "artist": "unknown"
       },
       "id": "068"
     },
@@ -3549,7 +3584,8 @@
           "tarot"
         ],
         "characters": [],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "073"
     },
@@ -3600,7 +3636,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "Xio Derecha"
+        "title": "Xio Derecha",
+        "artist": "unknown"
       },
       "id": "074"
     },
@@ -3643,7 +3680,8 @@
           "monochrome"
         ],
         "kind": "unsorted",
-        "title": "Chapter 465: Emlyn's Determination"
+        "title": "Chapter 465: Emlyn's Determination",
+        "artist": "unknown"
       },
       "id": "075"
     },
@@ -3733,7 +3771,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 473: Faceless"
+        "title": "Chapter 473: Faceless",
+        "artist": "unknown"
       },
       "id": "077"
     },
@@ -3779,7 +3818,8 @@
         ],
         "characters": [],
         "kind": "unsorted",
-        "title": "Chapter 475: Lady Despair"
+        "title": "Chapter 475: Lady Despair",
+        "artist": "unknown"
       },
       "id": "078"
     },
@@ -3875,7 +3915,8 @@
           "old_kohler"
         ],
         "kind": "unsorted",
-        "title": "Chapter 476: The Straw Men (Scene 2)"
+        "title": "Chapter 476: The Straw Men (Scene 2)",
+        "artist": "unknown"
       },
       "id": "080"
     },
@@ -3915,7 +3956,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 476: The Straw Men (Scene 3)"
+        "title": "Chapter 476: The Straw Men (Scene 3)",
+        "artist": "unknown"
       },
       "id": "081"
     },
@@ -3966,7 +4008,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 477: The Many Considerations of The Fool"
+        "title": "Chapter 477: The Many Considerations of The Fool",
+        "artist": "unknown"
       },
       "id": "082"
     },
@@ -4008,7 +4051,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0020"
+        "title": "0020",
+        "artist": "unknown"
       },
       "id": "083"
     },
@@ -4160,7 +4204,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 524: Meeting"
+        "title": "Chapter 524: Meeting",
+        "artist": "unknown"
       },
       "id": "086"
     },
@@ -4269,7 +4314,8 @@
           "kalvetua"
         ],
         "kind": "unsorted",
-        "title": "Sea God Kalvetua"
+        "title": "Sea God Kalvetua",
+        "artist": "unknown"
       },
       "id": "088"
     },
@@ -4319,7 +4365,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 542: Bayam Under Curfew"
+        "title": "Chapter 542: Bayam Under Curfew",
+        "artist": "unknown"
       },
       "id": "089"
     },
@@ -4364,7 +4411,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 544: Expert"
+        "title": "Chapter 544: Expert",
+        "artist": "unknown"
       },
       "id": "090"
     },
@@ -4409,7 +4457,8 @@
           "reinette_tinekerr"
         ],
         "kind": "unsorted",
-        "title": "Chapter 547: Priest"
+        "title": "Chapter 547: Priest",
+        "artist": "unknown"
       },
       "id": "091"
     },
@@ -4457,7 +4506,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 549: High Elf"
+        "title": "Chapter 549: High Elf",
+        "artist": "unknown"
       },
       "id": "092"
     },
@@ -4591,7 +4641,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 576: Vice Admiral Iceberg's Collector's Room"
+        "title": "Chapter 576: Vice Admiral Iceberg's Collector's Room",
+        "artist": "unknown"
       },
       "id": "095"
     },
@@ -4637,7 +4688,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 578: \"Abduction\""
+        "title": "Chapter 578: \"Abduction\"",
+        "artist": "unknown"
       },
       "id": "096"
     },
@@ -4685,7 +4737,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 588: Old Acquaintance"
+        "title": "Chapter 588: Old Acquaintance",
+        "artist": "unknown"
       },
       "id": "097"
     },
@@ -4736,7 +4789,8 @@
         "characters": [
           "edwina_edwards"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "098"
     },
@@ -4781,7 +4835,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 599: Dragon Might"
+        "title": "Chapter 599: Dragon Might",
+        "artist": "unknown"
       },
       "id": "099"
     },
@@ -4826,7 +4881,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 600: Clearing the Place"
+        "title": "Chapter 600: Clearing the Place",
+        "artist": "unknown"
       },
       "id": "100"
     },
@@ -4941,7 +4997,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "The Giant King's Court"
+        "title": "The Giant King's Court",
+        "artist": "unknown"
       },
       "id": "102"
     },
@@ -4986,7 +5043,8 @@
           "anderson_hood"
         ],
         "kind": "unsorted",
-        "title": "Chapter 653: Black-faced, Black-handed"
+        "title": "Chapter 653: Black-faced, Black-handed",
+        "artist": "unknown"
       },
       "id": "103"
     },
@@ -5026,7 +5084,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 656: Crazy Mutations"
+        "title": "Chapter 656: Crazy Mutations",
+        "artist": "unknown"
       },
       "id": "104"
     },
@@ -5128,7 +5187,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 663: False Alarm"
+        "title": "Chapter 663: False Alarm",
+        "artist": "unknown"
       },
       "id": "106"
     },
@@ -5311,7 +5371,8 @@
           "promo"
         ],
         "title": "Groselle's Travels",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "110"
     },
@@ -5365,7 +5426,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 697: Story's Progress"
+        "title": "Chapter 697: Story's Progress",
+        "artist": "unknown"
       },
       "id": "111"
     },
@@ -5414,7 +5476,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 701: Giants Never Retreat"
+        "title": "Chapter 701: Giants Never Retreat",
+        "artist": "unknown"
       },
       "id": "112"
     },
@@ -5508,7 +5571,8 @@
           "danitz"
         ],
         "kind": "unsorted",
-        "title": "Danitz"
+        "title": "Danitz",
+        "artist": "unknown"
       },
       "id": "114"
     },
@@ -5550,7 +5614,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0031"
+        "title": "0031",
+        "artist": "unknown"
       },
       "id": "115"
     },
@@ -5593,7 +5658,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 732: Destination (Scene 1)"
+        "title": "Chapter 732: Destination (Scene 1)",
+        "artist": "unknown"
       },
       "id": "116"
     },
@@ -5693,7 +5759,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 746: Same Night"
+        "title": "Chapter 746: Same Night",
+        "artist": "unknown"
       },
       "id": "118"
     },
@@ -5736,7 +5803,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 766: The Deities' Anchor"
+        "title": "Chapter 766: The Deities' Anchor",
+        "artist": "unknown"
       },
       "id": "119"
     },
@@ -5781,7 +5849,8 @@
           "hazel_macht"
         ],
         "kind": "unsorted",
-        "title": "Chapter 774: Clues"
+        "title": "Chapter 774: Clues",
+        "artist": "unknown"
       },
       "id": "120"
     },
@@ -5831,7 +5900,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 801: Plea"
+        "title": "Chapter 801: Plea",
+        "artist": "unknown"
       },
       "id": "121"
     },
@@ -5922,7 +5992,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 837: The Hangers"
+        "title": "Chapter 837: The Hangers",
+        "artist": "unknown"
       },
       "id": "123"
     },
@@ -6106,7 +6177,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 852: Straight to the Point (Scene 2)"
+        "title": "Chapter 852: Straight to the Point (Scene 2)",
+        "artist": "unknown"
       },
       "id": "127"
     },
@@ -6153,7 +6225,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 881: A Play"
+        "title": "Chapter 881: A Play",
+        "artist": "unknown"
       },
       "id": "128"
     },
@@ -6198,7 +6271,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "Chapter 914: The Calling Deep Inside the Mausoleum"
+        "title": "Chapter 914: The Calling Deep Inside the Mausoleum",
+        "artist": "unknown"
       },
       "id": "129"
     },
@@ -6284,7 +6358,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 929: True Soul Body"
+        "title": "Chapter 929: True Soul Body",
+        "artist": "unknown"
       },
       "id": "131"
     },
@@ -6329,7 +6404,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Chapter 942: Deity's Curse"
+        "title": "Chapter 942: Deity's Curse",
+        "artist": "unknown"
       },
       "id": "132"
     },
@@ -6474,7 +6550,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 945: The Story's Ending (Scene 2)"
+        "title": "Chapter 945: The Story's Ending (Scene 2)",
+        "artist": "unknown"
       },
       "id": "135"
     },
@@ -6562,7 +6639,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0044"
+        "title": "0044",
+        "artist": "unknown"
       },
       "id": "137"
     },
@@ -6610,7 +6688,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 946: A Bestowment Or A Curse (Scene 1)"
+        "title": "Chapter 946: A Bestowment Or A Curse (Scene 1)",
+        "artist": "unknown"
       },
       "id": "138"
     },
@@ -6655,7 +6734,8 @@
           "audrey_hall"
         ],
         "kind": "unsorted",
-        "title": "Chapter 948: Meaning of Existence"
+        "title": "Chapter 948: Meaning of Existence",
+        "artist": "unknown"
       },
       "id": "139"
     },
@@ -6754,7 +6834,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 958: Labeling"
+        "title": "Chapter 958: Labeling",
+        "artist": "unknown"
       },
       "id": "141"
     },
@@ -6847,7 +6928,8 @@
           "emlyn_white"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1002: Second Movement"
+        "title": "Chapter 1002: Second Movement",
+        "artist": "unknown"
       },
       "id": "143"
     },
@@ -6894,7 +6976,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1004: Third Movement"
+        "title": "Chapter 1004: Third Movement",
+        "artist": "unknown"
       },
       "id": "144"
     },
@@ -6987,7 +7070,8 @@
           "qonas_kilgor"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1006: Finale and Ending (Scene 1)"
+        "title": "Chapter 1006: Finale and Ending (Scene 1)",
+        "artist": "unknown"
       },
       "id": "146"
     },
@@ -7079,7 +7163,8 @@
           "susie"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1039: Hope"
+        "title": "Chapter 1039: Hope",
+        "artist": "unknown"
       },
       "id": "148"
     },
@@ -7128,7 +7213,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1063: The Lord's Left-Hand (Scene 1)"
+        "title": "Chapter 1063: The Lord's Left-Hand (Scene 1)",
+        "artist": "unknown"
       },
       "id": "149"
     },
@@ -7174,7 +7260,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1063: The Lord's Left-Hand (Scene 2)"
+        "title": "Chapter 1063: The Lord's Left-Hand (Scene 2)",
+        "artist": "unknown"
       },
       "id": "150"
     },
@@ -7222,7 +7309,8 @@
           "siatas"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1065: Cosmos Wanderer"
+        "title": "Chapter 1065: Cosmos Wanderer",
+        "artist": "unknown"
       },
       "id": "151"
     },
@@ -7268,7 +7356,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1066: Familiar Name"
+        "title": "Chapter 1066: Familiar Name",
+        "artist": "unknown"
       },
       "id": "152"
     },
@@ -7408,7 +7497,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1091: Asking Himself"
+        "title": "Chapter 1091: Asking Himself",
+        "artist": "unknown"
       },
       "id": "155"
     },
@@ -7455,7 +7545,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1093: The Angels of The Fool"
+        "title": "Chapter 1093: The Angels of The Fool",
+        "artist": "unknown"
       },
       "id": "156"
     },
@@ -7510,7 +7601,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1117: The Strongest Organization"
+        "title": "Chapter 1117: The Strongest Organization",
+        "artist": "unknown"
       },
       "id": "157"
     },
@@ -7603,7 +7695,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1148: Not Late (Scene 2)"
+        "title": "Chapter 1148: Not Late (Scene 2)",
+        "artist": "unknown"
       },
       "id": "159"
     },
@@ -7687,7 +7780,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0054"
+        "title": "0054",
+        "artist": "unknown"
       },
       "id": "161"
     },
@@ -7734,7 +7828,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1151: Deceit"
+        "title": "Chapter 1151: Deceit",
+        "artist": "unknown"
       },
       "id": "162"
     },
@@ -7780,7 +7875,8 @@
           "promo"
         ],
         "title": "The Land Forsaken by the Gods: Giant King's Court",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "163"
     },
@@ -7830,7 +7926,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1156: Thinking"
+        "title": "Chapter 1156: Thinking",
+        "artist": "unknown"
       },
       "id": "164"
     },
@@ -7972,7 +8069,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1165: The Grand Lineup"
+        "title": "Chapter 1165: The Grand Lineup",
+        "artist": "unknown"
       },
       "id": "167"
     },
@@ -8020,7 +8118,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1166: Its Name"
+        "title": "Chapter 1166: Its Name",
+        "artist": "unknown"
       },
       "id": "168"
     },
@@ -8113,7 +8212,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1179: Preparations Both Ways"
+        "title": "Chapter 1179: Preparations Both Ways",
+        "artist": "unknown"
       },
       "id": "170"
     },
@@ -8158,7 +8258,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1201: Professional"
+        "title": "Chapter 1201: Professional",
+        "artist": "unknown"
       },
       "id": "171"
     },
@@ -8249,7 +8350,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1217: The Five Mush and Two Rooms"
+        "title": "Chapter 1217: The Five Mush and Two Rooms",
+        "artist": "unknown"
       },
       "id": "173"
     },
@@ -8352,7 +8454,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1223: That Level (Scene 2)"
+        "title": "Chapter 1223: That Level (Scene 2)",
+        "artist": "unknown"
       },
       "id": "175"
     },
@@ -8397,7 +8500,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1227: Summoning Ritual"
+        "title": "Chapter 1227: Summoning Ritual",
+        "artist": "unknown"
       },
       "id": "176"
     },
@@ -8442,7 +8546,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1245: Help Available Even Without Summoning Help"
+        "title": "Chapter 1245: Help Available Even Without Summoning Help",
+        "artist": "unknown"
       },
       "id": "177"
     },
@@ -8582,7 +8687,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1252: Mr. Clown"
+        "title": "Chapter 1252: Mr. Clown",
+        "artist": "unknown"
       },
       "id": "180"
     },
@@ -8763,7 +8869,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1263: The Final Watch (Scene 1)"
+        "title": "Chapter 1263: The Final Watch (Scene 1)",
+        "artist": "unknown"
       },
       "id": "184"
     },
@@ -8810,7 +8917,8 @@
           "lovia"
         ],
         "kind": "unsorted",
-        "title": "Lovia (Scene 2)"
+        "title": "Lovia (Scene 2)",
+        "artist": "unknown"
       },
       "id": "185"
     },
@@ -8894,7 +9002,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0065"
+        "title": "0065",
+        "artist": "unknown"
       },
       "id": "187"
     },
@@ -8993,7 +9102,8 @@
           "earth_mother"
         ],
         "kind": "unsorted",
-        "title": "Lilith (Scene 2)"
+        "title": "Lilith (Scene 2)",
+        "artist": "unknown"
       },
       "id": "189"
     },
@@ -9085,7 +9195,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1266: Light (Scene 3)"
+        "title": "Chapter 1266: Light (Scene 3)",
+        "artist": "unknown"
       },
       "id": "191"
     },
@@ -9133,7 +9244,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1266: Light (Scene 4)"
+        "title": "Chapter 1266: Light (Scene 4)",
+        "artist": "unknown"
       },
       "id": "192"
     },
@@ -9182,7 +9294,8 @@
           "danitz"
         ],
         "kind": "unsorted",
-        "title": "Danitz"
+        "title": "Danitz",
+        "artist": "unknown"
       },
       "id": "193"
     },
@@ -9233,7 +9346,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1270: \"Visiting\""
+        "title": "Chapter 1270: \"Visiting\"",
+        "artist": "unknown"
       },
       "id": "194"
     },
@@ -9430,7 +9544,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1296: Amateur Astronomer"
+        "title": "Chapter 1296: Amateur Astronomer",
+        "artist": "unknown"
       },
       "id": "198"
     },
@@ -9477,7 +9592,8 @@
           "roselle_gustav"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1304: The Importance of Ideas (Scene 1)"
+        "title": "Chapter 1304: The Importance of Ideas (Scene 1)",
+        "artist": "unknown"
       },
       "id": "199"
     },
@@ -9618,7 +9734,8 @@
           "roselle_gustav"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1308: Goodbye"
+        "title": "Chapter 1308: Goodbye",
+        "artist": "unknown"
       },
       "id": "202"
     },
@@ -9670,7 +9787,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1310: Envoy"
+        "title": "Chapter 1310: Envoy",
+        "artist": "unknown"
       },
       "id": "203"
     },
@@ -9713,7 +9831,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1314: Miracles Are Only For A Moment"
+        "title": "Chapter 1314: Miracles Are Only For A Moment",
+        "artist": "unknown"
       },
       "id": "204"
     },
@@ -9753,7 +9872,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1326: Successful \"Mass\""
+        "title": "Chapter 1326: Successful \"Mass\"",
+        "artist": "unknown"
       },
       "id": "205"
     },
@@ -9800,7 +9920,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1335: \"I\""
+        "title": "Chapter 1335: \"I\"",
+        "artist": "unknown"
       },
       "id": "206"
     },
@@ -9845,7 +9966,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1336: Interaction"
+        "title": "Chapter 1336: Interaction",
+        "artist": "unknown"
       },
       "id": "207"
     },
@@ -9938,7 +10060,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1339: Behind the Door (Scene 2)"
+        "title": "Chapter 1339: Behind the Door (Scene 2)",
+        "artist": "unknown"
       },
       "id": "209"
     },
@@ -10032,7 +10155,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1344: Humanity (Scene 1)"
+        "title": "Chapter 1344: Humanity (Scene 1)",
+        "artist": "unknown"
       },
       "id": "211"
     },
@@ -10082,7 +10206,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1345: Meeting Again"
+        "title": "Chapter 1345: Meeting Again",
+        "artist": "unknown"
       },
       "id": "212"
     },
@@ -10122,7 +10247,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0073"
+        "title": "0073",
+        "artist": "unknown"
       },
       "id": "213"
     },
@@ -10167,7 +10293,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Bethel Abraham (Scene 1)"
+        "title": "Bethel Abraham (Scene 1)",
+        "artist": "unknown"
       },
       "id": "214"
     },
@@ -10212,7 +10339,8 @@
           "ouroboros"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1357: Meeting (Scene 1)"
+        "title": "Chapter 1357: Meeting (Scene 1)",
+        "artist": "unknown"
       },
       "id": "215"
     },
@@ -10259,7 +10387,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1357: Meeting (Scene 2)"
+        "title": "Chapter 1357: Meeting (Scene 2)",
+        "artist": "unknown"
       },
       "id": "216"
     },
@@ -10403,7 +10532,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Audrey Hall & Gehrman Sparrow"
+        "title": "Audrey Hall & Gehrman Sparrow",
+        "artist": "unknown"
       },
       "id": "219"
     },
@@ -10452,7 +10582,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1364: Proactive Klein"
+        "title": "Chapter 1364: Proactive Klein",
+        "artist": "unknown"
       },
       "id": "220"
     },
@@ -10595,7 +10726,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1375: Beginning the Accommodation"
+        "title": "Chapter 1375: Beginning the Accommodation",
+        "artist": "unknown"
       },
       "id": "223"
     },
@@ -10686,7 +10818,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1378: Change of Plans"
+        "title": "Chapter 1378: Change of Plans",
+        "artist": "unknown"
       },
       "id": "225"
     },
@@ -10731,7 +10864,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1380: A Miracle (Scene 1)"
+        "title": "Chapter 1380: A Miracle (Scene 1)",
+        "artist": "unknown"
       },
       "id": "226"
     },
@@ -10777,7 +10911,8 @@
           "the_fool"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1380: A Miracle (Scene 2)"
+        "title": "Chapter 1380: A Miracle (Scene 2)",
+        "artist": "unknown"
       },
       "id": "227"
     },
@@ -10828,7 +10963,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1383: Stipulated Rules"
+        "title": "Chapter 1383: Stipulated Rules",
+        "artist": "unknown"
       },
       "id": "228"
     },
@@ -10976,7 +11112,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1387: Method"
+        "title": "Chapter 1387: Method",
+        "artist": "unknown"
       },
       "id": "231"
     },
@@ -11022,7 +11159,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1388: A Sudden Gathering"
+        "title": "Chapter 1388: A Sudden Gathering",
+        "artist": "unknown"
       },
       "id": "232"
     },
@@ -11113,7 +11251,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1390: Questions and Answers (Scene 1)"
+        "title": "Chapter 1390: Questions and Answers (Scene 1)",
+        "artist": "unknown"
       },
       "id": "234"
     },
@@ -11165,7 +11304,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1390: Questions and Answers (Scene 2)"
+        "title": "Chapter 1390: Questions and Answers (Scene 2)",
+        "artist": "unknown"
       },
       "id": "235"
     },
@@ -11301,7 +11441,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0079"
+        "title": "0079",
+        "artist": "unknown"
       },
       "id": "238"
     },
@@ -11346,7 +11487,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "Azik Eggers (Scene 1)"
+        "title": "Azik Eggers (Scene 1)",
+        "artist": "unknown"
       },
       "id": "239"
     },
@@ -11389,7 +11531,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Chapter 1394: A New Journey (Scene 2)"
+        "title": "Chapter 1394: A New Journey (Scene 2)",
+        "artist": "unknown"
       },
       "id": "240"
     },
@@ -11434,7 +11577,8 @@
         "characters": [
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "241"
     },
@@ -11479,7 +11623,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Amon"
+        "title": "Amon",
+        "artist": "unknown"
       },
       "id": "242"
     },
@@ -11519,7 +11664,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0088"
+        "title": "0088",
+        "artist": "unknown"
       },
       "id": "243"
     },
@@ -11548,7 +11694,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "Cover"
+        "title": "Cover",
+        "artist": "unknown"
       },
       "id": "244"
     },
@@ -11588,7 +11735,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0001"
+        "title": "0001",
+        "artist": "unknown"
       },
       "id": "245"
     },
@@ -11628,7 +11776,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0002"
+        "title": "0002",
+        "artist": "unknown"
       },
       "id": "246"
     },
@@ -11670,7 +11819,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0100"
+        "title": "0100",
+        "artist": "unknown"
       },
       "id": "247"
     },
@@ -11715,7 +11865,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0003"
+        "title": "0003",
+        "artist": "unknown"
       },
       "id": "248"
     },
@@ -11758,7 +11909,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0019"
+        "title": "0019",
+        "artist": "unknown"
       },
       "id": "249"
     },
@@ -11801,7 +11953,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0030"
+        "title": "0030",
+        "artist": "unknown"
       },
       "id": "250"
     },
@@ -11844,7 +11997,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0043"
+        "title": "0043",
+        "artist": "unknown"
       },
       "id": "251"
     },
@@ -11887,7 +12041,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0053"
+        "title": "0053",
+        "artist": "unknown"
       },
       "id": "252"
     },
@@ -11930,7 +12085,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0064"
+        "title": "0064",
+        "artist": "unknown"
       },
       "id": "253"
     },
@@ -11973,7 +12129,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0072"
+        "title": "0072",
+        "artist": "unknown"
       },
       "id": "254"
     },
@@ -12016,7 +12173,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0078"
+        "title": "0078",
+        "artist": "unknown"
       },
       "id": "255"
     },
@@ -12059,7 +12217,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "0087"
+        "title": "0087",
+        "artist": "unknown"
       },
       "id": "256"
     },
@@ -12088,7 +12247,8 @@
           "cover"
         ],
         "kind": "unsorted",
-        "title": "Cover"
+        "title": "Cover",
+        "artist": "unknown"
       },
       "id": "257"
     },
@@ -12278,7 +12438,8 @@
       },
       "art": {
         "title": "Pathways Guide",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "259"
     },
@@ -12318,7 +12479,8 @@
       },
       "art": {
         "title": "Twilight Giant Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "260"
     },
@@ -12358,7 +12520,8 @@
       },
       "art": {
         "title": "Death Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "261"
     },
@@ -12398,7 +12561,8 @@
       },
       "art": {
         "title": "Darkness Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "262"
     },
@@ -12529,7 +12693,8 @@
       },
       "art": {
         "title": "Image Gallery",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "263"
     },
@@ -12763,7 +12928,8 @@
           "dunn_smith"
         ],
         "kind": "unsorted",
-        "title": "Chapter 209 — Light (Scene 4)"
+        "title": "Chapter 209 — Light (Scene 4)",
+        "artist": "unknown"
       },
       "id": "268"
     },
@@ -12808,7 +12974,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "A flip of a coin, an initiation to the world of the supernatural (Scene 5)"
+        "title": "A flip of a coin, an initiation to the world of the supernatural (Scene 5)",
+        "artist": "unknown"
       },
       "id": "269"
     },
@@ -12858,7 +13025,8 @@
           "roselle_gustav"
         ],
         "kind": "unsorted",
-        "title": "A smog silhouette of Roselle Gustav overlooking a city (Scene 6)"
+        "title": "A smog silhouette of Roselle Gustav overlooking a city (Scene 6)",
+        "artist": "unknown"
       },
       "id": "270"
     },
@@ -12910,7 +13078,8 @@
           "susie"
         ],
         "kind": "unsorted",
-        "title": "Audrey Hall and Susie"
+        "title": "Audrey Hall and Susie",
+        "artist": "unknown"
       },
       "id": "271"
     },
@@ -12964,7 +13133,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Clown Klein Moretti playing tricks for Melissa Moretti and Benson Moretti (Scene 7)"
+        "title": "Clown Klein Moretti playing tricks for Melissa Moretti and Benson Moretti (Scene 7)",
+        "artist": "unknown"
       },
       "id": "272"
     },
@@ -13014,7 +13184,8 @@
           "fors_wall"
         ],
         "kind": "unsorted",
-        "title": "Fors Wall writing a novel (Scene 8)"
+        "title": "Fors Wall writing a novel (Scene 8)",
+        "artist": "unknown"
       },
       "id": "273"
     },
@@ -13064,7 +13235,8 @@
           "george_augustus_iii"
         ],
         "kind": "unsorted",
-        "title": "George Augustus III on his throne (Scene 9)"
+        "title": "George Augustus III on his throne (Scene 9)",
+        "artist": "unknown"
       },
       "id": "274"
     },
@@ -13114,7 +13286,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Klein Moretti and the red prayer lights inside Sefirah (Scene 10)"
+        "title": "Klein Moretti and the red prayer lights inside Sefirah (Scene 10)",
+        "artist": "unknown"
       },
       "id": "275"
     },
@@ -13159,7 +13332,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Luck Enhancement Ritual (Scene 11)"
+        "title": "Luck Enhancement Ritual (Scene 11)",
+        "artist": "unknown"
       },
       "id": "276"
     },
@@ -13212,7 +13386,8 @@
           "rozanne"
         ],
         "kind": "unsorted",
-        "title": "Nighthawks"
+        "title": "Nighthawks",
+        "artist": "unknown"
       },
       "id": "277"
     },
@@ -13259,7 +13434,8 @@
           "dunn_smith"
         ],
         "kind": "unsorted",
-        "title": "Daly Simone and Dunn Smith at the Desk (Scene 15)"
+        "title": "Daly Simone and Dunn Smith at the Desk (Scene 15)",
+        "artist": "unknown"
       },
       "id": "278"
     },
@@ -13501,7 +13677,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "283"
     },
@@ -13555,7 +13732,8 @@
           "chibi",
           "sketch"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "284"
     },
@@ -13649,7 +13827,8 @@
           "the_fool"
         ],
         "kind": "unsorted",
-        "title": "Derrick Berg Praying to The Fool (Scene 19)"
+        "title": "Derrick Berg Praying to The Fool (Scene 19)",
+        "artist": "unknown"
       },
       "id": "286"
     },
@@ -13695,7 +13874,8 @@
         "characters": [
           "daly_simone"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "287"
     },
@@ -13785,7 +13965,8 @@
         "characters": [
           "daly_simone"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "289"
     },
@@ -13830,7 +14011,8 @@
           "dunn_smith"
         ],
         "kind": "unsorted",
-        "title": "Dunn Smith Reading in the Study (Scene 21)"
+        "title": "Dunn Smith Reading in the Study (Scene 21)",
+        "artist": "unknown"
       },
       "id": "290"
     },
@@ -13880,7 +14062,8 @@
           "selena_wood"
         ],
         "kind": "unsorted",
-        "title": "Klein, Dunn Smith & Leonard Mitchell in St. Selena's Cathedral"
+        "title": "Klein, Dunn Smith & Leonard Mitchell in St. Selena's Cathedral",
+        "artist": "unknown"
       },
       "id": "291"
     },
@@ -14084,7 +14267,8 @@
           "monochrome"
         ],
         "kind": "unsorted",
-        "title": "Ch 55 Alternate — Giant Stone Throne Covered in Maggots (B&W Engraving) (Scene 22)"
+        "title": "Ch 55 Alternate — Giant Stone Throne Covered in Maggots (B&W Engraving) (Scene 22)",
+        "artist": "unknown"
       },
       "id": "295"
     },
@@ -14233,7 +14417,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Ch 213 Alternate Scene — Clown Klein Giving Flowers to Melissa & Benson (depicted outside \"Backlund Park\") (Scene 25)"
+        "title": "Ch 213 Alternate Scene — Clown Klein Giving Flowers to Melissa & Benson (depicted outside \"Backlund Park\") (Scene 25)",
+        "artist": "unknown"
       },
       "id": "298"
     },
@@ -14287,7 +14472,8 @@
           "melissa_moretti"
         ],
         "kind": "unsorted",
-        "title": "Klein Watching Over Benson and Melissa at His Grave (Vol 1 Tribute) (Scene 14)"
+        "title": "Klein Watching Over Benson and Melissa at His Grave (Vol 1 Tribute) (Scene 14)",
+        "artist": "unknown"
       },
       "id": "299"
     },
@@ -14330,7 +14516,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Sealed Artifact 0-08 (Official Concept Art)"
+        "title": "Sealed Artifact 0-08 (Official Concept Art)",
+        "artist": "unknown"
       },
       "id": "300"
     },
@@ -14420,7 +14607,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Dream Charm (Official Concept Art)"
+        "title": "Dream Charm (Official Concept Art)",
+        "artist": "unknown"
       },
       "id": "302"
     },
@@ -14465,7 +14653,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Flaring Sun Charm (Official Concept Art)"
+        "title": "Flaring Sun Charm (Official Concept Art)",
+        "artist": "unknown"
       },
       "id": "303"
     },
@@ -14558,7 +14747,8 @@
           "promo"
         ],
         "title": "Divination Club · Yellow Crystal Room",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "305"
     },
@@ -14693,7 +14883,8 @@
       },
       "art": {
         "title": "Mother Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "308"
     },
@@ -14735,7 +14926,8 @@
       },
       "art": {
         "title": "Moon Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "309"
     },
@@ -14868,7 +15060,8 @@
       },
       "art": {
         "title": "Map of the Lord of Mysteries World",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "310"
     },
@@ -15247,7 +15440,8 @@
           "dorian_gray_abraham"
         ],
         "kind": "unsorted",
-        "title": "Dorian Gray Abraham ponders the murmuring curse of the Abraham Family (Scene 2)"
+        "title": "Dorian Gray Abraham ponders the murmuring curse of the Abraham Family (Scene 2)",
+        "artist": "unknown"
       },
       "id": "318"
     },
@@ -15299,7 +15493,8 @@
           "will_auceptin"
         ],
         "kind": "unsorted",
-        "title": "Ouroboros and Will Auceptin metaphysically surround the symbol of the Wheel of Fortune Pathway and its Sefirah, the Key of Light"
+        "title": "Ouroboros and Will Auceptin metaphysically surround the symbol of the Wheel of Fortune Pathway and its Sefirah, the Key of Light",
+        "artist": "unknown"
       },
       "id": "319"
     },
@@ -15443,7 +15638,8 @@
           "father_utravsky"
         ],
         "kind": "unsorted",
-        "title": "Father Utravsky & Emlyn White (Color)"
+        "title": "Father Utravsky & Emlyn White (Color)",
+        "artist": "unknown"
       },
       "id": "322"
     },
@@ -15534,7 +15730,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "Trissy and Shadow"
+        "title": "Trissy and Shadow",
+        "artist": "unknown"
       },
       "id": "324"
     },
@@ -15582,7 +15779,8 @@
         "characters": [
           "sharron"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "325"
     },
@@ -15773,7 +15971,8 @@
         "characters": [
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "329"
     },
@@ -15819,7 +16018,8 @@
         "characters": [
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "330"
     },
@@ -15866,7 +16066,8 @@
           "sherlock_moriarty"
         ],
         "kind": "unsorted",
-        "title": "Sherlock Moriarty & Demonesses"
+        "title": "Sherlock Moriarty & Demonesses",
+        "artist": "unknown"
       },
       "id": "331"
     },
@@ -15914,7 +16115,8 @@
           "klein_moretti",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "332"
     },
@@ -15962,7 +16164,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "333"
     },
@@ -16148,7 +16351,8 @@
           "concept_art"
         ],
         "title": "Hurricane Axe",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "337"
     },
@@ -16191,7 +16395,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Creeping Hunger (Official Concept Art)"
+        "title": "Creeping Hunger (Official Concept Art)",
+        "artist": "unknown"
       },
       "id": "338"
     },
@@ -16236,7 +16441,8 @@
           "concept_art"
         ],
         "title": "Scarlet Lunar Corona",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "339"
     },
@@ -16278,7 +16484,8 @@
       },
       "art": {
         "title": "Black Emperor Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "340"
     },
@@ -16320,7 +16527,8 @@
       },
       "art": {
         "title": "Justiciar Pathway Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "341"
     },
@@ -16365,7 +16573,8 @@
           "promo"
         ],
         "title": "Groselle's Travels",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "342"
     },
@@ -16600,7 +16809,8 @@
           "anderson_hood"
         ],
         "kind": "unsorted",
-        "title": "Anderson in search of treasures on an island out in the sea. (Scene 2)"
+        "title": "Anderson in search of treasures on an island out in the sea. (Scene 2)",
+        "artist": "unknown"
       },
       "id": "347"
     },
@@ -16652,7 +16862,8 @@
           "cattleya"
         ],
         "kind": "unsorted",
-        "title": "Bernadette Gustav hands a planetarium to Cattleya. (Scene 3)"
+        "title": "Bernadette Gustav hands a planetarium to Cattleya. (Scene 3)",
+        "artist": "unknown"
       },
       "id": "348"
     },
@@ -16704,7 +16915,8 @@
           "groselle"
         ],
         "kind": "unsorted",
-        "title": "Danitz with Cohinem chalice after returning from Groselle's Travels."
+        "title": "Danitz with Cohinem chalice after returning from Groselle's Travels.",
+        "artist": "unknown"
       },
       "id": "349"
     },
@@ -16756,7 +16968,8 @@
           "edwina_edwards"
         ],
         "kind": "unsorted",
-        "title": "Edwina Edwards and Danitz."
+        "title": "Edwina Edwards and Danitz.",
+        "artist": "unknown"
       },
       "id": "350"
     },
@@ -16807,7 +17020,8 @@
           "reinette_tinekerr"
         ],
         "kind": "unsorted",
-        "title": "Gehrman Sparrow, Mr. Azik and Reinette Tinekerr."
+        "title": "Gehrman Sparrow, Mr. Azik and Reinette Tinekerr.",
+        "artist": "unknown"
       },
       "id": "351"
     },
@@ -16859,7 +17073,8 @@
           "badheil",
           "omebella"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "352"
     },
@@ -16909,7 +17124,8 @@
           "leticia_dolera"
         ],
         "kind": "unsorted",
-        "title": "Leticia Dolera mesmerized by the Book of Calamity. (Scene 4)"
+        "title": "Leticia Dolera mesmerized by the Book of Calamity. (Scene 4)",
+        "artist": "unknown"
       },
       "id": "353"
     },
@@ -16959,7 +17175,8 @@
           "tracy"
         ],
         "kind": "unsorted",
-        "title": "Tracy sitting in her Captain's room on her ship, the Ailment."
+        "title": "Tracy sitting in her Captain's room on her ship, the Ailment.",
+        "artist": "unknown"
       },
       "id": "354"
     },
@@ -17006,7 +17223,8 @@
           "edwina_edwards"
         ],
         "kind": "unsorted",
-        "title": "Edwina Edwards & Cattleya Reading"
+        "title": "Edwina Edwards & Cattleya Reading",
+        "artist": "unknown"
       },
       "id": "355"
     },
@@ -17046,7 +17264,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Galleon Emerging from Open Book"
+        "title": "Galleon Emerging from Open Book",
+        "artist": "unknown"
       },
       "id": "356"
     },
@@ -17142,7 +17361,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "358"
     },
@@ -17191,7 +17411,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Gehrman Sparrow & Danitz Under the Light"
+        "title": "Gehrman Sparrow & Danitz Under the Light",
+        "artist": "unknown"
       },
       "id": "359"
     },
@@ -17238,7 +17459,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Gehrman Sparrow Stabbing Pirate (Scene 5)"
+        "title": "Gehrman Sparrow Stabbing Pirate (Scene 5)",
+        "artist": "unknown"
       },
       "id": "360"
     },
@@ -17286,7 +17508,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "361"
     },
@@ -17341,7 +17564,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Volume 3 Sea Cast Collage"
+        "title": "Volume 3 Sea Cast Collage",
+        "artist": "unknown"
       },
       "id": "362"
     },
@@ -17392,7 +17616,8 @@
           "fors_wall",
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "363"
     },
@@ -17438,7 +17663,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "364"
     },
@@ -17483,7 +17709,8 @@
           "fors_wall"
         ],
         "kind": "unsorted",
-        "title": "Fors Wall Raising Starlight"
+        "title": "Fors Wall Raising Starlight",
+        "artist": "unknown"
       },
       "id": "365"
     },
@@ -17529,7 +17756,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "366"
     },
@@ -17622,7 +17850,8 @@
           "fors_wall"
         ],
         "kind": "unsorted",
-        "title": "Fors Wall by the Mirror"
+        "title": "Fors Wall by the Mirror",
+        "artist": "unknown"
       },
       "id": "368"
     },
@@ -17906,7 +18135,8 @@
         "characters": [
           "cattleya"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "374"
     },
@@ -18005,7 +18235,8 @@
         "characters": [
           "danitz"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "376"
     },
@@ -18098,7 +18329,8 @@
         "characters": [
           "reinette_tinekerr"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "378"
     },
@@ -18239,7 +18471,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Leymano's Travels (Official Concept Sheet)"
+        "title": "Leymano's Travels (Official Concept Sheet)",
+        "artist": "unknown"
       },
       "id": "381"
     },
@@ -18282,7 +18515,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Liveseyd Concept Art (Official)"
+        "title": "Liveseyd Concept Art (Official)",
+        "artist": "unknown"
       },
       "id": "382"
     },
@@ -18376,7 +18610,8 @@
           "concept_art"
         ],
         "kind": "unsorted",
-        "title": "Sea God Scepter (Official Concept Sheet)"
+        "title": "Sea God Scepter (Official Concept Sheet)",
+        "artist": "unknown"
       },
       "id": "384"
     },
@@ -18467,7 +18702,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "386"
     },
@@ -18512,7 +18748,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "387"
     },
@@ -18607,7 +18844,8 @@
           "adam"
         ],
         "kind": "unsorted",
-        "title": "Adam"
+        "title": "Adam",
+        "artist": "unknown"
       },
       "id": "389"
     },
@@ -18791,7 +19029,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "Leonard Mitchell at the cemetery (Scene 2)"
+        "title": "Leonard Mitchell at the cemetery (Scene 2)",
+        "artist": "unknown"
       },
       "id": "393"
     },
@@ -18845,7 +19084,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "The Lovers — Dunn and Daly Dancing"
+        "title": "The Lovers — Dunn and Daly Dancing",
+        "artist": "unknown"
       },
       "id": "394"
     },
@@ -18896,7 +19136,8 @@
           "ancient_sun_god"
         ],
         "kind": "unsorted",
-        "title": "Ancient Sun God's death at the hands of the three Kings of Angels. (Scene 3)"
+        "title": "Ancient Sun God's death at the hands of the three Kings of Angels. (Scene 3)",
+        "artist": "unknown"
       },
       "id": "395"
     },
@@ -18948,7 +19189,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Blood Emperor Alista Tudor preparing for his Apotheosis Ritual to kill Medici, Sauron and Einhorn. (Scene 4)"
+        "title": "Blood Emperor Alista Tudor preparing for his Apotheosis Ritual to kill Medici, Sauron and Einhorn. (Scene 4)",
+        "artist": "unknown"
       },
       "id": "396"
     },
@@ -19000,7 +19242,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Death Salinger holding the Red Priest Pathway's Uniqueness. (Scene 5)"
+        "title": "Death Salinger holding the Red Priest Pathway's Uniqueness. (Scene 5)",
+        "artist": "unknown"
       },
       "id": "397"
     },
@@ -19104,7 +19347,8 @@
           "sharron"
         ],
         "kind": "unsorted",
-        "title": "Reinette Tinekerr and Sharron."
+        "title": "Reinette Tinekerr and Sharron.",
+        "artist": "unknown"
       },
       "id": "399"
     },
@@ -19197,7 +19441,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "Azik Eggers & Bone Serpent Collage"
+        "title": "Azik Eggers & Bone Serpent Collage",
+        "artist": "unknown"
       },
       "id": "401"
     },
@@ -19240,7 +19485,8 @@
           "monochrome"
         ],
         "kind": "unsorted",
-        "title": "Dragon & Travelers (Monochrome Ink) (Scene 10)"
+        "title": "Dragon & Travelers (Monochrome Ink) (Scene 10)",
+        "artist": "unknown"
       },
       "id": "402"
     },
@@ -19285,7 +19531,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "Azik Eggers — Death Consul & Serpent (Scene 11)"
+        "title": "Azik Eggers — Death Consul & Serpent (Scene 11)",
+        "artist": "unknown"
       },
       "id": "403"
     },
@@ -19333,7 +19580,8 @@
           "dwayne_dantes",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "404"
     },
@@ -19381,7 +19629,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "405"
     },
@@ -19430,7 +19679,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "406"
     },
@@ -19476,7 +19726,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "407"
     },
@@ -19520,7 +19771,8 @@
         "characters": [
           "roselle_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "408"
     },
@@ -19614,7 +19866,8 @@
           "mr_a"
         ],
         "kind": "unsorted",
-        "title": "Mr. A Surrounded by Red Mushrooms (Ch 843 Alternate) (Scene 9)"
+        "title": "Mr. A Surrounded by Red Mushrooms (Ch 843 Alternate) (Scene 9)",
+        "artist": "unknown"
       },
       "id": "410"
     },
@@ -19716,7 +19969,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "Chibi Xio and Fors Spying on Dwayne Dantès (Scene 7)"
+        "title": "Chibi Xio and Fors Spying on Dwayne Dantès (Scene 7)",
+        "artist": "unknown"
       },
       "id": "412"
     },
@@ -19766,7 +20020,8 @@
           "dunn_smith"
         ],
         "kind": "unsorted",
-        "title": "Dunn Smith and Daly Simone Dancing (Alternate) (Scene 8)"
+        "title": "Dunn Smith and Daly Simone Dancing (Alternate) (Scene 8)",
+        "artist": "unknown"
       },
       "id": "413"
     },
@@ -19903,7 +20158,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "416"
     },
@@ -19948,7 +20204,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "417"
     },
@@ -20229,7 +20486,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "Artist Rendition of Trissy straying from the path chosen by Primordial Demoness. (Scene 1)"
+        "title": "Artist Rendition of Trissy straying from the path chosen by Primordial Demoness. (Scene 1)",
+        "artist": "unknown"
       },
       "id": "423"
     },
@@ -20282,7 +20540,8 @@
           "soniathrym"
         ],
         "kind": "unsorted",
-        "title": "Cohinem and Elf King Soniathrym."
+        "title": "Cohinem and Elf King Soniathrym.",
+        "artist": "unknown"
       },
       "id": "424"
     },
@@ -20333,7 +20592,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "Death Consul Azik Eggers. (Scene 2)"
+        "title": "Death Consul Azik Eggers. (Scene 2)",
+        "artist": "unknown"
       },
       "id": "425"
     },
@@ -20379,7 +20639,8 @@
           "tarot"
         ],
         "kind": "unsorted",
-        "title": "Demoness Sect hands a Black Emperor's sword and crown to a member of the Augustus Family."
+        "title": "Demoness Sect hands a Black Emperor's sword and crown to a member of the Augustus Family.",
+        "artist": "unknown"
       },
       "id": "426"
     },
@@ -20419,7 +20680,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Fourth Epoch, Solomon Empire."
+        "title": "Fourth Epoch, Solomon Empire.",
+        "artist": "unknown"
       },
       "id": "427"
     },
@@ -20459,7 +20721,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Fourth Epoch, Tudor-Trunsoest United Empire."
+        "title": "Fourth Epoch, Tudor-Trunsoest United Empire.",
+        "artist": "unknown"
       },
       "id": "428"
     },
@@ -20510,7 +20773,8 @@
           "george_augustus_iii"
         ],
         "kind": "unsorted",
-        "title": "George Augustus III awakens from a nightmare, he dreams of his failure to reach Godhood and his death. (Scene 3)"
+        "title": "George Augustus III awakens from a nightmare, he dreams of his failure to reach Godhood and his death. (Scene 3)",
+        "artist": "unknown"
       },
       "id": "429"
     },
@@ -20562,7 +20826,8 @@
         "characters": [
           "katarina_pelle"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "430"
     },
@@ -20611,7 +20876,8 @@
           "george_augustus_iii"
         ],
         "kind": "unsorted",
-        "title": "Loen citizens mourning for George Augustus III after his failed ritual. (Scene 4)"
+        "title": "Loen citizens mourning for George Augustus III after his failed ritual. (Scene 4)",
+        "artist": "unknown"
       },
       "id": "431"
     },
@@ -20664,7 +20930,8 @@
           "siatas"
         ],
         "kind": "unsorted",
-        "title": "Mobet Zoroast and Siatas."
+        "title": "Mobet Zoroast and Siatas.",
+        "artist": "unknown"
       },
       "id": "432"
     },
@@ -20716,7 +20983,8 @@
           "solomon"
         ],
         "kind": "unsorted",
-        "title": "The Black Emperor Solomon enthroned (The Hierophant card)"
+        "title": "The Black Emperor Solomon enthroned (The Hierophant card)",
+        "artist": "unknown"
       },
       "id": "433"
     },
@@ -20767,7 +21035,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "Trissy Cheek symbolically committing suicide. (Scene 5)"
+        "title": "Trissy Cheek symbolically committing suicide. (Scene 5)",
+        "artist": "unknown"
       },
       "id": "434"
     },
@@ -20906,7 +21175,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Red Priest Ensemble Clash (Scene 8)"
+        "title": "Red Priest Ensemble Clash (Scene 8)",
+        "artist": "unknown"
       },
       "id": "437"
     },
@@ -20952,7 +21222,8 @@
         "characters": [
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "438"
     },
@@ -20998,7 +21269,8 @@
         "characters": [
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "439"
     },
@@ -21089,7 +21361,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "Trissy & Demonesses Collage"
+        "title": "Trissy & Demonesses Collage",
+        "artist": "unknown"
       },
       "id": "441"
     },
@@ -21181,7 +21454,8 @@
           "true_creator"
         ],
         "kind": "unsorted",
-        "title": "True Creator & Three Antagonist Figures"
+        "title": "True Creator & Three Antagonist Figures",
+        "artist": "unknown"
       },
       "id": "443"
     },
@@ -21366,7 +21640,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "447"
     },
@@ -21415,7 +21690,8 @@
           "aucuses"
         ],
         "kind": "unsorted",
-        "title": "Aucuses"
+        "title": "Aucuses",
+        "artist": "unknown"
       },
       "id": "448"
     },
@@ -21464,7 +21740,8 @@
           "herabergen"
         ],
         "kind": "unsorted",
-        "title": "Herabergen"
+        "title": "Herabergen",
+        "artist": "unknown"
       },
       "id": "449"
     },
@@ -21513,7 +21790,8 @@
           "leodero"
         ],
         "kind": "unsorted",
-        "title": "Leodero"
+        "title": "Leodero",
+        "artist": "unknown"
       },
       "id": "450"
     },
@@ -21562,7 +21840,8 @@
           "sasrir"
         ],
         "kind": "unsorted",
-        "title": "Sasrir"
+        "title": "Sasrir",
+        "artist": "unknown"
       },
       "id": "451"
     },
@@ -21706,7 +21985,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "Fors and Xio comic strip (Scene 8)"
+        "title": "Fors and Xio comic strip (Scene 8)",
+        "artist": "unknown"
       },
       "id": "454"
     },
@@ -21803,7 +22083,8 @@
           "lovia"
         ],
         "kind": "unsorted",
-        "title": "Chapter 1263 — The Final Watch (Scene 6)"
+        "title": "Chapter 1263 — The Final Watch (Scene 6)",
+        "artist": "unknown"
       },
       "id": "456"
     },
@@ -21855,7 +22136,8 @@
           "omebella"
         ],
         "kind": "unsorted",
-        "title": "Artist Rendition of the Goddess of Harvest Omebella and her youngest son, Badheil, dying under the Crimson Moon in the Forsaken Land of the Gods."
+        "title": "Artist Rendition of the Goddess of Harvest Omebella and her youngest son, Badheil, dying under the Crimson Moon in the Forsaken Land of the Gods.",
+        "artist": "unknown"
       },
       "id": "457"
     },
@@ -21906,7 +22188,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "Derrick Berg's first time seeing the outside world, palms facing the sun. (Scene 9)"
+        "title": "Derrick Berg's first time seeing the outside world, palms facing the sun. (Scene 9)",
+        "artist": "unknown"
       },
       "id": "458"
     },
@@ -21958,7 +22241,8 @@
           "fors_wall"
         ],
         "kind": "unsorted",
-        "title": "Fors being targeted by Botis and Mr.X. (Scene 10)"
+        "title": "Fors being targeted by Botis and Mr.X. (Scene 10)",
+        "artist": "unknown"
       },
       "id": "459"
     },
@@ -22015,7 +22299,8 @@
           "lovia"
         ],
         "kind": "unsorted",
-        "title": "Gehrman, Colin, Derrick and Lovia arrive at the Giant's Hall. (Scene 11)"
+        "title": "Gehrman, Colin, Derrick and Lovia arrive at the Giant's Hall. (Scene 11)",
+        "artist": "unknown"
       },
       "id": "460"
     },
@@ -22066,7 +22351,8 @@
           "cohinem"
         ],
         "kind": "unsorted",
-        "title": "Queen of Calamity Cohinem holding her favorite cup. (Scene 12)"
+        "title": "Queen of Calamity Cohinem holding her favorite cup. (Scene 12)",
+        "artist": "unknown"
       },
       "id": "461"
     },
@@ -22117,7 +22403,8 @@
           "mother_tree_of_desire"
         ],
         "kind": "unsorted",
-        "title": "The Chained God being manipulated by Mother Tree of Desire. (Scene 13)"
+        "title": "The Chained God being manipulated by Mother Tree of Desire. (Scene 13)",
+        "artist": "unknown"
       },
       "id": "462"
     },
@@ -22165,7 +22452,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "463"
     },
@@ -22213,7 +22501,8 @@
           "lovia"
         ],
         "kind": "unsorted",
-        "title": "Lovia — Crimson Finale"
+        "title": "Lovia — Crimson Finale",
+        "artist": "unknown"
       },
       "id": "464"
     },
@@ -22258,7 +22547,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Amon Amidst Lightning and Ravens"
+        "title": "Amon Amidst Lightning and Ravens",
+        "artist": "unknown"
       },
       "id": "465"
     },
@@ -22351,7 +22641,8 @@
         "characters": [
           "adam"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "467"
     },
@@ -22546,7 +22837,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "471"
     },
@@ -22593,7 +22885,8 @@
           "ancient_sun_god"
         ],
         "kind": "unsorted",
-        "title": "Ancient Sun God Descending"
+        "title": "Ancient Sun God Descending",
+        "artist": "unknown"
       },
       "id": "472"
     },
@@ -22688,7 +22981,8 @@
         "characters": [
           "ouroboros"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "474"
     },
@@ -22743,7 +23037,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "Ancient Sun God & Six Angels Mural"
+        "title": "Ancient Sun God & Six Angels Mural",
+        "artist": "unknown"
       },
       "id": "475"
     },
@@ -22785,7 +23080,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "The Kings of Angels"
+        "title": "The Kings of Angels",
+        "artist": "unknown"
       },
       "id": "476"
     },
@@ -22978,7 +23274,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Derrick opening the Giant King's Court doors as Klein watches Colin Iliad walk into the light"
+        "title": "Derrick opening the Giant King's Court doors as Klein watches Colin Iliad walk into the light",
+        "artist": "unknown"
       },
       "id": "480"
     },
@@ -23023,7 +23320,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "The Evernight Goddess with her six arms and black sickle (Scene 14)"
+        "title": "The Evernight Goddess with her six arms and black sickle (Scene 14)",
+        "artist": "unknown"
       },
       "id": "481"
     },
@@ -23160,7 +23458,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "484"
     },
@@ -23205,7 +23504,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "485"
     },
@@ -23264,7 +23564,8 @@
           "sherlock_moriarty"
         ],
         "kind": "unsorted",
-        "title": "All of Klein Moretti's identities Klein, Gehrman, Merlin, Sherlock and Dwayne."
+        "title": "All of Klein Moretti's identities Klein, Gehrman, Merlin, Sherlock and Dwayne.",
+        "artist": "unknown"
       },
       "id": "486"
     },
@@ -23316,7 +23617,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Bethel Abraham sealed in an isolated space of storms and darkness. (Scene 2)"
+        "title": "Bethel Abraham sealed in an isolated space of storms and darkness. (Scene 2)",
+        "artist": "unknown"
       },
       "id": "487"
     },
@@ -23369,7 +23671,8 @@
           "merlin_hermes"
         ],
         "kind": "unsorted",
-        "title": "Klein Moretti and the city Utopia."
+        "title": "Klein Moretti and the city Utopia.",
+        "artist": "unknown"
       },
       "id": "488"
     },
@@ -23421,7 +23724,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Mr. Door holding a heart pierced by swords with the Earth in the background. (Scene 3)"
+        "title": "Mr. Door holding a heart pierced by swords with the Earth in the background. (Scene 3)",
+        "artist": "unknown"
       },
       "id": "489"
     },
@@ -23472,7 +23776,8 @@
           "celestial_worthy"
         ],
         "kind": "unsorted",
-        "title": "The Celestial Worthy of Heaven and Earth for Blessings and the Transmigrators trapped in Sefirah Castle's cocoons."
+        "title": "The Celestial Worthy of Heaven and Earth for Blessings and the Transmigrators trapped in Sefirah Castle's cocoons.",
+        "artist": "unknown"
       },
       "id": "490"
     },
@@ -23519,7 +23824,8 @@
           "merlin_hermes"
         ],
         "kind": "unsorted",
-        "title": "Merlin Hermes — Golden Starlight"
+        "title": "Merlin Hermes — Golden Starlight",
+        "artist": "unknown"
       },
       "id": "491"
     },
@@ -23712,7 +24018,8 @@
           "merlin_hermes"
         ],
         "kind": "unsorted",
-        "title": "Merlin Hermes & White Doves"
+        "title": "Merlin Hermes & White Doves",
+        "artist": "unknown"
       },
       "id": "495"
     },
@@ -23809,7 +24116,8 @@
           "monochrome"
         ],
         "kind": "unsorted",
-        "title": "The Fool Atop a Giant King Chess Piece"
+        "title": "The Fool Atop a Giant King Chess Piece",
+        "artist": "unknown"
       },
       "id": "497"
     },
@@ -23857,7 +24165,8 @@
           "klein_moretti",
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "498"
     },
@@ -23955,7 +24264,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "500"
     },
@@ -24001,7 +24311,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Mr. Door Among the Stars & Crimson Eyes"
+        "title": "Mr. Door Among the Stars & Crimson Eyes",
+        "artist": "unknown"
       },
       "id": "501"
     },
@@ -24047,7 +24358,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Bethel Abraham — Blue Butterflies"
+        "title": "Bethel Abraham — Blue Butterflies",
+        "artist": "unknown"
       },
       "id": "502"
     },
@@ -24094,7 +24406,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "503"
     },
@@ -24140,7 +24453,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Bethel Abraham & Astral Portal"
+        "title": "Bethel Abraham & Astral Portal",
+        "artist": "unknown"
       },
       "id": "504"
     },
@@ -24187,7 +24501,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "505"
     },
@@ -24233,7 +24548,8 @@
           "bethel_abraham"
         ],
         "kind": "unsorted",
-        "title": "Bethel Abraham Golden Horizon"
+        "title": "Bethel Abraham Golden Horizon",
+        "artist": "unknown"
       },
       "id": "506"
     },
@@ -24286,7 +24602,8 @@
           "sherlock_moriarty"
         ],
         "kind": "unsorted",
-        "title": "Klein's Four Identities at Utopia / Backlund / Tingen Station (Scene 7)"
+        "title": "Klein's Four Identities at Utopia / Backlund / Tingen Station (Scene 7)",
+        "artist": "unknown"
       },
       "id": "507"
     },
@@ -24373,7 +24690,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Above the Gray fog, Tarot Club (Sefirah Castle)"
+        "title": "Above the Gray fog, Tarot Club (Sefirah Castle)",
+        "artist": "unknown"
       },
       "id": "509"
     },
@@ -24413,7 +24731,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "Sefirah Castle above the Spirit World"
+        "title": "Sefirah Castle above the Spirit World",
+        "artist": "unknown"
       },
       "id": "510"
     },
@@ -24456,7 +24775,8 @@
       },
       "art": {
         "title": "Lord of the Mysteries — Sefirah Castle Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "511"
     },
@@ -24502,7 +24822,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "512"
     },
@@ -24548,7 +24869,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "513"
     },
@@ -24594,7 +24916,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "514"
     },
@@ -24738,7 +25061,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "Amon returning \"His\" Door Pathway Beyonder Characteristics to the Abraham Family."
+        "title": "Amon returning \"His\" Door Pathway Beyonder Characteristics to the Abraham Family.",
+        "artist": "unknown"
       },
       "id": "517"
     },
@@ -24792,7 +25116,8 @@
           "zhou_mingrui"
         ],
         "kind": "unsorted",
-        "title": "Five coins tainted by the aura of Sefirah Castle float above Zhou Mingrui, as he travels the ruined city of Earth inside his dream, a battlefield between him and the Celestial Worthy of Heaven and Earth for Blessings."
+        "title": "Five coins tainted by the aura of Sefirah Castle float above Zhou Mingrui, as he travels the ruined city of Earth inside his dream, a battlefield between him and the Celestial Worthy of Heaven and Earth for Blessings.",
+        "artist": "unknown"
       },
       "id": "518"
     },
@@ -24843,7 +25168,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "The Evernight Goddess defeats the Mother of the Sky at the Nation of the Evernight."
+        "title": "The Evernight Goddess defeats the Mother of the Sky at the Nation of the Evernight.",
+        "artist": "unknown"
       },
       "id": "519"
     },
@@ -25079,7 +25405,8 @@
           "klein_moretti",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "524"
     },
@@ -25218,7 +25545,8 @@
           "the_fool"
         ],
         "kind": "unsorted",
-        "title": "The Fool Silhouette Against the Moon"
+        "title": "The Fool Silhouette Against the Moon",
+        "artist": "unknown"
       },
       "id": "527"
     },
@@ -25266,7 +25594,8 @@
           "klein_moretti",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "528"
     },
@@ -25311,7 +25640,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Klein's Four Identities (Eyes Strip) (Scene 7)"
+        "title": "Klein's Four Identities (Eyes Strip) (Scene 7)",
+        "artist": "unknown"
       },
       "id": "529"
     },
@@ -25415,7 +25745,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "Evernight Goddess Playing Chess (Scene 8)"
+        "title": "Evernight Goddess Playing Chess (Scene 8)",
+        "artist": "unknown"
       },
       "id": "531"
     },
@@ -25461,7 +25792,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "532"
     },
@@ -25553,7 +25885,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "Evernight Goddess Rising in Blood Pool"
+        "title": "Evernight Goddess Rising in Blood Pool",
+        "artist": "unknown"
       },
       "id": "534"
     },
@@ -25644,7 +25977,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "Evernight Goddess Before the Blood Moon"
+        "title": "Evernight Goddess Before the Blood Moon",
+        "artist": "unknown"
       },
       "id": "536"
     },
@@ -25692,7 +26026,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "537"
     },
@@ -25737,7 +26072,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "Evernight Goddess & Fallen Angels (Scene 9)"
+        "title": "Evernight Goddess & Fallen Angels (Scene 9)",
+        "artist": "unknown"
       },
       "id": "538"
     },
@@ -25783,7 +26119,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "539"
     },
@@ -26062,7 +26399,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "Lord of the Mysteries — Ensemble Tribute"
+        "title": "Lord of the Mysteries — Ensemble Tribute",
+        "artist": "unknown"
       },
       "id": "545"
     },
@@ -26295,7 +26633,8 @@
           "klein_moretti",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "550"
     },
@@ -26338,7 +26677,8 @@
       },
       "art": {
         "title": "Father of Devils — Tenebrous World Card",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "551"
     },
@@ -26384,7 +26724,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "552"
     },
@@ -26430,7 +26771,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "553"
     },
@@ -26792,7 +27134,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "0010"
+        "title": "0010",
+        "artist": "unknown"
       },
       "id": "561"
     },
@@ -26827,7 +27170,8 @@
           "audrey_hall"
         ],
         "kind": "unsorted",
-        "title": "0011"
+        "title": "0011",
+        "artist": "unknown"
       },
       "id": "562"
     },
@@ -26862,7 +27206,8 @@
           "alger_wilson"
         ],
         "kind": "unsorted",
-        "title": "0012"
+        "title": "0012",
+        "artist": "unknown"
       },
       "id": "563"
     },
@@ -26897,7 +27242,8 @@
           "derrick_berg"
         ],
         "kind": "unsorted",
-        "title": "0013"
+        "title": "0013",
+        "artist": "unknown"
       },
       "id": "564"
     },
@@ -26931,7 +27277,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "0014"
+        "title": "0014",
+        "artist": "unknown"
       },
       "id": "565"
     },
@@ -26965,7 +27312,8 @@
           "dunn_smith"
         ],
         "kind": "unsorted",
-        "title": "0016"
+        "title": "0016",
+        "artist": "unknown"
       },
       "id": "566"
     },
@@ -26995,7 +27343,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0017"
+        "title": "0017",
+        "artist": "unknown"
       },
       "id": "567"
     },
@@ -27025,7 +27374,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0018"
+        "title": "0018",
+        "artist": "unknown"
       },
       "id": "568"
     },
@@ -27060,7 +27410,8 @@
           "fors_wall"
         ],
         "kind": "unsorted",
-        "title": "0023"
+        "title": "0023",
+        "artist": "unknown"
       },
       "id": "569"
     },
@@ -27095,7 +27446,8 @@
           "emlyn_white"
         ],
         "kind": "unsorted",
-        "title": "0024"
+        "title": "0024",
+        "artist": "unknown"
       },
       "id": "570"
     },
@@ -27131,7 +27483,8 @@
           "sherlock_moriarty"
         ],
         "kind": "unsorted",
-        "title": "0025"
+        "title": "0025",
+        "artist": "unknown"
       },
       "id": "571"
     },
@@ -27165,7 +27518,8 @@
           "sharron"
         ],
         "kind": "unsorted",
-        "title": "0026"
+        "title": "0026",
+        "artist": "unknown"
       },
       "id": "572"
     },
@@ -27199,7 +27553,8 @@
           "azik_eggers"
         ],
         "kind": "unsorted",
-        "title": "0027"
+        "title": "0027",
+        "artist": "unknown"
       },
       "id": "573"
     },
@@ -27233,7 +27588,8 @@
           "ince_zangwill"
         ],
         "kind": "unsorted",
-        "title": "0028"
+        "title": "0028",
+        "artist": "unknown"
       },
       "id": "574"
     },
@@ -27263,7 +27619,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0029"
+        "title": "0029",
+        "artist": "unknown"
       },
       "id": "575"
     },
@@ -27300,7 +27657,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "0034"
+        "title": "0034",
+        "artist": "unknown"
       },
       "id": "576"
     },
@@ -27335,7 +27693,8 @@
           "cattleya"
         ],
         "kind": "unsorted",
-        "title": "0035"
+        "title": "0035",
+        "artist": "unknown"
       },
       "id": "577"
     },
@@ -27369,7 +27728,8 @@
           "will_auceptin"
         ],
         "kind": "unsorted",
-        "title": "0036"
+        "title": "0036",
+        "artist": "unknown"
       },
       "id": "578"
     },
@@ -27403,7 +27763,8 @@
           "bernadette_gustav"
         ],
         "kind": "unsorted",
-        "title": "0037"
+        "title": "0037",
+        "artist": "unknown"
       },
       "id": "579"
     },
@@ -27437,7 +27798,8 @@
           "danitz"
         ],
         "kind": "unsorted",
-        "title": "0038"
+        "title": "0038",
+        "artist": "unknown"
       },
       "id": "580"
     },
@@ -27471,7 +27833,8 @@
           "edwina_edwards"
         ],
         "kind": "unsorted",
-        "title": "0039"
+        "title": "0039",
+        "artist": "unknown"
       },
       "id": "581"
     },
@@ -27505,7 +27868,8 @@
           "frank_lee"
         ],
         "kind": "unsorted",
-        "title": "0040"
+        "title": "0040",
+        "artist": "unknown"
       },
       "id": "582"
     },
@@ -27540,7 +27904,8 @@
           "cynthia"
         ],
         "kind": "unsorted",
-        "title": "0041"
+        "title": "0041",
+        "artist": "unknown"
       },
       "id": "583"
     },
@@ -27576,7 +27941,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "0047"
+        "title": "0047",
+        "artist": "unknown"
       },
       "id": "584"
     },
@@ -27610,7 +27976,8 @@
           "daly_simone"
         ],
         "kind": "unsorted",
-        "title": "0048"
+        "title": "0048",
+        "artist": "unknown"
       },
       "id": "585"
     },
@@ -27644,7 +28011,8 @@
           "evernight_goddess"
         ],
         "kind": "unsorted",
-        "title": "0049"
+        "title": "0049",
+        "artist": "unknown"
       },
       "id": "586"
     },
@@ -27678,7 +28046,8 @@
           "reinette_tinekerr"
         ],
         "kind": "unsorted",
-        "title": "0050"
+        "title": "0050",
+        "artist": "unknown"
       },
       "id": "587"
     },
@@ -27712,7 +28081,8 @@
           "ouroboros"
         ],
         "kind": "unsorted",
-        "title": "0051"
+        "title": "0051",
+        "artist": "unknown"
       },
       "id": "588"
     },
@@ -27742,7 +28112,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0052"
+        "title": "0052",
+        "artist": "unknown"
       },
       "id": "589"
     },
@@ -27777,7 +28148,8 @@
           "leonard_mitchell"
         ],
         "kind": "unsorted",
-        "title": "0057"
+        "title": "0057",
+        "artist": "unknown"
       },
       "id": "590"
     },
@@ -27812,7 +28184,8 @@
           "xio_derecha"
         ],
         "kind": "unsorted",
-        "title": "0058"
+        "title": "0058",
+        "artist": "unknown"
       },
       "id": "591"
     },
@@ -27846,7 +28219,8 @@
           "klein_moretti"
         ],
         "kind": "unsorted",
-        "title": "0059"
+        "title": "0059",
+        "artist": "unknown"
       },
       "id": "592"
     },
@@ -27880,7 +28254,8 @@
           "roselle_gustav"
         ],
         "kind": "unsorted",
-        "title": "0060"
+        "title": "0060",
+        "artist": "unknown"
       },
       "id": "593"
     },
@@ -27914,7 +28289,8 @@
           "trissy"
         ],
         "kind": "unsorted",
-        "title": "0061"
+        "title": "0061",
+        "artist": "unknown"
       },
       "id": "594"
     },
@@ -27949,7 +28325,8 @@
           "sauron_einhorn_medici"
         ],
         "kind": "unsorted",
-        "title": "0062"
+        "title": "0062",
+        "artist": "unknown"
       },
       "id": "595"
     },
@@ -27979,7 +28356,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0063"
+        "title": "0063",
+        "artist": "unknown"
       },
       "id": "596"
     },
@@ -28014,7 +28392,8 @@
           "zhou_mingrui"
         ],
         "kind": "unsorted",
-        "title": "0067"
+        "title": "0067",
+        "artist": "unknown"
       },
       "id": "597"
     },
@@ -28048,7 +28427,8 @@
           "amon"
         ],
         "kind": "unsorted",
-        "title": "0068"
+        "title": "0068",
+        "artist": "unknown"
       },
       "id": "598"
     },
@@ -28082,7 +28462,8 @@
           "colin_iliad"
         ],
         "kind": "unsorted",
-        "title": "0069"
+        "title": "0069",
+        "artist": "unknown"
       },
       "id": "599"
     },
@@ -28116,7 +28497,8 @@
           "true_creator"
         ],
         "kind": "unsorted",
-        "title": "0070"
+        "title": "0070",
+        "artist": "unknown"
       },
       "id": "600"
     },
@@ -28146,7 +28528,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0071"
+        "title": "0071",
+        "artist": "unknown"
       },
       "id": "601"
     },
@@ -28182,7 +28565,8 @@
           "merlin_hermes"
         ],
         "kind": "unsorted",
-        "title": "0076"
+        "title": "0076",
+        "artist": "unknown"
       },
       "id": "602"
     },
@@ -28212,7 +28596,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0077"
+        "title": "0077",
+        "artist": "unknown"
       },
       "id": "603"
     },
@@ -28242,7 +28627,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0085"
+        "title": "0085",
+        "artist": "unknown"
       },
       "id": "604"
     },
@@ -28272,7 +28658,8 @@
       },
       "art": {
         "kind": "unsorted",
-        "title": "0086"
+        "title": "0086",
+        "artist": "unknown"
       },
       "id": "605"
     },
@@ -28295,7 +28682,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "606"
     },
@@ -28318,7 +28706,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "607"
     },
@@ -28339,7 +28728,8 @@
       "art": {
         "title": "Chapter 648: Noon and Night — Giant King's Court",
         "category": "locations",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "608"
     },
@@ -28359,7 +28749,8 @@
       "visual": {},
       "art": {
         "title": "Chapter 1117: The Strongest Organization (High Resolution)",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "609"
     },
@@ -28429,7 +28820,8 @@
         "characters": [
           "aucuses"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "612"
     },
@@ -28499,7 +28891,8 @@
         "characters": [
           "leodero"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "615"
     },
@@ -28595,7 +28988,8 @@
         "characters": [
           "sasrir"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "619"
     },
@@ -28665,7 +29059,8 @@
         "tags": [
           "alternate"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "622"
     },
@@ -28711,7 +29106,8 @@
       "visual": {},
       "art": {
         "title": "Commission (Stylised Collage)",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "624"
     },
@@ -28757,7 +29153,8 @@
       "visual": {},
       "art": {
         "title": "Figure Standing in the Waves",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "626"
     },
@@ -28781,7 +29178,8 @@
         "characters": [
           "edwina_edwards"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "627"
     },
@@ -28806,7 +29204,8 @@
           "meme",
           "non_canon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "628"
     },
@@ -28910,7 +29309,8 @@
         "tags": [
           "comic"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "632"
     },
@@ -28930,7 +29330,8 @@
       "visual": {},
       "art": {
         "title": "Two Figures before a Flame",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "633"
     },
@@ -29555,7 +29956,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "659"
     },
@@ -29602,7 +30004,8 @@
       "art": {
         "title": "Blue-Haired Masked Woman",
         "category": "characters",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "661"
     },
@@ -29716,7 +30119,8 @@
       "art": {
         "title": "Gentleman in a Dark Coat",
         "category": "characters",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "666"
     },
@@ -29737,7 +30141,8 @@
       "art": {
         "title": "Smiling Woman in Orange",
         "category": "characters",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "667"
     },
@@ -29758,7 +30163,8 @@
       "art": {
         "title": "Girl with a Blue Bow",
         "category": "characters",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "668"
     },
@@ -29800,7 +30206,8 @@
       "visual": {},
       "art": {
         "title": "Two Figures Bound in Chains",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "670"
     },
@@ -29845,7 +30252,8 @@
       "visual": {},
       "art": {
         "title": "Character Lineup Banner",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "672"
     },
@@ -29894,7 +30302,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "674"
     },
@@ -29918,7 +30327,8 @@
         "characters": [
           "audrey_hall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "675"
     },
@@ -29942,7 +30352,8 @@
         "characters": [
           "audrey_hall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "676"
     },
@@ -29966,7 +30377,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "677"
     },
@@ -30016,7 +30428,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "679"
     },
@@ -30066,7 +30479,8 @@
         "characters": [
           "sharron"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "681"
     },
@@ -30093,7 +30507,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "682"
     },
@@ -30146,7 +30561,8 @@
           "monochrome",
           "sketch"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "684"
     },
@@ -30170,7 +30586,8 @@
         "characters": [
           "cattleya"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "685"
     },
@@ -30194,7 +30611,8 @@
           "gehrman_sparrow"
         ],
         "category": "characters",
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "686"
     },
@@ -30268,7 +30686,8 @@
           "ouroboros",
           "will_auceptin"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "689"
     },
@@ -30317,7 +30736,8 @@
         "characters": [
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "691"
     },
@@ -30397,7 +30817,8 @@
           "evernight_goddess",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "694"
     },
@@ -30423,7 +30844,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "695"
     },
@@ -30472,7 +30894,8 @@
         "tags": [
           "comic"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "697"
     },
@@ -30540,7 +30963,8 @@
         "tags": [
           "comic"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "700"
     },
@@ -30642,7 +31066,8 @@
         "characters": [
           "mother_tree_of_desire"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "artist": "unknown"
       },
       "id": "704"
     }
