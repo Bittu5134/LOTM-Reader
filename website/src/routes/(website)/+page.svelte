@@ -41,7 +41,7 @@
 
     <div class="flex flex-wrap justify-center md:justify-start gap-3 sm:gap-4">
       <a
-        class="btn btn-lg btn-soft btn-primary"
+        class="btn btn-lg btn-primary shadow-lg shadow-primary/20"
         href="/book"
         data-sveltekit-preload-data>Read Now</a
       >

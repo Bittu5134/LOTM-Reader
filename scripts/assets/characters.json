@@ -1,0 +1,591 @@
+{
+  "_about": "Characters for the gallery's Characters filter. build_gallery.py tags an image with a character when one of the aliases appears as whole words in the image's file name or its own caption (not a bare chapter title), or its name or a title is listed in the image's visual.characters. Aliases are lowercase; punctuation and underscores count as spaces. Add a 'characters' list to an image's 'art' block in images/image_context.json to tag by hand; use 'no_characters' there to block a wrong automatic match. titles: Tarot Club codenames, matched only against the character names in images/image_context.json visual descriptions (never against file names or captions, where words like 'the moon' are common).",
+  "lotm": {
+    "klein_moretti": {
+      "name": "Klein Moretti",
+      "aliases": [
+        "klein"
+      ]
+    },
+    "zhou_mingrui": {
+      "name": "Zhou Mingrui",
+      "aliases": [
+        "zhou mingrui"
+      ]
+    },
+    "the_fool": {
+      "name": "The Fool",
+      "aliases": [
+        "the fool",
+        "mr fool"
+      ]
+    },
+    "sherlock_moriarty": {
+      "name": "Sherlock Moriarty",
+      "aliases": [
+        "sherlock"
+      ]
+    },
+    "gehrman_sparrow": {
+      "name": "Gehrman Sparrow",
+      "aliases": [
+        "gehrman",
+        "gerhman",
+        "sparrow"
+      ],
+      "titles": [
+        "The World"
+      ]
+    },
+    "dwayne_dantes": {
+      "name": "Dwayne Dantès",
+      "aliases": [
+        "dwayne"
+      ]
+    },
+    "audrey_hall": {
+      "name": "Audrey Hall",
+      "aliases": [
+        "audrey"
+      ],
+      "titles": [
+        "Justice"
+      ]
+    },
+    "alger_wilson": {
+      "name": "Alger Wilson",
+      "aliases": [
+        "alger"
+      ],
+      "titles": [
+        "The Hanged Man"
+      ]
+    },
+    "derrick_berg": {
+      "name": "Derrick Berg",
+      "aliases": [
+        "derrick"
+      ],
+      "titles": [
+        "The Sun"
+      ]
+    },
+    "fors_wall": {
+      "name": "Fors Wall",
+      "aliases": [
+        "fors"
+      ],
+      "titles": [
+        "The Magician"
+      ]
+    },
+    "xio_derecha": {
+      "name": "Xio Derecha",
+      "aliases": [
+        "xio"
+      ],
+      "titles": [
+        "Judgement",
+        "Judgment"
+      ]
+    },
+    "emlyn_white": {
+      "name": "Emlyn White",
+      "aliases": [
+        "emlyn"
+      ],
+      "titles": [
+        "The Moon"
+      ]
+    },
+    "cattleya": {
+      "name": "Cattleya",
+      "aliases": [
+        "cattleya"
+      ],
+      "titles": [
+        "The Hermit"
+      ]
+    },
+    "dunn_smith": {
+      "name": "Dunn Smith",
+      "aliases": [
+        "dunn"
+      ]
+    },
+    "leonard_mitchell": {
+      "name": "Leonard Mitchell",
+      "aliases": [
+        "leonard"
+      ],
+      "titles": [
+        "The Star"
+      ]
+    },
+    "old_neil": {
+      "name": "Old Neil",
+      "aliases": [
+        "old neil"
+      ]
+    },
+    "daly_simone": {
+      "name": "Daly Simone",
+      "aliases": [
+        "daly"
+      ]
+    },
+    "ince_zangwill": {
+      "name": "Ince Zangwill",
+      "aliases": [
+        "ince"
+      ]
+    },
+    "benson_moretti": {
+      "name": "Benson Moretti",
+      "aliases": [
+        "benson"
+      ]
+    },
+    "melissa_moretti": {
+      "name": "Melissa Moretti",
+      "aliases": [
+        "melissa"
+      ]
+    },
+    "azik_eggers": {
+      "name": "Azik Eggers",
+      "aliases": [
+        "azik"
+      ]
+    },
+    "amon": {
+      "name": "Amon",
+      "aliases": [
+        "amon"
+      ]
+    },
+    "adam": {
+      "name": "Adam",
+      "aliases": [
+        "adam"
+      ]
+    },
+    "evernight_goddess": {
+      "name": "Evernight Goddess",
+      "aliases": [
+        "evernight"
+      ]
+    },
+    "roselle_gustav": {
+      "name": "Roselle Gustav",
+      "aliases": [
+        "roselle"
+      ]
+    },
+    "bernadette_gustav": {
+      "name": "Bernadette Gustav",
+      "aliases": [
+        "bernadette"
+      ]
+    },
+    "reinette_tinekerr": {
+      "name": "Reinette Tinekerr",
+      "aliases": [
+        "reinette",
+        "tinekerr"
+      ]
+    },
+    "sharron": {
+      "name": "Sharron",
+      "aliases": [
+        "sharron",
+        "sharon",
+        "madam sharon"
+      ]
+    },
+    "trissy": {
+      "name": "Trissy",
+      "aliases": [
+        "trissy"
+      ]
+    },
+    "susie": {
+      "name": "Susie",
+      "aliases": [
+        "susie"
+      ]
+    },
+    "merlin_hermes": {
+      "name": "Merlin Hermes",
+      "aliases": [
+        "merlin",
+        "hermes"
+      ]
+    },
+    "bethel_abraham": {
+      "name": "Bethel Abraham",
+      "aliases": [
+        "bethel",
+        "mr door"
+      ]
+    },
+    "edwina_edwards": {
+      "name": "Edwina Edwards",
+      "aliases": [
+        "edwina"
+      ]
+    },
+    "danitz": {
+      "name": "Danitz",
+      "aliases": [
+        "danitz",
+        "danitz dubois"
+      ]
+    },
+    "colin_iliad": {
+      "name": "Colin Iliad",
+      "aliases": [
+        "colin"
+      ]
+    },
+    "will_auceptin": {
+      "name": "Will Auceptin",
+      "aliases": [
+        "auceptin"
+      ]
+    },
+    "frank_lee": {
+      "name": "Frank Lee",
+      "aliases": [
+        "frank lee"
+      ]
+    },
+    "sauron_einhorn_medici": {
+      "name": "Medici",
+      "aliases": [
+        "medici",
+        "red priest"
+      ]
+    },
+    "selena_wood": {
+      "name": "Selena Wood",
+      "aliases": [
+        "selena"
+      ]
+    },
+    "antigonus": {
+      "name": "Antigonus",
+      "aliases": [
+        "antigonus"
+      ]
+    },
+    "earth_mother": {
+      "name": "Earth Mother",
+      "aliases": [
+        "earth mother",
+        "lilith"
+      ]
+    },
+    "true_creator": {
+      "name": "True Creator",
+      "aliases": [
+        "true creator"
+      ]
+    },
+    "ancient_sun_god": {
+      "name": "Ancient Sun God",
+      "aliases": [
+        "ancient sun god"
+      ]
+    },
+    "ouroboros": {
+      "name": "Ouroboros",
+      "aliases": [
+        "ouroboros"
+      ]
+    },
+    "cynthia": {
+      "name": "Cynthia",
+      "aliases": [
+        "cynthia"
+      ]
+    },
+    "aucuses": {
+      "name": "Aucuses",
+      "aliases": [
+        "aucuses"
+      ]
+    },
+    "sasrir": {
+      "name": "Sasrir",
+      "aliases": [
+        "sasrir"
+      ]
+    },
+    "leodero": {
+      "name": "Leodero",
+      "aliases": [
+        "leodero"
+      ]
+    },
+    "herabergen": {
+      "name": "Herabergen",
+      "aliases": [
+        "herabergen"
+      ]
+    },
+    "lovia": {
+      "name": "Lovia",
+      "aliases": [
+        "lovia"
+      ]
+    },
+    "lanevus": {
+      "name": "Lanevus",
+      "aliases": [
+        "lanevus"
+      ]
+    },
+    "old_kohler": {
+      "name": "Old Kohler",
+      "aliases": [
+        "kohler"
+      ]
+    },
+    "mr_a": {
+      "name": "Mr. A",
+      "aliases": [
+        "mr a"
+      ]
+    },
+    "anderson_hood": {
+      "name": "Anderson Hood",
+      "aliases": [
+        "anderson"
+      ]
+    },
+    "mike_joseph": {
+      "name": "Mike Joseph",
+      "aliases": [
+        "mike joseph"
+      ]
+    },
+    "groselle": {
+      "name": "Groselle",
+      "aliases": [
+        "groselle"
+      ]
+    },
+    "hazel_macht": {
+      "name": "Hazel Macht",
+      "aliases": [
+        "hazel"
+      ]
+    },
+    "siatas": {
+      "name": "Siatas",
+      "aliases": [
+        "siatas"
+      ]
+    },
+    "mobet_zoroast": {
+      "name": "Mobet Zoroast",
+      "aliases": [
+        "mobet"
+      ]
+    },
+    "badheil": {
+      "name": "Badheil",
+      "aliases": [
+        "badheil"
+      ]
+    },
+    "george_augustus_iii": {
+      "name": "George Augustus III",
+      "aliases": [
+        "george augustus"
+      ]
+    },
+    "rozanne": {
+      "name": "Rozanne",
+      "aliases": [
+        "rozanne"
+      ]
+    },
+    "father_utravsky": {
+      "name": "Father Utravsky",
+      "aliases": [
+        "utravsky"
+      ]
+    },
+    "mother_tree_of_desire": {
+      "name": "Mother Tree of Desire",
+      "aliases": [
+        "mother tree"
+      ]
+    },
+    "omebella": {
+      "name": "Omebella",
+      "aliases": [
+        "omebella"
+      ]
+    },
+    "cohinem": {
+      "name": "Cohinem",
+      "aliases": [
+        "cohinem"
+      ]
+    },
+    "celestial_worthy": {
+      "name": "Celestial Worthy of Heaven and Earth for Blessings",
+      "aliases": [
+        "celestial worthy"
+      ]
+    },
+    "zaratul": {
+      "name": "Zaratul",
+      "aliases": [
+        "zaratul"
+      ]
+    },
+    "kalvetua": {
+      "name": "Kalvetua",
+      "aliases": [
+        "kalvetua"
+      ]
+    },
+    "leticia_dolera": {
+      "name": "Leticia Dolera",
+      "aliases": [
+        "leticia"
+      ]
+    },
+    "tracy": {
+      "name": "Tracy",
+      "aliases": [
+        "tracy"
+      ]
+    },
+    "alista_tudor": {
+      "name": "Alista Tudor",
+      "aliases": [
+        "alista"
+      ]
+    },
+    "dorian_gray_abraham": {
+      "name": "Dorian Gray Abraham",
+      "aliases": [
+        "dorian gray"
+      ]
+    },
+    "elland": {
+      "name": "Elland",
+      "aliases": [
+        "elland"
+      ]
+    },
+    "daisy": {
+      "name": "Daisy",
+      "aliases": [
+        "daisy"
+      ]
+    },
+    "prince_edessak": {
+      "name": "Prince Edessak Augustus",
+      "aliases": [
+        "edessak"
+      ]
+    },
+    "isengard_stanton": {
+      "name": "Isengard Stanton",
+      "aliases": [
+        "isengard"
+      ]
+    },
+    "ian_wright": {
+      "name": "Ian Wright",
+      "aliases": [
+        "ian wright"
+      ]
+    },
+    "katarina_pelle": {
+      "name": "Katarina Pelle",
+      "aliases": [
+        "katarina"
+      ]
+    },
+    "solomon": {
+      "name": "Black Emperor Solomon",
+      "aliases": [
+        "solomon"
+      ]
+    },
+    "primordial_demoness": {
+      "name": "Primordial Demoness",
+      "aliases": [
+        "primordial demoness"
+      ]
+    },
+    "soniathrym": {
+      "name": "Soniathrym",
+      "aliases": [
+        "soniathrym"
+      ]
+    },
+    "salinger": {
+      "name": "Salinger",
+      "aliases": [
+        "salinger"
+      ]
+    },
+    "botis": {
+      "name": "Botis",
+      "aliases": [
+        "botis"
+      ]
+    },
+    "riana_macht": {
+      "name": "Riana Macht",
+      "aliases": [
+        "riana"
+      ]
+    },
+    "qonas_kilgor": {
+      "name": "Qonas Kilgor",
+      "aliases": [
+        "qonas"
+      ]
+    },
+    "chained_god": {
+      "name": "Chained God",
+      "aliases": [
+        "chained god"
+      ]
+    },
+    "capim": {
+      "name": "Capim",
+      "aliases": [
+        "capim"
+      ]
+    },
+    "royale_reideen": {
+      "name": "Royale Reideen",
+      "aliases": [
+        "royale"
+      ]
+    },
+    "crestet_cesimir": {
+      "name": "Crestet Cesimir",
+      "aliases": [
+        "crestet"
+      ]
+    },
+    "brody": {
+      "name": "Brody",
+      "aliases": [
+        "brody"
+      ]
+    }
+  },
+  "coi": {}
+}

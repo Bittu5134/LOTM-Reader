@@ -106,6 +106,37 @@ Want to add or improve an illustration for a chapter or end-of-volume gallery?
 5.  **Sync both editions (LOTM):** Apply the same chapter edit to both `chapters/lotm/webnovel/` and `chapters/lotm/oldtl/`.
 6.  **Add artist credit:** Credit the artist in `license.md` and the book's `0000.md`.
 
+### 🎨 Adding Art to the Explorer (`/gallery`)
+
+The `/gallery` page also lists web-only art from `images/misc/` and `images/art/`. Every image in the repo, chapter illustrations included, has one record in `images/image_context.json`. Its hand-curated gallery data goes in that record's `"art"` object:
+
+```json
+{
+  "path": "images/misc/Amon.webp",
+  "...": "derived fields: size, chapter placements, visual description",
+  "art": { "kind": "fan", "artist": "Example Artist", "credit_basis": "signature, bottom right", "tags": ["chibi"] }
+}
+```
+
+Edit only `"art"`; the other fields are rebuilt by `python scripts/tools/build_image_context.py --sync`, which keeps every `"art"` and `"visual"` block. Run it after adding, moving or renaming images, so new files get a record. A moved image's `"art"` block has to move with it: the sync stops and lists the paths rather than drop one.
+
+*   `kind`: `official` (publisher or author art), `fan` (community art), or `unsorted` (not yet checked; shown as "Unverified"). A caption that says "Official" or "Fan-made" settles an unverified image automatically.
+*   `artist`: leave `""` if unknown. Never guess a credit.
+*   `credit_basis`: optional note on where the credit came from (a watermark on the image, the artist's post, and so on), so others can check it.
+*   `source`: link to the original post or page, when known.
+*   `tags`: only from this list: `non_canon`, `promo`, `concept_art`, `cover`, `tribute`, `alternate`, `ship`, `chibi`, `comic`, `meme`, `sketch`, `monochrome`, `tarot` (art drawn as a tarot card). Any other tag fails the build. `non_canon` is only for art showing things that never happen in the story (gag comics, AUs, April Fools art); an alternate or redrawn version of a canon scene gets `alternate` instead. Words in the file name or caption (such as `chibi`, `poster`, `concept`, `alt`, `bw`) add tags too.
+*   `title` and `category` (`scenes`, `characters`, `artworks`, `locations`, `artifacts`, `pathways`) replace the derived caption and type.
+*   `characters`: who is in the picture, as slugs from `scripts/assets/characters.json` (e.g. `["audrey_hall"]`). Characters are also found from names in the file name, the caption and the record's `visual.characters`; add an alias to `characters.json` to catch a new spelling, or use `no_characters` to drop a wrong match.
+
+To import a folder of art (for example, a download of a shared art folder), put it in `temp/drive_inbox/` and run a dry run first:
+
+```bash
+python scripts/tools/import_art.py temp/drive_inbox           # preview
+python scripts/tools/import_art.py temp/drive_inbox --apply   # convert to WebP and add stubs
+```
+
+The tool writes WebP files to `images/art/<folder>/` and adds an `"art"` stub to `images/image_context.json` for new images only; run `build_image_context.py --sync` afterwards to fill in the rest of each record. Fill in `artist` and `source` for each stub, then run `python scripts/build_gallery.py`. Files under `images/art/` and `images/misc/` are web-only: the EPUB and image optimiser skip them.
+
 ---
 
 ## ✅ What Should I Fix?

@@ -125,7 +125,7 @@
 
 <main class="flex md:flex-row flex-col min-h-screen">
   <aside
-    class="md:h-dvh md:w-[35vw] w-screen bg-base-200/50 md:sticky md:top-0 flex flex-col items-center border-b md:border-b-0 md:border-r border-base-300"
+    class="md:h-dvh md:w-[35vw] w-screen bg-base-200/80 md:sticky md:top-0 flex flex-col items-center border-b md:border-b-0 md:border-r border-base-300"
   >
     <div class="w-full flex flex-col items-center p-6 md:p-8">
       <div class="relative group mb-6">
@@ -146,7 +146,7 @@
         >
           {book.title}
         </h1>
-        <h2 class="text-sm font-bold opacity-70 uppercase tracking-widest">
+        <h2 class="text-sm font-bold opacity-85 uppercase tracking-widest">
           By: {book.author}
         </h2>
       </div>
@@ -205,10 +205,10 @@
       </div>
 
       <button
-        class="md:hidden btn btn-ghost btn-sm w-full h-auto py-3 bg-base-300/30"
+        class="md:hidden btn btn-ghost btn-sm w-full h-auto py-3 bg-base-300/80"
         onclick={() => synopsisModal.showModal()}
       >
-        <p class="line-clamp-2 text-xs italic opacity-70">
+        <p class="line-clamp-2 text-xs italic opacity-85">
           {book.synopsis}
         </p>
       </button>
@@ -262,7 +262,7 @@
                 <span class="badge badge-primary badge-sm">Recommended</span>
               </div>
               <div
-                class="text-xs opacity-60 font-normal mt-1 flex items-center gap-1"
+                class="text-xs opacity-80 font-normal mt-1 flex items-center gap-1"
               >
                 <Icon
                   icon="material-symbols:imagesmode-outline"
@@ -284,7 +284,7 @@
           >
             <div class="text-left">
               <div class="font-bold text-base">Old Translation</div>
-              <div class="text-xs opacity-60 font-normal mt-1">
+              <div class="text-xs opacity-80 font-normal mt-1">
                 Older Webnovel Version
               </div>
             </div>
@@ -294,7 +294,7 @@
             />
           </a>
 
-          <div class="divider text-xs opacity-50 my-0">OR</div>
+          <div class="divider text-xs opacity-75 my-0">OR</div>
 
           <a
             href={book.external_link}
@@ -304,11 +304,11 @@
           >
             <div class="text-left">
               <div class="font-bold text-sm">Read on Webnovel.com</div>
-              <div class="text-xs opacity-50 font-normal">Official Source</div>
+              <div class="text-xs opacity-75 font-normal">Official Source</div>
             </div>
             <Icon
               icon="material-symbols:open-in-new-rounded"
-              class="size-5 opacity-50"
+              class="size-5 opacity-75"
             />
           </a>
         {:else if bookSlug === "coi"}
@@ -323,7 +323,7 @@
                 <span class="badge badge-secondary badge-sm">Recommended</span>
               </div>
               <div
-                class="text-xs opacity-60 font-normal mt-1 flex items-center gap-1"
+                class="text-xs opacity-80 font-normal mt-1 flex items-center gap-1"
               >
                 <Icon
                   icon="material-symbols:imagesmode-outline"
@@ -338,7 +338,7 @@
             />
           </a>
 
-          <div class="divider text-xs opacity-50 my-0">OR</div>
+          <div class="divider text-xs opacity-75 my-0">OR</div>
 
           <a
             href={book.external_link}
@@ -348,11 +348,11 @@
           >
             <div class="text-left">
               <div class="font-bold text-sm">Read on Webnovel.com</div>
-              <div class="text-xs opacity-50 font-normal">Official Source</div>
+              <div class="text-xs opacity-75 font-normal">Official Source</div>
             </div>
             <Icon
               icon="material-symbols:open-in-new-rounded"
-              class="size-5 opacity-50"
+              class="size-5 opacity-75"
             />
           </a>
         {/if}
@@ -361,14 +361,14 @@
     <form method="dialog" class="modal-backdrop"><button>close</button></form>
   </dialog>
 
-  <div class="md:w-[65vw] w-screen min-h-dvh bg-base-100/50 backdrop-blur-sm">
+  <div class="md:w-[65vw] w-screen min-h-dvh bg-base-100/80 backdrop-blur-sm">
     <div
-      class="w-full flex flex-row items-center gap-2 p-4 sticky top-0 backdrop-blur-md z-10 bg-base-100/30 border-b border-white/5"
+      class="w-full flex flex-row items-center gap-2 p-4 sticky top-0 backdrop-blur-md z-10 bg-base-100/80 border-b border-white/5"
     >
       <label class="input input-bordered flex items-center gap-2 grow">
         <Icon
           icon="material-symbols:search-rounded"
-          class="size-6 opacity-50"
+          class="size-6 opacity-75"
         />
         <input
           type="search"
@@ -406,7 +406,7 @@
             class="btn {book.button_secondary} btn-soft justify-start h-auto py-4 text-left shadow-sm hover:scale-[1.01] transition-transform relative w-full overflow-hidden"
           >
             <div class="flex flex-col w-full min-w-0 pr-12">
-              <span class="text-xs opacity-60 font-mono">CHAPTER {ch.slug}</span
+              <span class="text-xs opacity-80 font-mono">CHAPTER {ch.slug}</span
               >
 
               <span
@@ -417,7 +417,7 @@
 
               {#if ch.category}
                 <span
-                  class="badge badge-sm badge-ghost text-[10px] font-mono uppercase tracking-widest opacity-60 absolute right-2 top-2"
+                  class="badge badge-sm badge-ghost text-[11px] font-mono uppercase tracking-widest opacity-80 absolute right-2 top-2"
                 >
                   {ch.category}
                 </span>

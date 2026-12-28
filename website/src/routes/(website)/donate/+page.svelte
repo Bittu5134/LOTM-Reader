@@ -17,7 +17,7 @@
 
 <div class="flex flex-col items-center justify-center min-h-dvh p-6">
   <div
-    class="max-w-3xl w-full bg-base-300/40 backdrop-blur-xl border border-white/10 rounded-2xl p-8 shadow-2xl relative overflow-hidden"
+    class="max-w-3xl w-full bg-base-300/80 backdrop-blur-xl border border-white/10 rounded-2xl p-8 shadow-2xl relative overflow-hidden"
   >
     <div class="absolute -top-10 -right-10 opacity-5 pointer-events-none">
       <Icon icon="game-icons:crystal-ball" class="size-64" />
@@ -29,7 +29,7 @@
           >LOTM-Reader</a
         >
       </h1>
-      <p class="text-base-content/70 italic text-sm">
+      <p class="text-base-content/85 italic text-sm">
         "Every small contribution helps us keep the lights on and the story
         alive for everyone."
       </p>
@@ -59,7 +59,7 @@
       </section>
 
       <section
-        class="bg-base-200/50 p-6 rounded-xl border border-white/5 shadow-inner"
+        class="bg-base-200/80 p-6 rounded-xl border border-white/5 shadow-inner"
       >
         <div class="flex items-center gap-2 mb-4">
           <Icon icon="mdi:gift" class="text-secondary size-6" />
@@ -105,7 +105,7 @@
         class="bg-black/20 p-6 rounded-xl border border-white/5 flex flex-col md:flex-row justify-around items-center gap-6 text-center md:text-left"
       >
         <div class="flex flex-col gap-1">
-          <p class="text-[10px] uppercase tracking-widest opacity-50">
+          <p class="text-xs uppercase tracking-widest opacity-80">
             Steam Identity
           </p>
           <a
@@ -117,7 +117,7 @@
           </a>
         </div>
         <div class="flex flex-col gap-1">
-          <p class="text-[10px] uppercase tracking-widest opacity-50">
+          <p class="text-xs uppercase tracking-widest opacity-80">
             Discord
           </p>
           <span class="flex items-center gap-2 text-sm text-primary">
@@ -125,7 +125,7 @@
           </span>
         </div>
         <div class="flex flex-col gap-1">
-          <p class="text-[10px] uppercase tracking-widest opacity-50">Email</p>
+          <p class="text-xs uppercase tracking-widest opacity-80">Email</p>
           <a
             href="mailto:ssr7a5134@gmail.com"
             class="flex items-center gap-2 text-sm text-primary hover:underline"
@@ -136,7 +136,7 @@
       </section>
 
       <section
-        class="bg-base-200/50 p-6 rounded-xl border border-white/5 shadow-inner"
+        class="bg-base-200/80 p-6 rounded-xl border border-white/5 shadow-inner"
       >
         <div class="flex items-center gap-2 mb-4">
           <Icon icon="mdi:currency-btc" class="text-accent size-6" />
@@ -146,17 +146,17 @@
         <div class="grid gap-4">
           {#each [{ label: "Bitcoin (BTC)", val: btc }, { label: "Ethereum (ETH)", val: eth }, { label: "Solana (SOL)", val: sol }] as coin}
             <div class="space-y-1">
-              <p class="text-[10px] uppercase tracking-widest opacity-60 ml-1">
+              <p class="text-[11px] uppercase tracking-widest opacity-80 ml-1">
                 {coin.label}
               </p>
               <button
                 type="button"
                 onclick={() => copy(coin.label, coin.val)}
-                class="w-full text-left font-mono text-[10px] md:text-xs p-4 bg-black/40 rounded-lg hover:bg-black/60 border border-white/5 hover:border-primary/50 transition-all break-all group cursor-pointer"
+                class="w-full text-left font-mono text-xs md:text-sm p-4 bg-black/40 rounded-lg hover:bg-black/60 border border-white/5 hover:border-primary/50 transition-all break-all group cursor-pointer"
               >
                 <span class="block">{coin.val}</span>
                 <span
-                  class="block text-[10px] mt-2 transition-opacity {copiedCoin ===
+                  class="block text-[11px] mt-2 transition-opacity {copiedCoin ===
                   coin.label
                     ? 'text-success opacity-100'
                     : 'text-primary opacity-0 group-hover:opacity-100'}"
@@ -175,7 +175,7 @@
     <footer class="mt-8 text-center relative z-10">
       <a
         href="/"
-        class="btn btn-ghost btn-sm text-base-content/50 hover:text-primary transition-colors"
+        class="btn btn-ghost btn-sm text-base-content/75 hover:text-primary transition-colors"
       >
         <Icon icon="mdi:arrow-left" /> Return to Home
       </a>
