@@ -10,7 +10,7 @@
       "gallery": 303,
       "unreferenced": 144
     },
-    "with_art": 661
+    "with_art": 704
   },
   "images": [
     {
@@ -101,7 +101,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "002"
     },
@@ -144,6 +145,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "003"
     },
     {
@@ -185,7 +189,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "004"
     },
@@ -268,7 +273,8 @@
       "art": {
         "characters": [
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "006"
     },
@@ -590,7 +596,8 @@
           "dunn_smith",
           "klein_moretti",
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "012"
     },
@@ -694,7 +701,8 @@
         ],
         "characters": [
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "014"
     },
@@ -836,7 +844,8 @@
         "characters": [
           "klein_moretti",
           "old_neil"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "017"
     },
@@ -919,6 +928,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "019"
     },
     {
@@ -967,7 +979,8 @@
         "characters": [
           "roselle_gustav",
           "zaratul"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "020"
     },
@@ -1153,7 +1166,8 @@
       "art": {
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "024"
     },
@@ -1204,7 +1218,8 @@
         "characters": [
           "klein_moretti",
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "025"
     },
@@ -1249,7 +1264,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "026"
     },
@@ -1294,7 +1310,8 @@
         "characters": [
           "dunn_smith",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "027"
     },
@@ -1381,6 +1398,9 @@
           "border_frame",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "029"
     },
@@ -1469,7 +1489,8 @@
       "art": {
         "characters": [
           "sharron"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "031"
     },
@@ -1667,7 +1688,8 @@
         "title": "Dunn Smith Holding a Glowing Heart",
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "035"
     },
@@ -1719,7 +1741,8 @@
         "title": "Man Thrown Back by an Unseen Force",
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "036"
     },
@@ -1767,7 +1790,8 @@
         ],
         "characters": [
           "ince_zangwill"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "037"
     },
@@ -1816,7 +1840,8 @@
         "characters": [
           "leonard_mitchell",
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "038"
     },
@@ -1952,6 +1977,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "041"
     },
     {
@@ -1993,7 +2021,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "042"
     },
@@ -2083,7 +2112,8 @@
       "art": {
         "characters": [
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "044"
     },
@@ -2185,7 +2215,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "046"
     },
@@ -2229,7 +2260,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "047"
     },
@@ -2269,6 +2301,9 @@
           "text_overlay",
           "border_frame"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "048"
     },
@@ -2447,7 +2482,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "052"
     },
@@ -2490,7 +2526,8 @@
       "art": {
         "characters": [
           "mike_joseph"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "053"
     },
@@ -2531,7 +2568,8 @@
       "art": {
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "054"
     },
@@ -2671,7 +2709,8 @@
       "art": {
         "characters": [
           "lanevus"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "057"
     },
@@ -2714,7 +2753,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "058"
     },
@@ -2758,7 +2798,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "059"
     },
@@ -2852,7 +2893,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "061"
     },
@@ -2951,7 +2993,8 @@
           "mike_joseph",
           "old_kohler",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "063"
     },
@@ -3113,7 +3156,8 @@
       "art": {
         "characters": [
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "066"
     },
@@ -3208,7 +3252,8 @@
         ],
         "characters": [
           "daisy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "068"
     },
@@ -3434,7 +3479,8 @@
         "tags": [
           "tarot"
         ],
-        "characters": []
+        "characters": [],
+        "kind": "unsorted"
       },
       "id": "073"
     },
@@ -3483,7 +3529,8 @@
         ],
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "074"
     },
@@ -3524,7 +3571,8 @@
       "art": {
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "075"
     },
@@ -3611,7 +3659,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "077"
     },
@@ -3655,7 +3704,8 @@
         "tags": [
           "monochrome"
         ],
-        "characters": []
+        "characters": [],
+        "kind": "unsorted"
       },
       "id": "078"
     },
@@ -3748,7 +3798,8 @@
         ],
         "characters": [
           "old_kohler"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "080"
     },
@@ -3785,6 +3836,9 @@
         "mood": "somber tense painterly",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "081"
     },
@@ -3833,7 +3887,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "082"
     },
@@ -3872,6 +3927,9 @@
         "flags": [
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "083"
     },
@@ -4019,7 +4077,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "086"
     },
@@ -4125,7 +4184,8 @@
         ],
         "characters": [
           "kalvetua"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "088"
     },
@@ -4173,7 +4233,8 @@
         "characters": [
           "elland",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "089"
     },
@@ -4216,7 +4277,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "090"
     },
@@ -4259,7 +4321,8 @@
       "art": {
         "characters": [
           "reinette_tinekerr"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "091"
     },
@@ -4305,7 +4368,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "092"
     },
@@ -4435,7 +4499,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "095"
     },
@@ -4479,7 +4544,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "096"
     },
@@ -4525,7 +4591,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "097"
     },
@@ -4575,7 +4642,8 @@
         ],
         "characters": [
           "edwina_edwards"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "098"
     },
@@ -4618,7 +4686,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "099"
     },
@@ -4661,7 +4730,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "100"
     },
@@ -4773,7 +4843,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "102"
     },
@@ -4816,7 +4887,8 @@
       "art": {
         "characters": [
           "anderson_hood"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "103"
     },
@@ -4853,6 +4925,9 @@
         "mood": "dramatic stormy sea",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "104"
     },
@@ -4950,6 +5025,9 @@
           "border_frame",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "106"
     },
@@ -5128,7 +5206,8 @@
         "tags": [
           "promo"
         ],
-        "title": "Groselle's Travels"
+        "title": "Groselle's Travels",
+        "kind": "unsorted"
       },
       "id": "110"
     },
@@ -5180,7 +5259,8 @@
           "edwina_edwards",
           "groselle",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "111"
     },
@@ -5227,7 +5307,8 @@
         "characters": [
           "edwina_edwards",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "112"
     },
@@ -5318,7 +5399,8 @@
         ],
         "characters": [
           "danitz"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "114"
     },
@@ -5358,6 +5440,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "115"
     },
     {
@@ -5396,6 +5481,9 @@
           "border_frame",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "116"
     },
@@ -5492,6 +5580,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "118"
     },
     {
@@ -5530,6 +5621,9 @@
           "border_frame",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "119"
     },
@@ -5572,7 +5666,8 @@
       "art": {
         "characters": [
           "hazel_macht"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "120"
     },
@@ -5620,7 +5715,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "121"
     },
@@ -5708,7 +5804,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "123"
     },
@@ -5887,7 +5984,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "127"
     },
@@ -5932,7 +6030,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "128"
     },
@@ -5975,7 +6074,8 @@
       "art": {
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "129"
     },
@@ -6058,6 +6158,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "131"
     },
     {
@@ -6099,7 +6202,8 @@
       "art": {
         "characters": [
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "132"
     },
@@ -6240,7 +6344,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "135"
     },
@@ -6325,6 +6430,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "137"
     },
     {
@@ -6369,7 +6477,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "138"
     },
@@ -6412,7 +6521,8 @@
       "art": {
         "characters": [
           "audrey_hall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "139"
     },
@@ -6508,7 +6618,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "141"
     },
@@ -6598,7 +6709,8 @@
       "art": {
         "characters": [
           "emlyn_white"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "143"
     },
@@ -6643,7 +6755,8 @@
         "characters": [
           "amon",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "144"
     },
@@ -6733,7 +6846,8 @@
         "characters": [
           "klein_moretti",
           "qonas_kilgor"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "146"
     },
@@ -6822,7 +6936,8 @@
         "characters": [
           "audrey_hall",
           "susie"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "148"
     },
@@ -6869,7 +6984,8 @@
           "audrey_hall",
           "klein_moretti",
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "149"
     },
@@ -6913,7 +7029,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "150"
     },
@@ -6959,7 +7076,8 @@
           "leonard_mitchell",
           "mobet_zoroast",
           "siatas"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "151"
     },
@@ -7003,7 +7121,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "152"
     },
@@ -7139,7 +7258,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "155"
     },
@@ -7184,7 +7304,8 @@
         "characters": [
           "colin_iliad",
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "156"
     },
@@ -7237,7 +7358,8 @@
           "evernight_goddess",
           "ouroboros",
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "157"
     },
@@ -7327,7 +7449,8 @@
       "art": {
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "159"
     },
@@ -7408,6 +7531,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "161"
     },
     {
@@ -7451,7 +7577,8 @@
       "art": {
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "162"
     },
@@ -7496,7 +7623,8 @@
         "tags": [
           "promo"
         ],
-        "title": "The Land Forsaken by the Gods: Giant King's Court"
+        "title": "The Land Forsaken by the Gods: Giant King's Court",
+        "kind": "unsorted"
       },
       "id": "163"
     },
@@ -7544,7 +7672,8 @@
         "characters": [
           "amon",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "164"
     },
@@ -7682,7 +7811,8 @@
       "art": {
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "167"
     },
@@ -7728,7 +7858,8 @@
         ],
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "168"
     },
@@ -7818,7 +7949,8 @@
         "characters": [
           "fors_wall",
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "170"
     },
@@ -7861,7 +7993,8 @@
       "art": {
         "characters": [
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "171"
     },
@@ -7949,7 +8082,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "173"
     },
@@ -8049,7 +8183,8 @@
         "characters": [
           "amon",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "175"
     },
@@ -8092,7 +8227,8 @@
       "art": {
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "176"
     },
@@ -8135,7 +8271,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "177"
     },
@@ -8271,7 +8408,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "180"
     },
@@ -8447,6 +8585,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "184"
     },
     {
@@ -8490,7 +8631,8 @@
       "art": {
         "characters": [
           "lovia"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "185"
     },
@@ -8570,6 +8712,9 @@
         "mood": "Monochrome graphic, minimal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "187"
     },
@@ -8665,7 +8810,8 @@
         ],
         "characters": [
           "earth_mother"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "189"
     },
@@ -8754,6 +8900,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "191"
     },
     {
@@ -8798,7 +8947,8 @@
       "art": {
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "192"
     },
@@ -8845,7 +8995,8 @@
       "art": {
         "characters": [
           "danitz"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "193"
     },
@@ -8894,7 +9045,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "194"
     },
@@ -9086,7 +9238,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "198"
     },
@@ -9131,7 +9284,8 @@
         "characters": [
           "bernadette_gustav",
           "roselle_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "199"
     },
@@ -9268,7 +9422,8 @@
         "characters": [
           "klein_moretti",
           "roselle_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "202"
     },
@@ -9318,7 +9473,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "203"
     },
@@ -9359,6 +9515,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "204"
     },
     {
@@ -9394,6 +9553,9 @@
         "mood": "Cool misty, reflective",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "205"
     },
@@ -9438,7 +9600,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "206"
     },
@@ -9481,7 +9644,8 @@
       "art": {
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "207"
     },
@@ -9571,7 +9735,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "209"
     },
@@ -9662,7 +9827,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "211"
     },
@@ -9710,7 +9876,8 @@
         "characters": [
           "adam",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "212"
     },
@@ -9747,6 +9914,9 @@
         "mood": "Monochrome graphic, minimal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "213"
     },
@@ -9789,7 +9959,8 @@
       "art": {
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "214"
     },
@@ -9832,7 +10003,8 @@
       "art": {
         "characters": [
           "ouroboros"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "215"
     },
@@ -9877,7 +10049,8 @@
         "characters": [
           "evernight_goddess",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "216"
     },
@@ -10017,7 +10190,8 @@
           "audrey_hall",
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "219"
     },
@@ -10064,7 +10238,8 @@
           "benson_moretti",
           "klein_moretti",
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "220"
     },
@@ -10203,7 +10378,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "223"
     },
@@ -10291,7 +10467,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "225"
     },
@@ -10334,7 +10511,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "226"
     },
@@ -10378,7 +10556,8 @@
         "characters": [
           "klein_moretti",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "227"
     },
@@ -10427,7 +10606,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "228"
     },
@@ -10571,7 +10751,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "231"
     },
@@ -10615,7 +10796,8 @@
         "characters": [
           "audrey_hall",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "232"
     },
@@ -10703,7 +10885,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "234"
     },
@@ -10753,7 +10936,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "235"
     },
@@ -10885,6 +11069,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "238"
     },
     {
@@ -10926,7 +11113,8 @@
       "art": {
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "239"
     },
@@ -10966,6 +11154,9 @@
           "border_frame",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "240"
     },
@@ -11009,7 +11200,8 @@
         "title": "Melissa Moretti and a Friendly Tentacle",
         "characters": [
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "241"
     },
@@ -11052,7 +11244,8 @@
       "art": {
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "242"
     },
@@ -11090,6 +11283,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "243"
     },
     {
@@ -11115,7 +11311,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "244"
     },
@@ -11153,6 +11350,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "245"
     },
     {
@@ -11188,6 +11388,9 @@
         "mood": "Dark ornate, informative",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "246"
     },
@@ -11226,6 +11429,9 @@
         "flags": [
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "247"
     },
@@ -11268,7 +11474,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "248"
     },
@@ -11309,7 +11516,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "249"
     },
@@ -11350,7 +11558,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "250"
     },
@@ -11391,7 +11600,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "251"
     },
@@ -11432,7 +11642,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "252"
     },
@@ -11473,7 +11684,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "253"
     },
@@ -11514,7 +11726,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "254"
     },
@@ -11555,7 +11768,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "255"
     },
@@ -11596,7 +11810,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "256"
     },
@@ -11623,7 +11838,8 @@
       "art": {
         "tags": [
           "cover"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "257"
     },
@@ -11811,7 +12027,8 @@
         "flags": []
       },
       "art": {
-        "title": "Pathways Guide"
+        "title": "Pathways Guide",
+        "kind": "unsorted"
       },
       "id": "259"
     },
@@ -11850,7 +12067,8 @@
         "flags": []
       },
       "art": {
-        "title": "Twilight Giant Pathway Card"
+        "title": "Twilight Giant Pathway Card",
+        "kind": "unsorted"
       },
       "id": "260"
     },
@@ -11889,7 +12107,8 @@
         "flags": []
       },
       "art": {
-        "title": "Death Pathway Card"
+        "title": "Death Pathway Card",
+        "kind": "unsorted"
       },
       "id": "261"
     },
@@ -11928,7 +12147,8 @@
         "flags": []
       },
       "art": {
-        "title": "Darkness Pathway Card"
+        "title": "Darkness Pathway Card",
+        "kind": "unsorted"
       },
       "id": "262"
     },
@@ -12058,7 +12278,8 @@
         "flags": []
       },
       "art": {
-        "title": "Image Gallery"
+        "title": "Image Gallery",
+        "kind": "unsorted"
       },
       "id": "263"
     },
@@ -12286,7 +12507,8 @@
       "art": {
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "268"
     },
@@ -12329,7 +12551,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "269"
     },
@@ -12377,7 +12600,8 @@
         ],
         "characters": [
           "roselle_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "270"
     },
@@ -12427,7 +12651,8 @@
         "characters": [
           "audrey_hall",
           "susie"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "271"
     },
@@ -12479,7 +12704,8 @@
           "benson_moretti",
           "klein_moretti",
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "272"
     },
@@ -12527,7 +12753,8 @@
         ],
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "273"
     },
@@ -12575,7 +12802,8 @@
         ],
         "characters": [
           "george_augustus_iii"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "274"
     },
@@ -12623,7 +12851,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "275"
     },
@@ -12666,7 +12895,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "276"
     },
@@ -12717,7 +12947,8 @@
           "leonard_mitchell",
           "old_neil",
           "rozanne"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "277"
     },
@@ -12762,7 +12993,8 @@
         "characters": [
           "daly_simone",
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "278"
     },
@@ -12999,7 +13231,8 @@
         "category": "characters",
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "283"
     },
@@ -13052,7 +13285,8 @@
         "tags": [
           "chibi",
           "sketch"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "284"
     },
@@ -13144,7 +13378,8 @@
         "characters": [
           "derrick_berg",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "286"
     },
@@ -13189,7 +13424,8 @@
         "category": "characters",
         "characters": [
           "daly_simone"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "287"
     },
@@ -13277,7 +13513,8 @@
         "category": "characters",
         "characters": [
           "daly_simone"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "289"
     },
@@ -13320,7 +13557,8 @@
       "art": {
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "290"
     },
@@ -13368,7 +13606,8 @@
           "klein_moretti",
           "leonard_mitchell",
           "selena_wood"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "291"
     },
@@ -13567,7 +13806,8 @@
         "tags": [
           "alternate",
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "295"
     },
@@ -13712,7 +13952,8 @@
           "benson_moretti",
           "klein_moretti",
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "298"
     },
@@ -13764,7 +14005,8 @@
           "benson_moretti",
           "klein_moretti",
           "melissa_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "299"
     },
@@ -13805,7 +14047,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "300"
     },
@@ -13893,7 +14136,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "302"
     },
@@ -13936,7 +14180,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "303"
     },
@@ -14027,7 +14272,8 @@
         "tags": [
           "promo"
         ],
-        "title": "Divination Club · Yellow Crystal Room"
+        "title": "Divination Club · Yellow Crystal Room",
+        "kind": "unsorted"
       },
       "id": "305"
     },
@@ -14159,7 +14405,8 @@
         ]
       },
       "art": {
-        "title": "Mother Pathway Card"
+        "title": "Mother Pathway Card",
+        "kind": "unsorted"
       },
       "id": "308"
     },
@@ -14200,7 +14447,8 @@
         ]
       },
       "art": {
-        "title": "Moon Pathway Card"
+        "title": "Moon Pathway Card",
+        "kind": "unsorted"
       },
       "id": "309"
     },
@@ -14332,7 +14580,8 @@
         ]
       },
       "art": {
-        "title": "Map of the Lord of Mysteries World"
+        "title": "Map of the Lord of Mysteries World",
+        "kind": "unsorted"
       },
       "id": "310"
     },
@@ -14704,7 +14953,8 @@
         ],
         "characters": [
           "dorian_gray_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "318"
     },
@@ -14754,7 +15004,8 @@
         "characters": [
           "ouroboros",
           "will_auceptin"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "319"
     },
@@ -14895,7 +15146,8 @@
         "characters": [
           "emlyn_white",
           "father_utravsky"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "322"
     },
@@ -14983,7 +15235,8 @@
       "art": {
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "324"
     },
@@ -15030,7 +15283,8 @@
         "category": "characters",
         "characters": [
           "sharron"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "325"
     },
@@ -15219,7 +15473,8 @@
         "category": "characters",
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "329"
     },
@@ -15264,7 +15519,8 @@
         "category": "characters",
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "330"
     },
@@ -15309,7 +15565,8 @@
         "characters": [
           "klein_moretti",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "331"
     },
@@ -15356,7 +15613,8 @@
         "characters": [
           "klein_moretti",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "332"
     },
@@ -15403,7 +15661,8 @@
         "category": "characters",
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "333"
     },
@@ -15586,7 +15845,8 @@
         "tags": [
           "concept_art"
         ],
-        "title": "Hurricane Axe"
+        "title": "Hurricane Axe",
+        "kind": "unsorted"
       },
       "id": "337"
     },
@@ -15627,7 +15887,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "338"
     },
@@ -15671,7 +15932,8 @@
         "tags": [
           "concept_art"
         ],
-        "title": "Scarlet Lunar Corona"
+        "title": "Scarlet Lunar Corona",
+        "kind": "unsorted"
       },
       "id": "339"
     },
@@ -15712,7 +15974,8 @@
         ]
       },
       "art": {
-        "title": "Black Emperor Pathway Card"
+        "title": "Black Emperor Pathway Card",
+        "kind": "unsorted"
       },
       "id": "340"
     },
@@ -15753,7 +16016,8 @@
         ]
       },
       "art": {
-        "title": "Justiciar Pathway Card"
+        "title": "Justiciar Pathway Card",
+        "kind": "unsorted"
       },
       "id": "341"
     },
@@ -15797,7 +16061,8 @@
         "tags": [
           "promo"
         ],
-        "title": "Groselle's Travels"
+        "title": "Groselle's Travels",
+        "kind": "unsorted"
       },
       "id": "342"
     },
@@ -16026,7 +16291,8 @@
         ],
         "characters": [
           "anderson_hood"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "347"
     },
@@ -16076,7 +16342,8 @@
         "characters": [
           "bernadette_gustav",
           "cattleya"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "348"
     },
@@ -16126,7 +16393,8 @@
           "cohinem",
           "danitz",
           "groselle"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "349"
     },
@@ -16176,7 +16444,8 @@
         "characters": [
           "danitz",
           "edwina_edwards"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "350"
     },
@@ -16225,7 +16494,8 @@
           "gehrman_sparrow",
           "klein_moretti",
           "reinette_tinekerr"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "351"
     },
@@ -16276,7 +16546,8 @@
         "characters": [
           "badheil",
           "omebella"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "352"
     },
@@ -16324,7 +16595,8 @@
         ],
         "characters": [
           "leticia_dolera"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "353"
     },
@@ -16372,7 +16644,8 @@
         ],
         "characters": [
           "tracy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "354"
     },
@@ -16417,7 +16690,8 @@
         "characters": [
           "cattleya",
           "edwina_edwards"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "355"
     },
@@ -16454,6 +16728,9 @@
         "mood": "vivid painterly, teal-dark, adventurous",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "356"
     },
@@ -16548,7 +16825,8 @@
         "characters": [
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "358"
     },
@@ -16595,7 +16873,8 @@
           "danitz",
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "359"
     },
@@ -16640,7 +16919,8 @@
         "characters": [
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "360"
     },
@@ -16687,7 +16967,8 @@
         "characters": [
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "361"
     },
@@ -16740,7 +17021,8 @@
           "edwina_edwards",
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "362"
     },
@@ -16790,7 +17072,8 @@
         "characters": [
           "fors_wall",
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "363"
     },
@@ -16835,7 +17118,8 @@
         "category": "characters",
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "364"
     },
@@ -16878,7 +17162,8 @@
       "art": {
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "365"
     },
@@ -16923,7 +17208,8 @@
         "category": "characters",
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "366"
     },
@@ -17014,7 +17300,8 @@
         "category": "characters",
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "368"
     },
@@ -17296,7 +17583,8 @@
         "category": "characters",
         "characters": [
           "cattleya"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "374"
     },
@@ -17394,7 +17682,8 @@
         "category": "characters",
         "characters": [
           "danitz"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "376"
     },
@@ -17486,7 +17775,8 @@
         "category": "characters",
         "characters": [
           "reinette_tinekerr"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "378"
     },
@@ -17623,7 +17913,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "381"
     },
@@ -17664,7 +17955,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "382"
     },
@@ -17755,7 +18047,8 @@
       "art": {
         "tags": [
           "concept_art"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "384"
     },
@@ -17844,7 +18137,8 @@
         "title": "Paragon Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "386"
     },
@@ -17888,7 +18182,8 @@
         "title": "Hermit Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "387"
     },
@@ -17980,7 +18275,8 @@
       "art": {
         "characters": [
           "adam"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "389"
     },
@@ -18159,7 +18455,8 @@
       "art": {
         "characters": [
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "393"
     },
@@ -18211,7 +18508,8 @@
           "daly_simone",
           "dunn_smith",
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "394"
     },
@@ -18260,7 +18558,8 @@
         ],
         "characters": [
           "ancient_sun_god"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "395"
     },
@@ -18310,7 +18609,8 @@
         "characters": [
           "alista_tudor",
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "396"
     },
@@ -18360,7 +18660,8 @@
         "characters": [
           "salinger",
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "397"
     },
@@ -18461,7 +18762,8 @@
         "characters": [
           "reinette_tinekerr",
           "sharron"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "399"
     },
@@ -18552,7 +18854,8 @@
       "art": {
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "401"
     },
@@ -18593,7 +18896,8 @@
       "art": {
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "402"
     },
@@ -18636,7 +18940,8 @@
       "art": {
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "403"
     },
@@ -18683,7 +18988,8 @@
         "characters": [
           "dwayne_dantes",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "404"
     },
@@ -18730,7 +19036,8 @@
         "characters": [
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "405"
     },
@@ -18778,7 +19085,8 @@
         "category": "characters",
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "406"
     },
@@ -18823,7 +19131,8 @@
         "category": "characters",
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "407"
     },
@@ -18866,7 +19175,8 @@
         "category": "characters",
         "characters": [
           "roselle_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "408"
     },
@@ -18957,7 +19267,8 @@
         ],
         "characters": [
           "mr_a"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "410"
     },
@@ -19056,7 +19367,8 @@
           "dwayne_dantes",
           "fors_wall",
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "412"
     },
@@ -19104,7 +19416,8 @@
         "characters": [
           "daly_simone",
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "413"
     },
@@ -19238,7 +19551,8 @@
         "title": "Red Priest Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "416"
     },
@@ -19282,7 +19596,8 @@
         "title": "Demoness Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "417"
     },
@@ -19556,7 +19871,8 @@
         ],
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "423"
     },
@@ -19607,7 +19923,8 @@
         "characters": [
           "cohinem",
           "soniathrym"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "424"
     },
@@ -19656,7 +19973,8 @@
         ],
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "425"
     },
@@ -19700,7 +20018,8 @@
       "art": {
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "426"
     },
@@ -19738,6 +20057,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "427"
     },
     {
@@ -19773,6 +20095,9 @@
         "mood": "grand bright imperial",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "428"
     },
@@ -19821,7 +20146,8 @@
         ],
         "characters": [
           "george_augustus_iii"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "429"
     },
@@ -19872,7 +20198,8 @@
         ],
         "characters": [
           "katarina_pelle"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "430"
     },
@@ -19919,7 +20246,8 @@
         ],
         "characters": [
           "george_augustus_iii"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "431"
     },
@@ -19970,7 +20298,8 @@
         "characters": [
           "mobet_zoroast",
           "siatas"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "432"
     },
@@ -20020,7 +20349,8 @@
         ],
         "characters": [
           "solomon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "433"
     },
@@ -20069,7 +20399,8 @@
         ],
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "434"
     },
@@ -20204,7 +20535,8 @@
       "art": {
         "characters": [
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "437"
     },
@@ -20249,7 +20581,8 @@
         "category": "characters",
         "characters": [
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "438"
     },
@@ -20294,7 +20627,8 @@
         "category": "characters",
         "characters": [
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "439"
     },
@@ -20382,7 +20716,8 @@
       "art": {
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "441"
     },
@@ -20472,7 +20807,8 @@
       "art": {
         "characters": [
           "true_creator"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "443"
     },
@@ -20653,7 +20989,8 @@
         "title": "Wheel of Fortune Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "447"
     },
@@ -20700,7 +21037,8 @@
       "art": {
         "characters": [
           "aucuses"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "448"
     },
@@ -20747,7 +21085,8 @@
       "art": {
         "characters": [
           "herabergen"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "449"
     },
@@ -20794,7 +21133,8 @@
       "art": {
         "characters": [
           "leodero"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "450"
     },
@@ -20841,7 +21181,8 @@
       "art": {
         "characters": [
           "sasrir"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "451"
     },
@@ -20981,7 +21322,8 @@
         "characters": [
           "fors_wall",
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "454"
     },
@@ -21075,7 +21417,8 @@
       "art": {
         "characters": [
           "lovia"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "456"
     },
@@ -21125,7 +21468,8 @@
         "characters": [
           "badheil",
           "omebella"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "457"
     },
@@ -21174,7 +21518,8 @@
         ],
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "458"
     },
@@ -21224,7 +21569,8 @@
         ],
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "459"
     },
@@ -21279,7 +21625,8 @@
           "derrick_berg",
           "gehrman_sparrow",
           "lovia"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "460"
     },
@@ -21328,7 +21675,8 @@
         ],
         "characters": [
           "cohinem"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "461"
     },
@@ -21377,7 +21725,8 @@
         ],
         "characters": [
           "mother_tree_of_desire"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "462"
     },
@@ -21424,7 +21773,8 @@
         ],
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "463"
     },
@@ -21470,7 +21820,8 @@
       "art": {
         "characters": [
           "lovia"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "464"
     },
@@ -21513,7 +21864,8 @@
       "art": {
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "465"
     },
@@ -21604,7 +21956,8 @@
         "category": "characters",
         "characters": [
           "adam"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "467"
     },
@@ -21798,7 +22151,8 @@
         "category": "characters",
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "471"
     },
@@ -21843,7 +22197,8 @@
       "art": {
         "characters": [
           "ancient_sun_god"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "472"
     },
@@ -21937,7 +22292,8 @@
         "category": "characters",
         "characters": [
           "ouroboros"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "474"
     },
@@ -21990,7 +22346,8 @@
           "ouroboros",
           "sasrir",
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "475"
     },
@@ -22029,6 +22386,9 @@
         "flags": [
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "476"
     },
@@ -22216,7 +22576,8 @@
           "colin_iliad",
           "derrick_berg",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "480"
     },
@@ -22259,7 +22620,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "481"
     },
@@ -22393,7 +22755,8 @@
         "title": "Hanged Man Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "484"
     },
@@ -22437,7 +22800,8 @@
         "title": "Visionary Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "485"
     },
@@ -22494,7 +22858,8 @@
           "klein_moretti",
           "merlin_hermes",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "486"
     },
@@ -22544,7 +22909,8 @@
         ],
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "487"
     },
@@ -22595,7 +22961,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "488"
     },
@@ -22645,7 +23012,8 @@
         ],
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "489"
     },
@@ -22694,7 +23062,8 @@
         ],
         "characters": [
           "celestial_worthy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "490"
     },
@@ -22739,7 +23108,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "491"
     },
@@ -22928,7 +23298,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "495"
     },
@@ -23022,7 +23393,8 @@
         ],
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "497"
     },
@@ -23069,7 +23441,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "498"
     },
@@ -23165,7 +23538,8 @@
         ],
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "500"
     },
@@ -23209,7 +23583,8 @@
       "art": {
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "501"
     },
@@ -23253,7 +23628,8 @@
       "art": {
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "502"
     },
@@ -23299,7 +23675,8 @@
         "category": "characters",
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "503"
     },
@@ -23343,7 +23720,8 @@
       "art": {
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "504"
     },
@@ -23389,7 +23767,8 @@
         "category": "characters",
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "505"
     },
@@ -23433,7 +23812,8 @@
       "art": {
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "506"
     },
@@ -23484,7 +23864,8 @@
           "klein_moretti",
           "merlin_hermes",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "507"
     },
@@ -23568,6 +23949,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "509"
     },
     {
@@ -23603,6 +23987,9 @@
         "mood": "epic mystical swirling",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "510"
     },
@@ -23644,7 +24031,8 @@
         ]
       },
       "art": {
-        "title": "Lord of the Mysteries — Sefirah Castle Card"
+        "title": "Lord of the Mysteries — Sefirah Castle Card",
+        "kind": "unsorted"
       },
       "id": "511"
     },
@@ -23689,7 +24077,8 @@
         "title": "Fool Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "512"
     },
@@ -23734,7 +24123,8 @@
         "title": "Door Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "513"
     },
@@ -23779,7 +24169,8 @@
         "title": "Error Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "514"
     },
@@ -23919,7 +24310,8 @@
         ],
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "517"
     },
@@ -23971,7 +24363,8 @@
           "celestial_worthy",
           "klein_moretti",
           "zhou_mingrui"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "518"
     },
@@ -24020,7 +24413,8 @@
         ],
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "519"
     },
@@ -24251,7 +24645,8 @@
         "characters": [
           "klein_moretti",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "524"
     },
@@ -24386,7 +24781,8 @@
         "characters": [
           "klein_moretti",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "527"
     },
@@ -24433,7 +24829,8 @@
         "characters": [
           "klein_moretti",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "528"
     },
@@ -24476,7 +24873,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "529"
     },
@@ -24577,7 +24975,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "531"
     },
@@ -24622,7 +25021,8 @@
         "category": "characters",
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "532"
     },
@@ -24712,7 +25112,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "534"
     },
@@ -24801,7 +25202,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "536"
     },
@@ -24848,7 +25250,8 @@
         "category": "characters",
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "537"
     },
@@ -24891,7 +25294,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "538"
     },
@@ -24936,7 +25340,8 @@
         "category": "characters",
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "539"
     },
@@ -25209,7 +25614,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "545"
     },
@@ -25437,7 +25843,8 @@
         "characters": [
           "klein_moretti",
           "the_fool"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "550"
     },
@@ -25479,7 +25886,8 @@
         ]
       },
       "art": {
-        "title": "Father of Devils — Tenebrous World Card"
+        "title": "Father of Devils — Tenebrous World Card",
+        "kind": "unsorted"
       },
       "id": "551"
     },
@@ -25524,7 +25932,8 @@
         "title": "Chained Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "552"
     },
@@ -25569,7 +25978,8 @@
         "title": "Abyss Pathway Card",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "553"
     },
@@ -25929,7 +26339,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "561"
     },
@@ -25962,7 +26373,8 @@
       "art": {
         "characters": [
           "audrey_hall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "562"
     },
@@ -25995,7 +26407,8 @@
       "art": {
         "characters": [
           "alger_wilson"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "563"
     },
@@ -26028,7 +26441,8 @@
       "art": {
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "564"
     },
@@ -26060,7 +26474,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "565"
     },
@@ -26092,7 +26507,8 @@
       "art": {
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "566"
     },
@@ -26120,6 +26536,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "567"
     },
     {
@@ -26145,6 +26564,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "568"
     },
@@ -26177,7 +26599,8 @@
       "art": {
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "569"
     },
@@ -26210,7 +26633,8 @@
       "art": {
         "characters": [
           "emlyn_white"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "570"
     },
@@ -26244,7 +26668,8 @@
         "characters": [
           "klein_moretti",
           "sherlock_moriarty"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "571"
     },
@@ -26276,7 +26701,8 @@
       "art": {
         "characters": [
           "sharron"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "572"
     },
@@ -26308,7 +26734,8 @@
       "art": {
         "characters": [
           "azik_eggers"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "573"
     },
@@ -26340,7 +26767,8 @@
       "art": {
         "characters": [
           "ince_zangwill"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "574"
     },
@@ -26367,6 +26795,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "575"
     },
@@ -26401,7 +26832,8 @@
         "characters": [
           "gehrman_sparrow",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "576"
     },
@@ -26434,7 +26866,8 @@
       "art": {
         "characters": [
           "cattleya"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "577"
     },
@@ -26466,7 +26899,8 @@
       "art": {
         "characters": [
           "will_auceptin"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "578"
     },
@@ -26498,7 +26932,8 @@
       "art": {
         "characters": [
           "bernadette_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "579"
     },
@@ -26530,7 +26965,8 @@
       "art": {
         "characters": [
           "danitz"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "580"
     },
@@ -26562,7 +26998,8 @@
       "art": {
         "characters": [
           "edwina_edwards"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "581"
     },
@@ -26594,7 +27031,8 @@
       "art": {
         "characters": [
           "frank_lee"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "582"
     },
@@ -26627,7 +27065,8 @@
       "art": {
         "characters": [
           "cynthia"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "583"
     },
@@ -26661,7 +27100,8 @@
         "characters": [
           "dwayne_dantes",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "584"
     },
@@ -26693,7 +27133,8 @@
       "art": {
         "characters": [
           "daly_simone"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "585"
     },
@@ -26725,7 +27166,8 @@
       "art": {
         "characters": [
           "evernight_goddess"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "586"
     },
@@ -26757,7 +27199,8 @@
       "art": {
         "characters": [
           "reinette_tinekerr"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "587"
     },
@@ -26789,7 +27232,8 @@
       "art": {
         "characters": [
           "ouroboros"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "588"
     },
@@ -26816,6 +27260,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "589"
     },
@@ -26848,7 +27295,8 @@
       "art": {
         "characters": [
           "leonard_mitchell"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "590"
     },
@@ -26881,7 +27329,8 @@
       "art": {
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "591"
     },
@@ -26913,7 +27362,8 @@
       "art": {
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "592"
     },
@@ -26945,7 +27395,8 @@
       "art": {
         "characters": [
           "roselle_gustav"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "593"
     },
@@ -26977,7 +27428,8 @@
       "art": {
         "characters": [
           "trissy"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "594"
     },
@@ -27010,7 +27462,8 @@
       "art": {
         "characters": [
           "sauron_einhorn_medici"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "595"
     },
@@ -27037,6 +27490,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "596"
     },
@@ -27069,7 +27525,8 @@
       "art": {
         "characters": [
           "zhou_mingrui"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "597"
     },
@@ -27101,7 +27558,8 @@
       "art": {
         "characters": [
           "amon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "598"
     },
@@ -27133,7 +27591,8 @@
       "art": {
         "characters": [
           "colin_iliad"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "599"
     },
@@ -27165,7 +27624,8 @@
       "art": {
         "characters": [
           "true_creator"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "600"
     },
@@ -27192,6 +27652,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "601"
     },
@@ -27225,7 +27688,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "602"
     },
@@ -27253,6 +27717,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "603"
     },
     {
@@ -27278,6 +27745,9 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "kind": "unsorted"
       },
       "id": "604"
     },
@@ -27305,6 +27775,9 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "unsorted"
+      },
       "id": "605"
     },
     {
@@ -27325,7 +27798,8 @@
         "title": "Chapter 164: They Were Cold and Ruthless Eyes",
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "606"
     },
@@ -27347,7 +27821,8 @@
         "title": "Chapter 209: Light (He Looked Down at His Pale Palm)",
         "tags": [
           "tarot"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "607"
     },
@@ -27367,7 +27842,8 @@
       "visual": {},
       "art": {
         "title": "Chapter 648: Noon and Night — Giant King's Court",
-        "category": "locations"
+        "category": "locations",
+        "kind": "unsorted"
       },
       "id": "608"
     },
@@ -27386,7 +27862,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Chapter 1117: The Strongest Organization (High Resolution)"
+        "title": "Chapter 1117: The Strongest Organization (High Resolution)",
+        "kind": "unsorted"
       },
       "id": "609"
     },
@@ -27455,7 +27932,8 @@
         "category": "characters",
         "characters": [
           "aucuses"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "612"
     },
@@ -27524,7 +28002,8 @@
         "category": "characters",
         "characters": [
           "leodero"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "615"
     },
@@ -27619,7 +28098,8 @@
         "category": "characters",
         "characters": [
           "sasrir"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "619"
     },
@@ -27688,7 +28168,8 @@
         "category": "locations",
         "tags": [
           "alternate"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "622"
     },
@@ -27733,7 +28214,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Commission (Stylised Collage)"
+        "title": "Commission (Stylised Collage)",
+        "kind": "unsorted"
       },
       "id": "624"
     },
@@ -27778,7 +28260,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Figure Standing in the Waves"
+        "title": "Figure Standing in the Waves",
+        "kind": "unsorted"
       },
       "id": "626"
     },
@@ -27801,7 +28284,8 @@
         "category": "characters",
         "characters": [
           "edwina_edwards"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "627"
     },
@@ -27825,7 +28309,8 @@
           "comic",
           "meme",
           "non_canon"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "628"
     },
@@ -27928,7 +28413,8 @@
         ],
         "tags": [
           "comic"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "632"
     },
@@ -27947,7 +28433,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Two Figures before a Flame"
+        "title": "Two Figures before a Flame",
+        "kind": "unsorted"
       },
       "id": "633"
     },
@@ -28571,7 +29058,8 @@
         "category": "characters",
         "characters": [
           "bethel_abraham"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "659"
     },
@@ -28617,7 +29105,8 @@
       "visual": {},
       "art": {
         "title": "Blue-Haired Masked Woman",
-        "category": "characters"
+        "category": "characters",
+        "kind": "unsorted"
       },
       "id": "661"
     },
@@ -28730,7 +29219,8 @@
       "visual": {},
       "art": {
         "title": "Gentleman in a Dark Coat",
-        "category": "characters"
+        "category": "characters",
+        "kind": "unsorted"
       },
       "id": "666"
     },
@@ -28750,7 +29240,8 @@
       "visual": {},
       "art": {
         "title": "Smiling Woman in Orange",
-        "category": "characters"
+        "category": "characters",
+        "kind": "unsorted"
       },
       "id": "667"
     },
@@ -28770,7 +29261,8 @@
       "visual": {},
       "art": {
         "title": "Girl with a Blue Bow",
-        "category": "characters"
+        "category": "characters",
+        "kind": "unsorted"
       },
       "id": "668"
     },
@@ -28811,7 +29303,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Two Figures Bound in Chains"
+        "title": "Two Figures Bound in Chains",
+        "kind": "unsorted"
       },
       "id": "670"
     },
@@ -28855,7 +29348,8 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Character Lineup Banner"
+        "title": "Character Lineup Banner",
+        "kind": "unsorted"
       },
       "id": "672"
     },
@@ -28903,7 +29397,8 @@
         "title": "Klein Moretti Falling Through the Clouds",
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "674"
     },
@@ -28926,7 +29421,8 @@
         "category": "characters",
         "characters": [
           "audrey_hall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "675"
     },
@@ -28949,7 +29445,8 @@
         "category": "characters",
         "characters": [
           "audrey_hall"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "676"
     },
@@ -28972,7 +29469,8 @@
         "category": "characters",
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "677"
     },
@@ -29021,7 +29519,8 @@
         "category": "characters",
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "679"
     },
@@ -29070,7 +29569,8 @@
         "category": "characters",
         "characters": [
           "sharron"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "681"
     },
@@ -29096,7 +29596,8 @@
         ],
         "tags": [
           "monochrome"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "682"
     },
@@ -29148,7 +29649,8 @@
         "tags": [
           "monochrome",
           "sketch"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "684"
     },
@@ -29171,7 +29673,8 @@
         "category": "characters",
         "characters": [
           "cattleya"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "685"
     },
@@ -29194,7 +29697,8 @@
         "characters": [
           "gehrman_sparrow"
         ],
-        "category": "characters"
+        "category": "characters",
+        "kind": "unsorted"
       },
       "id": "686"
     },
@@ -29267,7 +29771,8 @@
         "characters": [
           "ouroboros",
           "will_auceptin"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "689"
     },
@@ -29315,7 +29820,8 @@
         "title": "Merlin Hermes Embracing",
         "characters": [
           "merlin_hermes"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "691"
     },
@@ -29394,7 +29900,8 @@
         "characters": [
           "evernight_goddess",
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "694"
     },
@@ -29419,7 +29926,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "695"
     },
@@ -29467,7 +29975,8 @@
         "title": "Chapter 482: Comic Strip",
         "tags": [
           "comic"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "697"
     },
@@ -29534,7 +30043,8 @@
         "title": "Chapter 1266: Into the Golden Light (Panels)",
         "tags": [
           "comic"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "700"
     },
@@ -29635,7 +30145,8 @@
         "category": "characters",
         "characters": [
           "mother_tree_of_desire"
-        ]
+        ],
+        "kind": "unsorted"
       },
       "id": "704"
     }
