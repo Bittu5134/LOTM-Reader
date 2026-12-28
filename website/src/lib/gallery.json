@@ -191,7 +191,7 @@
               "width": 1920,
               "height": 1080,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -1742,17 +1742,19 @@
             {
               "id": "lotm-vol1-085",
               "src": "/assets/images/lotm/vol_1/Miscellaneous/vol1_topaz_room_official.webp",
-              "caption": "Divination Club — Topaz Room (Official Art)",
+              "caption": "Divination Club · Yellow Crystal Room",
               "category": "locations",
               "chapterSlug": 213,
               "chapterTitle": "Another Look",
               "width": 1600,
               "height": 901,
               "spoiler": false,
-              "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "kind": "unsorted",
+              "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {
@@ -1812,7 +1814,7 @@
             {
               "id": "lotm-vol1-089",
               "src": "/assets/images/lotm/vol_1/Miscellaneous/vol1_azik_copper_whistle.webp",
-              "caption": "Azik's Copper Whistle (Official Concept Sheet)",
+              "caption": "Azik's Copper Whistle",
               "category": "artifacts",
               "chapterSlug": 213,
               "chapterTitle": "Another Look",
@@ -1820,7 +1822,7 @@
               "height": 847,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3306,7 +3308,7 @@
             {
               "id": "lotm-vol2-068",
               "src": "/assets/images/lotm/book/0099.webp",
-              "caption": "World Map",
+              "caption": "Map of the Lord of Mysteries World",
               "category": "locations",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
@@ -3322,15 +3324,15 @@
             {
               "id": "lotm-vol2-069",
               "src": "/assets/images/lotm/vol_2/Miscellaneous/vol2_axe_of_hurricane.webp",
-              "caption": "Axe of Hurricane (Official Concept Sheet)",
+              "caption": "Hurricane Axe",
               "category": "artifacts",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
               "width": 876,
               "height": 612,
               "spoiler": false,
-              "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "kind": "unsorted",
+              "artist": "",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3340,15 +3342,15 @@
             {
               "id": "lotm-vol2-070",
               "src": "/assets/images/lotm/vol_2/Miscellaneous/vol2_scarlet_lunar_corona.webp",
-              "caption": "Scarlet Lunar Corona (Official Concept Sheet)",
+              "caption": "Scarlet Lunar Corona",
               "category": "artifacts",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
               "width": 721,
               "height": 543,
               "spoiler": false,
-              "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "kind": "unsorted",
+              "artist": "",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3358,7 +3360,7 @@
             {
               "id": "lotm-vol2-071",
               "src": "/assets/images/lotm/vol_2/Miscellaneous/vol2_arrodes_mirror.webp",
-              "caption": "Arrodes — Magic Mirror (Official Concept Sheet)",
+              "caption": "Arrodes' Mirror",
               "category": "artifacts",
               "chapterSlug": 482,
               "chapterTitle": "Ring out the Old, Ring in the New",
@@ -3366,7 +3368,7 @@
               "height": 847,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3772,7 +3774,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "concept_art"
+              ],
               "characters": []
             },
             {
@@ -3915,17 +3919,19 @@
             {
               "id": "lotm-vol3-026",
               "src": "/assets/images/lotm/vol_3/0694_groselles_travels_realm.webp",
-              "caption": "Inside Groselle's Travels (Official Art)",
+              "caption": "Groselle's Travels",
               "category": "scenes",
               "chapterSlug": 694,
               "chapterTitle": "Burn Upon Chanting",
               "width": 1600,
               "height": 901,
               "spoiler": false,
-              "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "kind": "unsorted",
+              "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": [
                 "groselle"
               ]
@@ -4787,7 +4793,7 @@
             {
               "id": "lotm-vol3-072",
               "src": "/assets/images/lotm/book/0042.webp",
-              "caption": "Records of Groselle's Travels",
+              "caption": "Groselle's Travels",
               "category": "locations",
               "chapterSlug": 732,
               "chapterTitle": "Destination",
@@ -4797,7 +4803,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": [
                 "groselle"
               ]
@@ -4813,7 +4821,7 @@
               "height": 976,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
               "tags": [
                 "promo"
@@ -6180,7 +6188,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "emlyn_white"
+              ]
             },
             {
               "id": "lotm-vol5-006",
@@ -7252,17 +7262,19 @@
             {
               "id": "lotm-vol6-002",
               "src": "/assets/images/lotm/vol_6/1153_giant_kings_court_off.webp",
-              "caption": "The Giant King's Court (Official Art)",
+              "caption": "The Land Forsaken by the Gods: Giant King's Court",
               "category": "scenes",
               "chapterSlug": 1153,
               "chapterTitle": "The Sunset Tunnel",
               "width": 1600,
               "height": 901,
               "spoiler": false,
-              "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "kind": "unsorted",
+              "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {
@@ -10721,9 +10733,11 @@
               "height": 640,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {
@@ -10753,9 +10767,11 @@
               "height": 1240,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {

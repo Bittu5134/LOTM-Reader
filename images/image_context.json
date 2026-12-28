@@ -10,7 +10,7 @@
       "gallery": 303,
       "unreferenced": 144
     },
-    "with_art": 590
+    "with_art": 661
   },
   "images": [
     {
@@ -222,6 +222,10 @@
         "mood": "cool mysterious painterly",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Gold cursive scribble in the bottom-right corner, looks like an artist signature; the letters are not legible enough to read a name."
       },
       "id": "005"
     },
@@ -4758,6 +4762,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
+      },
       "id": "102"
     },
     {
@@ -5106,6 +5115,12 @@
           "text_overlay",
           "watermark"
         ]
+      },
+      "art": {
+        "tags": [
+          "promo"
+        ],
+        "title": "Groselle's Travels"
       },
       "id": "110"
     },
@@ -6572,6 +6587,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "emlyn_white"
+        ]
+      },
       "id": "143"
     },
     {
@@ -7462,6 +7482,12 @@
           "chinese_text",
           "watermark"
         ]
+      },
+      "art": {
+        "tags": [
+          "promo"
+        ],
+        "title": "The Land Forsaken by the Gods: Giant King's Court"
       },
       "id": "163"
     },
@@ -11077,6 +11103,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "244"
     },
     {
@@ -11225,6 +11256,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "248"
     },
     {
@@ -11260,6 +11296,11 @@
         "mood": "Dark gothic, teal accent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "cover"
+        ]
       },
       "id": "249"
     },
@@ -11297,6 +11338,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "250"
     },
     {
@@ -11332,6 +11378,11 @@
         "mood": "Dark gothic, red accent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "cover"
+        ]
       },
       "id": "251"
     },
@@ -11369,6 +11420,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "252"
     },
     {
@@ -11404,6 +11460,11 @@
         "mood": "Dark gothic, gold accent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "cover"
+        ]
       },
       "id": "253"
     },
@@ -11441,6 +11502,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "254"
     },
     {
@@ -11476,6 +11542,11 @@
         "mood": "Dark gothic, sage accent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "cover"
+        ]
       },
       "id": "255"
     },
@@ -11513,6 +11584,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "cover"
+        ]
+      },
       "id": "256"
     },
     {
@@ -11534,6 +11610,11 @@
         "mood": "Dark gothic, authoritative",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "cover"
+        ]
       },
       "id": "257"
     },
@@ -11719,6 +11800,9 @@
         "mood": "Dark graphic, formal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "title": "Pathways Guide"
       },
       "id": "259"
     },
@@ -11963,6 +12047,9 @@
         "mood": "Dark graphic, formal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "title": "Image Gallery"
       },
       "id": "263"
     },
@@ -13701,6 +13788,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
+      },
       "id": "300"
     },
     {
@@ -13740,6 +13832,14 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "official",
+        "credit_basis": "Copyright line bottom-right: '©2018 上海玄霆娱乐信息科技有限公司' (publisher copyright).",
+        "tags": [
+          "concept_art"
+        ],
+        "title": "Azik's Copper Whistle"
+      },
       "id": "301"
     },
     {
@@ -13775,6 +13875,11 @@
         "mood": "clean concept art, cool metallic silver, minimal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
       },
       "id": "302"
     },
@@ -13812,6 +13917,11 @@
         "spoiler_vol": "",
         "flags": [
           "chinese_text"
+        ]
+      },
+      "art": {
+        "tags": [
+          "concept_art"
         ]
       },
       "id": "303"
@@ -13896,6 +14006,12 @@
           "chinese_text",
           "text_overlay"
         ]
+      },
+      "art": {
+        "tags": [
+          "promo"
+        ],
+        "title": "Divination Club · Yellow Crystal Room"
       },
       "id": "305"
     },
@@ -14198,6 +14314,9 @@
         "flags": [
           "border_frame"
         ]
+      },
+      "art": {
+        "title": "Map of the Lord of Mysteries World"
       },
       "id": "310"
     },
@@ -15401,6 +15520,14 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "official",
+        "credit_basis": "Copyright line bottom-right: '©2018 上海玄霆娱乐信息科技有限公司' (publisher copyright).",
+        "tags": [
+          "concept_art"
+        ],
+        "title": "Arrodes' Mirror"
+      },
       "id": "336"
     },
     {
@@ -15439,6 +15566,12 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "tags": [
+          "concept_art"
+        ],
+        "title": "Hurricane Axe"
+      },
       "id": "337"
     },
     {
@@ -15474,6 +15607,11 @@
         "mood": "clean concept art, dark gold-black, eerie",
         "spoiler_vol": "Vol 2",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
       },
       "id": "338"
     },
@@ -15512,6 +15650,12 @@
         "flags": [
           "chinese_text"
         ]
+      },
+      "art": {
+        "tags": [
+          "concept_art"
+        ],
+        "title": "Scarlet Lunar Corona"
       },
       "id": "339"
     },
@@ -15632,6 +15776,12 @@
         "flags": [
           "text_overlay"
         ]
+      },
+      "art": {
+        "tags": [
+          "promo"
+        ],
+        "title": "Groselle's Travels"
       },
       "id": "342"
     },
@@ -17454,6 +17604,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
+      },
       "id": "381"
     },
     {
@@ -17489,6 +17644,11 @@
         "mood": "misty cool aerial",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "concept_art"
+        ]
       },
       "id": "382"
     },
@@ -17530,6 +17690,13 @@
           "watermark"
         ]
       },
+      "art": {
+        "kind": "official",
+        "credit_basis": "Bottom copyright line '©2018 上海玄霆娱乐信息技术有限公司' and official Weibo handle @诡秘之主官方微博 (publisher, not an artist).",
+        "tags": [
+          "promo"
+        ]
+      },
       "id": "383"
     },
     {
@@ -17567,6 +17734,11 @@
         "flags": [
           "chinese_text",
           "transparent_cutout"
+        ]
+      },
+      "art": {
+        "tags": [
+          "concept_art"
         ]
       },
       "id": "384"
@@ -25046,6 +25218,13 @@
           "watermark"
         ]
       },
+      "art": {
+        "kind": "official",
+        "credit_basis": "Bottom copyright line '©2018 上海玄霆娱乐信息技术有限公司' and official Weibo handle @诡秘之主官方微博 on both posters.",
+        "tags": [
+          "promo"
+        ]
+      },
       "id": "546"
     },
     {
@@ -25127,6 +25306,13 @@
         "flags": [
           "chinese_text",
           "watermark"
+        ]
+      },
+      "art": {
+        "kind": "official",
+        "credit_basis": "Faint copyright line and official Weibo handle @诡秘之主官方微博 along the bottom of each poster.",
+        "tags": [
+          "promo"
         ]
       },
       "id": "548"
@@ -25708,6 +25894,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "561"
     },
     {
@@ -25734,6 +25925,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "audrey_hall"
         ]
       },
       "id": "562"
@@ -25764,6 +25960,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "alger_wilson"
+        ]
+      },
       "id": "563"
     },
     {
@@ -25790,6 +25991,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "derrick_berg"
         ]
       },
       "id": "564"
@@ -25819,6 +26025,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "565"
     },
     {
@@ -25844,6 +26055,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "dunn_smith"
         ]
       },
       "id": "566"
@@ -25926,6 +26142,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "fors_wall"
+        ]
+      },
       "id": "569"
     },
     {
@@ -25952,6 +26173,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "emlyn_white"
         ]
       },
       "id": "570"
@@ -25982,6 +26208,12 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "sherlock_moriarty"
+        ]
+      },
       "id": "571"
     },
     {
@@ -26007,6 +26239,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "sharron"
         ]
       },
       "id": "572"
@@ -26036,6 +26273,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "azik_eggers"
+        ]
+      },
       "id": "573"
     },
     {
@@ -26061,6 +26303,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "ince_zangwill"
         ]
       },
       "id": "574"
@@ -26118,6 +26365,12 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
+      },
       "id": "576"
     },
     {
@@ -26144,6 +26397,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "cattleya"
         ]
       },
       "id": "577"
@@ -26173,6 +26431,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "will_auceptin"
+        ]
+      },
       "id": "578"
     },
     {
@@ -26198,6 +26461,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "bernadette_gustav"
         ]
       },
       "id": "579"
@@ -26227,6 +26495,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "danitz"
+        ]
+      },
       "id": "580"
     },
     {
@@ -26254,6 +26527,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "edwina_edwards"
+        ]
+      },
       "id": "581"
     },
     {
@@ -26279,6 +26557,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "frank_lee"
         ]
       },
       "id": "582"
@@ -26309,6 +26592,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "cynthia"
+        ]
+      },
       "id": "583"
     },
     {
@@ -26335,6 +26623,12 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "dwayne_dantes",
+          "klein_moretti"
         ]
       },
       "id": "584"
@@ -26364,6 +26658,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "daly_simone"
+        ]
+      },
       "id": "585"
     },
     {
@@ -26389,6 +26688,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess"
         ]
       },
       "id": "586"
@@ -26418,6 +26722,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "reinette_tinekerr"
+        ]
+      },
       "id": "587"
     },
     {
@@ -26443,6 +26752,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "ouroboros"
         ]
       },
       "id": "588"
@@ -26499,6 +26813,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "leonard_mitchell"
+        ]
+      },
       "id": "590"
     },
     {
@@ -26525,6 +26844,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "xio_derecha"
         ]
       },
       "id": "591"
@@ -26554,6 +26878,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "592"
     },
     {
@@ -26579,6 +26908,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "roselle_gustav"
         ]
       },
       "id": "593"
@@ -26608,6 +26942,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "trissy"
+        ]
+      },
       "id": "594"
     },
     {
@@ -26634,6 +26973,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "sauron_einhorn_medici"
         ]
       },
       "id": "595"
@@ -26690,6 +27034,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "zhou_mingrui"
+        ]
+      },
       "id": "597"
     },
     {
@@ -26715,6 +27064,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "amon"
         ]
       },
       "id": "598"
@@ -26744,6 +27098,11 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "characters": [
+          "colin_iliad"
+        ]
+      },
       "id": "599"
     },
     {
@@ -26769,6 +27128,11 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "true_creator"
         ]
       },
       "id": "600"
@@ -26823,6 +27187,12 @@
         "flags": [
           "border_frame",
           "chinese_text"
+        ]
+      },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
         ]
       },
       "id": "602"
