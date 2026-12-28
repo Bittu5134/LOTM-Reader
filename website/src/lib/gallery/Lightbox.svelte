@@ -3,6 +3,8 @@
   import { fade, scale } from "svelte/transition";
   import {
     CATEGORY_MAP,
+    KIND_MAP,
+    tagLabel,
     type GalleryBookId,
     type GalleryItem,
     type GalleryVolume,
@@ -16,6 +18,12 @@
     getVolumeLabel?: (item: GalleryItem) => string;
     isBlurred?: (item: GalleryItem) => boolean;
     onReveal?: (item: GalleryItem) => void;
+    /** Apply a tag or artist as a gallery filter (the lightbox closes first). */
+    onFilterTag?: (tag: string) => void;
+    onFilterCharacter?: (slug: string) => void;
+    /** Display name for a character slug. */
+    characterName?: (slug: string) => string;
+    onFilterArtist?: (artist: string) => void;
     onClose: () => void;
     onNavigate: (index: number) => void;
   }
@@ -28,6 +36,10 @@
     getVolumeLabel,
     isBlurred,
     onReveal,
+    onFilterTag,
+    onFilterCharacter,
+    characterName = (slug: string) => tagLabel(slug),
+    onFilterArtist,
     onClose,
     onNavigate,
   }: Props = $props();
@@ -121,23 +133,29 @@
   >
     <!-- Top bar -->
     <div
-      class="flex items-center justify-between gap-3 px-4 py-3 md:px-6 border-b border-white/10 bg-base-300/60 shrink-0"
+      class="flex items-center justify-between gap-3 px-4 py-3 md:px-6 border-b border-white/10 bg-base-300/80 shrink-0"
     >
       <div class="flex items-center gap-2.5 min-w-0">
         <span
-          class="badge badge-sm badge-soft {catMeta.badgeClass} gap-1 shrink-0 font-mono uppercase tracking-wider text-[10px]"
+          class="badge badge-sm badge-soft {catMeta.badgeClass} gap-1 shrink-0 font-mono uppercase tracking-wider text-[11px]"
         >
           <Icon icon={catMeta.icon} class="size-3.5" />
           {catMeta.label}
         </span>
+        <span
+          class="badge badge-sm badge-soft {KIND_MAP[currentItem.kind].badgeClass} shrink-0 font-mono uppercase tracking-wider text-[11px]"
+        >
+          {KIND_MAP[currentItem.kind].label}
+        </span>
         {#if currentItem.misc}
           <span
-            class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[10px]"
+            class="badge badge-sm badge-soft badge-warning shrink-0 font-mono uppercase tracking-wider text-[11px]"
+            title="Not one of the book's chapter illustrations"
           >
-            Misc · non-canon
+            Web-only
           </span>
         {/if}
-        <span class="text-xs font-mono opacity-60 shrink-0">
+        <span class="text-xs font-mono opacity-80 shrink-0">
           {currentVolumeLabel ? `${currentVolumeLabel} · ` : ""}{activeIndex +
             1} / {items.length}
         </span>
@@ -297,7 +315,7 @@
       <div class="min-w-0">
         <p
           class="text-base md:text-lg font-semibold leading-snug {currentBlurred
-            ? 'blur-xs select-none opacity-45'
+            ? 'blur-xs select-none opacity-70'
             : 'text-base-content'}"
         >
           {currentBlurred
@@ -305,17 +323,80 @@
             : currentItem.caption}
         </p>
         {#if currentItem.chapterSlug > 0 && !currentBlurred}
-          <p class="text-xs font-mono opacity-60 mt-0.5">
+          <p class="text-xs font-mono opacity-80 mt-0.5">
             Chapter {currentItem.chapterSlug}{currentItem.chapterTitle
               ? ` · ${currentItem.chapterTitle}`
               : ""}
           </p>
         {/if}
+
+        {#if !currentBlurred}
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 mt-2 text-xs">
+            <span class="opacity-80">Artist:</span>
+            {#if currentItem.artist}
+              <button
+                type="button"
+                class="link link-hover font-semibold text-primary/90"
+                onclick={() => {
+                  onFilterArtist?.(currentItem.artist);
+                  onClose();
+                }}
+                title="Show all works by this artist"
+              >
+                {currentItem.artist}
+              </button>
+            {:else}
+              <span class="italic opacity-75">Artist unknown</span>
+            {/if}
+            {#if currentItem.source}
+              <a
+                href={currentItem.source}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link link-hover inline-flex items-center gap-1 text-primary/80"
+              >
+                <Icon icon="material-symbols:link-rounded" class="size-3.5" />
+                Source
+              </a>
+            {/if}
+          </div>
+
+          {#if currentItem.tags.length > 0 || currentItem.characters.length > 0}
+            <div class="flex flex-wrap items-center gap-1.5 mt-2">
+              {#each currentItem.characters as slug (slug)}
+                <button
+                  type="button"
+                  class="badge badge-sm h-5 px-2 text-xs border-white/20 bg-white/10 hover:border-primary/60 hover:text-primary cursor-pointer"
+                  onclick={() => {
+                    onFilterCharacter?.(slug);
+                    onClose();
+                  }}
+                  title="Show all works with {characterName(slug)}"
+                >
+                  {characterName(slug)}
+                </button>
+              {/each}
+              {#each currentItem.tags as tag (tag)}
+                <button
+                  type="button"
+                  class="badge badge-sm badge-outline h-5 px-2 text-xs border-white/20 hover:border-primary/60 hover:text-primary cursor-pointer"
+                  onclick={() => {
+                    onFilterTag?.(tag);
+                    onClose();
+                  }}
+                  title="Show all works tagged {tagLabel(tag)}"
+                >
+                  #{tagLabel(tag)}
+                </button>
+              {/each}
+            </div>
+          {/if}
+        {/if}
       </div>
 
       <div class="flex items-center gap-3 shrink-0">
         <span
-          class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono opacity-45"
+          class="hidden md:inline-flex items-center gap-1.5 text-xs font-mono opacity-70"
         >
           <kbd class="kbd kbd-xs">←</kbd><kbd class="kbd kbd-xs">→</kbd>
           <kbd class="kbd kbd-xs">Z</kbd> Zoom

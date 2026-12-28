@@ -332,9 +332,9 @@ def run_pipeline():
     tasks = []
 
     for root, dirs, files in os.walk(SOURCE_DIR):
-        # Misc artwork is web-only: never encode it for the EPUB.
+        # Misc and art (web-only) are never encoded for the EPUB.
         if os.path.normpath(root) == os.path.normpath(SOURCE_DIR):
-            dirs[:] = [d for d in dirs if d != "misc"]
+            dirs[:] = [d for d in dirs if d not in ("misc", "art")]
         for file in sorted(files):
             if file.lower().endswith(".webp"):
                 full_path = os.path.join(root, file)

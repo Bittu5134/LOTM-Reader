@@ -3,7 +3,7 @@ import os
 import re
 import struct
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 IMAGES_ROOT = Path("images")
 LOTM_CHAPTERS_DIR = Path("chapters/lotm/webnovel")
@@ -11,10 +11,27 @@ COI_CHAPTERS_DIR = Path("chapters/coi/webnovel")
 GALLERY_OUTPUT_PATH = Path("website/src/lib/gallery.json")
 IMG_PUBLIC_PREFIX = "/assets/images"
 
-# Misc (non-canon) artwork: web gallery only. Excluded from the EPUB and image optimiser.
+# Misc artwork (web-only, not chapter illustrations): web gallery only. Excluded from the EPUB and image optimiser.
 MISC_DIR = IMAGES_ROOT / "misc"
 MISC_PUBLIC_PREFIX = "/assets/images/misc"
 MISC_PLACEMENT_FILE = Path("scripts/assets/misc_placement.json")
+
+# Hand-curated art (Drive imports, etc.): web gallery only, tagged misc. kind/artist/source/tags live in metadata.
+ART_DIR = IMAGES_ROOT / "art"
+IMAGE_CONTEXT_FILE = Path("images/image_context.json")
+CHARACTERS_FILE = Path("scripts/assets/characters.json")
+ART_KINDS = {"official", "fan", "unsorted"}
+OFFICIAL_CREDIT = "Lord of the Mysteries official (China Literature)"
+# Tags the gallery shows (keep in sync with TAGS in website/src/lib/gallery/types.ts)
+TAGS = {"non_canon", "promo", "concept_art", "cover", "tribute", "alternate",
+        "ship", "chibi", "comic", "meme", "sketch", "monochrome", "tarot"}
+# File-name words that imply a tag
+TAG_WORDS = {
+    "promo": "promo", "poster": "promo", "concept": "concept_art", "cover": "cover",
+    "tribute": "tribute", "alt": "alternate", "alternate": "alternate",
+    "chibi": "chibi", "comic": "comic", "meme": "meme", "sketch": "sketch",
+    "bw": "monochrome", "monochrome": "monochrome",
+}
 
 # Known volume cover images (used when markdown omits "Cover Image" alt text)
 VOLUME_COVERS = {
@@ -193,6 +210,7 @@ def build_book_volumes(
     images_root: Path,
     volume_defs: list[dict],
     include_empty_volumes: bool = False,
+    store: dict | None = None,
 ) -> list[dict]:
     category_to_vol = {
         cat: vdef["id"]
@@ -346,6 +364,7 @@ def build_book_volumes(
                     "height": h,
                     "spoiler": is_spoiler,
                 }
+                entry.update(item_meta_fields(rel, store))
                 vol["items"].append(entry)
                 if item_category == "scenes":
                     chapter_scene_entries.append(entry)
@@ -398,8 +417,175 @@ def load_misc_placement() -> dict:
     return json.loads(MISC_PLACEMENT_FILE.read_text(encoding="utf-8")).get("images", {})
 
 
-def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str) -> None:
-    """Place misc artwork in its volume (and chapter, when known), tagged misc (non-canon).
+def load_art_metadata() -> dict:
+    """Per-image records from images/image_context.json, keyed by path under images/.
+
+    items: each record's hand-curated "art" block (see ART_FIELDS in
+    scripts/tools/build_image_context.py). visual: the characters its visual description names.
+    """
+    store = {"defaults": {}, "items": {}, "visual": {}}
+    if not IMAGE_CONTEXT_FILE.exists():
+        return store
+    for rec in json.loads(IMAGE_CONTEXT_FILE.read_text(encoding="utf-8")).get("images", []):
+        rel = rec["path"].removeprefix("images/")
+        if rec.get("art"):
+            store["items"][rel] = rec["art"]
+        names = (rec.get("visual") or {}).get("characters") or []
+        if isinstance(names, list) and names:
+            store["visual"][rel] = names
+    return store
+
+
+def resolve_art_meta(rel: str, store: dict | None) -> dict:
+    """Merged metadata for one image. rel is relative to images/, e.g. 'misc/Amon.webp'."""
+    store = store or {"defaults": {}, "items": {}, "visual": {}}
+    merged = {
+        "kind": "unsorted",
+        "book": "lotm",
+        "artist": "",
+        "source": "",
+        "tags": [],
+        "title": "",
+        "volume": None,
+        "chapter": 0,
+    }
+    prefixes = [p for p in store["defaults"] if rel.startswith(p)]
+    if prefixes:
+        merged.update(store["defaults"][max(prefixes, key=len)])
+    merged.update(store["items"].get(rel, {}))
+    if merged["kind"] not in ART_KINDS:
+        raise ValueError(f"{rel}: kind must be one of {sorted(ART_KINDS)}, got {merged['kind']!r}")
+    return merged
+
+
+def normalize_tag(raw: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", raw.lower()).strip("_")
+
+
+def item_meta_fields(rel: str, store: dict | None) -> dict:
+    """Fields merged onto a gallery item: kind, artist, source and tags."""
+    meta = resolve_art_meta(rel, store)
+    tags = list(dict.fromkeys(t for t in (normalize_tag(r) for r in meta["tags"]) if t))
+    unknown = [t for t in tags if t not in TAGS]
+    if unknown:
+        raise ValueError(f"{rel}: unknown tags {unknown}; allowed: {sorted(TAGS)} (characters go in 'characters')")
+    return {
+        "kind": meta["kind"],
+        "artist": meta["artist"],
+        "source": meta["source"],
+        "tags": tags,
+        "_characters": [normalize_tag(c) for c in meta.get("characters", [])],
+        "_no_characters": [normalize_tag(c) for c in meta.get("no_characters", [])],
+        "_visual_characters": list((store or {}).get("visual", {}).get(rel, [])),
+    }
+
+
+def load_characters(book_id: str) -> dict:
+    if not CHARACTERS_FILE.exists():
+        return {}
+    return json.loads(CHARACTERS_FILE.read_text(encoding="utf-8")).get(book_id, {})
+
+
+CATEGORIES = {"scenes", "characters", "artworks", "locations", "artifacts", "pathways"}
+
+
+def apply_overrides(volumes: list[dict], store: dict) -> None:
+    """Hand-set title and category from each image's "art" block win over derived ones."""
+    for vol in volumes:
+        for item in vol["items"]:
+            rel = unquote(item["src"].split(f"{IMG_PUBLIC_PREFIX}/", 1)[-1])
+            meta = store["items"].get(rel, {})
+            if meta.get("title"):
+                item["caption"] = meta["title"]
+            if meta.get("category"):
+                if meta["category"] not in CATEGORIES:
+                    raise ValueError(f"{rel}: category must be one of {sorted(CATEGORIES)}")
+                item["category"] = meta["category"]
+
+
+def tag_characters(volumes: list[dict], roster: dict) -> dict:
+    """Set each item's characters, and tags implied by TAG_WORDS, from its file name and own
+    caption (see characters.json). Returns the display names of the characters used."""
+    patterns = {
+        slug: re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(normalize_tag(a).replace("_", " ")) for a in c["aliases"]) + r")(?![a-z0-9])")
+        for slug, c in roster.items()
+    }
+    # Names written in image_context.json visual descriptions, matched to roster slugs
+    by_name = {}
+    for slug, c in roster.items():
+        for n in [slug, c["name"], *c["aliases"], *c.get("titles", [])]:
+            by_name.setdefault(normalize_tag(n), slug)
+    used = {}
+    for vol in volumes:
+        for item in vol["items"]:
+            stem = unquote(item["src"].rsplit("/", 1)[-1].rsplit(".", 1)[0])
+            caption = "" if item["caption"].startswith("Chapter ") else item["caption"]
+            text = normalize_tag(f"{stem} {caption}").replace("_", " ")
+            hand = item.pop("_characters", [])
+            blocked = set(item.pop("_no_characters", []))
+            found = [s for s, pat in patterns.items() if pat.search(text)]
+            seen = [by_name[n] for n in map(normalize_tag, item.pop("_visual_characters", [])) if n in by_name]
+            chars = [c for c in dict.fromkeys(hand + found + seen) if c not in blocked]
+            for c in chars:
+                if c not in roster:
+                    raise ValueError(f"{item['src']}: character {c!r} is not in {CHARACTERS_FILE.name}")
+                used[c] = roster[c]["name"]
+            item["characters"] = chars
+            words = set(text.split())
+            # Curator captions such as "(Official Concept Art)" or "Fan-made ..." settle unverified items
+            if item["kind"] == "unsorted":
+                cap_words = set(normalize_tag(caption).split("_"))
+                if "official" in cap_words:
+                    item["kind"] = "official"
+                    if not item["artist"]:
+                        item["artist"] = OFFICIAL_CREDIT
+                elif {"fan", "made"} <= cap_words or "fanart" in cap_words:
+                    item["kind"] = "fan"
+            for word, tag in TAG_WORDS.items():
+                if word in words and tag not in item["tags"]:
+                    item["tags"].append(tag)
+    return dict(sorted(used.items(), key=lambda kv: kv[1]))
+
+
+def public_src(rel: str) -> str:
+    return f"{IMG_PUBLIC_PREFIX}/" + "/".join(quote(part) for part in rel.split("/"))
+
+
+def _resolve_placement(volumes, volume_number, chapter, fallback):
+    target = None
+    if volume_number:
+        target = next((v for v in volumes if v.get("number") == volume_number), None)
+    if target and chapter and not (target["chapterRange"][0] <= chapter <= target["chapterRange"][1]):
+        chapter = 0  # chapter outside this volume's range: keep it at volume level
+    return (target or fallback), (chapter or 0)
+
+
+def _add_loose_entry(target, book_id, rel, file_path, caption, chapter, spoiler, tag, store):
+    w, h = get_webp_dimensions(file_path)
+    insert_by_chapter(target["items"], {
+        "id": f"{book_id}-{target['id']}-{tag}-{len(target['items']) + 1:03d}",
+        "src": public_src(rel),
+        "caption": caption,
+        "category": "scenes" if chapter else "artworks",
+        "chapterSlug": chapter,
+        "chapterTitle": "",
+        "width": w,
+        "height": h,
+        "spoiler": spoiler,
+        "misc": True,
+        # Web-only is not the same as non-canon: most of this art shows canon scenes
+        **item_meta_fields(rel, store),
+    })
+
+
+def _with_tag(fields: dict, tag: str) -> dict:
+    if tag not in fields["tags"]:
+        fields["tags"] = [tag, *fields["tags"]]
+    return fields
+
+
+def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str, store: dict) -> None:
+    """Place misc artwork in its volume (and chapter, when known), tagged misc (web-only).
     Misc with a chapter blur until the reader reaches it; misc with no volume are spoilers until the end.
     Placement comes from MISC_PLACEMENT_FILE; unmapped images go to the fallback volume at volume level."""
     if not misc_dir.exists():
@@ -407,29 +593,34 @@ def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_v
     placement = load_misc_placement()
     fallback = next((v for v in volumes if v["id"] == fallback_volume_id), None)
     for img in sorted(misc_dir.glob("*.webp")):
-        name = img.name
-        entry = placement.get(name, {})
-        volume_number = entry.get("volume")
-        chapter = int(entry.get("chapter") or 0)
-        target = next((v for v in volumes if v.get("number") == volume_number), None) if volume_number else None
-        if target and chapter and not (target["chapterRange"][0] <= chapter <= target["chapterRange"][1]):
-            chapter = 0  # chapter outside this volume's range: keep it at volume level
-        target = target or fallback
+        spot = placement.get(img.name, {})
+        volume_number = spot.get("volume")
+        target, chapter = _resolve_placement(volumes, volume_number, int(spot.get("chapter") or 0), fallback)
         if target is None:
             continue
-        w, h = get_webp_dimensions(img)
-        insert_by_chapter(target["items"], {
-            "id": f"{book_id}-{target['id']}-misc-{len(target['items']) + 1:03d}",
-            "src": f"{MISC_PUBLIC_PREFIX}/{quote(name)}",
-            "caption": f"Misc · non-canon: {img.stem.replace('_', ' ').strip()}",
-            "category": "scenes" if chapter else "artworks",
-            "chapterSlug": chapter,
-            "chapterTitle": "",
-            "width": w,
-            "height": h,
-            "spoiler": volume_number is None,
-            "misc": True,
-        })
+        rel = f"{misc_dir.name}/{img.name}"
+        caption = resolve_art_meta(rel, store)["title"] or img.stem.replace("_", " ").strip()
+        _add_loose_entry(target, book_id, rel, img, caption, chapter,
+                         spoiler=volume_number is None, tag="misc", store=store)
+
+
+def add_art_items(volumes: list[dict], book_id: str, art_dir: Path, fallback_volume_id: str, store: dict) -> None:
+    """Place loose art from images/art/ (web-only, tagged misc). Volume and chapter come from metadata;
+    unplaced art goes to the fallback volume as a spoiler until the end, like unplaced misc."""
+    if not art_dir.exists():
+        return
+    fallback = next((v for v in volumes if v["id"] == fallback_volume_id), None)
+    for img in sorted(art_dir.rglob("*.webp")):
+        rel = img.relative_to(IMAGES_ROOT).as_posix()
+        meta = resolve_art_meta(rel, store)
+        if meta["book"] != book_id:
+            continue
+        target, chapter = _resolve_placement(volumes, meta["volume"], int(meta["chapter"] or 0), fallback)
+        if target is None:
+            continue
+        caption = meta["title"] or img.stem.replace("_", " ").strip()
+        _add_loose_entry(target, book_id, rel, img, caption, chapter,
+                         spoiler=meta["volume"] is None, tag="art", store=store)
 
 
 def build_gallery(
@@ -438,6 +629,8 @@ def build_gallery(
 ) -> dict:
     books_out = {}
     summary_parts = []
+    store = load_art_metadata()
+    kind_counts = {k: 0 for k in sorted(ART_KINDS)}
 
     for bdef in BOOK_DEFS:
         volumes_list = build_book_volumes(
@@ -446,9 +639,16 @@ def build_gallery(
             images_root=images_root,
             volume_defs=bdef["volume_defs"],
             include_empty_volumes=bdef["include_empty_volumes"],
+            store=store,
         )
         if bdef.get("misc_dir"):
-            add_misc_items(volumes_list, bdef["id"], bdef["misc_dir"], bdef["misc_volume_id"])
+            add_misc_items(volumes_list, bdef["id"], bdef["misc_dir"], bdef["misc_volume_id"], store)
+        add_art_items(volumes_list, bdef["id"], ART_DIR, bdef.get("misc_volume_id", "bonus"), store)
+        apply_overrides(volumes_list, store)
+        characters = tag_characters(volumes_list, load_characters(bdef["id"]))
+        for vol in volumes_list:
+            for item in vol["items"]:
+                kind_counts[item["kind"]] += 1
         cover_rel = bdef.get("cover_rel", "")
         book_cover = (
             f"{IMG_PUBLIC_PREFIX}/{cover_rel}"
@@ -460,12 +660,14 @@ def build_gallery(
             "shortTitle": bdef["shortTitle"],
             "title": bdef["title"],
             "cover": book_cover,
+            "characters": characters,
             "volumes": volumes_list,
         }
         total_items = sum(len(v["items"]) for v in volumes_list)
         summary_parts.append(
             f"{bdef['shortTitle']}: {len(volumes_list)} volumes / {total_items} illustrations"
         )
+    print("Kinds: " + ", ".join(f"{k} {n}" for k, n in kind_counts.items()))
 
     data = {"books": books_out}
 

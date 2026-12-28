@@ -69,7 +69,7 @@
       <h1 class="text-3xl md:text-5xl font-bold mb-3 tracking-tight">
         Offline Archives
       </h1>
-      <p class="text-base-content/60 max-w-lg mx-auto">
+      <p class="text-base-content/80 max-w-lg mx-auto">
         Download the complete chronicles for offline reading. Choose the format
         that best suits your device.
       </p>
@@ -77,13 +77,13 @@
 
     <div class="flex justify-center mb-8">
       <div
-        class="bg-base-300/50 p-1 rounded-xl inline-flex gap-1 border border-white/5 backdrop-blur-sm"
+        class="bg-base-300/80 p-1 rounded-xl inline-flex gap-1 border border-white/5 backdrop-blur-sm"
       >
         <button
           class="px-6 py-2.5 rounded-lg text-sm font-bold transition-all duration-200 flex items-center gap-2
           {selectedBook === 'lotm'
             ? 'bg-primary text-primary-content shadow-md'
-            : 'hover:bg-white/5 text-base-content/70'}"
+            : 'hover:bg-white/5 text-base-content/85'}"
           on:click={() => (selectedBook = "lotm")}
         >
           <Icon icon="game-icons:book-cover" class="size-5" />
@@ -93,7 +93,7 @@
           class="px-6 py-2.5 rounded-lg text-sm font-bold transition-all duration-200 flex items-center gap-2
           {selectedBook === 'coi'
             ? 'bg-primary text-primary-content shadow-md'
-            : 'hover:bg-white/5 text-base-content/70'}"
+            : 'hover:bg-white/5 text-base-content/85'}"
           on:click={() => (selectedBook = "coi")}
         >
           <Icon icon="game-icons:burning-book" class="size-5" />
@@ -110,7 +110,7 @@
       >
         {#each activeData.tls as tl}
           <div
-            class="group relative overflow-hidden rounded-2xl border border-white/10 bg-base-200/40 shadow-xl transition-all hover:border-white/20 hover:shadow-2xl hover:bg-base-200/60"
+            class="group relative overflow-hidden rounded-2xl border border-white/10 bg-base-200/80 shadow-xl transition-all hover:border-white/20 hover:shadow-2xl hover:bg-base-200/80"
           >
             <div
               class="absolute inset-0 bg-linear-to-br {activeData.coverColor} opacity-0 group-hover:opacity-10 transition-opacity duration-500"
@@ -135,12 +135,12 @@
 
                 <h2 class="text-2xl font-bold text-white">{tl.name}</h2>
                 <div
-                  class="flex items-center gap-2 text-xs font-mono opacity-50 uppercase tracking-wider"
+                  class="flex items-center gap-2 text-xs font-mono opacity-75 uppercase tracking-wider"
                 >
                   <Icon icon="mdi:translate" class="size-4" />
                   <span>Trans. by {tl.translator}</span>
                 </div>
-                <p class="text-base-content/70 leading-relaxed text-sm pt-2">
+                <p class="text-base-content/85 leading-relaxed text-sm pt-2">
                   {tl.description}
                 </p>
               </div>
@@ -160,13 +160,13 @@
                         class="size-3 text-yellow-300"
                       />
                     </div>
-                    <div class="text-[10px] opacity-80 font-normal">
+                    <div class="text-xs opacity-90 font-normal">
                       High-Res Images • Modern Styling
                     </div>
                   </div>
                   <Icon
                     icon="mdi:download"
-                    class="size-6 opacity-70 group-hover/btn:translate-y-1 transition-transform"
+                    class="size-6 opacity-85 group-hover/btn:translate-y-1 transition-transform"
                   />
                 </a>
 
@@ -181,15 +181,15 @@
                       class="font-bold flex items-center gap-2 text-base-content/90"
                     >
                       Legacy Edition
-                      <Icon icon="mdi:tablet" class="size-4 opacity-50" />
+                      <Icon icon="mdi:tablet" class="size-4 opacity-75" />
                     </div>
-                    <div class="text-[10px] opacity-60 font-normal">
+                    <div class="text-xs opacity-90 font-normal">
                       B&W Images • EPUB2 • Old Devices
                     </div>
                   </div>
                   <Icon
                     icon="mdi:download-outline"
-                    class="size-6 opacity-40 group-hover/btn:translate-y-1 transition-transform"
+                    class="size-6 opacity-65 group-hover/btn:translate-y-1 transition-transform"
                   />
                 </a>
               </div>
@@ -200,7 +200,7 @@
     {/key}
 
     <footer class="mt-16 text-center space-y-4">
-      <p class="text-xs text-base-content/30 max-w-md mx-auto">
+      <p class="text-xs text-base-content/70 max-w-md mx-auto">
         Note: Files are hosted securely on GitHub. If you experience issues with
         the "Standard" version on older devices (Kindle PPW3 or older), please
         try the "Legacy" version.

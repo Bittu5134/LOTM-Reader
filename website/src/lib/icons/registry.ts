@@ -83,4 +83,12 @@ export const ICON_NAMES: readonly string[] = [
   "mingcute:discord-line",
   "ri:edit-line",
   "tabler:ghost",
+  "material-symbols:check-rounded",
+  "material-symbols:dashboard-rounded",
+  "material-symbols:grid-view-rounded",
+  "material-symbols:link-rounded",
+  "material-symbols:lock-outline",
+  "material-symbols:remove-rounded",
+  "material-symbols:shuffle-rounded",
+  "material-symbols:tune-rounded",
 ];

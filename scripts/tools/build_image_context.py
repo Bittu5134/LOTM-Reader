@@ -4,6 +4,11 @@
 Usage:
   python3 scripts/tools/build_image_context.py --prepare   # Build base manifest + 5x5 contact sheets
   python3 scripts/tools/build_image_context.py --render    # Merge visual notes -> image_context.json & .md
+  python3 scripts/tools/build_image_context.py --sync      # Rescan images and placements, rewrite both files
+
+Each record's "visual" block (AI-written description) and "art" block (hand-curated credit and
+gallery metadata, read by scripts/build_gallery.py) are kept across every rebuild. Edit "art" by
+hand; everything else in a record is derived and gets overwritten. See ART_FIELDS below.
 """
 
 import argparse
@@ -30,6 +35,15 @@ FRONTMATTER_RX = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?", re.DOTALL)
 TITLE_RX = re.compile(r"^title:\s*(.+?)\s*$", re.MULTILINE)
 INDEX_RX = re.compile(r"^index:\s*(\d+)\s*$", re.MULTILINE)
 CATEGORY_RX = re.compile(r"^category:\s*(.+?)\s*$", re.MULTILINE)
+
+ART_FIELDS = (
+    "Hand-curated, read by scripts/build_gallery.py for the /gallery page; kept across rebuilds. "
+    "kind: official | fan | unsorted (unsorted shows only under All). artist/source: credited on the page, "
+    "leave blank if unknown and never guess. credit_basis: the evidence for a credit (not shown). "
+    "title, category (scenes | characters | artworks | locations | artifacts | pathways), tags (fixed list "
+    "in build_gallery.py TAGS), characters / no_characters (slugs from scripts/assets/characters.json). "
+    "Loose art only: book (lotm | coi), volume, chapter."
+)
 
 ROLE_ORDER = {"inline": 0, "cover": 1, "gallery": 2, "unreferenced": 3}
 
@@ -180,18 +194,22 @@ def build_base_records() -> list[dict]:
     placements = scan_placements()
     credits_by_ch = load_license_credits()
     existing_visual: dict[str, dict] = {}
+    existing_art: dict[str, dict] = {}
     if OUT_JSON.exists():
-        try:
-            prev = json.loads(OUT_JSON.read_text("utf-8"))
-            for item in prev.get("images", []):
-                if item.get("visual"):
-                    existing_visual[item["path"]] = item["visual"]
-        except Exception:
-            pass
+        # A broken file must stop the build: rewriting it would drop every hand-curated "art" block
+        prev = json.loads(OUT_JSON.read_text("utf-8"))
+        for item in prev.get("images", []):
+            if item.get("visual"):
+                existing_visual[item["path"]] = item["visual"]
+            if item.get("art"):
+                existing_art[item["path"]] = item["art"]
 
     all_paths = sorted(
         p.as_posix() for p in IMG_ROOT.rglob("*") if p.is_file() and p.suffix.lower() in IMG_EXTS
     )
+    lost = sorted(set(existing_art) - set(all_paths))
+    if lost:
+        raise SystemExit("Images with an 'art' block are missing on disk; restore them or move the block:\n  " + "\n  ".join(lost))
     records = []
     for rel in all_paths:
         p = Path(rel)
@@ -240,6 +258,8 @@ def build_base_records() -> list[dict]:
                 "visual": existing_visual.get(rel, {}),
             }
         )
+        if rel in existing_art:
+            records[-1]["art"] = existing_art[rel]
 
     records.sort(key=lambda r: r["_sort"])
     for idx, r in enumerate(records, 1):
@@ -330,6 +350,13 @@ def render_outputs() -> None:
     if not BASE_MANIFEST.exists():
         raise SystemExit(f"Missing {BASE_MANIFEST}. Run --prepare first.")
     records = json.loads(BASE_MANIFEST.read_text("utf-8"))
+    # The manifest may predate art edits: take the current "art" blocks from the live file
+    if OUT_JSON.exists():
+        live_art = {i["path"]: i["art"] for i in json.loads(OUT_JSON.read_text("utf-8")).get("images", []) if i.get("art")}
+        for r in records:
+            r.pop("art", None)
+            if r["path"] in live_art:
+                r["art"] = live_art[r["path"]]
 
     # Merge visual notes from temp/image_context/notes_*.json (keyed by id or path)
     by_id = {r["id"]: r for r in records}
@@ -342,18 +369,24 @@ def render_outputs() -> None:
             if target is not None:
                 target["visual"] = note
                 merged_count += 1
+    write_outputs(records)
+    print(f"Merged {merged_count} note entries.")
 
+
+def write_outputs(records: list[dict]) -> None:
     counts = {}
     for r in records:
         counts[r["role"]] = counts.get(r["role"], 0) + 1
     with_visual = sum(1 for r in records if r.get("visual"))
 
     out_doc = {
-        "schema_version": 1,
+        "schema_version": 2,
+        "art_fields": ART_FIELDS,
         "summary": {
             "total_images": len(records),
             "with_visual_context": with_visual,
             "by_role": counts,
+            "with_art": sum(1 for r in records if r.get("art")),
         },
         "images": records,
     }
@@ -387,8 +420,8 @@ def render_outputs() -> None:
             continue
         md.append(f"## {heading} ({len(subset)})")
         md.append("")
-        md.append("| # | Image | Placement | Visual Context | Characters / Mood | Flags |")
-        md.append("|---|---|---|---|---|---|")
+        md.append("| # | Image | Placement | Visual Context | Characters / Mood | Flags | Credit |")
+        md.append("|---|---|---|---|---|---|---|")
         for r in subset:
             v = r.get("visual") or {}
             pl_str = "—"
@@ -411,18 +444,25 @@ def render_outputs() -> None:
             flags = ", ".join(flags_list).replace("|", "\\|")
             rel_from_img_dir = r["path"].removeprefix("images/")
             path_link = f"[`{r['filename']}`]({rel_from_img_dir}) ({r['width']}×{r['height']})"
-            md.append(f"| {r['id']} | {path_link} | {pl_str} | {desc} | {cm} | {flags} |")
+            art = r.get("art") or {}
+            credit = " · ".join(x for x in [art.get("kind", ""), art.get("artist", "")] if x).replace("|", "\\|")
+            md.append(f"| {r['id']} | {path_link} | {pl_str} | {desc} | {cm} | {flags} | {credit} |")
         md.append("")
 
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
-    print(f"Rendered {OUT_JSON} and {OUT_MD}: {len(records)} images, {with_visual} with visual context (merged {merged_count} note entries).")
+    print(f"Rendered {OUT_JSON} and {OUT_MD}: {len(records)} images, {with_visual} with visual context.")
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--prepare", action="store_true", help="Scan repo and generate contact sheets")
     ap.add_argument("--render", action="store_true", help="Merge visual notes into image_context.json/.md")
+    ap.add_argument("--sync", action="store_true", help="Rescan and rewrite both files without contact sheets")
     args = ap.parse_args()
+
+    if args.sync:
+        write_outputs(build_base_records())
+        return
 
     if args.prepare:
         TEMP_DIR.mkdir(parents=True, exist_ok=True)
