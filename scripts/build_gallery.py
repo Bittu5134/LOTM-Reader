@@ -24,7 +24,7 @@ ART_KINDS = {"official", "fan", "unsorted"}
 OFFICIAL_CREDIT = "Lord of the Mysteries official (China Literature)"
 # Tags the gallery shows (keep in sync with TAGS in website/src/lib/gallery/types.ts)
 TAGS = {"non_canon", "promo", "concept_art", "cover", "tribute", "alternate",
-        "ship", "chibi", "comic", "meme", "sketch", "monochrome"}
+        "ship", "chibi", "comic", "meme", "sketch", "monochrome", "tarot"}
 # File-name words that imply a tag
 TAG_WORDS = {
     "promo": "promo", "poster": "promo", "concept": "concept_art", "cover": "cover",
