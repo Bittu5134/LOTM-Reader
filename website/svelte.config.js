@@ -17,7 +17,7 @@ const config = {
     prerender: {
       concurrency: 16,
       crawl: false,
-      handleHttpError: "warn",
+      handleHttpError: "fail",
     },
 
     alias: {
