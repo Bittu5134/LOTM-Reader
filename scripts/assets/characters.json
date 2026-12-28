@@ -483,6 +483,108 @@
       "aliases": [
         "elland"
       ]
+    },
+    "daisy": {
+      "name": "Daisy",
+      "aliases": [
+        "daisy"
+      ]
+    },
+    "prince_edessak": {
+      "name": "Prince Edessak Augustus",
+      "aliases": [
+        "edessak"
+      ]
+    },
+    "isengard_stanton": {
+      "name": "Isengard Stanton",
+      "aliases": [
+        "isengard"
+      ]
+    },
+    "ian_wright": {
+      "name": "Ian Wright",
+      "aliases": [
+        "ian wright"
+      ]
+    },
+    "katarina_pelle": {
+      "name": "Katarina Pelle",
+      "aliases": [
+        "katarina"
+      ]
+    },
+    "solomon": {
+      "name": "Black Emperor Solomon",
+      "aliases": [
+        "solomon"
+      ]
+    },
+    "primordial_demoness": {
+      "name": "Primordial Demoness",
+      "aliases": [
+        "primordial demoness"
+      ]
+    },
+    "soniathrym": {
+      "name": "Soniathrym",
+      "aliases": [
+        "soniathrym"
+      ]
+    },
+    "salinger": {
+      "name": "Salinger",
+      "aliases": [
+        "salinger"
+      ]
+    },
+    "botis": {
+      "name": "Botis",
+      "aliases": [
+        "botis"
+      ]
+    },
+    "riana_macht": {
+      "name": "Riana Macht",
+      "aliases": [
+        "riana"
+      ]
+    },
+    "qonas_kilgor": {
+      "name": "Qonas Kilgor",
+      "aliases": [
+        "qonas"
+      ]
+    },
+    "chained_god": {
+      "name": "Chained God",
+      "aliases": [
+        "chained god"
+      ]
+    },
+    "capim": {
+      "name": "Capim",
+      "aliases": [
+        "capim"
+      ]
+    },
+    "royale_reideen": {
+      "name": "Royale Reideen",
+      "aliases": [
+        "royale"
+      ]
+    },
+    "crestet_cesimir": {
+      "name": "Crestet Cesimir",
+      "aliases": [
+        "crestet"
+      ]
+    },
+    "brody": {
+      "name": "Brody",
+      "aliases": [
+        "brody"
+      ]
     }
   },
   "coi": {}
