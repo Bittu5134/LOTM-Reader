@@ -54,7 +54,8 @@
       "art": {
         "artist": "rednote 888269526",
         "credit_basis": "watermark: rednote ID 888269526",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1: Crimson (Scene 3)"
       },
       "id": "001"
     },
@@ -102,7 +103,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1: Crimson (Scene 2)"
       },
       "id": "002"
     },
@@ -146,7 +148,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1: Crimson (Scene 1)"
       },
       "id": "003"
     },
@@ -190,7 +193,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 4: Divination"
       },
       "id": "004"
     },
@@ -230,7 +234,8 @@
       },
       "art": {
         "kind": "fan",
-        "credit_basis": "Gold cursive scribble in the bottom-right corner, looks like an artist signature; the letters are not legible enough to read a name."
+        "credit_basis": "Gold cursive scribble in the bottom-right corner, looks like an artist signature; the letters are not legible enough to read a name.",
+        "title": "Chapter 5: Ritual (Scene 1)"
       },
       "id": "005"
     },
@@ -274,7 +279,8 @@
         "characters": [
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 5: Ritual (Scene 2)"
       },
       "id": "006"
     },
@@ -322,7 +328,8 @@
         "artist": "Akumon0v0",
         "source": "https://akumon0v0.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=54",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 5: Ritual (Scene 3)"
       },
       "id": "007"
     },
@@ -380,7 +387,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Alger Wilson"
       },
       "id": "008"
     },
@@ -438,7 +446,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Audrey Hall"
       },
       "id": "009"
     },
@@ -496,7 +505,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Dunn Smith"
       },
       "id": "010"
     },
@@ -544,7 +554,8 @@
       "art": {
         "artist": "moyhconan",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 13: Nighthawk"
       },
       "id": "011"
     },
@@ -597,7 +608,8 @@
           "klein_moretti",
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dunn Smith, Klein Moretti & Leonard Mitchell"
       },
       "id": "012"
     },
@@ -655,7 +667,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Daly Simone"
       },
       "id": "013"
     },
@@ -702,7 +715,8 @@
         "characters": [
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 17: Special Operations Department"
       },
       "id": "014"
     },
@@ -748,7 +762,8 @@
       "art": {
         "kind": "fan",
         "artist": "mayhconan",
-        "credit_basis": "signature and text: 'Illustrated by mayhconan 20200404'"
+        "credit_basis": "signature and text: 'Illustrated by mayhconan 20200404'",
+        "title": "Chapter 25: Cathedral"
       },
       "id": "015"
     },
@@ -793,7 +808,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: —OSOT—",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Divination Club — Topaz Room"
       },
       "id": "016"
     },
@@ -845,7 +861,8 @@
           "klein_moretti",
           "old_neil"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 39: Interesting Trick"
       },
       "id": "017"
     },
@@ -890,7 +907,8 @@
       "art": {
         "kind": "fan",
         "artist": "OSOT",
-        "credit_basis": "watermark: Osot—酒保 logo, 'Wallpaper: Osot'"
+        "credit_basis": "watermark: Osot—酒保 logo, 'Wallpaper: Osot'",
+        "title": "Audrey Hall"
       },
       "id": "018"
     },
@@ -929,7 +947,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 55: Revelation"
       },
       "id": "019"
     },
@@ -980,7 +999,8 @@
           "roselle_gustav",
           "zaratul"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Roselle Gustav & Zaratul"
       },
       "id": "020"
     },
@@ -1028,7 +1048,8 @@
       "art": {
         "artist": "-混沌原核-",
         "credit_basis": "watermark: Weibo @-混沌原核-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 103: Doing As The Heart Willed"
       },
       "id": "021"
     },
@@ -1075,7 +1096,8 @@
       "art": {
         "artist": "maikelaien",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 106: Artist Klein"
       },
       "id": "022"
     },
@@ -1121,7 +1143,8 @@
         "artist": "Regasleep",
         "source": "https://regasleep.lofter.com/",
         "credit_basis": "watermark: LOFTER ID regasleep",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Derrick Berg (Scene 1)"
       },
       "id": "023"
     },
@@ -1167,7 +1190,8 @@
         "characters": [
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 137: City of Silver (Scene 2)"
       },
       "id": "024"
     },
@@ -1219,7 +1243,8 @@
           "klein_moretti",
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 154: Sharing \"Experience\""
       },
       "id": "025"
     },
@@ -1265,7 +1290,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 156: Melissa Who Takes the Long View"
       },
       "id": "026"
     },
@@ -1311,7 +1337,8 @@
           "dunn_smith",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 164: Miserable Wretches"
       },
       "id": "027"
     },
@@ -1400,7 +1427,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 165: Epitaph"
       },
       "id": "029"
     },
@@ -1446,7 +1474,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "watermark: 微博视频号 @诡秘之主官方微博 (official Weibo)"
+        "credit_basis": "watermark: 微博视频号 @诡秘之主官方微博 (official Weibo)",
+        "title": "Chapter 184: Behind the Gate"
       },
       "id": "030"
     },
@@ -1490,7 +1519,8 @@
         "characters": [
           "sharron"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Madam Sharon"
       },
       "id": "031"
     },
@@ -1537,7 +1567,8 @@
       "art": {
         "artist": "zszero",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 209: Light (Scene 2)"
       },
       "id": "032"
     },
@@ -1589,7 +1620,8 @@
         "credit_basis": "Handwritten signature with a 2023-style date on the red lower area; characters not legible",
         "characters": [
           "dunn_smith"
-        ]
+        ],
+        "title": "Chapter 209: Light (Scene 1)"
       },
       "id": "033"
     },
@@ -1640,7 +1672,8 @@
         "artist": "天唳互通 (tianlihutong)",
         "source": "https://tianlihutong.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 209: Light (Scene 3)"
       },
       "id": "034"
     },
@@ -1791,7 +1824,8 @@
         "characters": [
           "ince_zangwill"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 210: Story"
       },
       "id": "037"
     },
@@ -1841,7 +1875,8 @@
           "leonard_mitchell",
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 211: Funeral (Scene 1)"
       },
       "id": "038"
     },
@@ -1889,7 +1924,8 @@
         ],
         "kind": "fan",
         "artist": "Moonbeam",
-        "credit_basis": "Script signature 'Moonbeam >>' at top-left of the image (a faint red line of smaller text under it is not legible)."
+        "credit_basis": "Script signature 'Moonbeam >>' at top-left of the image (a faint red line of smaller text under it is not legible).",
+        "title": "Chapter 211: Funeral (Scene 2)"
       },
       "id": "039"
     },
@@ -1937,7 +1973,8 @@
       "art": {
         "artist": "WENYU.MEGANE",
         "credit_basis": "signature on image: WENYU.MEGANE",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 212: Avenger"
       },
       "id": "040"
     },
@@ -1978,7 +2015,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0004"
       },
       "id": "041"
     },
@@ -2022,7 +2060,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 213: Another Look (Scene 2)"
       },
       "id": "042"
     },
@@ -2069,7 +2108,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: -OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 213: Another Look (Scene 3)"
       },
       "id": "043"
     },
@@ -2113,7 +2153,8 @@
         "characters": [
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 213: Another Look (Scene 1)"
       },
       "id": "044"
     },
@@ -2171,7 +2212,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Fors Wall"
       },
       "id": "045"
     },
@@ -2216,7 +2258,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 1)"
       },
       "id": "046"
     },
@@ -2261,7 +2304,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 239: Each Having Their Own \"Gathering\" (Scene 2)"
       },
       "id": "047"
     },
@@ -2303,7 +2347,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 243: Catching the Adulterous Act"
       },
       "id": "048"
     },
@@ -2349,7 +2394,8 @@
       "art": {
         "kind": "fan",
         "artist": "OSOT",
-        "credit_basis": "watermark: OSOT-"
+        "credit_basis": "watermark: OSOT-",
+        "title": "Sharron"
       },
       "id": "049"
     },
@@ -2394,7 +2440,8 @@
       "art": {
         "artist": "rednote 295235090",
         "credit_basis": "watermark: 小红书 ID 295235090",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 260: Strange Statues (Scene 1)"
       },
       "id": "050"
     },
@@ -2438,7 +2485,8 @@
       "art": {
         "artist": "fawanwenjiupao75017",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 260: Strange Statues (Scene 2)"
       },
       "id": "051"
     },
@@ -2483,7 +2531,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 262: Dream"
       },
       "id": "052"
     },
@@ -2527,7 +2576,8 @@
         "characters": [
           "mike_joseph"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Mike Joseph"
       },
       "id": "053"
     },
@@ -2569,7 +2619,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 285: Midnight Clock Tower"
       },
       "id": "054"
     },
@@ -2615,7 +2666,8 @@
       "art": {
         "artist": "OSOT",
         "kind": "fan",
-        "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way"
+        "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way",
+        "title": "Chapter 287: Death Battle"
       },
       "id": "055"
     },
@@ -2663,7 +2715,8 @@
         "artist": "梶梶梶花辻 (kajiihanatsuji)",
         "source": "https://kajiihanatsuji.lofter.com/",
         "credit_basis": "watermark: LOFTER ID kajiihanatsuji",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 288: A Scene Filled with Symbolism (Scene 1)"
       },
       "id": "056"
     },
@@ -2710,7 +2763,8 @@
         "characters": [
           "lanevus"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 288: A Scene Filled with Symbolism (Scene 2)"
       },
       "id": "057"
     },
@@ -2754,7 +2808,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 295: All Ingredients Gathered"
       },
       "id": "058"
     },
@@ -2799,7 +2854,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 296: Magician (Scene 1)"
       },
       "id": "059"
     },
@@ -2845,7 +2901,8 @@
       "art": {
         "artist": "moyhconan",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Xio Derecha (Scene 2)"
       },
       "id": "060"
     },
@@ -2894,7 +2951,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 322: The Thrilling Night"
       },
       "id": "061"
     },
@@ -2940,7 +2998,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: -OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 339: Psychiatrist"
       },
       "id": "062"
     },
@@ -2994,7 +3053,8 @@
           "old_kohler",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Old Kohler, Sherlock Moriarty & Mike Joseph"
       },
       "id": "063"
     },
@@ -3052,7 +3112,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Colin Iliad"
       },
       "id": "064"
     },
@@ -3110,7 +3171,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Amon"
       },
       "id": "065"
     },
@@ -3157,7 +3219,8 @@
         "characters": [
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 364: Cathedral of Serenity"
       },
       "id": "066"
     },
@@ -3203,7 +3266,8 @@
       "art": {
         "artist": "moyhconan",
         "credit_basis": "watermark: …CONAN (partly cut off); moyhconan credited by name elsewhere",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 365: Vampire With A Unique Hobby"
       },
       "id": "067"
     },
@@ -3253,7 +3317,8 @@
         "characters": [
           "daisy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 380: Curtain Call (Scene 1)"
       },
       "id": "068"
     },
@@ -3301,7 +3366,8 @@
         "artist": "正是在下赵英俊 (zhaohaixing)",
         "credit_basis": "watermark: LOFTER ID zhaohaixing",
         "source": "https://zhaohaixing.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 380: Curtain Call (Scene 3)"
       },
       "id": "069"
     },
@@ -3346,7 +3412,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: -OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 380: Curtain Call (Scene 2)"
       },
       "id": "070"
     },
@@ -3387,7 +3454,8 @@
       "art": {
         "artist": "sleepy1292673668",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 388: Exploring the Dreamland"
       },
       "id": "071"
     },
@@ -3431,7 +3499,8 @@
         "artist": "btt59",
         "source": "https://btt59.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 401: Divine Epiphany"
       },
       "id": "072"
     },
@@ -3530,7 +3599,8 @@
         "characters": [
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Xio Derecha"
       },
       "id": "074"
     },
@@ -3572,7 +3642,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 465: Emlyn's Determination"
       },
       "id": "075"
     },
@@ -3616,7 +3687,8 @@
       "art": {
         "artist": "ganbuganrangwochumeilin",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Azik Eggers & Klein Moretti"
       },
       "id": "076"
     },
@@ -3660,7 +3732,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 473: Faceless"
       },
       "id": "077"
     },
@@ -3705,7 +3778,8 @@
           "monochrome"
         ],
         "characters": [],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 475: Lady Despair"
       },
       "id": "078"
     },
@@ -3750,7 +3824,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: -OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 476: The Straw Men (Scene 1)"
       },
       "id": "079"
     },
@@ -3799,7 +3874,8 @@
         "characters": [
           "old_kohler"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 476: The Straw Men (Scene 2)"
       },
       "id": "080"
     },
@@ -3838,7 +3914,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 476: The Straw Men (Scene 3)"
       },
       "id": "081"
     },
@@ -3888,7 +3965,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 477: The Many Considerations of The Fool"
       },
       "id": "082"
     },
@@ -3929,7 +4007,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0020"
       },
       "id": "083"
     },
@@ -3975,7 +4054,8 @@
       "art": {
         "artist": "OSOT",
         "kind": "fan",
-        "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way"
+        "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match; OSOT signs other images the same way",
+        "title": "Chapter 482: Ring out the Old, Ring in the New (Scene 1)"
       },
       "id": "084"
     },
@@ -4034,7 +4114,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Gehrman Sparrow"
       },
       "id": "085"
     },
@@ -4078,7 +4159,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 524: Meeting"
       },
       "id": "086"
     },
@@ -4136,7 +4218,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Edwina Edwards (Vice Admiral Iceberg)"
       },
       "id": "087"
     },
@@ -4185,7 +4268,8 @@
         "characters": [
           "kalvetua"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sea God Kalvetua"
       },
       "id": "088"
     },
@@ -4234,7 +4318,8 @@
           "elland",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 542: Bayam Under Curfew"
       },
       "id": "089"
     },
@@ -4278,7 +4363,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 544: Expert"
       },
       "id": "090"
     },
@@ -4322,7 +4408,8 @@
         "characters": [
           "reinette_tinekerr"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 547: Priest"
       },
       "id": "091"
     },
@@ -4369,7 +4456,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 549: High Elf"
       },
       "id": "092"
     },
@@ -4411,7 +4499,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 557: Planting a Cue on Herself"
       },
       "id": "093"
     },
@@ -4455,7 +4544,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 559: Meeting on the Way"
       },
       "id": "094"
     },
@@ -4500,7 +4590,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 576: Vice Admiral Iceberg's Collector's Room"
       },
       "id": "095"
     },
@@ -4545,7 +4636,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 578: \"Abduction\""
       },
       "id": "096"
     },
@@ -4592,7 +4684,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 588: Old Acquaintance"
       },
       "id": "097"
     },
@@ -4687,7 +4780,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 599: Dragon Might"
       },
       "id": "099"
     },
@@ -4731,7 +4825,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 600: Clearing the Place"
       },
       "id": "100"
     },
@@ -4789,7 +4884,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Frank Lee"
       },
       "id": "101"
     },
@@ -4844,7 +4940,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Giant King's Court"
       },
       "id": "102"
     },
@@ -4888,7 +4985,8 @@
         "characters": [
           "anderson_hood"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 653: Black-faced, Black-handed"
       },
       "id": "103"
     },
@@ -4927,7 +5025,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 656: Crazy Mutations"
       },
       "id": "104"
     },
@@ -4985,7 +5084,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Queen Mystic"
       },
       "id": "105"
     },
@@ -5027,7 +5127,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 663: False Alarm"
       },
       "id": "106"
     },
@@ -5070,7 +5171,8 @@
       "art": {
         "artist": "nayannayan",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=8",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 664: Every Second Counts (Scene 2)"
       },
       "id": "107"
     },
@@ -5116,7 +5218,8 @@
       "art": {
         "artist": "雀家池掌柜的",
         "credit_basis": "watermark: Weibo @雀家池掌柜的",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 664: Every Second Counts (Scene 1)"
       },
       "id": "108"
     },
@@ -5160,7 +5263,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=27",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 686: A Hard-to-complete Ritual"
       },
       "id": "109"
     },
@@ -5260,7 +5364,8 @@
           "groselle",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 697: Story's Progress"
       },
       "id": "111"
     },
@@ -5308,7 +5413,8 @@
           "edwina_edwards",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 701: Giants Never Retreat"
       },
       "id": "112"
     },
@@ -5351,7 +5457,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 702: Epilogue"
       },
       "id": "113"
     },
@@ -5400,7 +5507,8 @@
         "characters": [
           "danitz"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Danitz"
       },
       "id": "114"
     },
@@ -5441,7 +5549,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0031"
       },
       "id": "115"
     },
@@ -5483,7 +5592,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 732: Destination (Scene 1)"
       },
       "id": "116"
     },
@@ -5542,7 +5652,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Dwayne Dantès"
       },
       "id": "117"
     },
@@ -5581,7 +5692,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 746: Same Night"
       },
       "id": "118"
     },
@@ -5623,7 +5735,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 766: The Deities' Anchor"
       },
       "id": "119"
     },
@@ -5667,7 +5780,8 @@
         "characters": [
           "hazel_macht"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 774: Clues"
       },
       "id": "120"
     },
@@ -5716,7 +5830,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 801: Plea"
       },
       "id": "121"
     },
@@ -5759,7 +5874,8 @@
       "art": {
         "artist": "Nakkiel",
         "credit_basis": "watermark: Weibo @Nakkiel",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 811: The Picture in the Catacombs"
       },
       "id": "122"
     },
@@ -5805,7 +5921,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 837: The Hangers"
       },
       "id": "123"
     },
@@ -5851,7 +5968,8 @@
       "art": {
         "artist": "咕咕菇",
         "credit_basis": "watermark: © 咕咕菇 (LOFTER address partly covered)",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 843: Magical Mushroom"
       },
       "id": "124"
     },
@@ -5896,7 +6014,8 @@
       "art": {
         "artist": "YAKEXI",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 851: Dwayne Dantès's New Business"
       },
       "id": "125"
     },
@@ -5941,7 +6060,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: -OSOT-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 852: Straight to the Point (Scene 1)"
       },
       "id": "126"
     },
@@ -5985,7 +6105,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 852: Straight to the Point (Scene 2)"
       },
       "id": "127"
     },
@@ -6031,7 +6152,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 881: A Play"
       },
       "id": "128"
     },
@@ -6075,7 +6197,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 914: The Calling Deep Inside the Mausoleum"
       },
       "id": "129"
     },
@@ -6120,7 +6243,8 @@
       "art": {
         "artist": "jiuying535",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Azik Eggers"
       },
       "id": "130"
     },
@@ -6159,7 +6283,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 929: True Soul Body"
       },
       "id": "131"
     },
@@ -6203,7 +6328,8 @@
         "characters": [
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 942: Deity's Curse"
       },
       "id": "132"
     },
@@ -6249,7 +6375,8 @@
       "art": {
         "artist": "rednote 2620732032",
         "credit_basis": "watermark: Xiaohongshu ID 2620732032",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 945: The Story's Ending (Scene 1)"
       },
       "id": "133"
     },
@@ -6299,7 +6426,8 @@
           "daly_simone",
           "dunn_smith",
           "leonard_mitchell"
-        ]
+        ],
+        "title": "Chapter 945: The Story's Ending (Scene 4)"
       },
       "id": "134"
     },
@@ -6345,7 +6473,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 945: The Story's Ending (Scene 2)"
       },
       "id": "135"
     },
@@ -6390,7 +6519,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=5",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 945: The Story's Ending (Scene 3)"
       },
       "id": "136"
     },
@@ -6431,7 +6561,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0044"
       },
       "id": "137"
     },
@@ -6478,7 +6609,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 946: A Bestowment Or A Curse (Scene 1)"
       },
       "id": "138"
     },
@@ -6522,7 +6654,8 @@
         "characters": [
           "audrey_hall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 948: Meaning of Existence"
       },
       "id": "139"
     },
@@ -6569,7 +6702,8 @@
       "art": {
         "artist": "OSOT",
         "credit_basis": "signature: Osot—酒保",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 951: Drawing A Card"
       },
       "id": "140"
     },
@@ -6619,7 +6753,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 958: Labeling"
       },
       "id": "141"
     },
@@ -6665,7 +6800,8 @@
         "characters": [
           "dwayne_dantes",
           "klein_moretti"
-        ]
+        ],
+        "title": "Chapter 996: Card Game"
       },
       "id": "142"
     },
@@ -6710,7 +6846,8 @@
         "characters": [
           "emlyn_white"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1002: Second Movement"
       },
       "id": "143"
     },
@@ -6756,7 +6893,8 @@
           "amon",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1004: Third Movement"
       },
       "id": "144"
     },
@@ -6801,7 +6939,8 @@
         "artist": "一棵包治百病的三七 (orion37)",
         "source": "https://orion37.lofter.com/",
         "credit_basis": "watermark: orion37.lofter.com",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1005: Fourth Movement"
       },
       "id": "145"
     },
@@ -6847,7 +6986,8 @@
           "klein_moretti",
           "qonas_kilgor"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1006: Finale and Ending (Scene 1)"
       },
       "id": "146"
     },
@@ -6891,7 +7031,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=10",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1006: Finale and Ending (Scene 2)"
       },
       "id": "147"
     },
@@ -6937,7 +7078,8 @@
           "audrey_hall",
           "susie"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1039: Hope"
       },
       "id": "148"
     },
@@ -6985,7 +7127,8 @@
           "klein_moretti",
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1063: The Lord's Left-Hand (Scene 1)"
       },
       "id": "149"
     },
@@ -7030,7 +7173,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1063: The Lord's Left-Hand (Scene 2)"
       },
       "id": "150"
     },
@@ -7077,7 +7221,8 @@
           "mobet_zoroast",
           "siatas"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1065: Cosmos Wanderer"
       },
       "id": "151"
     },
@@ -7122,7 +7267,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1066: Familiar Name"
       },
       "id": "152"
     },
@@ -7166,7 +7312,8 @@
         "artist": "四方无声 (cell40m)",
         "credit_basis": "watermark: LOFTER ID cell40m",
         "source": "https://cell40m.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1070: Maybe It's Real"
       },
       "id": "153"
     },
@@ -7213,7 +7360,8 @@
       "art": {
         "artist": "zhongzhixian",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1071: Hall of Truth"
       },
       "id": "154"
     },
@@ -7259,7 +7407,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1091: Asking Himself"
       },
       "id": "155"
     },
@@ -7305,7 +7454,8 @@
           "colin_iliad",
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1093: The Angels of The Fool"
       },
       "id": "156"
     },
@@ -7359,7 +7509,8 @@
           "ouroboros",
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1117: The Strongest Organization"
       },
       "id": "157"
     },
@@ -7403,7 +7554,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=20",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1144: Narrowly"
       },
       "id": "158"
     },
@@ -7450,7 +7602,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1148: Not Late (Scene 2)"
       },
       "id": "159"
     },
@@ -7493,7 +7646,8 @@
       "art": {
         "artist": "summerdaygloom",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Trissy (Scene 1)"
       },
       "id": "160"
     },
@@ -7532,7 +7686,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0054"
       },
       "id": "161"
     },
@@ -7578,7 +7733,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1151: Deceit"
       },
       "id": "162"
     },
@@ -7673,7 +7829,8 @@
           "amon",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1156: Thinking"
       },
       "id": "164"
     },
@@ -7718,7 +7875,8 @@
         "artist": "gaural",
         "source": "https://gaural.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=6",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1157: Poise"
       },
       "id": "165"
     },
@@ -7765,7 +7923,8 @@
         "artist": "丰羽 (jinnyz)",
         "credit_basis": "watermark: jinnyz.lofter.com, signature Jinny Z",
         "source": "https://jinnyz.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1158: Coming to Terms"
       },
       "id": "166"
     },
@@ -7812,7 +7971,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1165: The Grand Lineup"
       },
       "id": "167"
     },
@@ -7859,7 +8019,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1166: Its Name"
       },
       "id": "168"
     },
@@ -7904,7 +8065,8 @@
         "credit_basis": "Signature monogram with date '2019.12.13' at bottom-right; name not readable",
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "title": "Chapter 1167: When the Stars Are Right"
       },
       "id": "169"
     },
@@ -7950,7 +8112,8 @@
           "fors_wall",
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1179: Preparations Both Ways"
       },
       "id": "170"
     },
@@ -7994,7 +8157,8 @@
         "characters": [
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1201: Professional"
       },
       "id": "171"
     },
@@ -8038,7 +8202,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1205: A Thousand-Year-Old Trap"
       },
       "id": "172"
     },
@@ -8083,7 +8248,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1217: The Five Mush and Two Rooms"
       },
       "id": "173"
     },
@@ -8130,7 +8296,8 @@
         "artist": "gainersphone",
         "source": "https://gainersphone.lofter.com/",
         "credit_basis": "watermark: LOFTER ID gainersphone",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1223: That Level (Scene 1)"
       },
       "id": "174"
     },
@@ -8184,7 +8351,8 @@
           "amon",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1223: That Level (Scene 2)"
       },
       "id": "175"
     },
@@ -8228,7 +8396,8 @@
         "characters": [
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1227: Summoning Ritual"
       },
       "id": "176"
     },
@@ -8272,7 +8441,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1245: Help Available Even Without Summoning Help"
       },
       "id": "177"
     },
@@ -8320,7 +8490,8 @@
         "artist": "nooneeverknow",
         "source": "https://nooneeverknow.lofter.com/",
         "credit_basis": "watermark: nooneeverknow.lofter.com",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1246: Following \"His\" True Feelings"
       },
       "id": "178"
     },
@@ -8363,7 +8534,8 @@
       "art": {
         "artist": "liaooooo",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1250: Behind the Door"
       },
       "id": "179"
     },
@@ -8409,7 +8581,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1252: Mr. Clown"
       },
       "id": "180"
     },
@@ -8453,7 +8626,8 @@
         "artist": "beikejiedeaimili",
         "source": "https://beikejiedeaimili.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1253: I Wish You Well"
       },
       "id": "181"
     },
@@ -8499,7 +8673,8 @@
         "artist": "btt59",
         "source": "https://btt59.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1254: Exaggerated"
       },
       "id": "182"
     },
@@ -8545,7 +8720,8 @@
         "artist": "btt59",
         "source": "https://btt59.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Audrey Hall"
       },
       "id": "183"
     },
@@ -8586,7 +8762,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1263: The Final Watch (Scene 1)"
       },
       "id": "184"
     },
@@ -8632,7 +8809,8 @@
         "characters": [
           "lovia"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Lovia (Scene 2)"
       },
       "id": "185"
     },
@@ -8675,7 +8853,8 @@
       "art": {
         "artist": "wuyanrumeng",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Evernight Goddess"
       },
       "id": "186"
     },
@@ -8714,7 +8893,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0065"
       },
       "id": "187"
     },
@@ -8760,7 +8940,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1266: Light (Scene 1)"
       },
       "id": "188"
     },
@@ -8811,7 +8992,8 @@
         "characters": [
           "earth_mother"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Lilith (Scene 2)"
       },
       "id": "189"
     },
@@ -8859,7 +9041,8 @@
         "credit_basis": "'Illustrated by moyhconan' over the art (read from the image; compare mayhconan credited elsewhere)",
         "characters": [
           "derrick_berg"
-        ]
+        ],
+        "title": "Chapter 1266: Light (Scene 5)"
       },
       "id": "190"
     },
@@ -8901,7 +9084,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1266: Light (Scene 3)"
       },
       "id": "191"
     },
@@ -8948,7 +9132,8 @@
         "characters": [
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1266: Light (Scene 4)"
       },
       "id": "192"
     },
@@ -8996,7 +9181,8 @@
         "characters": [
           "danitz"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Danitz"
       },
       "id": "193"
     },
@@ -9046,7 +9232,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1270: \"Visiting\""
       },
       "id": "194"
     },
@@ -9091,7 +9278,8 @@
         "artist": "biezhifeng",
         "source": "https://biezhifeng.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=3",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1272: \"Spring\""
       },
       "id": "195"
     },
@@ -9151,7 +9339,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Merlin Hermes"
       },
       "id": "196"
     },
@@ -9195,7 +9384,8 @@
         "artist": "cloudddddddd",
         "source": "https://cloudddddddd.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=18",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1276: Wandering Magician"
       },
       "id": "197"
     },
@@ -9239,7 +9429,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1296: Amateur Astronomer"
       },
       "id": "198"
     },
@@ -9285,7 +9476,8 @@
           "bernadette_gustav",
           "roselle_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1304: The Importance of Ideas (Scene 1)"
       },
       "id": "199"
     },
@@ -9331,7 +9523,8 @@
         "artist": "osglia",
         "source": "https://osglia.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=62",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Bernadette Gustav (Scene 2)"
       },
       "id": "200"
     },
@@ -9377,7 +9570,8 @@
         "artist": "辰舒 (samuelphelps)",
         "source": "https://samuelphelps.lofter.com/",
         "credit_basis": "watermark: LOFTER ID samuelphelps",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Roselle Gustav"
       },
       "id": "201"
     },
@@ -9423,7 +9617,8 @@
           "klein_moretti",
           "roselle_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1308: Goodbye"
       },
       "id": "202"
     },
@@ -9474,7 +9669,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1310: Envoy"
       },
       "id": "203"
     },
@@ -9516,7 +9712,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1314: Miracles Are Only For A Moment"
       },
       "id": "204"
     },
@@ -9555,7 +9752,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1326: Successful \"Mass\""
       },
       "id": "205"
     },
@@ -9601,7 +9799,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1335: \"I\""
       },
       "id": "206"
     },
@@ -9645,7 +9844,8 @@
         "characters": [
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1336: Interaction"
       },
       "id": "207"
     },
@@ -9690,7 +9890,8 @@
       "art": {
         "artist": "Nakkiel",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1339: Behind the Door (Scene 1)"
       },
       "id": "208"
     },
@@ -9736,7 +9937,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1339: Behind the Door (Scene 2)"
       },
       "id": "209"
     },
@@ -9782,7 +9984,8 @@
       "art": {
         "artist": "amerou",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=2",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1344: Humanity (Scene 2)"
       },
       "id": "210"
     },
@@ -9828,7 +10031,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1344: Humanity (Scene 1)"
       },
       "id": "211"
     },
@@ -9877,7 +10081,8 @@
           "adam",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1345: Meeting Again"
       },
       "id": "212"
     },
@@ -9916,7 +10121,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0073"
       },
       "id": "213"
     },
@@ -9960,7 +10166,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bethel Abraham (Scene 1)"
       },
       "id": "214"
     },
@@ -10004,7 +10211,8 @@
         "characters": [
           "ouroboros"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1357: Meeting (Scene 1)"
       },
       "id": "215"
     },
@@ -10050,7 +10258,8 @@
           "evernight_goddess",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1357: Meeting (Scene 2)"
       },
       "id": "216"
     },
@@ -10095,7 +10304,8 @@
       "art": {
         "artist": "sinian87938",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=8",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein Moretti"
       },
       "id": "217"
     },
@@ -10144,7 +10354,8 @@
         "artist": "人工蜉蝣 (rengongfuyou)",
         "source": "https://rengongfuyou.lofter.com/",
         "credit_basis": "watermark: LOFTER ID rengongfuyou",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1362: Witness"
       },
       "id": "218"
     },
@@ -10191,7 +10402,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Audrey Hall & Gehrman Sparrow"
       },
       "id": "219"
     },
@@ -10239,7 +10451,8 @@
           "klein_moretti",
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1364: Proactive Klein"
       },
       "id": "220"
     },
@@ -10288,7 +10501,8 @@
         "artist": "jiqisnow",
         "source": "https://jiqisnow.lofter.com/",
         "credit_basis": "watermark: jiqisnow.lofter.com",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1365: Destruction"
       },
       "id": "221"
     },
@@ -10332,7 +10546,8 @@
         "artist": "zhaomaohuabing",
         "source": "https://zhaomaohuabing.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=4",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Antigonus"
       },
       "id": "222"
     },
@@ -10379,7 +10594,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1375: Beginning the Accommodation"
       },
       "id": "223"
     },
@@ -10424,7 +10640,8 @@
       "art": {
         "kind": "fan",
         "artist": "OSOT",
-        "credit_basis": "watermark: OSOT"
+        "credit_basis": "watermark: OSOT",
+        "title": "Chapter 1377: Crazy Ravings"
       },
       "id": "224"
     },
@@ -10468,7 +10685,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1378: Change of Plans"
       },
       "id": "225"
     },
@@ -10512,7 +10730,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1380: A Miracle (Scene 1)"
       },
       "id": "226"
     },
@@ -10557,7 +10776,8 @@
           "klein_moretti",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1380: A Miracle (Scene 2)"
       },
       "id": "227"
     },
@@ -10607,7 +10827,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1383: Stipulated Rules"
       },
       "id": "228"
     },
@@ -10655,7 +10876,8 @@
         "artist": "Valyne_",
         "source": "https://x.com/valyne_",
         "credit_basis": "signature: @valyne_ (X, listed in license.md)",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1385: \"Madness\""
       },
       "id": "229"
     },
@@ -10703,7 +10925,8 @@
       "art": {
         "artist": "kongzheng504",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Amon"
       },
       "id": "230"
     },
@@ -10752,7 +10975,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1387: Method"
       },
       "id": "231"
     },
@@ -10797,7 +11021,8 @@
           "audrey_hall",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1388: A Sudden Gathering"
       },
       "id": "232"
     },
@@ -10841,7 +11066,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1389: The Fool's Commission"
       },
       "id": "233"
     },
@@ -10886,7 +11112,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1390: Questions and Answers (Scene 1)"
       },
       "id": "234"
     },
@@ -10937,7 +11164,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1390: Questions and Answers (Scene 2)"
       },
       "id": "235"
     },
@@ -10985,7 +11213,8 @@
       "art": {
         "artist": "kuidaidai",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=1",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Audrey Hall & Susie (Scene 2)"
       },
       "id": "236"
     },
@@ -11031,7 +11260,8 @@
         "artist": "Heimeng13",
         "source": "https://heimeng13.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Chapter 1393: Where the Dream Begins (Scene 1)"
       },
       "id": "237"
     },
@@ -11070,7 +11300,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0079"
       },
       "id": "238"
     },
@@ -11114,7 +11345,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Azik Eggers (Scene 1)"
       },
       "id": "239"
     },
@@ -11156,7 +11388,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1394: A New Journey (Scene 2)"
       },
       "id": "240"
     },
@@ -11245,7 +11478,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Amon"
       },
       "id": "242"
     },
@@ -11284,7 +11518,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0088"
       },
       "id": "243"
     },
@@ -11312,7 +11547,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Cover"
       },
       "id": "244"
     },
@@ -11351,7 +11587,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0001"
       },
       "id": "245"
     },
@@ -11390,7 +11627,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0002"
       },
       "id": "246"
     },
@@ -11431,7 +11669,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0100"
       },
       "id": "247"
     },
@@ -11475,7 +11714,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0003"
       },
       "id": "248"
     },
@@ -11517,7 +11757,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0019"
       },
       "id": "249"
     },
@@ -11559,7 +11800,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0030"
       },
       "id": "250"
     },
@@ -11601,7 +11843,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0043"
       },
       "id": "251"
     },
@@ -11643,7 +11886,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0053"
       },
       "id": "252"
     },
@@ -11685,7 +11929,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0064"
       },
       "id": "253"
     },
@@ -11727,7 +11972,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0072"
       },
       "id": "254"
     },
@@ -11769,7 +12015,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0078"
       },
       "id": "255"
     },
@@ -11811,7 +12058,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0087"
       },
       "id": "256"
     },
@@ -11839,7 +12087,8 @@
         "tags": [
           "cover"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Cover"
       },
       "id": "257"
     },
@@ -11884,7 +12133,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: Lord of the Mysteries logo",
-        "kind": "official"
+        "kind": "official",
+        "title": "Tingen City (Loen Kingdom)"
       },
       "id": "258"
     },
@@ -12325,7 +12575,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Klein Moretti (as a Nighthawk)"
       },
       "id": "264"
     },
@@ -12370,7 +12621,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Derrick Berg"
       },
       "id": "265"
     },
@@ -12415,7 +12667,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Klein Moretti (starting of the Novel)"
       },
       "id": "266"
     },
@@ -12461,7 +12714,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "The Fool"
       },
       "id": "267"
     },
@@ -12508,7 +12762,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 209 — Light (Scene 4)"
       },
       "id": "268"
     },
@@ -12552,7 +12807,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "A flip of a coin, an initiation to the world of the supernatural (Scene 5)"
       },
       "id": "269"
     },
@@ -12601,7 +12857,8 @@
         "characters": [
           "roselle_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "A smog silhouette of Roselle Gustav overlooking a city (Scene 6)"
       },
       "id": "270"
     },
@@ -12652,7 +12909,8 @@
           "audrey_hall",
           "susie"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Audrey Hall and Susie"
       },
       "id": "271"
     },
@@ -12705,7 +12963,8 @@
           "klein_moretti",
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Clown Klein Moretti playing tricks for Melissa Moretti and Benson Moretti (Scene 7)"
       },
       "id": "272"
     },
@@ -12754,7 +13013,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fors Wall writing a novel (Scene 8)"
       },
       "id": "273"
     },
@@ -12803,7 +13063,8 @@
         "characters": [
           "george_augustus_iii"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "George Augustus III on his throne (Scene 9)"
       },
       "id": "274"
     },
@@ -12852,7 +13113,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein Moretti and the red prayer lights inside Sefirah (Scene 10)"
       },
       "id": "275"
     },
@@ -12896,7 +13158,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Luck Enhancement Ritual (Scene 11)"
       },
       "id": "276"
     },
@@ -12948,7 +13211,8 @@
           "old_neil",
           "rozanne"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Nighthawks"
       },
       "id": "277"
     },
@@ -12994,7 +13258,8 @@
           "daly_simone",
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Daly Simone and Dunn Smith at the Desk (Scene 15)"
       },
       "id": "278"
     },
@@ -13041,7 +13306,8 @@
       "art": {
         "artist": "IcosahedralRedDie",
         "credit_basis": "watermark: Weibo @IcosahedralRedDie",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein Playing Violin on the Balcony with Benson & Melissa (Scene 16)"
       },
       "id": "279"
     },
@@ -13088,7 +13354,8 @@
       "art": {
         "artist": "IcosahedralRedDie",
         "credit_basis": "watermark: Weibo @IcosahedralRedDie",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Moretti Siblings Autumn Picnic (Scene 17)"
       },
       "id": "280"
     },
@@ -13136,7 +13403,8 @@
       "art": {
         "artist": "-混沌原核-",
         "credit_basis": "watermark: Weibo @-混沌原核-",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein, Benson & Melissa at Home (Scene 18)"
       },
       "id": "281"
     },
@@ -13186,7 +13454,8 @@
         "artist": "Coco渣 (cocozha)",
         "credit_basis": "watermark: LOFTER ID cocozha",
         "source": "https://cocozha.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Tingen Nighthawks Quartet"
       },
       "id": "282"
     },
@@ -13379,7 +13648,8 @@
           "derrick_berg",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Derrick Berg Praying to The Fool (Scene 19)"
       },
       "id": "286"
     },
@@ -13468,7 +13738,8 @@
       "art": {
         "artist": "shaoyun771",
         "credit_basis": "watermark: ID shaoyun771 (same artist as license.md Danbooru shaoyun771)",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Daly Simone Sketch Portrait (Scene 20)"
       },
       "id": "288"
     },
@@ -13558,7 +13829,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dunn Smith Reading in the Study (Scene 21)"
       },
       "id": "290"
     },
@@ -13607,7 +13879,8 @@
           "leonard_mitchell",
           "selena_wood"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein, Dunn Smith & Leonard Mitchell in St. Selena's Cathedral"
       },
       "id": "291"
     },
@@ -13657,7 +13930,8 @@
           "susie"
         ],
         "kind": "fan",
-        "credit_basis": "Faint semi-transparent anti-theft watermark across the middle (only fragments legible, e.g. 'to steal'); no artist handle readable."
+        "credit_basis": "Faint semi-transparent anti-theft watermark across the middle (only fragments legible, e.g. 'to steal'); no artist handle readable.",
+        "title": "Audrey Hall and Susie Enjoying Afternoon Tea (Scene 24)"
       },
       "id": "292"
     },
@@ -13711,7 +13985,8 @@
         "characters": [
           "dunn_smith",
           "klein_moretti"
-        ]
+        ],
+        "title": "Dunn Smith Surrounded by Chibi Cat Kleins (\"Captain!!!\") (Scene 23)"
       },
       "id": "293"
     },
@@ -13762,7 +14037,8 @@
         "artist": "TIN (tin-nit)",
         "credit_basis": "watermark: LOFTER ID tin-nit",
         "source": "https://tin-nit.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein, Leonard, Dunn Smith, and Daly Simone at the Nighthawks Desk"
       },
       "id": "294"
     },
@@ -13807,7 +14083,8 @@
           "alternate",
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ch 55 Alternate — Giant Stone Throne Covered in Maggots (B&W Engraving) (Scene 22)"
       },
       "id": "295"
     },
@@ -13854,7 +14131,8 @@
         "artist": "柑柿 (ganshi233)",
         "source": "https://ganshi233.lofter.com/",
         "credit_basis": "watermark: LOFTER ID ganshi233",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Dunn Smith Holding Saint Selena's Ashes (Scene 12)"
       },
       "id": "296"
     },
@@ -13902,7 +14180,8 @@
         ],
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "title": "Ch 212 Alternate — Klein Mourning in the Graveyard (Scene 13)"
       },
       "id": "297"
     },
@@ -13953,7 +14232,8 @@
           "klein_moretti",
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ch 213 Alternate Scene — Clown Klein Giving Flowers to Melissa & Benson (depicted outside \"Backlund Park\") (Scene 25)"
       },
       "id": "298"
     },
@@ -14006,7 +14286,8 @@
           "klein_moretti",
           "melissa_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein Watching Over Benson and Melissa at His Grave (Vol 1 Tribute) (Scene 14)"
       },
       "id": "299"
     },
@@ -14048,7 +14329,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sealed Artifact 0-08 (Official Concept Art)"
       },
       "id": "300"
     },
@@ -14137,7 +14419,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dream Charm (Official Concept Art)"
       },
       "id": "302"
     },
@@ -14181,7 +14464,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Flaring Sun Charm (Official Concept Art)"
       },
       "id": "303"
     },
@@ -14227,7 +14511,8 @@
           "the_fool"
         ],
         "kind": "official",
-        "credit_basis": "Bottom of poster: '©2018 上海玄霆娱乐信息技术有限公司' copyright line and '诡秘之主官方微博' official Weibo handle."
+        "credit_basis": "Bottom of poster: '©2018 上海玄霆娱乐信息技术有限公司' copyright line and '诡秘之主官方微博' official Weibo handle.",
+        "title": "The Fool — Official Sacred Emblem Poster"
       },
       "id": "304"
     },
@@ -14319,7 +14604,8 @@
       "art": {
         "artist": "N酱酱画画太慢了",
         "credit_basis": "watermark: Weibo @N酱酱画画太慢了",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Zhou Mingrui — Modern Day Promo Art"
       },
       "id": "306"
     },
@@ -14364,7 +14650,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: Lord of the Mysteries logo",
-        "kind": "official"
+        "kind": "official",
+        "title": "Backlund (Leon Kingdom)"
       },
       "id": "307"
     },
@@ -14624,7 +14911,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Azik Eggers"
       },
       "id": "311"
     },
@@ -14669,7 +14957,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Emlyn White (The Moon)"
       },
       "id": "312"
     },
@@ -14714,7 +15003,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Ince Zangwill"
       },
       "id": "313"
     },
@@ -14759,7 +15049,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Sharron"
       },
       "id": "314"
     },
@@ -14805,7 +15096,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Klein Moretti (as Sherlock Moriarty)"
       },
       "id": "315"
     },
@@ -14954,7 +15246,8 @@
         "characters": [
           "dorian_gray_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dorian Gray Abraham ponders the murmuring curse of the Abraham Family (Scene 2)"
       },
       "id": "318"
     },
@@ -15005,7 +15298,8 @@
           "ouroboros",
           "will_auceptin"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ouroboros and Will Auceptin metaphysically surround the symbol of the Wheel of Fortune Pathway and its Sefirah, the Key of Light"
       },
       "id": "319"
     },
@@ -15101,7 +15395,8 @@
         "artist": "爵钦 (jueqinunique)",
         "credit_basis": "watermark: jueqinunique.lofter.com",
         "source": "https://jueqinunique.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Emlyn White & Mystical Toolkit"
       },
       "id": "321"
     },
@@ -15147,7 +15442,8 @@
           "emlyn_white",
           "father_utravsky"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Father Utravsky & Emlyn White (Color)"
       },
       "id": "322"
     },
@@ -15192,7 +15488,8 @@
         "artist": "爵钦 (jueqinunique)",
         "source": "https://jueqinunique.lofter.com/",
         "credit_basis": "watermark: LOFTER ID jueqinunique",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Father Utravsky & Emlyn White (Candlelight)"
       },
       "id": "323"
     },
@@ -15236,7 +15533,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Trissy and Shadow"
       },
       "id": "324"
     },
@@ -15428,7 +15726,8 @@
         "credit_basis": "Handwritten signature with date 23.7.10 bottom-right; characters not legible",
         "characters": [
           "xio_derecha"
-        ]
+        ],
+        "title": "Xio Derecha Sketch Portrait (Scene 4)"
       },
       "id": "328"
     },
@@ -15566,7 +15865,8 @@
           "klein_moretti",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sherlock Moriarty & Demonesses"
       },
       "id": "331"
     },
@@ -15710,7 +16010,8 @@
       "art": {
         "kind": "fan",
         "artist": "tin-nit",
-        "credit_basis": "Lofter watermark bottom left reading 'TIN_LOFTER ID: tin-nit'"
+        "credit_basis": "Lofter watermark bottom left reading 'TIN_LOFTER ID: tin-nit'",
+        "title": "Reinette Tinekerr and Sharron Before the Stained-Glass Window (Scene 3)"
       },
       "id": "334"
     },
@@ -15754,7 +16055,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "Lord of the Mysteries logo on the image"
+        "credit_basis": "Lord of the Mysteries logo on the image",
+        "title": "Backlund Steam Station — Title Artwork"
       },
       "id": "335"
     },
@@ -15888,7 +16190,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Creeping Hunger (Official Concept Art)"
       },
       "id": "338"
     },
@@ -16107,7 +16410,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Cattleya (The Hermit)"
       },
       "id": "343"
     },
@@ -16153,7 +16457,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Cynthia / Mother Tree of Desire"
       },
       "id": "344"
     },
@@ -16198,7 +16503,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Blazing Danitz (Danitz Dubois)"
       },
       "id": "345"
     },
@@ -16243,7 +16549,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Will Auceptin"
       },
       "id": "346"
     },
@@ -16292,7 +16599,8 @@
         "characters": [
           "anderson_hood"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Anderson in search of treasures on an island out in the sea. (Scene 2)"
       },
       "id": "347"
     },
@@ -16343,7 +16651,8 @@
           "bernadette_gustav",
           "cattleya"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bernadette Gustav hands a planetarium to Cattleya. (Scene 3)"
       },
       "id": "348"
     },
@@ -16394,7 +16703,8 @@
           "danitz",
           "groselle"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Danitz with Cohinem chalice after returning from Groselle's Travels."
       },
       "id": "349"
     },
@@ -16445,7 +16755,8 @@
           "danitz",
           "edwina_edwards"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Edwina Edwards and Danitz."
       },
       "id": "350"
     },
@@ -16495,7 +16806,8 @@
           "klein_moretti",
           "reinette_tinekerr"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Gehrman Sparrow, Mr. Azik and Reinette Tinekerr."
       },
       "id": "351"
     },
@@ -16596,7 +16908,8 @@
         "characters": [
           "leticia_dolera"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Leticia Dolera mesmerized by the Book of Calamity. (Scene 4)"
       },
       "id": "353"
     },
@@ -16645,7 +16958,8 @@
         "characters": [
           "tracy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Tracy sitting in her Captain's room on her ship, the Ailment."
       },
       "id": "354"
     },
@@ -16691,7 +17005,8 @@
           "cattleya",
           "edwina_edwards"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Edwina Edwards & Cattleya Reading"
       },
       "id": "355"
     },
@@ -16730,7 +17045,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Galleon Emerging from Open Book"
       },
       "id": "356"
     },
@@ -16874,7 +17190,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Gehrman Sparrow & Danitz Under the Light"
       },
       "id": "359"
     },
@@ -16920,7 +17237,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Gehrman Sparrow Stabbing Pirate (Scene 5)"
       },
       "id": "360"
     },
@@ -17022,7 +17340,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Volume 3 Sea Cast Collage"
       },
       "id": "362"
     },
@@ -17163,7 +17482,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fors Wall Raising Starlight"
       },
       "id": "365"
     },
@@ -17301,7 +17621,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fors Wall by the Mirror"
       },
       "id": "368"
     },
@@ -17538,7 +17859,8 @@
         "artist": "天唳互通 (tianlihutong)",
         "source": "https://tianlihutong.lofter.com/",
         "credit_basis": "watermark: LOFTER ID tianlihutong",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Cattleya & The Future Sailing"
       },
       "id": "373"
     },
@@ -17823,7 +18145,8 @@
         "artist": "1809345938",
         "credit_basis": "watermark: 1809345938.lofter.com",
         "source": "https://1809345938.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Gehrman Sparrow Stopping Frank Lee's Mushrooms (Comic) (Scene 6)"
       },
       "id": "379"
     },
@@ -17869,7 +18192,8 @@
       "art": {
         "artist": "Cazycode",
         "credit_basis": "signature: Cazycode 2020",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Groselle — \"Giants Never Retreat!\""
       },
       "id": "380"
     },
@@ -17914,7 +18238,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Leymano's Travels (Official Concept Sheet)"
       },
       "id": "381"
     },
@@ -17956,7 +18281,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Liveseyd Concept Art (Official)"
       },
       "id": "382"
     },
@@ -18003,7 +18329,8 @@
         "credit_basis": "Bottom copyright line '©2018 上海玄霆娱乐信息技术有限公司' and official Weibo handle @诡秘之主官方微博 (publisher, not an artist).",
         "tags": [
           "promo"
-        ]
+        ],
+        "title": "Lord of Storms — Official Sacred Emblem Poster"
       },
       "id": "383"
     },
@@ -18048,7 +18375,8 @@
         "tags": [
           "concept_art"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sea God Scepter (Official Concept Sheet)"
       },
       "id": "384"
     },
@@ -18093,7 +18421,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: 阅文集团 and ©2018 上海玄霆娱乐信息技术有限公司",
-        "kind": "official"
+        "kind": "official",
+        "title": "Inverted Mausoleum / Salinger / Death's Mausoleum (Berserk Sea)"
       },
       "id": "385"
     },
@@ -18228,7 +18557,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Reinette Tinekerr"
       },
       "id": "388"
     },
@@ -18276,7 +18606,8 @@
         "characters": [
           "adam"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Adam"
       },
       "id": "389"
     },
@@ -18321,7 +18652,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Evernight Goddess"
       },
       "id": "390"
     },
@@ -18366,7 +18698,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Ouroboros"
       },
       "id": "391"
     },
@@ -18412,7 +18745,8 @@
         "artist": "mrthersh",
         "source": "https://mrthersh.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein inside the ruined gothic cathedral (Scene 13)"
       },
       "id": "392"
     },
@@ -18456,7 +18790,8 @@
         "characters": [
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Leonard Mitchell at the cemetery (Scene 2)"
       },
       "id": "393"
     },
@@ -18509,7 +18844,8 @@
           "dunn_smith",
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Lovers — Dunn and Daly Dancing"
       },
       "id": "394"
     },
@@ -18559,7 +18895,8 @@
         "characters": [
           "ancient_sun_god"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ancient Sun God's death at the hands of the three Kings of Angels. (Scene 3)"
       },
       "id": "395"
     },
@@ -18610,7 +18947,8 @@
           "alista_tudor",
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Blood Emperor Alista Tudor preparing for his Apotheosis Ritual to kill Medici, Sauron and Einhorn. (Scene 4)"
       },
       "id": "396"
     },
@@ -18661,7 +18999,8 @@
           "salinger",
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Death Salinger holding the Red Priest Pathway's Uniqueness. (Scene 5)"
       },
       "id": "397"
     },
@@ -18711,7 +19050,8 @@
         "credit_basis": "copyright line on the image: GUANGZHOU TIANWEN KADOKAWA CO.,LTD",
         "tags": [
           "monochrome"
-        ]
+        ],
+        "title": "Klein praying to The Evernight Goddess. (Scene 6)"
       },
       "id": "398"
     },
@@ -18763,7 +19103,8 @@
           "reinette_tinekerr",
           "sharron"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Reinette Tinekerr and Sharron."
       },
       "id": "399"
     },
@@ -18855,7 +19196,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Azik Eggers & Bone Serpent Collage"
       },
       "id": "401"
     },
@@ -18897,7 +19239,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dragon & Travelers (Monochrome Ink) (Scene 10)"
       },
       "id": "402"
     },
@@ -18941,7 +19284,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Azik Eggers — Death Consul & Serpent (Scene 11)"
       },
       "id": "403"
     },
@@ -19221,7 +19565,8 @@
       "art": {
         "artist": "rednote 95309682728",
         "credit_basis": "watermark: rednote ID 95309682728",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Azik Eggers — Fourth Epoch Portrait (Scene 12)"
       },
       "id": "409"
     },
@@ -19268,7 +19613,8 @@
         "characters": [
           "mr_a"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Mr. A Surrounded by Red Mushrooms (Ch 843 Alternate) (Scene 9)"
       },
       "id": "410"
     },
@@ -19316,7 +19662,8 @@
       "art": {
         "artist": "ywmegane",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=46",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Leonard Comparing Sherlock Moriarty (Scene 14)"
       },
       "id": "411"
     },
@@ -19368,7 +19715,8 @@
           "fors_wall",
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chibi Xio and Fors Spying on Dwayne Dantès (Scene 7)"
       },
       "id": "412"
     },
@@ -19417,7 +19765,8 @@
           "daly_simone",
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Dunn Smith and Daly Simone Dancing (Alternate) (Scene 8)"
       },
       "id": "413"
     },
@@ -19462,7 +19811,8 @@
       "art": {
         "artist": "蓝十三灰",
         "credit_basis": "watermark: Weibo @蓝十三灰",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Calderon City"
       },
       "id": "414"
     },
@@ -19507,7 +19857,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: 阅文集团 logo",
-        "kind": "official"
+        "kind": "official",
+        "title": "Dreamland Mysterious Island (Mind World)"
       },
       "id": "415"
     },
@@ -19642,7 +19993,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Leonard Mitchell (The Star)"
       },
       "id": "418"
     },
@@ -19687,7 +20039,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Roselle Gustav"
       },
       "id": "419"
     },
@@ -19732,7 +20085,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Sauron Einhorn Medici"
       },
       "id": "420"
     },
@@ -19777,7 +20131,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Trissy"
       },
       "id": "421"
     },
@@ -19822,7 +20177,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Xio Derecha (Judgement)"
       },
       "id": "422"
     },
@@ -19872,7 +20228,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Artist Rendition of Trissy straying from the path chosen by Primordial Demoness. (Scene 1)"
       },
       "id": "423"
     },
@@ -19924,7 +20281,8 @@
           "cohinem",
           "soniathrym"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Cohinem and Elf King Soniathrym."
       },
       "id": "424"
     },
@@ -19974,7 +20332,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Death Consul Azik Eggers. (Scene 2)"
       },
       "id": "425"
     },
@@ -20019,7 +20378,8 @@
         "tags": [
           "tarot"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Demoness Sect hands a Black Emperor's sword and crown to a member of the Augustus Family."
       },
       "id": "426"
     },
@@ -20058,7 +20418,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fourth Epoch, Solomon Empire."
       },
       "id": "427"
     },
@@ -20097,7 +20458,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fourth Epoch, Tudor-Trunsoest United Empire."
       },
       "id": "428"
     },
@@ -20147,7 +20509,8 @@
         "characters": [
           "george_augustus_iii"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "George Augustus III awakens from a nightmare, he dreams of his failure to reach Godhood and his death. (Scene 3)"
       },
       "id": "429"
     },
@@ -20247,7 +20610,8 @@
         "characters": [
           "george_augustus_iii"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Loen citizens mourning for George Augustus III after his failed ritual. (Scene 4)"
       },
       "id": "431"
     },
@@ -20299,7 +20663,8 @@
           "mobet_zoroast",
           "siatas"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Mobet Zoroast and Siatas."
       },
       "id": "432"
     },
@@ -20350,7 +20715,8 @@
         "characters": [
           "solomon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Black Emperor Solomon enthroned (The Hierophant card)"
       },
       "id": "433"
     },
@@ -20400,7 +20766,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Trissy Cheek symbolically committing suicide. (Scene 5)"
       },
       "id": "434"
     },
@@ -20449,7 +20816,8 @@
         "artist": "云河小镇 (cloudriver1998)",
         "source": "https://cloudriver1998.lofter.com/",
         "credit_basis": "watermark: LOFTER ID cloudriver1998",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Gehrman Sparrow Fleeing the Pack (Scene 7)"
       },
       "id": "435"
     },
@@ -20492,7 +20860,8 @@
       "art": {
         "category": "characters",
         "kind": "fan",
-        "credit_basis": "Handwritten-style signature/monogram with date (2020.11.16) at bottom-right; glyphs not readable as a name"
+        "credit_basis": "Handwritten-style signature/monogram with date (2020.11.16) at bottom-right; glyphs not readable as a name",
+        "title": "Goddess of Beauty / Primordial Painting"
       },
       "id": "436"
     },
@@ -20536,7 +20905,8 @@
         "characters": [
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Red Priest Ensemble Clash (Scene 8)"
       },
       "id": "437"
     },
@@ -20673,7 +21043,8 @@
       "art": {
         "kind": "fan",
         "artist": "_对酒当鸽_",
-        "credit_basis": "watermark: Weibo @_对酒当鸽_"
+        "credit_basis": "watermark: Weibo @_对酒当鸽_",
+        "title": "Trissy — Broken Mirror & Backlund Smog"
       },
       "id": "440"
     },
@@ -20717,7 +21088,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Trissy & Demonesses Collage"
       },
       "id": "441"
     },
@@ -20808,7 +21180,8 @@
         "characters": [
           "true_creator"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "True Creator & Three Antagonist Figures"
       },
       "id": "443"
     },
@@ -20855,7 +21228,8 @@
       "art": {
         "artist": "自挂东南一粗枝",
         "credit_basis": "watermark: Weibo @自挂东南一粗枝",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Red Priest Raising His Sword Over a Fallen Giant Beast (Scene 9)"
       },
       "id": "444"
     },
@@ -20900,7 +21274,8 @@
         "artist": "yinyoushirenmaotouying",
         "source": "https://yinyoushirenmaotouying.lofter.com/",
         "credit_basis": "artist named in curator archive filename (LOTM Art.zip), image match d=0",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Dwayne Dantès at the Poker Table (B&W Alternate, Ch 996) (Scene 6)"
       },
       "id": "445"
     },
@@ -20945,7 +21320,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: Lord of the Mysteries logo",
-        "kind": "official"
+        "kind": "official",
+        "title": "City of Silver (Forsaken Land of the Gods)"
       },
       "id": "446"
     },
@@ -21038,7 +21414,8 @@
         "characters": [
           "aucuses"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Aucuses"
       },
       "id": "448"
     },
@@ -21086,7 +21463,8 @@
         "characters": [
           "herabergen"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Herabergen"
       },
       "id": "449"
     },
@@ -21134,7 +21512,8 @@
         "characters": [
           "leodero"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Leodero"
       },
       "id": "450"
     },
@@ -21182,7 +21561,8 @@
         "characters": [
           "sasrir"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sasrir"
       },
       "id": "451"
     },
@@ -21227,7 +21607,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "True Creator"
       },
       "id": "452"
     },
@@ -21272,7 +21653,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Zhou Mingrui"
       },
       "id": "453"
     },
@@ -21323,7 +21705,8 @@
           "fors_wall",
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fors and Xio comic strip (Scene 8)"
       },
       "id": "454"
     },
@@ -21371,7 +21754,8 @@
         "artist": "再临 (reloon)",
         "credit_basis": "watermark: reloon.lofter.com",
         "source": "https://reloon.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein beneath the crimson moon (Scene 7)"
       },
       "id": "455"
     },
@@ -21418,7 +21802,8 @@
         "characters": [
           "lovia"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Chapter 1263 — The Final Watch (Scene 6)"
       },
       "id": "456"
     },
@@ -21469,7 +21854,8 @@
           "badheil",
           "omebella"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Artist Rendition of the Goddess of Harvest Omebella and her youngest son, Badheil, dying under the Crimson Moon in the Forsaken Land of the Gods."
       },
       "id": "457"
     },
@@ -21519,7 +21905,8 @@
         "characters": [
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Derrick Berg's first time seeing the outside world, palms facing the sun. (Scene 9)"
       },
       "id": "458"
     },
@@ -21570,7 +21957,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Fors being targeted by Botis and Mr.X. (Scene 10)"
       },
       "id": "459"
     },
@@ -21626,7 +22014,8 @@
           "gehrman_sparrow",
           "lovia"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Gehrman, Colin, Derrick and Lovia arrive at the Giant's Hall. (Scene 11)"
       },
       "id": "460"
     },
@@ -21676,7 +22065,8 @@
         "characters": [
           "cohinem"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Queen of Calamity Cohinem holding her favorite cup. (Scene 12)"
       },
       "id": "461"
     },
@@ -21726,7 +22116,8 @@
         "characters": [
           "mother_tree_of_desire"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Chained God being manipulated by Mother Tree of Desire. (Scene 13)"
       },
       "id": "462"
     },
@@ -21821,7 +22212,8 @@
         "characters": [
           "lovia"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Lovia — Crimson Finale"
       },
       "id": "464"
     },
@@ -21865,7 +22257,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Amon Amidst Lightning and Ravens"
       },
       "id": "465"
     },
@@ -21911,7 +22304,8 @@
         "artist": "女祭司 (wu57908032)",
         "source": "https://wu57908032.lofter.com/",
         "credit_basis": "watermark: LOFTER ID wu57908032",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "True Creator Weeping Cross & Raven"
       },
       "id": "466"
     },
@@ -22198,7 +22592,8 @@
         "characters": [
           "ancient_sun_god"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ancient Sun God Descending"
       },
       "id": "472"
     },
@@ -22347,7 +22742,8 @@
           "sasrir",
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Ancient Sun God & Six Angels Mural"
       },
       "id": "475"
     },
@@ -22388,7 +22784,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Kings of Angels"
       },
       "id": "476"
     },
@@ -22438,7 +22835,8 @@
         ],
         "kind": "fan",
         "artist": "",
-        "credit_basis": "'Sample' and '盗用禁止 / No reproduction without permission' watermark; 'noire' under it may be the artist name, unconfirmed"
+        "credit_basis": "'Sample' and '盗用禁止 / No reproduction without permission' watermark; 'noire' under it may be the artist name, unconfirmed",
+        "title": "Leonard and Clown Klein Outside the Cat Cafe (Fan AU) (Scene 16)"
       },
       "id": "477"
     },
@@ -22482,7 +22880,8 @@
         "artist": "云河小镇 (cloudriver1998)",
         "credit_basis": "watermark: cloudriver1998.lofter.com",
         "source": "https://cloudriver1998.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Ch 1153 Alternate — Path to the Giant King's Court"
       },
       "id": "478"
     },
@@ -22529,7 +22928,8 @@
       "art": {
         "kind": "fan",
         "artist": "OSOT",
-        "credit_basis": "credit text: 绘图: Osot—酒保"
+        "credit_basis": "credit text: 绘图: Osot—酒保",
+        "title": "Chief Colin Iliad's final moments on the steps of the Giant King's Court (Scene 15)"
       },
       "id": "479"
     },
@@ -22577,7 +22977,8 @@
           "derrick_berg",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Derrick opening the Giant King's Court doors as Klein watches Colin Iliad walk into the light"
       },
       "id": "480"
     },
@@ -22621,7 +23022,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Evernight Goddess with her six arms and black sickle (Scene 14)"
       },
       "id": "481"
     },
@@ -22664,7 +23066,8 @@
       "art": {
         "kind": "fan",
         "artist": "Silver Traveller",
-        "credit_basis": "curator caption: 'by Silver Traveller'"
+        "credit_basis": "curator caption: 'by Silver Traveller'",
+        "title": "Fan-made Volume 6: Lightseeker panoramic cover illustration (by Silver Traveller)"
       },
       "id": "482"
     },
@@ -22711,7 +23114,8 @@
           "amon"
         ],
         "kind": "official",
-        "credit_basis": "Bottom-left reads \"©2018 上海玄霆娱乐信息技术有限公司\" (publisher copyright line); bottom-right \"@诡秘之主官方微博\" (official Weibo handle)."
+        "credit_basis": "Bottom-left reads \"©2018 上海玄霆娱乐信息技术有限公司\" (publisher copyright line); bottom-right \"@诡秘之主官方微博\" (official Weibo handle).",
+        "title": "Amon Family — Official Sacred Emblem Poster"
       },
       "id": "483"
     },
@@ -22859,7 +23263,8 @@
           "merlin_hermes",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "All of Klein Moretti's identities Klein, Gehrman, Merlin, Sherlock and Dwayne."
       },
       "id": "486"
     },
@@ -22910,7 +23315,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bethel Abraham sealed in an isolated space of storms and darkness. (Scene 2)"
       },
       "id": "487"
     },
@@ -22962,7 +23368,8 @@
           "klein_moretti",
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein Moretti and the city Utopia."
       },
       "id": "488"
     },
@@ -23013,7 +23420,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Mr. Door holding a heart pierced by swords with the Earth in the background. (Scene 3)"
       },
       "id": "489"
     },
@@ -23063,7 +23471,8 @@
         "characters": [
           "celestial_worthy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Celestial Worthy of Heaven and Earth for Blessings and the Transmigrators trapped in Sefirah Castle's cocoons."
       },
       "id": "490"
     },
@@ -23109,7 +23518,8 @@
           "klein_moretti",
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Merlin Hermes — Golden Starlight"
       },
       "id": "491"
     },
@@ -23205,7 +23615,8 @@
       "art": {
         "artist": "_对酒当鸽_",
         "credit_basis": "watermark: Weibo @_对酒当鸽_",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Merlin Hermes on the Train (Scene 4)"
       },
       "id": "493"
     },
@@ -23252,7 +23663,8 @@
         "artist": "UN欧文 (owenun)",
         "source": "https://owenun.lofter.com/",
         "credit_basis": "watermark: LOFTER ID owenun",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Mr. Door Looking Out at Crimson Moons"
       },
       "id": "494"
     },
@@ -23299,7 +23711,8 @@
           "klein_moretti",
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Merlin Hermes & White Doves"
       },
       "id": "495"
     },
@@ -23345,7 +23758,8 @@
       "art": {
         "artist": "空雪夜星",
         "credit_basis": "watermark: Weibo @空雪夜星",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Merlin Hermes Waving His Staff at Utopia (Scene 5)"
       },
       "id": "496"
     },
@@ -23394,7 +23808,8 @@
         "tags": [
           "monochrome"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Fool Atop a Giant King Chess Piece"
       },
       "id": "497"
     },
@@ -23490,7 +23905,8 @@
         "characters": [
           "klein_moretti",
           "merlin_hermes"
-        ]
+        ],
+        "title": "Merlin Hermes Playing Mandolin (Scene 6)"
       },
       "id": "499"
     },
@@ -23584,7 +24000,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Mr. Door Among the Stars & Crimson Eyes"
       },
       "id": "501"
     },
@@ -23629,7 +24046,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bethel Abraham — Blue Butterflies"
       },
       "id": "502"
     },
@@ -23721,7 +24139,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bethel Abraham & Astral Portal"
       },
       "id": "504"
     },
@@ -23813,7 +24232,8 @@
         "characters": [
           "bethel_abraham"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Bethel Abraham Golden Horizon"
       },
       "id": "506"
     },
@@ -23865,7 +24285,8 @@
           "merlin_hermes",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein's Four Identities at Utopia / Backlund / Tingen Station (Scene 7)"
       },
       "id": "507"
     },
@@ -23911,7 +24332,8 @@
       "art": {
         "artist": "Noire",
         "credit_basis": "watermark: ©Noire All rights reserved",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein with Top Hat, Flowers, and White Doves"
       },
       "id": "508"
     },
@@ -23950,7 +24372,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Above the Gray fog, Tarot Club (Sefirah Castle)"
       },
       "id": "509"
     },
@@ -23989,7 +24412,8 @@
         "flags": []
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Sefirah Castle above the Spirit World"
       },
       "id": "510"
     },
@@ -24217,7 +24641,8 @@
       "art": {
         "kind": "official",
         "artist": "Lord of the Mysteries official (China Literature)",
-        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster"
+        "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
+        "title": "Klein Moretti ( - The Fool - )"
       },
       "id": "515"
     },
@@ -24262,7 +24687,8 @@
       "art": {
         "artist": "泫其华",
         "credit_basis": "watermark: Weibo @泫其华",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Amon's Crystal Monocle Shattering (B&W Alternate) (Scene 4)"
       },
       "id": "516"
     },
@@ -24311,7 +24737,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Amon returning \"His\" Door Pathway Beyonder Characteristics to the Abraham Family."
       },
       "id": "517"
     },
@@ -24364,7 +24791,8 @@
           "klein_moretti",
           "zhou_mingrui"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Five coins tainted by the aura of Sefirah Castle float above Zhou Mingrui, as he travels the ruined city of Earth inside his dream, a battlefield between him and the Celestial Worthy of Heaven and Earth for Blessings."
       },
       "id": "518"
     },
@@ -24414,7 +24842,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Evernight Goddess defeats the Mother of the Sky at the Nation of the Evernight."
       },
       "id": "519"
     },
@@ -24460,7 +24889,8 @@
       "art": {
         "artist": "叶见春和",
         "credit_basis": "watermark: Weibo @叶见春和",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Klein Reading a Newspaper on the Train (Modern Day) (Scene 5)"
       },
       "id": "520"
     },
@@ -24505,7 +24935,8 @@
       "art": {
         "artist": "但有些東西揮之不去",
         "credit_basis": "watermark: Weibo @但有些東西揮之不去",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Amon Falling Through the Abyss"
       },
       "id": "521"
     },
@@ -24551,7 +24982,8 @@
       "art": {
         "artist": "叉枉",
         "credit_basis": "watermark: Weibo @叉枉",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Adam & Medici — Golden Ruins"
       },
       "id": "522"
     },
@@ -24598,7 +25030,8 @@
         "artist": "我头上有犄角 (zastz)",
         "credit_basis": "watermark: zastz.lofter.com",
         "source": "https://zastz.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Evernight Goddess, Klein & Crowned Figure (Roselle/Antigonus)"
       },
       "id": "523"
     },
@@ -24690,7 +25123,8 @@
         "artist": "gaural",
         "credit_basis": "watermark: gaural.lofter.com",
         "source": "https://gaural.lofter.com/",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Amon Under the Crimson Moon"
       },
       "id": "525"
     },
@@ -24736,7 +25170,8 @@
         "artist": "meg greeny (meggreeny520)",
         "source": "https://meggreeny520.lofter.com/",
         "credit_basis": "watermark: LOFTER ID meggreeny520",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "All-Amon Dinner / Parasitized Tarot Club (Scene 6)"
       },
       "id": "526"
     },
@@ -24782,7 +25217,8 @@
           "klein_moretti",
           "the_fool"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "The Fool Silhouette Against the Moon"
       },
       "id": "527"
     },
@@ -24874,7 +25310,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Klein's Four Identities (Eyes Strip) (Scene 7)"
       },
       "id": "529"
     },
@@ -24932,7 +25369,8 @@
           "sherlock_moriarty",
           "the_fool",
           "zhou_mingrui"
-        ]
+        ],
+        "title": "Klein's Identities Evolution Silhouette"
       },
       "id": "530"
     },
@@ -24976,7 +25414,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Evernight Goddess Playing Chess (Scene 8)"
       },
       "id": "531"
     },
@@ -25113,7 +25552,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Evernight Goddess Rising in Blood Pool"
       },
       "id": "534"
     },
@@ -25203,7 +25643,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Evernight Goddess Before the Blood Moon"
       },
       "id": "536"
     },
@@ -25295,7 +25736,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Evernight Goddess & Fallen Angels (Scene 9)"
       },
       "id": "538"
     },
@@ -25432,7 +25874,8 @@
       "art": {
         "artist": "rednote 63816535570",
         "credit_basis": "watermark: rednote ID 63816535570",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Celestial Worthy / Inverted Cross Above Fog"
       },
       "id": "541"
     },
@@ -25479,7 +25922,8 @@
         "artist": "unilulu",
         "source": "https://unilulu.lofter.com/",
         "credit_basis": "watermark: LOFTER ID unilulu",
-        "kind": "fan"
+        "kind": "fan",
+        "title": "Audrey Holding a Chibi Klein Cupcake (Scene 11)"
       },
       "id": "542"
     },
@@ -25526,7 +25970,8 @@
       "art": {
         "kind": "fan",
         "artist": "",
-        "credit_basis": "Weibo watermark on right edge, handle reads as '@在拂梦图中安眠' (check), 'Prohibited Using' and 'For Display Only' text"
+        "credit_basis": "Weibo watermark on right edge, handle reads as '@在拂梦图中安眠' (check), 'Prohibited Using' and 'For Display Only' text",
+        "title": "The Fool Asleep Amid Tentacles, Gold Pounds, and Chess Pieces (Scene 10)"
       },
       "id": "543"
     },
@@ -25571,7 +26016,8 @@
         "credit_basis": "Top-left Lofter watermark 'LOFTER ID: aoz...' cut off at the image edge",
         "characters": [
           "amon"
-        ]
+        ],
+        "title": "Amon's Shattering Monocle (Close-up) (Scene 3)"
       },
       "id": "544"
     },
@@ -25615,7 +26061,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "Lord of the Mysteries — Ensemble Tribute"
       },
       "id": "545"
     },
@@ -25661,7 +26108,8 @@
         "credit_basis": "Bottom copyright line '©2018 上海玄霆娱乐信息技术有限公司' and official Weibo handle @诡秘之主官方微博 on both posters.",
         "tags": [
           "promo"
-        ]
+        ],
+        "title": "Assassin & Hunter Pathway Symbols (Official)"
       },
       "id": "546"
     },
@@ -25705,7 +26153,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: China Literature logo and Weibo @诡秘之主官方微博",
-        "kind": "official"
+        "kind": "official",
+        "title": "Sleepless, Corpse Collector & Warrior Pathway Symbols (Official)"
       },
       "id": "547"
     },
@@ -25751,7 +26200,8 @@
         "credit_basis": "Faint copyright line and official Weibo handle @诡秘之主官方微博 along the bottom of each poster.",
         "tags": [
           "promo"
-        ]
+        ],
+        "title": "Secrets Suppliant, Bard, Sailor, Spectator & Reader Pathway Symbols (Official)"
       },
       "id": "548"
     },
@@ -25795,7 +26245,8 @@
       "art": {
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "watermark: China Literature logo and Weibo @诡秘之主官方微博",
-        "kind": "official"
+        "kind": "official",
+        "title": "Apprentice, Marauder & Seer (Fool) Pathway Symbols (Official)"
       },
       "id": "549"
     },
@@ -26340,7 +26791,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0010"
       },
       "id": "561"
     },
@@ -26374,7 +26826,8 @@
         "characters": [
           "audrey_hall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0011"
       },
       "id": "562"
     },
@@ -26408,7 +26861,8 @@
         "characters": [
           "alger_wilson"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0012"
       },
       "id": "563"
     },
@@ -26442,7 +26896,8 @@
         "characters": [
           "derrick_berg"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0013"
       },
       "id": "564"
     },
@@ -26475,7 +26930,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0014"
       },
       "id": "565"
     },
@@ -26508,7 +26964,8 @@
         "characters": [
           "dunn_smith"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0016"
       },
       "id": "566"
     },
@@ -26537,7 +26994,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0017"
       },
       "id": "567"
     },
@@ -26566,7 +27024,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0018"
       },
       "id": "568"
     },
@@ -26600,7 +27059,8 @@
         "characters": [
           "fors_wall"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0023"
       },
       "id": "569"
     },
@@ -26634,7 +27094,8 @@
         "characters": [
           "emlyn_white"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0024"
       },
       "id": "570"
     },
@@ -26669,7 +27130,8 @@
           "klein_moretti",
           "sherlock_moriarty"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0025"
       },
       "id": "571"
     },
@@ -26702,7 +27164,8 @@
         "characters": [
           "sharron"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0026"
       },
       "id": "572"
     },
@@ -26735,7 +27198,8 @@
         "characters": [
           "azik_eggers"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0027"
       },
       "id": "573"
     },
@@ -26768,7 +27232,8 @@
         "characters": [
           "ince_zangwill"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0028"
       },
       "id": "574"
     },
@@ -26797,7 +27262,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0029"
       },
       "id": "575"
     },
@@ -26833,7 +27299,8 @@
           "gehrman_sparrow",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0034"
       },
       "id": "576"
     },
@@ -26867,7 +27334,8 @@
         "characters": [
           "cattleya"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0035"
       },
       "id": "577"
     },
@@ -26900,7 +27368,8 @@
         "characters": [
           "will_auceptin"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0036"
       },
       "id": "578"
     },
@@ -26933,7 +27402,8 @@
         "characters": [
           "bernadette_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0037"
       },
       "id": "579"
     },
@@ -26966,7 +27436,8 @@
         "characters": [
           "danitz"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0038"
       },
       "id": "580"
     },
@@ -26999,7 +27470,8 @@
         "characters": [
           "edwina_edwards"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0039"
       },
       "id": "581"
     },
@@ -27032,7 +27504,8 @@
         "characters": [
           "frank_lee"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0040"
       },
       "id": "582"
     },
@@ -27066,7 +27539,8 @@
         "characters": [
           "cynthia"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0041"
       },
       "id": "583"
     },
@@ -27101,7 +27575,8 @@
           "dwayne_dantes",
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0047"
       },
       "id": "584"
     },
@@ -27134,7 +27609,8 @@
         "characters": [
           "daly_simone"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0048"
       },
       "id": "585"
     },
@@ -27167,7 +27643,8 @@
         "characters": [
           "evernight_goddess"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0049"
       },
       "id": "586"
     },
@@ -27200,7 +27677,8 @@
         "characters": [
           "reinette_tinekerr"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0050"
       },
       "id": "587"
     },
@@ -27233,7 +27711,8 @@
         "characters": [
           "ouroboros"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0051"
       },
       "id": "588"
     },
@@ -27262,7 +27741,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0052"
       },
       "id": "589"
     },
@@ -27296,7 +27776,8 @@
         "characters": [
           "leonard_mitchell"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0057"
       },
       "id": "590"
     },
@@ -27330,7 +27811,8 @@
         "characters": [
           "xio_derecha"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0058"
       },
       "id": "591"
     },
@@ -27363,7 +27845,8 @@
         "characters": [
           "klein_moretti"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0059"
       },
       "id": "592"
     },
@@ -27396,7 +27879,8 @@
         "characters": [
           "roselle_gustav"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0060"
       },
       "id": "593"
     },
@@ -27429,7 +27913,8 @@
         "characters": [
           "trissy"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0061"
       },
       "id": "594"
     },
@@ -27463,7 +27948,8 @@
         "characters": [
           "sauron_einhorn_medici"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0062"
       },
       "id": "595"
     },
@@ -27492,7 +27978,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0063"
       },
       "id": "596"
     },
@@ -27526,7 +28013,8 @@
         "characters": [
           "zhou_mingrui"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0067"
       },
       "id": "597"
     },
@@ -27559,7 +28047,8 @@
         "characters": [
           "amon"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0068"
       },
       "id": "598"
     },
@@ -27592,7 +28081,8 @@
         "characters": [
           "colin_iliad"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0069"
       },
       "id": "599"
     },
@@ -27625,7 +28115,8 @@
         "characters": [
           "true_creator"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0070"
       },
       "id": "600"
     },
@@ -27654,7 +28145,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0071"
       },
       "id": "601"
     },
@@ -27689,7 +28181,8 @@
           "klein_moretti",
           "merlin_hermes"
         ],
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0076"
       },
       "id": "602"
     },
@@ -27718,7 +28211,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0077"
       },
       "id": "603"
     },
@@ -27747,7 +28241,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0085"
       },
       "id": "604"
     },
@@ -27776,7 +28271,8 @@
         ]
       },
       "art": {
-        "kind": "unsorted"
+        "kind": "unsorted",
+        "title": "0086"
       },
       "id": "605"
     },
