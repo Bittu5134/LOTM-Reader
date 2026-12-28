@@ -1,6 +1,6 @@
 <script lang="ts">
   import Icon from "$lib/icons/Icon.svelte";
-  import { fade, scale } from "svelte/transition";
+  import { fade, scale as scaleIn } from "svelte/transition";
   import {
     CATEGORY_MAP,
     KIND_MAP,
@@ -44,7 +44,207 @@
     onNavigate,
   }: Props = $props();
 
-  let zoomed = $state(false);
+  // ---- Zoom and pan -----------------------------------------------------
+  // scale 1 = fitted to the stage. Pinch (touch) and Ctrl+scroll or trackpad
+  // pinch (desktop) zoom around the fingers or cursor; one finger pans while
+  // zoomed; double-tap toggles zoom.
+  const MIN_SCALE = 1;
+  const MAX_SCALE = 5;
+  const TAP_SLOP = 8; // px a pointer may drift and still count as a tap
+  const DOUBLE_TAP_MS = 320;
+
+  let stageEl: HTMLDivElement | undefined = $state();
+  let scale = $state(1);
+  let tx = $state(0);
+  let ty = $state(0);
+  let gesturing = $state(false);
+
+  const zoomed = $derived(scale > 1.001);
+
+  const pointers = new Map<number, { x: number; y: number }>();
+  let pinchStart: { dist: number; scale: number } | null = null;
+  let dragStart: { x: number; y: number; tx: number; ty: number } | null = null;
+  let tapStart: { x: number; y: number; time: number } | null = null;
+  let lastTap: { x: number; y: number; time: number } | null = null;
+  let gestureMoved = false;
+  // Set after a pan or pinch so the click that follows it does not toggle
+  // zoom or close the lightbox. Cleared at the next pointer press.
+  let suppressClick = false;
+  let lastPointerType = "mouse";
+
+  function resetView() {
+    scale = 1;
+    tx = 0;
+    ty = 0;
+    pointers.clear();
+    pinchStart = null;
+    dragStart = null;
+    tapStart = null;
+    gestureMoved = false;
+    gesturing = false;
+  }
+
+  function clampPan() {
+    if (!stageEl) return;
+    const maxX = ((scale - 1) * stageEl.clientWidth) / 2;
+    const maxY = ((scale - 1) * stageEl.clientHeight) / 2;
+    tx = Math.min(maxX, Math.max(-maxX, tx));
+    ty = Math.min(maxY, Math.max(-maxY, ty));
+  }
+
+  /** Offset of a viewport point from the stage centre. */
+  function offsetFromCentre(x: number, y: number) {
+    if (!stageEl) return { x: 0, y: 0 };
+    const r = stageEl.getBoundingClientRect();
+    return { x: x - (r.left + r.width / 2), y: y - (r.top + r.height / 2) };
+  }
+
+  /**
+   * Zoom to `next`, keeping the point at offset (cx, cy) fixed under the
+   * fingers or cursor.
+   */
+  function zoomAt(cx: number, cy: number, next: number) {
+    const n = Math.min(MAX_SCALE, Math.max(MIN_SCALE, next));
+    const f = n / scale;
+    tx = cx - (cx - tx) * f;
+    ty = cy - (cy - ty) * f;
+    scale = n;
+    if (n <= 1.001) {
+      resetView();
+    } else {
+      clampPan();
+    }
+  }
+
+  function toggleZoom(at?: { x: number; y: number }) {
+    if (zoomed) {
+      resetView();
+      return;
+    }
+    const c = at ? offsetFromCentre(at.x, at.y) : { x: 0, y: 0 };
+    zoomAt(c.x, c.y, 2.5);
+  }
+
+  function pointerDistance() {
+    const [a, b] = [...pointers.values()];
+    return Math.hypot(a.x - b.x, a.y - b.y);
+  }
+
+  function pointerMidpoint() {
+    const [a, b] = [...pointers.values()];
+    return offsetFromCentre((a.x + b.x) / 2, (a.y + b.y) / 2);
+  }
+
+  function onStagePointerDown(e: PointerEvent) {
+    if (currentBlurred || activeIndex === null) return;
+    suppressClick = false;
+    lastPointerType = e.pointerType;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    gestureMoved = false;
+    if (pointers.size === 1) {
+      tapStart = { x: e.clientX, y: e.clientY, time: e.timeStamp };
+      dragStart = { x: e.clientX, y: e.clientY, tx, ty };
+    } else if (pointers.size === 2) {
+      tapStart = null;
+      pinchStart = { dist: pointerDistance(), scale };
+      gesturing = true;
+    }
+  }
+
+  function onStagePointerMove(e: PointerEvent) {
+    const p = pointers.get(e.pointerId);
+    if (!p) return;
+    p.x = e.clientX;
+    p.y = e.clientY;
+    if (pointers.size === 2 && pinchStart) {
+      gestureMoved = true;
+      const m = pointerMidpoint();
+      zoomAt(m.x, m.y, pinchStart.scale * (pointerDistance() / pinchStart.dist));
+    } else if (pointers.size === 1 && dragStart && zoomed) {
+      const dx = e.clientX - dragStart.x;
+      const dy = e.clientY - dragStart.y;
+      if (Math.hypot(dx, dy) > TAP_SLOP) gestureMoved = true;
+      if (gestureMoved) {
+        tx = dragStart.tx + dx;
+        ty = dragStart.ty + dy;
+        clampPan();
+      }
+    }
+  }
+
+  function onStagePointerUp(e: PointerEvent) {
+    if (!pointers.has(e.pointerId)) return;
+    const isTap =
+      e.type === "pointerup" &&
+      pointers.size === 1 &&
+      !gestureMoved &&
+      tapStart !== null &&
+      e.timeStamp - tapStart.time < 300 &&
+      Math.hypot(e.clientX - tapStart.x, e.clientY - tapStart.y) <= TAP_SLOP;
+
+    pointers.delete(e.pointerId);
+    if (gestureMoved || pinchStart) suppressClick = true;
+    if (pointers.size < 2) pinchStart = null;
+    if (pointers.size === 1) {
+      // One finger left after a pinch: pan from where it is now, not from
+      // where it started.
+      const [p] = pointers.values();
+      dragStart = { x: p.x, y: p.y, tx, ty };
+      gestureMoved = true;
+    }
+    if (pointers.size === 0) {
+      dragStart = null;
+      gesturing = false;
+    }
+
+    if (isTap && lastPointerType === "touch") {
+      const last = lastTap;
+      if (
+        last &&
+        e.timeStamp - last.time < DOUBLE_TAP_MS &&
+        Math.hypot(e.clientX - last.x, e.clientY - last.y) < 30
+      ) {
+        lastTap = null;
+        suppressClick = true;
+        toggleZoom({ x: e.clientX, y: e.clientY });
+      } else {
+        lastTap = { x: e.clientX, y: e.clientY, time: e.timeStamp };
+      }
+    }
+  }
+
+  function onStageWheel(e: WheelEvent) {
+    if (currentBlurred || activeIndex === null) return;
+    if (e.ctrlKey || e.metaKey) {
+      // Ctrl+scroll is how trackpad pinch and desktop browsers report zoom.
+      e.preventDefault();
+      const c = offsetFromCentre(e.clientX, e.clientY);
+      zoomAt(c.x, c.y, scale * Math.exp(-e.deltaY * 0.01));
+    } else if (zoomed) {
+      e.preventDefault();
+      tx -= e.deltaX;
+      ty -= e.deltaY;
+      clampPan();
+    }
+  }
+
+  function onStageClick(e: MouseEvent) {
+    if (suppressClick) {
+      suppressClick = false;
+      return;
+    }
+    if (e.target === e.currentTarget) onClose();
+  }
+
+  function onImageClick() {
+    if (suppressClick) {
+      suppressClick = false;
+      return;
+    }
+    // Touch uses double-tap instead, so one tap does not toggle zoom.
+    if (lastPointerType === "touch") return;
+    toggleZoom();
+  }
 
   const currentItem = $derived(
     activeIndex !== null && activeIndex >= 0 && activeIndex < items.length
@@ -73,7 +273,7 @@
     // Reset zoom whenever the displayed image changes. Neighbours are not
     // preloaded: each illustration is fetched only when it is actually shown.
     if (activeIndex === null) return;
-    zoomed = false;
+    resetView();
   });
 
   $effect(() => {
@@ -113,7 +313,7 @@
     } else if (e.key.toLowerCase() === "z" && !currentBlurred) {
       if (e.repeat) return;
       e.preventDefault();
-      zoomed = !zoomed;
+      toggleZoom();
     }
   }
 </script>
@@ -180,7 +380,7 @@
           <button
             type="button"
             class="btn btn-sm btn-ghost size-9 rounded-lg p-0"
-            onclick={() => (zoomed = !zoomed)}
+            onclick={() => toggleZoom()}
             aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
             title={zoomed ? "Fit to screen (Z)" : "Zoom in (Z)"}
           >
@@ -206,10 +406,16 @@
 
     <!-- Image stage -->
     <div
-      class="relative flex-1 min-h-0 flex items-center justify-center p-3 md:p-6 overflow-auto"
-      onclick={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
+      bind:this={stageEl}
+      class="relative flex-1 min-h-0 flex items-center justify-center p-3 md:p-6 overflow-hidden {currentBlurred
+        ? ''
+        : 'touch-none'}"
+      onclick={onStageClick}
+      onpointerdown={onStagePointerDown}
+      onpointermove={onStagePointerMove}
+      onpointerup={onStagePointerUp}
+      onpointercancel={onStagePointerUp}
+      onwheel={onStageWheel}
       role="presentation"
     >
       {#if hasPrev}
@@ -230,7 +436,7 @@
             style={currentItem.width && currentItem.height
               ? `aspect-ratio: ${currentItem.width} / ${currentItem.height};`
               : "aspect-ratio: 3 / 4;"}
-            in:scale={{ start: 0.97, duration: 160 }}
+            in:scaleIn={{ start: 0.97, duration: 160 }}
           >
             <!-- Spoiler: the artwork is never requested until revealed -->
             <div
@@ -277,8 +483,9 @@
             class="p-0 m-0 border-0 bg-transparent flex items-center justify-center focus-visible:outline-2 focus-visible:outline-primary rounded-xl {zoomed
               ? 'cursor-zoom-out'
               : 'max-h-full max-w-full cursor-zoom-in'}"
-            onclick={() => (zoomed = !zoomed)}
+            onclick={onImageClick}
             aria-label={zoomed ? "Fit image to screen" : "Zoom image"}
+            title="Pinch, double-tap or Ctrl+scroll to zoom"
           >
             <img
               src={currentItem.src}
@@ -287,10 +494,12 @@
               height={currentItem.height || undefined}
               loading="lazy"
               decoding="async"
-              class="rounded-xl shadow-2xl border border-white/10 transition-transform duration-200 select-none {zoomed
-                ? 'max-w-none w-auto h-auto max-h-none'
-                : 'max-h-[calc(100dvh-11rem)] max-w-full object-contain'}"
-              in:scale={{ start: 0.97, duration: 160 }}
+              draggable="false"
+              style="transform: translate({tx}px, {ty}px) scale({scale});"
+              class="rounded-xl shadow-2xl border border-white/10 select-none pointer-events-none max-h-[calc(100dvh-11rem)] max-w-full object-contain {gesturing
+                ? ''
+                : 'transition-transform duration-200'}"
+              in:scaleIn={{ start: 0.97, duration: 160 }}
             />
           </button>
         {/if}
