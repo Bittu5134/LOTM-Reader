@@ -323,8 +323,8 @@
                 "tarot"
               ],
               "characters": [
-                "klein_moretti",
                 "dunn_smith",
+                "klein_moretti",
                 "leonard_mitchell"
               ]
             },
@@ -419,8 +419,8 @@
                 "tarot"
               ],
               "characters": [
-                "old_neil",
-                "klein_moretti"
+                "klein_moretti",
+                "old_neil"
               ]
             },
             {
@@ -569,8 +569,8 @@
                 "tarot"
               ],
               "characters": [
-                "leonard_mitchell",
-                "klein_moretti"
+                "klein_moretti",
+                "leonard_mitchell"
               ]
             },
             {
@@ -749,7 +749,7 @@
               "width": 900,
               "height": 1200,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -826,7 +826,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "ince_zangwill"
               ]
@@ -846,8 +848,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "melissa_moretti",
-                "leonard_mitchell"
+                "leonard_mitchell",
+                "melissa_moretti"
               ]
             },
             {
@@ -1139,8 +1141,8 @@
                 "tarot"
               ],
               "characters": [
-                "klein_moretti",
                 "benson_moretti",
+                "klein_moretti",
                 "melissa_moretti"
               ]
             },
@@ -1251,7 +1253,7 @@
               "width": 1088,
               "height": 600,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [
@@ -1278,8 +1280,8 @@
                 "tribute"
               ],
               "characters": [
-                "klein_moretti",
                 "benson_moretti",
+                "klein_moretti",
                 "melissa_moretti"
               ]
             },
@@ -1298,8 +1300,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "dunn_smith",
-                "daly_simone"
+                "daly_simone",
+                "dunn_smith"
               ]
             },
             {
@@ -1377,8 +1379,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool",
-                "derrick_berg"
+                "derrick_berg",
+                "the_fool"
               ]
             },
             {
@@ -1433,8 +1435,8 @@
               "artist": "",
               "source": "",
               "tags": [
-                "monochrome",
-                "alternate"
+                "alternate",
+                "monochrome"
               ],
               "characters": []
             },
@@ -1448,15 +1450,16 @@
               "width": 736,
               "height": 975,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "又一隅",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "non_canon"
               ],
               "characters": [
-                "klein_moretti",
-                "dunn_smith"
+                "dunn_smith",
+                "klein_moretti"
               ]
             },
             {
@@ -1495,8 +1498,8 @@
                 "alternate"
               ],
               "characters": [
-                "klein_moretti",
                 "benson_moretti",
+                "klein_moretti",
                 "melissa_moretti"
               ]
             },
@@ -1693,8 +1696,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
                 "dunn_smith",
+                "klein_moretti",
                 "leonard_mitchell",
                 "selena_wood"
               ]
@@ -2409,11 +2412,13 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "sherlock_moriarty",
+                "mike_joseph",
                 "old_kohler",
-                "mike_joseph"
+                "sherlock_moriarty"
               ]
             },
             {
@@ -2937,8 +2942,8 @@
               "width": 900,
               "height": 1600,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "tin-nit",
               "source": "",
               "tags": [],
               "characters": [
@@ -2956,7 +2961,7 @@
               "width": 970,
               "height": 988,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [
@@ -3023,8 +3028,8 @@
                 "tarot"
               ],
               "characters": [
-                "will_auceptin",
-                "ouroboros"
+                "ouroboros",
+                "will_auceptin"
               ]
             },
             {
@@ -3166,8 +3171,8 @@
               "width": 1101,
               "height": 1540,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "shaoyun771",
               "source": "",
               "tags": [],
               "characters": [
@@ -3225,8 +3230,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty",
-                "klein_moretti"
+                "klein_moretti",
+                "sherlock_moriarty"
               ]
             },
             {
@@ -3244,8 +3249,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "sherlock_moriarty",
-                "klein_moretti"
+                "klein_moretti",
+                "sherlock_moriarty"
               ]
             },
             {
@@ -3943,8 +3948,8 @@
               ],
               "characters": [
                 "edwina_edwards",
-                "klein_moretti",
-                "groselle"
+                "groselle",
+                "klein_moretti"
               ]
             },
             {
@@ -3962,8 +3967,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
-                "edwina_edwards"
+                "edwina_edwards",
+                "klein_moretti"
               ]
             },
             {
@@ -4162,8 +4167,8 @@
                 "tarot"
               ],
               "characters": [
-                "cattleya",
-                "bernadette_gustav"
+                "bernadette_gustav",
+                "cattleya"
               ]
             },
             {
@@ -4243,9 +4248,9 @@
                 "tarot"
               ],
               "characters": [
+                "cohinem",
                 "danitz",
-                "groselle",
-                "cohinem"
+                "groselle"
               ]
             },
             {
@@ -4265,8 +4270,8 @@
                 "tarot"
               ],
               "characters": [
-                "edwina_edwards",
-                "danitz"
+                "danitz",
+                "edwina_edwards"
               ]
             },
             {
@@ -4284,10 +4289,10 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow",
                 "azik_eggers",
-                "reinette_tinekerr",
-                "klein_moretti"
+                "gehrman_sparrow",
+                "klein_moretti",
+                "reinette_tinekerr"
               ]
             },
             {
@@ -4437,8 +4442,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow",
                 "danitz",
+                "gehrman_sparrow",
                 "klein_moretti"
               ]
             },
@@ -4476,12 +4481,12 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow",
-                "klein_moretti",
+                "anderson_hood",
+                "cattleya",
                 "danitz",
                 "edwina_edwards",
-                "cattleya",
-                "anderson_hood"
+                "gehrman_sparrow",
+                "klein_moretti"
               ]
             },
             {
@@ -4939,9 +4944,9 @@
               "artist": "",
               "source": "",
               "tags": [
-                "non_canon",
                 "comic",
-                "meme"
+                "meme",
+                "non_canon"
               ],
               "characters": []
             },
@@ -4977,7 +4982,7 @@
               "height": 1600,
               "spoiler": false,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -5429,8 +5434,8 @@
               "width": 1920,
               "height": 1134,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "Osot一酒保",
               "source": "",
               "tags": [],
               "characters": [
@@ -5452,7 +5457,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -5470,7 +5477,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -5486,7 +5495,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -5616,8 +5627,8 @@
                 "tarot"
               ],
               "characters": [
-                "sauron_einhorn_medici",
-                "alista_tudor"
+                "alista_tudor",
+                "sauron_einhorn_medici"
               ]
             },
             {
@@ -5679,8 +5690,8 @@
                 "chibi"
               ],
               "characters": [
-                "dwayne_dantes",
                 "audrey_hall",
+                "dwayne_dantes",
                 "fors_wall",
                 "xio_derecha"
               ]
@@ -5702,8 +5713,8 @@
                 "alternate"
               ],
               "characters": [
-                "dunn_smith",
-                "daly_simone"
+                "daly_simone",
+                "dunn_smith"
               ]
             },
             {
@@ -5856,9 +5867,9 @@
                 "tarot"
               ],
               "characters": [
+                "daly_simone",
                 "dunn_smith",
-                "leonard_mitchell",
-                "daly_simone"
+                "leonard_mitchell"
               ]
             },
             {
@@ -6146,7 +6157,7 @@
               "width": 735,
               "height": 1053,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -6280,9 +6291,9 @@
               "source": "",
               "tags": [],
               "characters": [
+                "audrey_hall",
                 "klein_moretti",
-                "leonard_mitchell",
-                "audrey_hall"
+                "leonard_mitchell"
               ]
             },
             {
@@ -6319,8 +6330,8 @@
               "tags": [],
               "characters": [
                 "leonard_mitchell",
-                "siatas",
-                "mobet_zoroast"
+                "mobet_zoroast",
+                "siatas"
               ]
             },
             {
@@ -6431,12 +6442,12 @@
               "source": "",
               "tags": [],
               "characters": [
-                "evernight_goddess",
                 "aucuses",
-                "sauron_einhorn_medici",
-                "ouroboros",
+                "badheil",
                 "earth_mother",
-                "badheil"
+                "evernight_goddess",
+                "ouroboros",
+                "sauron_einhorn_medici"
               ]
             },
             {
@@ -6542,7 +6553,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "sauron_einhorn_medici"
               ]
@@ -6560,7 +6573,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -6907,8 +6922,8 @@
                 "tarot"
               ],
               "characters": [
-                "siatas",
-                "mobet_zoroast"
+                "mobet_zoroast",
+                "siatas"
               ]
             },
             {
@@ -6941,7 +6956,7 @@
               "width": 736,
               "height": 991,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -7355,7 +7370,7 @@
               "width": 3000,
               "height": 1617,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -7469,8 +7484,8 @@
                 "tarot"
               ],
               "characters": [
-                "klein_moretti",
-                "amon"
+                "amon",
+                "klein_moretti"
               ]
             },
             {
@@ -7754,8 +7769,8 @@
               "width": 2500,
               "height": 1064,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "moyhconan",
               "source": "",
               "tags": [],
               "characters": [
@@ -7775,7 +7790,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -8001,9 +8018,9 @@
                 "tarot"
               ],
               "characters": [
-                "gehrman_sparrow",
-                "derrick_berg",
                 "colin_iliad",
+                "derrick_berg",
+                "gehrman_sparrow",
                 "lovia"
               ]
             },
@@ -8094,7 +8111,7 @@
               "width": 1920,
               "height": 1122,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [
@@ -8246,7 +8263,7 @@
               "width": 1106,
               "height": 1600,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [
@@ -8380,12 +8397,12 @@
               "source": "",
               "tags": [],
               "characters": [
+                "amon",
                 "ancient_sun_god",
                 "aucuses",
                 "ouroboros",
                 "sasrir",
-                "sauron_einhorn_medici",
-                "amon"
+                "sauron_einhorn_medici"
               ]
             },
             {
@@ -8419,9 +8436,9 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
+                "colin_iliad",
                 "derrick_berg",
-                "colin_iliad"
+                "klein_moretti"
               ]
             },
             {
@@ -8636,8 +8653,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "roselle_gustav",
-                "bernadette_gustav"
+                "bernadette_gustav",
+                "roselle_gustav"
               ]
             },
             {
@@ -8691,8 +8708,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "roselle_gustav",
-                "klein_moretti"
+                "klein_moretti",
+                "roselle_gustav"
               ]
             },
             {
@@ -8869,7 +8886,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "adam",
                 "klein_moretti"
@@ -8906,7 +8925,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -8922,7 +8943,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -9013,13 +9036,13 @@
               "width": 1600,
               "height": 841,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "samuelphelps",
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes",
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -9037,11 +9060,11 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
-                "sherlock_moriarty",
+                "dwayne_dantes",
                 "gehrman_sparrow",
+                "klein_moretti",
                 "merlin_hermes",
-                "dwayne_dantes"
+                "sherlock_moriarty"
               ]
             },
             {
@@ -9061,11 +9084,11 @@
                 "tarot"
               ],
               "characters": [
-                "klein_moretti",
-                "sherlock_moriarty",
-                "gehrman_sparrow",
                 "dwayne_dantes",
-                "merlin_hermes"
+                "gehrman_sparrow",
+                "klein_moretti",
+                "merlin_hermes",
+                "sherlock_moriarty"
               ]
             },
             {
@@ -9124,8 +9147,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes",
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -9138,13 +9161,13 @@
               "width": 736,
               "height": 1306,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "24号aaaaaaaa",
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes",
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -9180,8 +9203,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes",
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -9199,8 +9222,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool",
-                "klein_moretti"
+                "klein_moretti",
+                "the_fool"
               ]
             },
             {
@@ -9218,8 +9241,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "merlin_hermes",
-                "klein_moretti"
+                "klein_moretti",
+                "merlin_hermes"
               ]
             },
             {
@@ -9489,8 +9512,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
-                "evernight_goddess"
+                "evernight_goddess",
+                "klein_moretti"
               ]
             },
             {
@@ -9546,8 +9569,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "gehrman_sparrow",
                 "audrey_hall",
+                "gehrman_sparrow",
                 "klein_moretti"
               ]
             },
@@ -9588,8 +9611,8 @@
               "tags": [],
               "characters": [
                 "benson_moretti",
-                "melissa_moretti",
-                "klein_moretti"
+                "klein_moretti",
+                "melissa_moretti"
               ]
             },
             {
@@ -9641,7 +9664,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -9715,8 +9740,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool",
-                "klein_moretti"
+                "klein_moretti",
+                "the_fool"
               ]
             },
             {
@@ -9988,7 +10013,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -10004,7 +10031,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -10020,7 +10049,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -10052,7 +10083,7 @@
               "width": 1920,
               "height": 908,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [
@@ -10183,7 +10214,7 @@
               "width": 736,
               "height": 1472,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -10250,9 +10281,9 @@
                 "tarot"
               ],
               "characters": [
-                "zhou_mingrui",
                 "celestial_worthy",
-                "klein_moretti"
+                "klein_moretti",
+                "zhou_mingrui"
               ]
             },
             {
@@ -10405,8 +10436,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "the_fool",
-                "klein_moretti"
+                "klein_moretti",
+                "the_fool"
               ]
             },
             {
@@ -10438,18 +10469,18 @@
               "width": 1600,
               "height": 684,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti",
-                "zhou_mingrui",
-                "sherlock_moriarty",
-                "gehrman_sparrow",
                 "dwayne_dantes",
+                "gehrman_sparrow",
+                "klein_moretti",
                 "merlin_hermes",
-                "the_fool"
+                "sherlock_moriarty",
+                "the_fool",
+                "zhou_mingrui"
               ]
             },
             {
@@ -10480,7 +10511,7 @@
               "width": 815,
               "height": 1200,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -10920,7 +10951,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -10936,7 +10969,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -11380,8 +11415,8 @@
               "height": 820,
               "spoiler": true,
               "misc": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "PandaSiren",
               "source": "",
               "tags": [],
               "characters": [
@@ -11920,8 +11955,8 @@
               "height": 675,
               "spoiler": true,
               "misc": true,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "SalaryDuck1221",
               "source": "",
               "tags": [],
               "characters": []

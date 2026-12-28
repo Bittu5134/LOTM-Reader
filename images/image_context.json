@@ -10,7 +10,7 @@
       "gallery": 303,
       "unreferenced": 144
     },
-    "with_art": 447
+    "with_art": 590
   },
   "images": [
     {
@@ -98,6 +98,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "002"
     },
     {
@@ -177,6 +182,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "004"
     },
     {
@@ -249,6 +259,11 @@
         "spoiler_vol": "",
         "flags": [
           "black_bars"
+        ]
+      },
+      "art": {
+        "characters": [
+          "the_fool"
         ]
       },
       "id": "006"
@@ -566,6 +581,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "dunn_smith",
+          "klein_moretti",
+          "leonard_mitchell"
         ]
       },
       "id": "012"
@@ -667,6 +687,9 @@
       "art": {
         "tags": [
           "comic"
+        ],
+        "characters": [
+          "leonard_mitchell"
         ]
       },
       "id": "014"
@@ -805,6 +828,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti",
+          "old_neil"
         ]
       },
       "id": "017"
@@ -932,6 +959,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "roselle_gustav",
+          "zaratul"
         ]
       },
       "id": "020"
@@ -1115,6 +1146,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "derrick_berg"
+        ]
+      },
       "id": "024"
     },
     {
@@ -1160,6 +1196,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti",
+          "leonard_mitchell"
         ]
       },
       "id": "025"
@@ -1202,6 +1242,11 @@
           "black_bars"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "026"
     },
     {
@@ -1240,6 +1285,12 @@
         "mood": "dark crimson horror",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "dunn_smith",
+          "klein_moretti"
+        ]
       },
       "id": "027"
     },
@@ -1411,6 +1462,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "sharron"
+        ]
+      },
       "id": "031"
     },
     {
@@ -1501,6 +1557,13 @@
         "flags": [
           "chinese_text",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Handwritten signature with a 2023-style date on the red lower area; characters not legible",
+        "characters": [
+          "dunn_smith"
         ]
       },
       "id": "033"
@@ -1649,7 +1712,10 @@
         ]
       },
       "art": {
-        "title": "Man Thrown Back by an Unseen Force"
+        "title": "Man Thrown Back by an Unseen Force",
+        "characters": [
+          "dunn_smith"
+        ]
       },
       "id": "036"
     },
@@ -1689,6 +1755,14 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
+        ],
+        "characters": [
+          "ince_zangwill"
         ]
       },
       "id": "037"
@@ -1734,6 +1808,12 @@
           "black_bars"
         ]
       },
+      "art": {
+        "characters": [
+          "leonard_mitchell",
+          "melissa_moretti"
+        ]
+      },
       "id": "038"
     },
     {
@@ -1773,6 +1853,11 @@
         "mood": "muted melancholic grief",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "melissa_moretti"
+        ]
       },
       "id": "039"
     },
@@ -1898,6 +1983,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "042"
     },
     {
@@ -1982,6 +2072,11 @@
         "mood": "warm poignant close-up",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "melissa_moretti"
+        ]
       },
       "id": "044"
     },
@@ -2385,6 +2480,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "mike_joseph"
+        ]
+      },
       "id": "053"
     },
     {
@@ -2561,6 +2661,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "lanevus"
+        ]
+      },
       "id": "057"
     },
     {
@@ -2598,6 +2703,11 @@
         "mood": "visceral crimson horror",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "058"
     },
@@ -2732,6 +2842,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "061"
@@ -2821,6 +2934,16 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
+        ],
+        "characters": [
+          "mike_joseph",
+          "old_kohler",
+          "sherlock_moriarty"
         ]
       },
       "id": "063"
@@ -2978,6 +3101,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "characters": [
+          "leonard_mitchell"
         ]
       },
       "id": "066"
@@ -3341,6 +3469,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "xio_derecha"
         ]
       },
       "id": "074"
@@ -3465,6 +3596,11 @@
         "mood": "bright ethereal pastel",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "077"
     },
@@ -3597,6 +3733,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "old_kohler"
         ]
       },
       "id": "080"
@@ -3679,6 +3818,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "082"
@@ -3862,6 +4004,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "086"
     },
     {
@@ -3963,6 +4110,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "kalvetua"
         ]
       },
       "id": "088"
@@ -4007,6 +4157,10 @@
       "art": {
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "elland",
+          "klein_moretti"
         ]
       },
       "id": "089"
@@ -4047,6 +4201,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "090"
     },
     {
@@ -4084,6 +4243,11 @@
         "mood": "surreal dark baroque",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "reinette_tinekerr"
+        ]
       },
       "id": "091"
     },
@@ -4126,6 +4290,9 @@
       "art": {
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "092"
@@ -4343,6 +4510,9 @@
       "art": {
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "097"
@@ -4390,6 +4560,9 @@
         "category": "characters",
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "edwina_edwards"
         ]
       },
       "id": "098"
@@ -4430,6 +4603,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "099"
     },
     {
@@ -4467,6 +4645,11 @@
         "mood": "dark grim painterly",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "100"
     },
@@ -4612,6 +4795,11 @@
         "mood": "crisp energetic anime",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "anderson_hood"
+        ]
       },
       "id": "103"
     },
@@ -4964,6 +5152,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "edwina_edwards",
+          "groselle",
+          "klein_moretti"
         ]
       },
       "id": "111"
@@ -5006,6 +5199,12 @@
         "mood": "icy epic action",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "edwina_edwards",
+          "klein_moretti"
+        ]
       },
       "id": "112"
     },
@@ -5093,6 +5292,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "danitz"
         ]
       },
       "id": "114"
@@ -5344,6 +5546,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "hazel_macht"
+        ]
+      },
       "id": "120"
     },
     {
@@ -5387,6 +5594,9 @@
       "art": {
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "121"
@@ -5471,6 +5681,11 @@
         "mood": "dark monumental horror",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "123"
     },
@@ -5646,6 +5861,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "127"
     },
     {
@@ -5686,6 +5906,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "128"
     },
     {
@@ -5723,6 +5948,11 @@
         "mood": "dark mythic monumental",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "azik_eggers"
+        ]
       },
       "id": "129"
     },
@@ -5843,6 +6073,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "sauron_einhorn_medici"
+        ]
+      },
       "id": "132"
     },
     {
@@ -5929,6 +6164,16 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "fan",
+        "artist": "Osot一酒保",
+        "credit_basis": "Top-right handle block 'Bilibili/GGAC/抖音/微博: Osot一酒保', 'Wallpaper: Osot一'",
+        "characters": [
+          "daly_simone",
+          "dunn_smith",
+          "leonard_mitchell"
+        ]
+      },
       "id": "134"
     },
     {
@@ -5967,6 +6212,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "135"
@@ -6090,6 +6340,14 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "138"
     },
     {
@@ -6127,6 +6385,11 @@
         "mood": "stark minimalist moody",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "audrey_hall"
+        ]
       },
       "id": "139"
     },
@@ -6219,6 +6482,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "141"
@@ -6258,6 +6524,14 @@
         "mood": "composed refined anime",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Bottom-left LOFTER watermark 'LOFTER ID: 711237' or 711737 (digits unclear); no name readable",
+        "characters": [
+          "dwayne_dantes",
+          "klein_moretti"
+        ]
       },
       "id": "142"
     },
@@ -6336,6 +6610,12 @@
         "mood": "Warm sepia, tense",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "amon",
+          "klein_moretti"
+        ]
       },
       "id": "144"
     },
@@ -6421,6 +6701,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "146"
     },
     {
@@ -6504,6 +6789,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "audrey_hall",
+          "susie"
+        ]
+      },
       "id": "148"
     },
     {
@@ -6543,6 +6834,13 @@
         "mood": "Radiant fantasy, majestic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "audrey_hall",
+          "klein_moretti",
+          "leonard_mitchell"
+        ]
       },
       "id": "149"
     },
@@ -6626,6 +6924,13 @@
         "mood": "Warm dark, intimate",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "leonard_mitchell",
+          "mobet_zoroast",
+          "siatas"
+        ]
       },
       "id": "151"
     },
@@ -6802,6 +7107,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "155"
     },
     {
@@ -6840,6 +7150,12 @@
         "mood": "Stormy blue-gray, resolute",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "colin_iliad",
+          "derrick_berg"
+        ]
       },
       "id": "156"
     },
@@ -6883,6 +7199,16 @@
         "mood": "grand painterly solemn",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "aucuses",
+          "badheil",
+          "earth_mother",
+          "evernight_goddess",
+          "ouroboros",
+          "sauron_einhorn_medici"
+        ]
       },
       "id": "157"
     },
@@ -6967,6 +7293,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "characters": [
+          "trissy"
         ]
       },
       "id": "159"
@@ -7088,6 +7419,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "amon"
+        ]
+      },
       "id": "162"
     },
     {
@@ -7167,6 +7503,12 @@
         "flags": [
           "watermark",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "characters": [
+          "amon",
+          "klein_moretti"
         ]
       },
       "id": "164"
@@ -7302,6 +7644,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "amon"
+        ]
+      },
       "id": "167"
     },
     {
@@ -7343,6 +7690,9 @@
       "art": {
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "amon"
         ]
       },
       "id": "168"
@@ -7383,6 +7733,13 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Signature monogram with date '2019.12.13' at bottom-right; name not readable",
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "169"
     },
     {
@@ -7422,6 +7779,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "fors_wall",
+          "xio_derecha"
+        ]
+      },
       "id": "170"
     },
     {
@@ -7459,6 +7822,11 @@
         "mood": "Warm shadow, serious",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "leonard_mitchell"
+        ]
       },
       "id": "171"
     },
@@ -7642,6 +8010,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "amon",
+          "klein_moretti"
         ]
       },
       "id": "175"
@@ -7682,6 +8054,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "derrick_berg"
+        ]
+      },
       "id": "176"
     },
     {
@@ -7719,6 +8096,11 @@
         "mood": "Dark crimson, ominous",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "177"
     },
@@ -7849,6 +8231,11 @@
         "spoiler_vol": "",
         "flags": [
           "caption_mismatch"
+        ]
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "180"
@@ -8065,6 +8452,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "lovia"
+        ]
+      },
       "id": "185"
     },
     {
@@ -8235,6 +8627,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "earth_mother"
         ]
       },
       "id": "189"
@@ -8275,6 +8670,14 @@
         "spoiler_vol": "",
         "flags": [
           "text_overlay"
+        ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "moyhconan",
+        "credit_basis": "'Illustrated by moyhconan' over the art (read from the image; compare mayhconan credited elsewhere)",
+        "characters": [
+          "derrick_berg"
         ]
       },
       "id": "190"
@@ -8357,6 +8760,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "derrick_berg"
+        ]
+      },
       "id": "192"
     },
     {
@@ -8397,6 +8805,11 @@
           "chinese_text",
           "black_bars",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "characters": [
+          "danitz"
         ]
       },
       "id": "193"
@@ -8443,6 +8856,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "194"
@@ -8632,6 +9048,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "198"
     },
     {
@@ -8670,6 +9091,12 @@
         "mood": "Warm regal, tender",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "bernadette_gustav",
+          "roselle_gustav"
+        ]
       },
       "id": "199"
     },
@@ -8802,6 +9229,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "roselle_gustav"
+        ]
+      },
       "id": "202"
     },
     {
@@ -8847,6 +9280,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "203"
@@ -8964,6 +9400,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "206"
     },
     {
@@ -9001,6 +9442,11 @@
         "mood": "Muted warm, procedural",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "xio_derecha"
+        ]
       },
       "id": "207"
     },
@@ -9086,6 +9532,11 @@
         "mood": "Deep purple, sharp",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "209"
     },
@@ -9173,6 +9624,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "211"
     },
     {
@@ -9211,6 +9667,15 @@
         "mood": "Warm monumental, tense",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "tarot"
+        ],
+        "characters": [
+          "adam",
+          "klein_moretti"
+        ]
       },
       "id": "212"
     },
@@ -9286,6 +9751,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "bethel_abraham"
+        ]
+      },
       "id": "214"
     },
     {
@@ -9323,6 +9793,11 @@
         "mood": "Stark monochrome, devout",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "ouroboros"
+        ]
       },
       "id": "215"
     },
@@ -9362,6 +9837,12 @@
         "mood": "Starry indigo, serene",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess",
+          "klein_moretti"
+        ]
       },
       "id": "216"
     },
@@ -9496,6 +9977,13 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "audrey_hall",
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
+      },
       "id": "219"
     },
     {
@@ -9535,6 +10023,13 @@
         "mood": "Golden nostalgic, joyful",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "benson_moretti",
+          "klein_moretti",
+          "melissa_moretti"
+        ]
       },
       "id": "220"
     },
@@ -9667,6 +10162,14 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "monochrome"
+        ],
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "223"
     },
     {
@@ -9750,6 +10253,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "225"
     },
     {
@@ -9788,6 +10296,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "226"
     },
     {
@@ -9825,6 +10338,12 @@
         "mood": "Cool misty, transcendent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
       },
       "id": "227"
     },
@@ -9870,6 +10389,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "228"
@@ -10011,6 +10533,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
+      },
       "id": "231"
     },
     {
@@ -10048,6 +10575,12 @@
         "mood": "Desaturated gray, heavy",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "audrey_hall",
+          "klein_moretti"
+        ]
       },
       "id": "232"
     },
@@ -10182,6 +10715,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "235"
@@ -10352,6 +10888,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "azik_eggers"
+        ]
+      },
       "id": "239"
     },
     {
@@ -10430,7 +10971,10 @@
         "flags": []
       },
       "art": {
-        "title": "Melissa Moretti and a Friendly Tentacle"
+        "title": "Melissa Moretti and a Friendly Tentacle",
+        "characters": [
+          "melissa_moretti"
+        ]
       },
       "id": "241"
     },
@@ -10469,6 +11013,11 @@
         "mood": "Bright modern, comedic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "amon"
+        ]
       },
       "id": "242"
     },
@@ -11638,6 +12187,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "dunn_smith"
+        ]
+      },
       "id": "268"
     },
     {
@@ -11724,6 +12278,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "roselle_gustav"
         ]
       },
       "id": "270"
@@ -11770,6 +12327,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "audrey_hall",
+          "susie"
         ]
       },
       "id": "271"
@@ -11817,6 +12378,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "benson_moretti",
+          "klein_moretti",
+          "melissa_moretti"
         ]
       },
       "id": "272"
@@ -11862,6 +12428,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "fors_wall"
         ]
       },
       "id": "273"
@@ -11907,6 +12476,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "george_augustus_iii"
         ]
       },
       "id": "274"
@@ -11952,6 +12524,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "275"
@@ -12039,6 +12614,15 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "dunn_smith",
+          "klein_moretti",
+          "leonard_mitchell",
+          "old_neil",
+          "rozanne"
+        ]
+      },
       "id": "277"
     },
     {
@@ -12077,6 +12661,12 @@
         "mood": "warm noir, lamplit shadows, quiet",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "daly_simone",
+          "dunn_smith"
+        ]
       },
       "id": "278"
     },
@@ -12451,6 +13041,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "derrick_berg",
+          "the_fool"
+        ]
+      },
       "id": "286"
     },
     {
@@ -12622,6 +13218,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "dunn_smith"
+        ]
+      },
       "id": "290"
     },
     {
@@ -12661,6 +13262,14 @@
         "mood": "dramatic anime, golden dusk rays, soaring",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "dunn_smith",
+          "klein_moretti",
+          "leonard_mitchell",
+          "selena_wood"
+        ]
       },
       "id": "291"
     },
@@ -12704,6 +13313,12 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "audrey_hall",
+          "susie"
+        ]
+      },
       "id": "292"
     },
     {
@@ -12743,6 +13358,19 @@
         "spoiler_vol": "",
         "flags": [
           "text_overlay"
+        ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "又一隅",
+        "credit_basis": "Weibo icon with handle \"@又一隅\" bottom-right",
+        "tags": [
+          "chibi",
+          "non_canon"
+        ],
+        "characters": [
+          "dunn_smith",
+          "klein_moretti"
         ]
       },
       "id": "293"
@@ -12836,6 +13464,7 @@
       },
       "art": {
         "tags": [
+          "alternate",
           "monochrome"
         ]
       },
@@ -12924,6 +13553,16 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Partial copyright-style watermark across the middle of the image (spaced text, cut off); name not legible",
+        "tags": [
+          "alternate"
+        ],
+        "characters": [
+          "klein_moretti"
+        ]
+      },
       "id": "297"
     },
     {
@@ -12963,6 +13602,16 @@
         "mood": "atmospheric painterly, cool dusk-blue, distant",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "alternate"
+        ],
+        "characters": [
+          "benson_moretti",
+          "klein_moretti",
+          "melissa_moretti"
+        ]
       },
       "id": "298"
     },
@@ -13004,6 +13653,16 @@
         "spoiler_vol": "",
         "flags": [
           "watermark"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tribute"
+        ],
+        "characters": [
+          "benson_moretti",
+          "klein_moretti",
+          "melissa_moretti"
         ]
       },
       "id": "299"
@@ -13907,6 +14566,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "dorian_gray_abraham"
         ]
       },
       "id": "318"
@@ -13953,6 +14615,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "ouroboros",
+          "will_auceptin"
         ]
       },
       "id": "319"
@@ -14090,6 +14756,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "emlyn_white",
+          "father_utravsky"
+        ]
+      },
       "id": "322"
     },
     {
@@ -14173,6 +14845,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "trissy"
+        ]
+      },
       "id": "324"
     },
     {
@@ -14215,7 +14892,10 @@
       },
       "art": {
         "title": "Sharron in Red Roses",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "sharron"
+        ]
       },
       "id": "325"
     },
@@ -14308,7 +14988,13 @@
       },
       "art": {
         "title": "Xio Derecha — Arbiter Card",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "artist": "shaoyun771",
+        "credit_basis": "LOFTER watermark \"LOFTER ID: shaoyun771\" bottom-left",
+        "characters": [
+          "xio_derecha"
+        ]
       },
       "id": "327"
     },
@@ -14347,6 +15033,13 @@
         "mood": "clean line sketch",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Handwritten signature with date 23.7.10 bottom-right; characters not legible",
+        "characters": [
+          "xio_derecha"
+        ]
       },
       "id": "328"
     },
@@ -14388,7 +15081,10 @@
       },
       "art": {
         "title": "Xio Derecha with Sword & Banners",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "xio_derecha"
+        ]
       },
       "id": "329"
     },
@@ -14430,7 +15126,10 @@
       },
       "art": {
         "title": "Xio Derecha Dramatic Lighting",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "xio_derecha"
+        ]
       },
       "id": "330"
     },
@@ -14470,6 +15169,12 @@
         "mood": "sultry anime, dusky violet-crimson, dramatic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "sherlock_moriarty"
+        ]
       },
       "id": "331"
     },
@@ -14512,7 +15217,11 @@
       },
       "art": {
         "title": "Sherlock Moriarty — Detective",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "klein_moretti",
+          "sherlock_moriarty"
+        ]
       },
       "id": "332"
     },
@@ -14556,7 +15265,10 @@
       },
       "art": {
         "title": "Trissy Smoking with Blue Rose",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "trissy"
+        ]
       },
       "id": "333"
     },
@@ -14600,6 +15312,11 @@
           "chinese_text",
           "border_frame"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "tin-nit",
+        "credit_basis": "Lofter watermark bottom left reading 'TIN_LOFTER ID: tin-nit'"
       },
       "id": "334"
     },
@@ -15140,6 +15857,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "anderson_hood"
         ]
       },
       "id": "347"
@@ -15186,6 +15906,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "bernadette_gustav",
+          "cattleya"
         ]
       },
       "id": "348"
@@ -15231,6 +15955,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "cohinem",
+          "danitz",
+          "groselle"
         ]
       },
       "id": "349"
@@ -15277,6 +16006,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "danitz",
+          "edwina_edwards"
         ]
       },
       "id": "350"
@@ -15319,6 +16052,14 @@
         "mood": "cool anime, icy slate-indigo, eerie",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "azik_eggers",
+          "gehrman_sparrow",
+          "klein_moretti",
+          "reinette_tinekerr"
+        ]
       },
       "id": "351"
     },
@@ -15365,6 +16106,10 @@
         "title": "Goddess of Harvest Omebella and God of Dawn Badheil.",
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "badheil",
+          "omebella"
         ]
       },
       "id": "352"
@@ -15410,6 +16155,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "leticia_dolera"
         ]
       },
       "id": "353"
@@ -15455,6 +16203,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "tracy"
         ]
       },
       "id": "354"
@@ -15495,6 +16246,12 @@
         "mood": "warm anime, crimson amber, scholarly",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "cattleya",
+          "edwina_edwards"
+        ]
       },
       "id": "355"
     },
@@ -15621,7 +16378,11 @@
       },
       "art": {
         "title": "Gehrman Sparrow with Creeping Hunger",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
       },
       "id": "358"
     },
@@ -15663,6 +16424,13 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "danitz",
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
+      },
       "id": "359"
     },
     {
@@ -15701,6 +16469,12 @@
         "mood": "dynamic anime, dark teal-crimson, violent",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
       },
       "id": "360"
     },
@@ -15743,7 +16517,11 @@
       },
       "art": {
         "title": "Gehrman Sparrow Sunset Coat",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
       },
       "id": "361"
     },
@@ -15787,6 +16565,16 @@
         "mood": "vibrant anime, energetic collage, maritime",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "anderson_hood",
+          "cattleya",
+          "danitz",
+          "edwina_edwards",
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
       },
       "id": "362"
     },
@@ -15832,6 +16620,10 @@
         "category": "characters",
         "tags": [
           "chibi"
+        ],
+        "characters": [
+          "fors_wall",
+          "xio_derecha"
         ]
       },
       "id": "363"
@@ -15874,7 +16666,10 @@
       },
       "art": {
         "title": "Fors Wall Drinking",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "fors_wall"
+        ]
       },
       "id": "364"
     },
@@ -15913,6 +16708,11 @@
         "mood": "dramatic anime, radiant starlight-black, mystical",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "fors_wall"
+        ]
       },
       "id": "365"
     },
@@ -15954,7 +16754,10 @@
       },
       "art": {
         "title": "Fors Wall with Scroll",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "fors_wall"
+        ]
       },
       "id": "366"
     },
@@ -16042,7 +16845,10 @@
         "flags": []
       },
       "art": {
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "fors_wall"
+        ]
       },
       "id": "368"
     },
@@ -16321,7 +17127,10 @@
       },
       "art": {
         "title": "Cattleya Reading a Glowing Book",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "cattleya"
+        ]
       },
       "id": "374"
     },
@@ -16416,7 +17225,10 @@
       },
       "art": {
         "title": "Danitz Dubois Portrait",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "danitz"
+        ]
       },
       "id": "376"
     },
@@ -16505,7 +17317,10 @@
       },
       "art": {
         "title": "Reinette Tinekerr Surrounded by Veils",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "reinette_tinekerr"
+        ]
       },
       "id": "378"
     },
@@ -16838,7 +17653,10 @@
         ]
       },
       "art": {
-        "title": "Paragon Pathway Card"
+        "title": "Paragon Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "386"
     },
@@ -16879,7 +17697,10 @@
         ]
       },
       "art": {
-        "title": "Hermit Pathway Card"
+        "title": "Hermit Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "387"
     },
@@ -16966,6 +17787,11 @@
           "border_frame",
           "text_overlay",
           "transparent_cutout"
+        ]
+      },
+      "art": {
+        "characters": [
+          "adam"
         ]
       },
       "id": "389"
@@ -17142,6 +17968,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "leonard_mitchell"
+        ]
+      },
       "id": "393"
     },
     {
@@ -17187,6 +18018,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "daly_simone",
+          "dunn_smith",
+          "leonard_mitchell"
         ]
       },
       "id": "394"
@@ -17233,6 +18069,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "ancient_sun_god"
         ]
       },
       "id": "395"
@@ -17279,6 +18118,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "alista_tudor",
+          "sauron_einhorn_medici"
         ]
       },
       "id": "396"
@@ -17325,6 +18168,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "sauron_einhorn_medici"
         ]
       },
       "id": "397"
@@ -17422,6 +18268,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "reinette_tinekerr",
+          "sharron"
         ]
       },
       "id": "399"
@@ -17510,6 +18360,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "azik_eggers"
+        ]
+      },
       "id": "401"
     },
     {
@@ -17545,6 +18400,11 @@
         "mood": "dramatic monochrome ink",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "402"
     },
@@ -17583,6 +18443,11 @@
         "mood": "eerie dark fantasy",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "azik_eggers"
+        ]
       },
       "id": "403"
     },
@@ -17625,7 +18490,11 @@
       },
       "art": {
         "title": "Dwayne Dantès Toasting with Wine",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "dwayne_dantes",
+          "klein_moretti"
+        ]
       },
       "id": "404"
     },
@@ -17668,7 +18537,11 @@
       },
       "art": {
         "title": "Gehrman Sparrow & Pale Hands",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "gehrman_sparrow",
+          "klein_moretti"
+        ]
       },
       "id": "405"
     },
@@ -17713,7 +18586,10 @@
       },
       "art": {
         "title": "Azik Eggers Card",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "azik_eggers"
+        ]
       },
       "id": "406"
     },
@@ -17755,7 +18631,10 @@
       },
       "art": {
         "title": "Azik Eggers Portrait",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "azik_eggers"
+        ]
       },
       "id": "407"
     },
@@ -17795,7 +18674,10 @@
       },
       "art": {
         "title": "Roselle Gustav / Baron with Sword",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "roselle_gustav"
+        ]
       },
       "id": "408"
     },
@@ -17879,6 +18761,14 @@
         "mood": "vivid eerie crimson",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "alternate"
+        ],
+        "characters": [
+          "mr_a"
+        ]
       },
       "id": "410"
     },
@@ -17968,6 +18858,17 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "chibi"
+        ],
+        "characters": [
+          "audrey_hall",
+          "dwayne_dantes",
+          "fors_wall",
+          "xio_derecha"
+        ]
+      },
       "id": "412"
     },
     {
@@ -18006,6 +18907,15 @@
         "mood": "bittersweet pastel romantic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "alternate"
+        ],
+        "characters": [
+          "daly_simone",
+          "dunn_smith"
+        ]
       },
       "id": "413"
     },
@@ -18136,7 +19046,10 @@
         ]
       },
       "art": {
-        "title": "Red Priest Pathway Card"
+        "title": "Red Priest Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "416"
     },
@@ -18177,7 +19090,10 @@
         ]
       },
       "art": {
-        "title": "Demoness Pathway Card"
+        "title": "Demoness Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "417"
     },
@@ -18448,6 +19364,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "trissy"
         ]
       },
       "id": "423"
@@ -18495,6 +19414,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "cohinem"
         ]
       },
       "id": "424"
@@ -18541,6 +19463,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "azik_eggers"
         ]
       },
       "id": "425"
@@ -18703,6 +19628,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "george_augustus_iii"
         ]
       },
       "id": "429"
@@ -18795,6 +19723,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "george_augustus_iii"
         ]
       },
       "id": "431"
@@ -18842,6 +19773,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "mobet_zoroast",
+          "siatas"
         ]
       },
       "id": "432"
@@ -18935,6 +19870,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "trissy"
         ]
       },
       "id": "434"
@@ -19025,7 +19963,9 @@
         "flags": []
       },
       "art": {
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "Handwritten-style signature/monogram with date (2020.11.16) at bottom-right; glyphs not readable as a name"
       },
       "id": "436"
     },
@@ -19064,6 +20004,11 @@
         "mood": "dynamic vibrant action",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "sauron_einhorn_medici"
+        ]
       },
       "id": "437"
     },
@@ -19105,7 +20050,10 @@
       },
       "art": {
         "title": "Medici Bloodied Portrait",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "sauron_einhorn_medici"
+        ]
       },
       "id": "438"
     },
@@ -19147,7 +20095,10 @@
       },
       "art": {
         "title": "Medici — Flaming Hair Armor",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "sauron_einhorn_medici"
+        ]
       },
       "id": "439"
     },
@@ -19232,6 +20183,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "trissy"
+        ]
+      },
       "id": "441"
     },
     {
@@ -19315,6 +20271,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "characters": [
+          "true_creator"
         ]
       },
       "id": "443"
@@ -19493,7 +20454,10 @@
         ]
       },
       "art": {
-        "title": "Wheel of Fortune Pathway Card"
+        "title": "Wheel of Fortune Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "447"
     },
@@ -19535,6 +20499,11 @@
           "border_frame",
           "text_overlay",
           "transparent_cutout"
+        ]
+      },
+      "art": {
+        "characters": [
+          "aucuses"
         ]
       },
       "id": "448"
@@ -19579,6 +20548,11 @@
           "transparent_cutout"
         ]
       },
+      "art": {
+        "characters": [
+          "herabergen"
+        ]
+      },
       "id": "449"
     },
     {
@@ -19621,6 +20595,11 @@
           "transparent_cutout"
         ]
       },
+      "art": {
+        "characters": [
+          "leodero"
+        ]
+      },
       "id": "450"
     },
     {
@@ -19661,6 +20640,11 @@
           "border_frame",
           "text_overlay",
           "transparent_cutout"
+        ]
+      },
+      "art": {
+        "characters": [
+          "sasrir"
         ]
       },
       "id": "451"
@@ -19794,6 +20778,15 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "comic"
+        ],
+        "characters": [
+          "fors_wall",
+          "xio_derecha"
+        ]
+      },
       "id": "454"
     },
     {
@@ -19883,6 +20876,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "lovia"
+        ]
+      },
       "id": "456"
     },
     {
@@ -19927,6 +20925,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "badheil",
+          "omebella"
         ]
       },
       "id": "457"
@@ -19973,6 +20975,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "derrick_berg"
         ]
       },
       "id": "458"
@@ -20020,6 +21025,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "fors_wall"
         ]
       },
       "id": "459"
@@ -20069,6 +21077,12 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "colin_iliad",
+          "derrick_berg",
+          "gehrman_sparrow",
+          "lovia"
         ]
       },
       "id": "460"
@@ -20115,6 +21129,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "cohinem"
         ]
       },
       "id": "461"
@@ -20161,6 +21178,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "mother_tree_of_desire"
         ]
       },
       "id": "462"
@@ -20205,6 +21225,9 @@
         "title": "Chorus of Amon Avatars",
         "tags": [
           "monochrome"
+        ],
+        "characters": [
+          "amon"
         ]
       },
       "id": "463"
@@ -20248,6 +21271,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "characters": [
+          "lovia"
+        ]
+      },
       "id": "464"
     },
     {
@@ -20285,6 +21313,11 @@
         "mood": "electric dramatic dark",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "amon"
+        ]
       },
       "id": "465"
     },
@@ -20372,7 +21405,10 @@
       },
       "art": {
         "title": "Adam — Angel of Imagination",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "adam"
+        ]
       },
       "id": "467"
     },
@@ -20418,6 +21454,11 @@
         "title": "Amon — Intruder at the Door",
         "tags": [
           "monochrome"
+        ],
+        "kind": "fan",
+        "credit_basis": "Bottom line 'ALL RIGHTS RESERVED / PROHIBITED FOR AI TRAINING / REPOST WITH CREDIT' plus top 'Collaboration Artist & Writer' credit",
+        "characters": [
+          "amon"
         ]
       },
       "id": "468"
@@ -20558,7 +21599,10 @@
       },
       "art": {
         "title": "Amon Releasing a Raven",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "amon"
+        ]
       },
       "id": "471"
     },
@@ -20598,6 +21642,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "characters": [
+          "ancient_sun_god"
         ]
       },
       "id": "472"
@@ -20689,7 +21738,10 @@
       },
       "art": {
         "title": "Ouroboros — Angel of Fate",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "ouroboros"
+        ]
       },
       "id": "474"
     },
@@ -20733,6 +21785,16 @@
         "mood": "grand mythic mural",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "amon",
+          "ancient_sun_god",
+          "aucuses",
+          "ouroboros",
+          "sasrir",
+          "sauron_einhorn_medici"
+        ]
       },
       "id": "475"
     },
@@ -20817,7 +21879,10 @@
       "art": {
         "tags": [
           "non_canon"
-        ]
+        ],
+        "kind": "fan",
+        "artist": "",
+        "credit_basis": "'Sample' and '盗用禁止 / No reproduction without permission' watermark; 'noire' under it may be the artist name, unconfirmed"
       },
       "id": "477"
     },
@@ -20950,6 +22015,13 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "colin_iliad",
+          "derrick_berg",
+          "klein_moretti"
+        ]
+      },
       "id": "480"
     },
     {
@@ -20987,6 +22059,11 @@
         "mood": "regal nocturnal gothic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "481"
     },
@@ -21115,7 +22192,10 @@
         ]
       },
       "art": {
-        "title": "Hanged Man Pathway Card"
+        "title": "Hanged Man Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "484"
     },
@@ -21156,7 +22236,10 @@
         ]
       },
       "art": {
-        "title": "Visionary Pathway Card"
+        "title": "Visionary Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "485"
     },
@@ -21206,6 +22289,13 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "dwayne_dantes",
+          "gehrman_sparrow",
+          "klein_moretti",
+          "merlin_hermes",
+          "sherlock_moriarty"
         ]
       },
       "id": "486"
@@ -21253,6 +22343,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "bethel_abraham"
         ]
       },
       "id": "487"
@@ -21300,6 +22393,10 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
         ]
       },
       "id": "488"
@@ -21347,6 +22444,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "bethel_abraham"
         ]
       },
       "id": "489"
@@ -21393,6 +22493,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "celestial_worthy"
         ]
       },
       "id": "490"
@@ -21433,6 +22536,12 @@
         "mood": "dark golden dramatic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
+        ]
       },
       "id": "491"
     },
@@ -21475,7 +22584,14 @@
       },
       "art": {
         "title": "Merlin Hermes with Tarot Cards & Doves",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "artist": "24号aaaaaaaa",
+        "credit_basis": "Weibo watermark bottom-right '@24号aaaaaaaa'",
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
+        ]
       },
       "id": "492"
     },
@@ -21610,7 +22726,11 @@
         "flags": []
       },
       "art": {
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
+        ]
       },
       "id": "495"
     },
@@ -21697,6 +22817,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
+      },
       "id": "497"
     },
     {
@@ -21738,7 +22864,11 @@
       },
       "art": {
         "title": "Merlin Hermes Surrounded by White Doves",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
+        ]
       },
       "id": "498"
     },
@@ -21778,6 +22908,15 @@
         "mood": "warm festive lively",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "samuelphelps",
+        "credit_basis": "Lofter URL watermark across middle reading 'https://samuelphelps.lofter.com' (partly faint)",
+        "characters": [
+          "klein_moretti",
+          "merlin_hermes"
+        ]
       },
       "id": "499"
     },
@@ -21819,7 +22958,10 @@
       },
       "art": {
         "title": "Mother Earth / Lilith",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "earth_mother"
+        ]
       },
       "id": "500"
     },
@@ -21860,6 +23002,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "bethel_abraham"
+        ]
+      },
       "id": "501"
     },
     {
@@ -21898,6 +23045,11 @@
         "mood": "luminous ethereal melancholic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "bethel_abraham"
+        ]
       },
       "id": "502"
     },
@@ -21940,7 +23092,10 @@
       },
       "art": {
         "title": "Bethel Abraham Beneath the Crimson Moon",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "bethel_abraham"
+        ]
       },
       "id": "503"
     },
@@ -21980,6 +23135,11 @@
         "mood": "golden celestial hopeful",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "bethel_abraham"
+        ]
       },
       "id": "504"
     },
@@ -22022,7 +23182,10 @@
       },
       "art": {
         "title": "Bethel Abraham Walking in Light",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "bethel_abraham"
+        ]
       },
       "id": "505"
     },
@@ -22062,6 +23225,11 @@
         "mood": "golden twilight wistful",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "bethel_abraham"
+        ]
       },
       "id": "506"
     },
@@ -22104,6 +23272,15 @@
         "mood": "warm bustling cinematic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "dwayne_dantes",
+          "gehrman_sparrow",
+          "klein_moretti",
+          "merlin_hermes",
+          "sherlock_moriarty"
+        ]
       },
       "id": "507"
     },
@@ -22305,7 +23482,10 @@
         ]
       },
       "art": {
-        "title": "Fool Pathway Card"
+        "title": "Fool Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "512"
     },
@@ -22347,7 +23527,10 @@
         ]
       },
       "art": {
-        "title": "Door Pathway Card"
+        "title": "Door Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "513"
     },
@@ -22389,7 +23572,10 @@
         ]
       },
       "art": {
-        "title": "Error Pathway Card"
+        "title": "Error Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "514"
     },
@@ -22526,6 +23712,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "amon"
         ]
       },
       "id": "517"
@@ -22573,6 +23762,11 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "celestial_worthy",
+          "klein_moretti",
+          "zhou_mingrui"
         ]
       },
       "id": "518"
@@ -22619,6 +23813,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "evernight_goddess"
         ]
       },
       "id": "519"
@@ -22846,7 +24043,11 @@
       },
       "art": {
         "title": "Crimson Moon Over Sefirah Castle",
-        "category": "locations"
+        "category": "locations",
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
       },
       "id": "524"
     },
@@ -22977,6 +24178,12 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
+      },
       "id": "527"
     },
     {
@@ -23018,7 +24225,11 @@
       },
       "art": {
         "title": "The Fool Klein Smiling with Tentacles",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
       },
       "id": "528"
     },
@@ -23057,6 +24268,11 @@
         "mood": "muted tense graphic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "529"
     },
@@ -23102,6 +24318,20 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "fan",
+        "artist": "",
+        "credit_basis": "Lofter watermark mentioned in review, not confirmed on the image; kind fan only",
+        "characters": [
+          "dwayne_dantes",
+          "gehrman_sparrow",
+          "klein_moretti",
+          "merlin_hermes",
+          "sherlock_moriarty",
+          "the_fool",
+          "zhou_mingrui"
+        ]
+      },
       "id": "530"
     },
     {
@@ -23139,6 +24369,11 @@
         "mood": "dark crimson regal",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "531"
     },
@@ -23180,7 +24415,10 @@
       },
       "art": {
         "title": "Evernight Goddess in Crimson Moonlight",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "532"
     },
@@ -23222,7 +24460,12 @@
       },
       "art": {
         "title": "Evernight Goddess with Black Scythe",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "Script signature top-left, not readable",
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "533"
     },
@@ -23261,6 +24504,11 @@
         "mood": "blood-red ominous gothic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "534"
     },
@@ -23346,6 +24594,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
+      },
       "id": "536"
     },
     {
@@ -23388,7 +24641,10 @@
       },
       "art": {
         "title": "Evernight Goddess Seated on the Moon",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "537"
     },
@@ -23427,6 +24683,11 @@
         "mood": "dramatic crimson tragic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "538"
     },
@@ -23468,7 +24729,10 @@
       },
       "art": {
         "title": "Evernight Goddess with Crescent Scythe",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "evernight_goddess"
+        ]
       },
       "id": "539"
     },
@@ -23650,6 +24914,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "kind": "fan",
+        "artist": "",
+        "credit_basis": "Weibo watermark on right edge, handle reads as '@在拂梦图中安眠' (check), 'Prohibited Using' and 'For Display Only' text"
+      },
       "id": "543"
     },
     {
@@ -23688,6 +24957,13 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "kind": "fan",
+        "credit_basis": "Top-left Lofter watermark 'LOFTER ID: aoz...' cut off at the image edge",
+        "characters": [
+          "amon"
+        ]
+      },
       "id": "544"
     },
     {
@@ -23725,6 +25001,11 @@
         "mood": "warm celebratory nostalgic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "characters": [
+          "klein_moretti"
+        ]
       },
       "id": "545"
     },
@@ -23934,7 +25215,11 @@
       },
       "art": {
         "title": "Sequence 0: The Fool — Hooded Cloak and Tentacles",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "klein_moretti",
+          "the_fool"
+        ]
       },
       "id": "550"
     },
@@ -24018,7 +25303,10 @@
         ]
       },
       "art": {
-        "title": "Chained Pathway Card"
+        "title": "Chained Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "552"
     },
@@ -24060,7 +25348,10 @@
         ]
       },
       "art": {
-        "title": "Abyss Pathway Card"
+        "title": "Abyss Pathway Card",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "553"
     },
@@ -26129,9 +27420,9 @@
       "art": {
         "title": "Maid Café Gag Comic",
         "tags": [
-          "non_canon",
           "comic",
-          "meme"
+          "meme",
+          "non_canon"
         ]
       },
       "id": "628"
@@ -26398,7 +27689,10 @@
         "title": "Klein Moretti Crowned, Holding the Strings",
         "characters": [
           "klein_moretti"
-        ]
+        ],
+        "kind": "fan",
+        "artist": "PandaSiren",
+        "credit_basis": "Lofter watermark 'PANDASIREN HTTP://PANDASIREN.LOFTER.COM/' across the middle of the image"
       },
       "id": "639"
     },
@@ -27094,7 +28388,9 @@
       "visual": {},
       "art": {
         "title": "Sleeping Woman and Purple Lightning",
-        "credit_basis": "watermark: 'Personal Collection SalaryDuck1221 — Do not use without permission'; commissioned art, the artist is not named"
+        "credit_basis": "Watermark 'Personal Collection SalaryDuck1221' top-right with 'Do not use without permission' text",
+        "kind": "fan",
+        "artist": "SalaryDuck1221"
       },
       "id": "669"
     },
@@ -27421,7 +28717,9 @@
         "characters": [
           "fors_wall"
         ],
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "Signature 'by' plus two Chinese characters (possibly 千芥) in the lower-right of the art; name not clearly readable"
       },
       "id": "683"
     },
@@ -27932,7 +29230,10 @@
       "visual": {},
       "art": {
         "title": "Mother Tree of Desire",
-        "category": "characters"
+        "category": "characters",
+        "characters": [
+          "mother_tree_of_desire"
+        ]
       },
       "id": "704"
     }
