@@ -136,6 +136,7 @@ export const TAGS: Record<string, string> = {
   meme: "Meme",
   sketch: "Sketch",
   monochrome: "Black & white",
+  tarot: "Tarot card",
 };
 
 /** Human label for a tag slug, e.g. "non_canon" -> "Non-canon". */
