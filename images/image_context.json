@@ -1861,7 +1861,10 @@
       "art": {
         "characters": [
           "melissa_moretti"
-        ]
+        ],
+        "kind": "fan",
+        "artist": "Moonbeam",
+        "credit_basis": "Script signature 'Moonbeam >>' at top-left of the image (a faint red line of smaller text under it is not legible)."
       },
       "id": "039"
     },
@@ -3202,6 +3205,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "daisy"
         ]
       },
       "id": "068"
@@ -3427,7 +3433,8 @@
         "category": "characters",
         "tags": [
           "tarot"
-        ]
+        ],
+        "characters": []
       },
       "id": "073"
     },
@@ -3647,7 +3654,8 @@
       "art": {
         "tags": [
           "monochrome"
-        ]
+        ],
+        "characters": []
       },
       "id": "078"
     },
@@ -6723,7 +6731,8 @@
       },
       "art": {
         "characters": [
-          "klein_moretti"
+          "klein_moretti",
+          "qonas_kilgor"
         ]
       },
       "id": "146"
