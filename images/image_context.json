@@ -13088,7 +13088,10 @@
         "category": "characters",
         "characters": [
           "audrey_hall"
-        ]
+        ],
+        "kind": "fan",
+        "artist": "沈知年",
+        "credit_basis": "Watermark reads 沈知年の私人稿 (artist's private draft) with the Japanese 'サンプル / 無断転載を禁ず' (Sample / no reproduction) mark, plus a Latin 'Sample' line."
       },
       "id": "285"
     },
@@ -13404,7 +13407,9 @@
         "characters": [
           "audrey_hall",
           "susie"
-        ]
+        ],
+        "kind": "fan",
+        "credit_basis": "Faint semi-transparent anti-theft watermark across the middle (only fragments legible, e.g. 'to steal'); no artist handle readable."
       },
       "id": "292"
     },
@@ -13966,7 +13971,9 @@
       "art": {
         "no_characters": [
           "the_fool"
-        ]
+        ],
+        "kind": "official",
+        "credit_basis": "Bottom of poster: '©2018 上海玄霆娱乐信息技术有限公司' copyright line and '诡秘之主官方微博' official Weibo handle."
       },
       "id": "304"
     },
@@ -18342,6 +18349,7 @@
           "tarot"
         ],
         "characters": [
+          "salinger",
           "sauron_einhorn_medici"
         ]
       },
@@ -19588,7 +19596,8 @@
           "tarot"
         ],
         "characters": [
-          "cohinem"
+          "cohinem",
+          "soniathrym"
         ]
       },
       "id": "424"
@@ -19851,6 +19860,9 @@
         "category": "characters",
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "katarina_pelle"
         ]
       },
       "id": "430"
@@ -19996,6 +20008,9 @@
       "art": {
         "tags": [
           "tarot"
+        ],
+        "characters": [
+          "solomon"
         ]
       },
       "id": "433"
@@ -22323,7 +22338,9 @@
       "art": {
         "no_characters": [
           "amon"
-        ]
+        ],
+        "kind": "official",
+        "credit_basis": "Bottom-left reads \"©2018 上海玄霆娱乐信息技术有限公司\" (publisher copyright line); bottom-right \"@诡秘之主官方微博\" (official Weibo handle)."
       },
       "id": "483"
     },
@@ -22993,6 +23010,9 @@
         "characters": [
           "klein_moretti",
           "the_fool"
+        ],
+        "tags": [
+          "monochrome"
         ]
       },
       "id": "497"
@@ -23133,6 +23153,9 @@
         "category": "characters",
         "characters": [
           "earth_mother"
+        ],
+        "tags": [
+          "monochrome"
         ]
       },
       "id": "500"

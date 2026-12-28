@@ -1472,7 +1472,7 @@
               "width": 1252,
               "height": 1600,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -1637,8 +1637,8 @@
               "width": 1283,
               "height": 1920,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "沈知年",
               "source": "",
               "tags": [],
               "characters": [
@@ -1768,7 +1768,7 @@
               "height": 1202,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
               "tags": [
                 "promo"
@@ -5656,8 +5656,8 @@
                 "tarot"
               ],
               "characters": [
-                "sauron_einhorn_medici",
-                "salinger"
+                "salinger",
+                "sauron_einhorn_medici"
               ]
             },
             {
@@ -8498,7 +8498,7 @@
               "height": 976,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "",
               "source": "",
               "tags": [
                 "promo"
@@ -9232,7 +9232,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti",
                 "the_fool"
@@ -9270,7 +9272,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "earth_mother"
               ]
