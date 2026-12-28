@@ -20,11 +20,18 @@
         "benson_moretti": "Benson Moretti",
         "bernadette_gustav": "Bernadette Gustav",
         "bethel_abraham": "Bethel Abraham",
+        "solomon": "Black Emperor Solomon",
+        "botis": "Botis",
+        "brody": "Brody",
+        "capim": "Capim",
         "cattleya": "Cattleya",
         "celestial_worthy": "Celestial Worthy of Heaven and Earth for Blessings",
+        "chained_god": "Chained God",
         "cohinem": "Cohinem",
         "colin_iliad": "Colin Iliad",
+        "crestet_cesimir": "Crestet Cesimir",
         "cynthia": "Cynthia",
+        "daisy": "Daisy",
         "daly_simone": "Daly Simone",
         "danitz": "Danitz",
         "derrick_berg": "Derrick Berg",
@@ -44,8 +51,11 @@
         "groselle": "Groselle",
         "hazel_macht": "Hazel Macht",
         "herabergen": "Herabergen",
+        "ian_wright": "Ian Wright",
         "ince_zangwill": "Ince Zangwill",
+        "isengard_stanton": "Isengard Stanton",
         "kalvetua": "Kalvetua",
+        "katarina_pelle": "Katarina Pelle",
         "klein_moretti": "Klein Moretti",
         "lanevus": "Lanevus",
         "leodero": "Leodero",
@@ -63,14 +73,21 @@
         "old_neil": "Old Neil",
         "omebella": "Omebella",
         "ouroboros": "Ouroboros",
+        "primordial_demoness": "Primordial Demoness",
+        "prince_edessak": "Prince Edessak Augustus",
+        "qonas_kilgor": "Qonas Kilgor",
         "reinette_tinekerr": "Reinette Tinekerr",
+        "riana_macht": "Riana Macht",
         "roselle_gustav": "Roselle Gustav",
+        "royale_reideen": "Royale Reideen",
         "rozanne": "Rozanne",
+        "salinger": "Salinger",
         "sasrir": "Sasrir",
         "selena_wood": "Selena Wood",
         "sharron": "Sharron",
         "sherlock_moriarty": "Sherlock Moriarty",
         "siatas": "Siatas",
+        "soniathrym": "Soniathrym",
         "susie": "Susie",
         "the_fool": "The Fool",
         "tracy": "Tracy",
@@ -302,7 +319,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti",
                 "dunn_smith",
@@ -340,7 +359,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "comic"
+              ],
               "characters": [
                 "leonard_mitchell"
               ]
@@ -355,8 +376,8 @@
               "width": 1200,
               "height": 511,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "mayhconan",
               "source": "",
               "tags": [],
               "characters": [
@@ -394,7 +415,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "old_neil",
                 "klein_moretti"
@@ -410,8 +433,8 @@
               "width": 1920,
               "height": 1256,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "OSOT",
               "source": "",
               "tags": [],
               "characters": [
@@ -447,7 +470,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "roselle_gustav",
                 "zaratul"
@@ -540,7 +565,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "leonard_mitchell",
                 "klein_moretti"
@@ -601,7 +628,8 @@
               ],
               "characters": [
                 "dunn_smith",
-                "klein_moretti"
+                "klein_moretti",
+                "royale_reideen"
               ]
             },
             {
@@ -618,7 +646,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": []
             },
             {
@@ -767,7 +797,7 @@
             {
               "id": "lotm-vol1-misc-092",
               "src": "/assets/images/misc/0209_he_looked_down_to_see_a_s.webp",
-              "caption": "0209 he looked down to see a s",
+              "caption": "Chapter 209: Light (He Looked Down at His Pale Palm)",
               "category": "scenes",
               "chapterSlug": 209,
               "chapterTitle": "",
@@ -778,7 +808,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -1065,7 +1097,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -1081,7 +1115,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "roselle_gustav"
               ]
@@ -1099,7 +1135,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti",
                 "benson_moretti",
@@ -1119,7 +1157,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "fors_wall"
               ]
@@ -1137,7 +1177,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "george_augustus_iii"
               ]
@@ -1155,7 +1197,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -1173,7 +1217,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -1387,6 +1433,7 @@
               "artist": "",
               "source": "",
               "tags": [
+                "monochrome",
                 "alternate"
               ],
               "characters": []
@@ -1466,7 +1513,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "audrey_hall",
                 "susie"
@@ -1567,7 +1616,8 @@
               "artist": "",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "sketch"
               ],
               "characters": [
                 "audrey_hall",
@@ -1980,7 +2030,9 @@
               "tags": [
                 "alternate"
               ],
-              "characters": []
+              "characters": [
+                "klein_moretti"
+              ]
             },
             {
               "id": "lotm-vol1-misc-103",
@@ -2046,7 +2098,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -2062,7 +2116,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -2091,8 +2147,8 @@
               "width": 1920,
               "height": 1101,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "OSOT",
               "source": "",
               "tags": [],
               "characters": [
@@ -2149,7 +2205,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -2183,7 +2241,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": []
             },
             {
@@ -2239,7 +2299,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "lanevus"
+                "lanevus",
+                "crestet_cesimir"
               ]
             },
             {
@@ -2273,7 +2334,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -2307,7 +2370,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -2327,7 +2392,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "brody"
               ]
             },
             {
@@ -2435,8 +2501,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
-              "characters": []
+              "tags": [
+                "tarot"
+              ],
+              "characters": [
+                "daisy"
+              ]
             },
             {
               "id": "lotm-vol2-025",
@@ -2471,7 +2541,8 @@
               "source": "https://zhaohaixing.lofter.com/",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "capim"
               ]
             },
             {
@@ -2521,8 +2592,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
-              "characters": []
+              "tags": [
+                "tarot"
+              ],
+              "characters": [
+                "prince_edessak"
+              ]
             },
             {
               "id": "lotm-vol2-030",
@@ -2537,7 +2612,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "xio_derecha"
               ]
@@ -2555,7 +2632,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": []
             },
             {
@@ -2608,7 +2687,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": []
             },
             {
@@ -2642,7 +2723,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "old_kohler"
               ]
@@ -2676,7 +2759,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -2835,7 +2920,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "dorian_gray_abraham"
               ]
@@ -2895,7 +2982,9 @@
               "tags": [
                 "cover"
               ],
-              "characters": []
+              "characters": [
+                "isengard_stanton"
+              ]
             },
             {
               "id": "lotm-vol2-051",
@@ -2913,7 +3002,9 @@
               "tags": [
                 "cover"
               ],
-              "characters": []
+              "characters": [
+                "ian_wright"
+              ]
             },
             {
               "id": "lotm-vol2-052",
@@ -2928,7 +3019,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "will_auceptin",
                 "ouroboros"
@@ -3413,7 +3506,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "kalvetua"
               ]
@@ -3431,7 +3526,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "elland",
                 "klein_moretti"
@@ -3486,7 +3583,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -3538,7 +3637,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -3554,7 +3655,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -3570,7 +3673,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -3588,7 +3693,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "edwina_edwards"
               ]
@@ -3666,8 +3773,8 @@
             {
               "id": "lotm-vol3-misc-077",
               "src": "/assets/images/misc/0648_giant_kings_court.webp",
-              "caption": "0648 giant kings court",
-              "category": "scenes",
+              "caption": "Chapter 648: Noon and Night — Giant King's Court",
+              "category": "locations",
               "chapterSlug": 648,
               "chapterTitle": "",
               "width": 1027,
@@ -3831,7 +3938,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "edwina_edwards",
                 "klein_moretti",
@@ -3888,7 +3997,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "danitz"
               ]
@@ -4027,7 +4138,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "anderson_hood"
               ]
@@ -4045,7 +4158,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "cattleya",
                 "bernadette_gustav"
@@ -4064,7 +4179,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "leticia_dolera"
               ]
@@ -4122,7 +4239,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "danitz",
                 "groselle",
@@ -4142,7 +4261,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "edwina_edwards",
                 "danitz"
@@ -4203,7 +4324,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "tracy"
               ]
@@ -4271,8 +4394,8 @@
               "width": 651,
               "height": 1200,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "-鱼鳞天-",
               "source": "",
               "tags": [],
               "characters": [
@@ -4458,7 +4581,7 @@
               "id": "lotm-vol3-061",
               "src": "/assets/images/lotm/vol_3/Miscellaneous/v3_16_fors_wall_by_the_mirror.webp",
               "caption": "Fors Wall by the Mirror",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 732,
               "chapterTitle": "Destination",
               "width": 1920,
@@ -4521,7 +4644,9 @@
               "kind": "fan",
               "artist": "嗳雪Ai-snow (aisnow432)",
               "source": "https://aisnow432.lofter.com/",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "cattleya"
               ]
@@ -4593,7 +4718,9 @@
               "kind": "fan",
               "artist": "羽織Haori",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "edwina_edwards"
               ]
@@ -4753,7 +4880,7 @@
               "height": 414,
               "spoiler": false,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "嗳雪Ai-snow (aisnow432)",
               "source": "https://aisnow432.lofter.com/",
               "tags": [],
@@ -4843,7 +4970,7 @@
               "id": "lotm-vol3-misc-083",
               "src": "/assets/images/misc/v3_14_fors_wall_falling_hair.webp",
               "caption": "Fors Wall with Falling Hair",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 0,
               "chapterTitle": "",
               "width": 919,
@@ -4903,7 +5030,7 @@
               "id": "lotm-vol3-misc-086",
               "src": "/assets/images/misc/v3_25_gehrman_sparrow_on_the_o.webp",
               "caption": "Gehrman Sparrow at Sea",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 0,
               "chapterTitle": "",
               "width": 1080,
@@ -5014,7 +5141,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -5463,7 +5592,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "ancient_sun_god"
               ]
@@ -5481,7 +5612,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "sauron_einhorn_medici",
                 "alista_tudor"
@@ -5500,9 +5633,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "sauron_einhorn_medici"
+                "sauron_einhorn_medici",
+                "salinger"
               ]
             },
             {
@@ -5515,10 +5651,12 @@
               "width": 1080,
               "height": 1461,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Guangzhou Tianwen Kadokawa (official licensed edition)",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "klein_moretti",
                 "evernight_goddess"
@@ -5693,7 +5831,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "reinette_tinekerr",
                 "sharron"
@@ -5712,7 +5852,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "dunn_smith",
                 "leonard_mitchell",
@@ -5861,7 +6003,9 @@
               "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "salinger"
+              ]
             },
             {
               "id": "lotm-vol4-misc-051",
@@ -5912,7 +6056,7 @@
               "height": 534,
               "spoiler": false,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -5985,7 +6129,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -6059,6 +6205,7 @@
               "source": "https://orion37.lofter.com/",
               "tags": [],
               "characters": [
+                "riana_macht",
                 "hazel_macht"
               ]
             },
@@ -6077,7 +6224,8 @@
               "source": "",
               "tags": [],
               "characters": [
-                "klein_moretti"
+                "klein_moretti",
+                "qonas_kilgor"
               ]
             },
             {
@@ -6150,7 +6298,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -6186,7 +6336,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -6290,7 +6442,7 @@
             {
               "id": "lotm-vol5-misc-055",
               "src": "/assets/images/misc/1117_the_five_figures_on_the_l.webp",
-              "caption": "1117 the five figures on the l",
+              "caption": "Chapter 1117: The Strongest Organization (High Resolution)",
               "category": "scenes",
               "chapterSlug": 1117,
               "chapterTitle": "",
@@ -6514,9 +6666,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "trissy"
+                "trissy",
+                "primordial_demoness"
               ]
             },
             {
@@ -6532,7 +6687,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "azik_eggers"
               ]
@@ -6550,7 +6707,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "george_augustus_iii"
               ]
@@ -6568,7 +6727,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "george_augustus_iii"
               ]
@@ -6586,7 +6747,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "trissy"
               ]
@@ -6681,9 +6844,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "cohinem"
+                "cohinem",
+                "soniathrym"
               ]
             },
             {
@@ -6699,7 +6865,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -6715,8 +6883,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
-              "characters": []
+              "tags": [
+                "tarot"
+              ],
+              "characters": [
+                "katarina_pelle"
+              ]
             },
             {
               "id": "lotm-vol5-042",
@@ -6731,7 +6903,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "siatas",
                 "mobet_zoroast"
@@ -6750,14 +6924,18 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
-              "characters": []
+              "tags": [
+                "tarot"
+              ],
+              "characters": [
+                "solomon"
+              ]
             },
             {
               "id": "lotm-vol5-044",
               "src": "/assets/images/lotm/vol_5/Miscellaneous/v5_04_goddess_of_beauty_primor.webp",
               "caption": "Goddess of Beauty / Primordial Painting",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 1150,
               "chapterTitle": "Mad Dash",
               "width": 736,
@@ -6767,7 +6945,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "primordial_demoness"
+              ]
             },
             {
               "id": "lotm-vol5-045",
@@ -6815,8 +6995,8 @@
               "width": 1254,
               "height": 1920,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "_对酒当鸽_",
               "source": "",
               "tags": [],
               "characters": [
@@ -6891,7 +7071,9 @@
               "artist": "",
               "source": "",
               "tags": [],
-              "characters": []
+              "characters": [
+                "solomon"
+              ]
             },
             {
               "id": "lotm-vol5-052",
@@ -6935,7 +7117,7 @@
               "width": 1920,
               "height": 841,
               "spoiler": false,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "蓝十三灰",
               "source": "",
               "tags": [],
@@ -7156,7 +7338,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "amon"
               ]
@@ -7247,7 +7431,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -7279,7 +7465,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti",
                 "amon"
@@ -7515,7 +7703,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "earth_mother"
               ]
@@ -7766,7 +7956,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "derrick_berg"
               ]
@@ -7784,9 +7976,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "fors_wall"
+                "fors_wall",
+                "botis"
               ]
             },
             {
@@ -7802,7 +7997,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "gehrman_sparrow",
                 "derrick_berg",
@@ -7823,7 +8020,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "cohinem"
               ]
@@ -7841,9 +8040,12 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
-                "mother_tree_of_desire"
+                "mother_tree_of_desire",
+                "chained_god"
               ]
             },
             {
@@ -7874,8 +8076,8 @@
               "width": 1600,
               "height": 911,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "OSOT",
               "source": "",
               "tags": [],
               "characters": [
@@ -7895,7 +8097,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "non_canon"
+              ],
               "characters": [
                 "klein_moretti",
                 "leonard_mitchell"
@@ -7914,7 +8118,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "badheil",
                 "omebella"
@@ -8334,7 +8540,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -8500,7 +8708,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -8728,7 +8938,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "bethel_abraham"
               ]
@@ -8746,7 +8958,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "bethel_abraham"
               ]
@@ -8843,7 +9057,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti",
                 "sherlock_moriarty",
@@ -8865,7 +9081,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti",
                 "merlin_hermes"
@@ -8884,7 +9102,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "celestial_worthy"
               ]
@@ -8949,7 +9169,7 @@
               "id": "lotm-vol7-036",
               "src": "/assets/images/lotm/vol_7/Miscellaneous/v7_06_merlin_hermes_white_dove.webp",
               "caption": "Merlin Hermes & White Doves",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 1353,
               "chapterTitle": "Sacrificial Victim",
               "width": 735,
@@ -9436,8 +9656,8 @@
               "width": 3812,
               "height": 1769,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "fan",
+              "artist": "OSOT",
               "source": "",
               "tags": [],
               "characters": [
@@ -9512,7 +9732,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -9623,7 +9845,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": []
             },
             {
@@ -9639,7 +9863,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "klein_moretti"
               ]
@@ -10000,7 +10226,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "amon"
               ]
@@ -10018,7 +10246,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "zhou_mingrui",
                 "celestial_worthy",
@@ -10038,7 +10268,9 @@
               "kind": "unsorted",
               "artist": "",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "evernight_goddess"
               ]
@@ -10544,7 +10776,7 @@
               "height": 1600,
               "spoiler": false,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -10771,8 +11003,8 @@
               "width": 1400,
               "height": 788,
               "spoiler": false,
-              "kind": "unsorted",
-              "artist": "",
+              "kind": "official",
+              "artist": "Lord of the Mysteries official (China Literature)",
               "source": "",
               "tags": [],
               "characters": [
@@ -11317,7 +11549,7 @@
               "height": 1600,
               "spoiler": true,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -11459,7 +11691,7 @@
               "height": 1043,
               "spoiler": true,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],
@@ -11620,7 +11852,7 @@
               "height": 1200,
               "spoiler": true,
               "misc": true,
-              "kind": "unsorted",
+              "kind": "fan",
               "artist": "",
               "source": "",
               "tags": [],

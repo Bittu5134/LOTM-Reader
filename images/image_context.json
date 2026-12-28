@@ -10,7 +10,7 @@
       "gallery": 303,
       "unreferenced": 144
     },
-    "with_art": 350
+    "with_art": 447
   },
   "images": [
     {
@@ -563,6 +563,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "012"
     },
     {
@@ -659,6 +664,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "comic"
+        ]
+      },
       "id": "014"
     },
     {
@@ -699,6 +709,11 @@
           "text_overlay",
           "watermark"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "mayhconan",
+        "credit_basis": "signature and text: 'Illustrated by mayhconan 20200404'"
       },
       "id": "015"
     },
@@ -787,6 +802,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "017"
     },
     {
@@ -826,6 +846,11 @@
         "flags": [
           "watermark"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "OSOT",
+        "credit_basis": "watermark: Osot—酒保 logo, 'Wallpaper: Osot'"
       },
       "id": "018"
     },
@@ -902,6 +927,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "020"
@@ -1125,6 +1155,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "025"
@@ -2045,6 +2080,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "046"
     },
     {
@@ -2082,6 +2122,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "047"
@@ -2163,6 +2208,11 @@
           "watermark",
           "border_frame"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "OSOT",
+        "credit_basis": "watermark: OSOT-"
       },
       "id": "049"
     },
@@ -2292,6 +2342,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "052"
     },
     {
@@ -2365,6 +2420,11 @@
         "mood": "intricate monochrome gothic",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "054"
     },
@@ -2578,6 +2638,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "059"
     },
     {
@@ -2662,6 +2727,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "061"
@@ -2997,6 +3067,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "068"
     },
     {
@@ -3217,7 +3292,10 @@
       },
       "art": {
         "title": "Prince Edessak Augustus",
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "073"
     },
@@ -3260,6 +3338,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "074"
     },
     {
@@ -3295,6 +3378,11 @@
         "mood": "intricate stark monochrome",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "075"
     },
@@ -3416,6 +3504,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
+      },
       "id": "078"
     },
     {
@@ -3501,6 +3594,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "080"
     },
     {
@@ -3576,6 +3674,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "082"
@@ -3857,6 +3960,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "088"
     },
     {
@@ -3895,6 +4003,11 @@
         "mood": "noir graphic monochrome",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "089"
     },
@@ -4009,6 +4122,11 @@
         "mood": "stark detailed monochrome",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "092"
     },
@@ -4135,6 +4253,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "095"
     },
     {
@@ -4174,6 +4297,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "096"
     },
     {
@@ -4211,6 +4339,11 @@
         "mood": "detailed gothic monochrome",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "097"
     },
@@ -4254,7 +4387,10 @@
       },
       "art": {
         "title": "Edwina Edwards",
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "098"
     },
@@ -4825,6 +4961,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "111"
     },
     {
@@ -4947,6 +5088,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "114"
@@ -5236,6 +5382,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "monochrome"
         ]
       },
       "id": "121"
@@ -6065,6 +6216,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "141"
     },
     {
@@ -6427,6 +6583,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "150"
     },
     {
@@ -6503,6 +6664,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "152"
@@ -7174,6 +7340,11 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "tags": [
+          "monochrome"
+        ]
+      },
       "id": "168"
     },
     {
@@ -7372,6 +7543,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "173"
     },
     {
@@ -7461,6 +7637,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "175"
@@ -8051,6 +8232,11 @@
           "low_res"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "189"
     },
     {
@@ -8252,6 +8438,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "194"
@@ -8651,6 +8842,11 @@
           "border_frame",
           "text_overlay",
           "low_res"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "203"
@@ -9511,6 +9707,11 @@
           "watermark"
         ]
       },
+      "art": {
+        "kind": "fan",
+        "artist": "OSOT",
+        "credit_basis": "watermark: OSOT"
+      },
       "id": "224"
     },
     {
@@ -9664,6 +9865,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "228"
@@ -9926,6 +10132,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "234"
     },
     {
@@ -9966,6 +10177,11 @@
           "border_frame",
           "text_overlay",
           "low_res"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "235"
@@ -11460,6 +11676,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "269"
     },
     {
@@ -11498,6 +11719,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "270"
@@ -11539,6 +11765,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "271"
@@ -11583,6 +11814,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "272"
     },
     {
@@ -11621,6 +11857,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "273"
@@ -11663,6 +11904,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "274"
     },
     {
@@ -11703,6 +11949,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "275"
     },
     {
@@ -11739,6 +11990,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "276"
@@ -12108,7 +12364,8 @@
           "susie"
         ],
         "tags": [
-          "chibi"
+          "chibi",
+          "sketch"
         ]
       },
       "id": "284"
@@ -12575,6 +12832,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "monochrome"
         ]
       },
       "id": "295"
@@ -13642,6 +13904,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "318"
     },
     {
@@ -13681,6 +13948,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "319"
@@ -14865,6 +15137,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "347"
     },
     {
@@ -14904,6 +15181,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "348"
@@ -14946,6 +15228,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "349"
     },
     {
@@ -14985,6 +15272,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "350"
@@ -15115,6 +15407,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "353"
     },
     {
@@ -15153,6 +15450,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "354"
@@ -15273,7 +15575,10 @@
       },
       "art": {
         "title": "Gehrman Sparrow in the Rain",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "artist": "-鱼鳞天-",
+        "credit_basis": "watermark: Weibo @-鱼鳞天-"
       },
       "id": "357"
     },
@@ -15736,6 +16041,9 @@
         "spoiler_vol": "",
         "flags": []
       },
+      "art": {
+        "category": "characters"
+      },
       "id": "368"
     },
     {
@@ -15877,7 +16185,10 @@
         "credit_basis": "watermark: LOFTER ID aisnow432",
         "kind": "fan",
         "title": "Cattleya — IX The Hermit Card",
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "371"
     },
@@ -16058,7 +16369,10 @@
         "credit_basis": "watermark: Copyright © 羽織Haori",
         "kind": "fan",
         "title": "Edwina Edwards — XVI The Tower Card",
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "375"
     },
@@ -16870,6 +17184,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "394"
     },
     {
@@ -16909,6 +17228,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "395"
@@ -16952,6 +17276,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "396"
     },
     {
@@ -16991,6 +17320,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "397"
@@ -17035,6 +17369,14 @@
           "chinese_text"
         ]
       },
+      "art": {
+        "kind": "official",
+        "artist": "Guangzhou Tianwen Kadokawa (official licensed edition)",
+        "credit_basis": "copyright line on the image: GUANGZHOU TIANWEN KADOKAWA CO.,LTD",
+        "tags": [
+          "monochrome"
+        ]
+      },
       "id": "398"
     },
     {
@@ -17075,6 +17417,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "399"
@@ -17702,7 +18049,8 @@
       },
       "art": {
         "artist": "蓝十三灰",
-        "credit_basis": "watermark: Weibo @蓝十三灰"
+        "credit_basis": "watermark: Weibo @蓝十三灰",
+        "kind": "fan"
       },
       "id": "414"
     },
@@ -18097,6 +18445,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "423"
     },
     {
@@ -18137,6 +18490,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "424"
@@ -18180,6 +18538,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "425"
     },
     {
@@ -18217,6 +18580,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "426"
@@ -18332,6 +18700,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "429"
     },
     {
@@ -18375,7 +18748,10 @@
       },
       "art": {
         "title": "Katarina Pelle and the Mirror World.",
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "430"
     },
@@ -18414,6 +18790,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "431"
@@ -18458,6 +18839,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "432"
     },
     {
@@ -18500,6 +18886,11 @@
           "caption_mismatch"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "433"
     },
     {
@@ -18539,6 +18930,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "434"
@@ -18627,6 +19023,9 @@
         "mood": "ethereal ornate luminous",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "category": "characters"
       },
       "id": "436"
     },
@@ -18789,6 +19188,11 @@
         "flags": [
           "watermark"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "_对酒当鸽_",
+        "credit_basis": "watermark: Weibo @_对酒当鸽_"
       },
       "id": "440"
     },
@@ -19520,6 +19924,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "457"
     },
     {
@@ -19559,6 +19968,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "458"
@@ -19601,6 +20015,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "459"
@@ -19647,6 +20066,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "460"
     },
     {
@@ -19688,6 +20112,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "461"
     },
     {
@@ -19727,6 +20156,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "462"
@@ -20380,6 +20814,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "non_canon"
+        ]
+      },
       "id": "477"
     },
     {
@@ -20465,6 +20904,11 @@
           "text_overlay",
           "watermark"
         ]
+      },
+      "art": {
+        "kind": "fan",
+        "artist": "OSOT",
+        "credit_basis": "credit text: 绘图: Osot—酒保"
       },
       "id": "479"
     },
@@ -20759,6 +21203,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "486"
     },
     {
@@ -20799,6 +21248,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "487"
@@ -20843,6 +21297,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "488"
     },
     {
@@ -20885,6 +21344,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "489"
     },
     {
@@ -20924,6 +21388,11 @@
         "flags": [
           "border_frame",
           "text_overlay"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "490"
@@ -21139,6 +21608,9 @@
         "mood": "rich golden expressive",
         "spoiler_vol": "",
         "flags": []
+      },
+      "art": {
+        "category": "characters"
       },
       "id": "495"
     },
@@ -22051,6 +22523,11 @@
           "border_frame"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "517"
     },
     {
@@ -22093,6 +22570,11 @@
           "text_overlay"
         ]
       },
+      "art": {
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "518"
     },
     {
@@ -22132,6 +22614,11 @@
         "spoiler_vol": "",
         "flags": [
           "border_frame"
+        ]
+      },
+      "art": {
+        "tags": [
+          "tarot"
         ]
       },
       "id": "519"
@@ -23755,7 +24242,10 @@
         ]
       },
       "art": {
-        "title": "Gentleman Amid Flying Shards"
+        "title": "Gentleman Amid Flying Shards",
+        "kind": "official",
+        "artist": "Lord of the Mysteries official (China Literature)",
+        "credit_basis": "诡秘之主 title logo at bottom right, same book-art set as lotm/book/0092-0094"
       },
       "id": "557"
     },
@@ -25139,7 +25629,10 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Chapter 164: They Were Cold and Ruthless Eyes"
+        "title": "Chapter 164: They Were Cold and Ruthless Eyes",
+        "tags": [
+          "monochrome"
+        ]
       },
       "id": "606"
     },
@@ -25157,6 +25650,12 @@
       "chapter_credits_hint": [],
       "placements": [],
       "visual": {},
+      "art": {
+        "title": "Chapter 209: Light (He Looked Down at His Pale Palm)",
+        "tags": [
+          "tarot"
+        ]
+      },
       "id": "607"
     },
     {
@@ -25173,6 +25672,10 @@
       "chapter_credits_hint": [],
       "placements": [],
       "visual": {},
+      "art": {
+        "title": "Chapter 648: Noon and Night — Giant King's Court",
+        "category": "locations"
+      },
       "id": "608"
     },
     {
@@ -25189,6 +25692,9 @@
       "chapter_credits_hint": [],
       "placements": [],
       "visual": {},
+      "art": {
+        "title": "Chapter 1117: The Strongest Organization (High Resolution)"
+      },
       "id": "609"
     },
     {
@@ -25559,7 +26065,8 @@
         "title": "Alger Wilson at the Ship's Wheel",
         "characters": [
           "alger_wilson"
-        ]
+        ],
+        "kind": "fan"
       },
       "id": "625"
     },
@@ -25796,7 +26303,9 @@
       "visual": {},
       "art": {
         "title": "Young Man in a Newsboy Cap",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "artist's 'Sample' watermark"
       },
       "id": "635"
     },
@@ -26102,7 +26611,9 @@
       "placements": [],
       "visual": {},
       "art": {
-        "title": "Golden-Haired Figure at a Stained-Glass Window"
+        "title": "Golden-Haired Figure at a Stained-Glass Window",
+        "kind": "fan",
+        "credit_basis": "artist's '-SAMPLE-' watermark"
       },
       "id": "648"
     },
@@ -26290,7 +26801,9 @@
       "visual": {},
       "art": {
         "title": "Priest with a Golden Halo",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "artist's 'COMMISSION … do not repost without permission' watermark"
       },
       "id": "656"
     },
@@ -26499,7 +27012,9 @@
       "visual": {},
       "art": {
         "title": "Grinning Man with a Crown of Thorns",
-        "category": "characters"
+        "category": "characters",
+        "kind": "fan",
+        "credit_basis": "artist's 'SAMPLE 無断転用禁止' watermark"
       },
       "id": "665"
     },
@@ -26905,7 +27420,8 @@
         "title": "Fors Wall with Falling Hair",
         "characters": [
           "fors_wall"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "683"
     },
@@ -26977,7 +27493,8 @@
         "title": "Gehrman Sparrow at Sea",
         "characters": [
           "gehrman_sparrow"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "686"
     },
@@ -27000,7 +27517,9 @@
         "characters": [
           "azik_eggers",
           "klein_moretti"
-        ]
+        ],
+        "kind": "fan",
+        "credit_basis": "Lofter watermark 'DollyJa…' at bottom left; the rest of the name is hidden by the flames, so no artist is credited"
       },
       "id": "687"
     },
@@ -27197,6 +27716,9 @@
         "title": "Chapter 213: The Clown (Another Look)",
         "tags": [
           "alternate"
+        ],
+        "characters": [
+          "klein_moretti"
         ]
       },
       "id": "695"
