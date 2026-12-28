@@ -122,7 +122,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -138,7 +138,7 @@
               "height": 1005,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -174,7 +174,7 @@
               "height": 1195,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -208,7 +208,7 @@
               "height": 724,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -317,7 +317,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -357,7 +357,7 @@
               "height": 2400,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic"
@@ -413,7 +413,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -452,7 +452,7 @@
               "height": 1373,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -468,7 +468,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -545,7 +545,7 @@
               "height": 2953,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -563,7 +563,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -584,7 +584,7 @@
               "height": 1013,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -602,7 +602,7 @@
               "height": 900,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -644,7 +644,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -662,7 +662,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -696,7 +696,7 @@
               "height": 2160,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -714,7 +714,7 @@
               "height": 1063,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -732,7 +732,7 @@
               "height": 901,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -806,7 +806,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -824,7 +824,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -844,7 +844,7 @@
               "height": 519,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -902,7 +902,7 @@
               "height": 890,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -920,7 +920,7 @@
               "height": 890,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -958,7 +958,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -974,7 +974,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -990,7 +990,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -1079,7 +1079,7 @@
               "height": 751,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1097,7 +1097,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1115,7 +1115,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1135,7 +1135,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1157,7 +1157,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1177,7 +1177,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1197,7 +1197,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1217,7 +1217,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1274,7 +1274,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tribute"
@@ -1296,7 +1296,7 @@
               "height": 1173,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1375,7 +1375,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1414,7 +1414,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1432,7 +1432,7 @@
               "height": 1515,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate",
@@ -1492,7 +1492,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate"
@@ -1514,7 +1514,7 @@
               "height": 1773,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -1535,7 +1535,7 @@
               "height": 2508,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1598,7 +1598,7 @@
               "height": 1122,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1616,7 +1616,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "chibi",
@@ -1656,7 +1656,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1674,7 +1674,7 @@
               "height": 1188,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1692,7 +1692,7 @@
               "height": 1088,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1750,7 +1750,7 @@
               "height": 901,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "promo"
@@ -1786,7 +1786,7 @@
               "height": 471,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -1804,7 +1804,7 @@
               "height": 1232,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -1842,7 +1842,7 @@
               "height": 1310,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -1880,7 +1880,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -1897,7 +1897,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1916,7 +1916,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1935,7 +1935,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1954,7 +1954,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -1992,7 +1992,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2030,7 +2030,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate"
@@ -2101,7 +2101,7 @@
               "height": 1771,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2119,7 +2119,7 @@
               "height": 1771,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2137,7 +2137,7 @@
               "height": 1811,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -2208,7 +2208,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2226,7 +2226,7 @@
               "height": 1470,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2244,7 +2244,7 @@
               "height": 1509,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -2300,7 +2300,7 @@
               "height": 914,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2319,7 +2319,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2337,7 +2337,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2373,7 +2373,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2412,7 +2412,7 @@
               "height": 932,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2470,7 +2470,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2506,7 +2506,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2597,7 +2597,7 @@
               "height": 1761,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2617,7 +2617,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2637,7 +2637,7 @@
               "height": 1501,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -2674,7 +2674,7 @@
               "height": 667,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -2692,7 +2692,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -2728,7 +2728,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2748,7 +2748,7 @@
               "height": 849,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -2764,7 +2764,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -2802,7 +2802,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -2818,7 +2818,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -2925,7 +2925,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3024,7 +3024,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3082,7 +3082,7 @@
               "height": 1088,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3120,7 +3120,7 @@
               "height": 1104,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3138,7 +3138,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3192,7 +3192,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3210,7 +3210,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3228,7 +3228,7 @@
               "height": 1200,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3247,7 +3247,7 @@
               "height": 1302,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3266,7 +3266,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3316,7 +3316,7 @@
               "height": 986,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -3332,7 +3332,7 @@
               "height": 612,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3350,7 +3350,7 @@
               "height": 543,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3386,7 +3386,7 @@
               "height": 1437,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3405,7 +3405,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3424,7 +3424,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic"
@@ -3475,7 +3475,7 @@
               "height": 1222,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3511,7 +3511,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3531,7 +3531,7 @@
               "height": 1509,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -3552,7 +3552,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3570,7 +3570,7 @@
               "height": 1061,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3588,7 +3588,7 @@
               "height": 1403,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -3642,7 +3642,7 @@
               "height": 1768,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3660,7 +3660,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3678,7 +3678,7 @@
               "height": 1403,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -3698,7 +3698,7 @@
               "height": 1893,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3718,7 +3718,7 @@
               "height": 961,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3736,7 +3736,7 @@
               "height": 1136,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3772,7 +3772,7 @@
               "height": 1794,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -3791,7 +3791,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -3807,7 +3807,7 @@
               "height": 1261,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -3825,7 +3825,7 @@
               "height": 1054,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -3859,7 +3859,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -3927,7 +3927,7 @@
               "height": 901,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "promo"
@@ -3947,7 +3947,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -3969,7 +3969,7 @@
               "height": 1106,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4006,7 +4006,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4026,7 +4026,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -4042,7 +4042,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -4058,7 +4058,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -4147,7 +4147,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4167,7 +4167,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4188,7 +4188,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4208,7 +4208,7 @@
               "height": 552,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4248,7 +4248,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4270,7 +4270,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4291,7 +4291,7 @@
               "height": 1448,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4312,7 +4312,7 @@
               "height": 1403,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -4333,7 +4333,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -4371,7 +4371,7 @@
               "height": 801,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4390,7 +4390,7 @@
               "height": 643,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -4425,7 +4425,7 @@
               "height": 981,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4444,7 +4444,7 @@
               "height": 1055,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4464,7 +4464,7 @@
               "height": 718,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4483,7 +4483,7 @@
               "height": 1041,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4506,7 +4506,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "chibi"
@@ -4527,7 +4527,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4545,7 +4545,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4563,7 +4563,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4599,7 +4599,7 @@
               "height": 1442,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4709,7 +4709,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4747,7 +4747,7 @@
               "height": 1599,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4783,7 +4783,7 @@
               "height": 1258,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4801,7 +4801,7 @@
               "height": 1414,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "promo"
@@ -4839,7 +4839,7 @@
               "height": 512,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -4857,7 +4857,7 @@
               "height": 389,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -4875,7 +4875,7 @@
               "height": 743,
               "spoiler": false,
               "kind": "official",
-              "artist": "Lord of the Mysteries official (China Literature)",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "concept_art"
@@ -4913,7 +4913,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -4930,7 +4930,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -4949,7 +4949,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic",
@@ -4970,7 +4970,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -5010,7 +5010,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome",
@@ -5032,7 +5032,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5051,7 +5051,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5102,7 +5102,7 @@
               "height": 2000,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -5118,7 +5118,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -5134,7 +5134,7 @@
               "height": 2048,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5152,7 +5152,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -5188,7 +5188,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5282,7 +5282,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5300,7 +5300,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5318,7 +5318,7 @@
               "height": 1268,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5354,7 +5354,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -5370,7 +5370,7 @@
               "height": 1414,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5406,7 +5406,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5463,7 +5463,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5483,7 +5483,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5501,7 +5501,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5573,7 +5573,7 @@
               "height": 1050,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5591,7 +5591,7 @@
               "height": 1358,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5609,7 +5609,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5629,7 +5629,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5650,7 +5650,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5692,7 +5692,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "chibi"
@@ -5715,7 +5715,7 @@
               "height": 2036,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate"
@@ -5736,7 +5736,7 @@
               "height": 2000,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate"
@@ -5756,7 +5756,7 @@
               "height": 510,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -5774,7 +5774,7 @@
               "height": 1337,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5848,7 +5848,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5869,7 +5869,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -5909,7 +5909,7 @@
               "height": 1086,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5927,7 +5927,7 @@
               "height": 1298,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5946,7 +5946,7 @@
               "height": 1298,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5965,7 +5965,7 @@
               "height": 1333,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -5983,7 +5983,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6001,7 +6001,7 @@
               "height": 881,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6109,7 +6109,7 @@
               "height": 1641,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6146,7 +6146,7 @@
               "height": 1780,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6185,7 +6185,7 @@
               "height": 946,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6203,7 +6203,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6241,7 +6241,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6278,7 +6278,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6297,7 +6297,7 @@
               "height": 824,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6317,7 +6317,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6335,7 +6335,7 @@
               "height": 1357,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6355,7 +6355,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6411,7 +6411,7 @@
               "height": 2047,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6429,7 +6429,7 @@
               "height": 2443,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6448,7 +6448,7 @@
               "height": 1008,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6472,7 +6472,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -6543,7 +6543,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6561,7 +6561,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6581,7 +6581,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6689,7 +6689,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6710,7 +6710,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6730,7 +6730,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6750,7 +6750,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6770,7 +6770,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6831,7 +6831,7 @@
               "height": 495,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -6867,7 +6867,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6888,7 +6888,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6906,7 +6906,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6926,7 +6926,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6947,7 +6947,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -6985,7 +6985,7 @@
               "height": 1200,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7003,7 +7003,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7039,7 +7039,7 @@
               "height": 825,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7075,7 +7075,7 @@
               "height": 1087,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7093,7 +7093,7 @@
               "height": 1352,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7111,7 +7111,7 @@
               "height": 1352,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -7179,7 +7179,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic"
@@ -7219,7 +7219,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7252,7 +7252,7 @@
               "height": 1238,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7270,7 +7270,7 @@
               "height": 901,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "promo"
@@ -7288,7 +7288,7 @@
               "height": 1040,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7345,7 +7345,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7363,7 +7363,7 @@
               "height": 1129,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -7401,7 +7401,7 @@
               "height": 3496,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7420,7 +7420,7 @@
               "height": 1357,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7456,7 +7456,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -7490,7 +7490,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -7511,7 +7511,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7529,7 +7529,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7583,7 +7583,7 @@
               "height": 3265,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7656,7 +7656,7 @@
               "height": 780,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -7672,7 +7672,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7728,7 +7728,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -7748,7 +7748,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -7764,7 +7764,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7800,7 +7800,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -7836,7 +7836,7 @@
               "height": 1050,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7854,7 +7854,7 @@
               "height": 1050,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7872,7 +7872,7 @@
               "height": 1050,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7890,7 +7890,7 @@
               "height": 1050,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7926,7 +7926,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -7962,7 +7962,7 @@
               "height": 1533,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic"
@@ -7983,7 +7983,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8003,7 +8003,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8024,7 +8024,7 @@
               "height": 1772,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8047,7 +8047,7 @@
               "height": 1769,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8067,7 +8067,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8088,7 +8088,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8145,7 +8145,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8184,7 +8184,7 @@
               "height": 1039,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -8204,7 +8204,7 @@
               "height": 1087,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8222,7 +8222,7 @@
               "height": 736,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8258,7 +8258,7 @@
               "height": 907,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8332,7 +8332,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8350,7 +8350,7 @@
               "height": 979,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8387,7 +8387,7 @@
               "height": 1119,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8405,7 +8405,7 @@
               "height": 607,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8428,7 +8428,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -8444,7 +8444,7 @@
               "height": 800,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8517,7 +8517,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "comic"
@@ -8549,7 +8549,7 @@
               "height": 1271,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8567,7 +8567,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8643,7 +8643,7 @@
               "height": 921,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8661,7 +8661,7 @@
               "height": 3541,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8716,7 +8716,7 @@
               "height": 1736,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8735,7 +8735,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8755,7 +8755,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -8771,7 +8771,7 @@
               "height": 966,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -8787,7 +8787,7 @@
               "height": 1400,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8805,7 +8805,7 @@
               "height": 1080,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8841,7 +8841,7 @@
               "height": 1336,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8859,7 +8859,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8896,7 +8896,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8917,7 +8917,7 @@
               "height": 1434,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -8935,7 +8935,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8953,7 +8953,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8971,7 +8971,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -8991,7 +8991,7 @@
               "height": 1764,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9068,7 +9068,7 @@
               "height": 1233,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9090,7 +9090,7 @@
               "height": 973,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9114,7 +9114,7 @@
               "height": 1782,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9135,7 +9135,7 @@
               "height": 1774,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9155,7 +9155,7 @@
               "height": 793,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9211,7 +9211,7 @@
               "height": 1040,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9230,7 +9230,7 @@
               "height": 1258,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -9251,7 +9251,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9270,7 +9270,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -9290,7 +9290,7 @@
               "height": 1038,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9308,7 +9308,7 @@
               "height": 1203,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9326,7 +9326,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9344,7 +9344,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9362,7 +9362,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9380,7 +9380,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9436,7 +9436,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9506,7 +9506,7 @@
               "height": 3203,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9524,7 +9524,7 @@
               "height": 1439,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9581,7 +9581,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9622,7 +9622,7 @@
               "height": 2000,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9678,7 +9678,7 @@
               "height": 1597,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "monochrome"
@@ -9716,7 +9716,7 @@
               "height": 1200,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9734,7 +9734,7 @@
               "height": 2079,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9752,7 +9752,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9771,7 +9771,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9828,7 +9828,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9846,7 +9846,7 @@
               "height": 1088,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9884,7 +9884,7 @@
               "height": 2048,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9902,7 +9902,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -9959,7 +9959,7 @@
               "height": 3861,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -9977,7 +9977,7 @@
               "height": 715,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -9993,7 +9993,7 @@
               "height": 1057,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10011,7 +10011,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -10027,7 +10027,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10045,7 +10045,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10063,7 +10063,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10177,7 +10177,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10195,7 +10195,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10213,7 +10213,7 @@
               "height": 915,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10271,7 +10271,7 @@
               "height": 1743,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10291,7 +10291,7 @@
               "height": 1773,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10313,7 +10313,7 @@
               "height": 1781,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10333,7 +10333,7 @@
               "height": 572,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tribute"
@@ -10411,7 +10411,7 @@
               "height": 960,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10448,7 +10448,7 @@
               "height": 466,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10467,7 +10467,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10510,7 +10510,7 @@
               "height": 1295,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10546,7 +10546,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10582,7 +10582,7 @@
               "height": 1200,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10600,7 +10600,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10618,7 +10618,7 @@
               "height": 1920,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10670,7 +10670,7 @@
               "height": 1600,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10689,7 +10689,7 @@
               "height": 1021,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -10705,7 +10705,7 @@
               "height": 1153,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -10790,7 +10790,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -10864,7 +10864,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10903,7 +10903,7 @@
               "spoiler": false,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10935,7 +10935,7 @@
               "height": 1358,
               "spoiler": false,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -10953,7 +10953,7 @@
               "height": 2000,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -10969,7 +10969,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -10987,7 +10987,7 @@
               "height": 1920,
               "spoiler": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "tarot"
@@ -11171,7 +11171,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -11228,7 +11228,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -11305,7 +11305,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -11362,7 +11362,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [
                 "alternate"
@@ -11800,7 +11800,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": [
@@ -11838,7 +11838,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -11925,7 +11925,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -11942,7 +11942,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -11959,7 +11959,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -11993,7 +11993,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
@@ -12029,7 +12029,7 @@
               "spoiler": true,
               "misc": true,
               "kind": "unsorted",
-              "artist": "",
+              "artist": "unknown",
               "source": "",
               "tags": [],
               "characters": []
