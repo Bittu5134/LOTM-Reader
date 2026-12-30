@@ -119,9 +119,9 @@ def run_pipeline():
     print(f"Scanning {SOURCE_DIR}...")
     # Two-pass collision-free naming per directory: reserve already-clean WebPs first
     for root, dirs, files in os.walk(SOURCE_DIR):
-        # images/misc and images/art are web-only and keep their original filenames.
+        # images/art is web-only and keep their original filenames.
         if os.path.normpath(root) == os.path.normpath(SOURCE_DIR):
-            dirs[:] = [d for d in dirs if d not in ("misc", "art")]
+            dirs[:] = [d for d in dirs if d not in ("art",)]
         candidates = sorted(f for f in files if f.lower().endswith(valid_exts))
         dir_reserved = set()
         # Pass 1: keep already-clean WebP names untouched (never break chapter links)
