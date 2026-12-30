@@ -11,12 +11,7 @@ COI_CHAPTERS_DIR = Path("chapters/coi/webnovel")
 GALLERY_OUTPUT_PATH = Path("website/src/lib/gallery.json")
 IMG_PUBLIC_PREFIX = "/assets/images"
 
-# Misc artwork (web-only, not chapter illustrations): web gallery only. Excluded from the EPUB and image optimiser.
-MISC_DIR = IMAGES_ROOT / "misc"
-MISC_PUBLIC_PREFIX = "/assets/images/misc"
-MISC_PLACEMENT_FILE = Path("scripts/assets/misc_placement.json")
-
-# Hand-curated art (Drive imports, etc.): web gallery only, tagged misc. kind/artist/source/tags live in metadata.
+# Hand-curated art (Drive imports, older misc art, etc.): web gallery only. Excluded from the EPUB and image optimiser. kind/artist/source/tags live in metadata.
 ART_DIR = IMAGES_ROOT / "art"
 IMAGE_CONTEXT_FILE = Path("images/image_context.json")
 CHARACTERS_FILE = Path("scripts/assets/characters.json")
@@ -113,7 +108,6 @@ BOOK_DEFS = [
         "volume_defs": LOTM_VOLUME_DEFS,
         "cover_rel": "lotm/book/0003.webp",
         "include_empty_volumes": False,
-        "misc_dir": MISC_DIR,
         "misc_volume_id": "bonus",
     },
     {
@@ -411,12 +405,6 @@ def insert_by_chapter(items: list[dict], item: dict) -> None:
     items.append(item)
 
 
-def load_misc_placement() -> dict:
-    if not MISC_PLACEMENT_FILE.exists():
-        return {}
-    return json.loads(MISC_PLACEMENT_FILE.read_text(encoding="utf-8")).get("images", {})
-
-
 def load_art_metadata() -> dict:
     """Per-image records from images/image_context.json, keyed by path under images/.
 
@@ -437,7 +425,7 @@ def load_art_metadata() -> dict:
 
 
 def resolve_art_meta(rel: str, store: dict | None) -> dict:
-    """Merged metadata for one image. rel is relative to images/, e.g. 'misc/Amon.webp'."""
+    """Merged metadata for one image. rel is relative to images/, e.g. 'art/lotm/Amon.webp'."""
     store = store or {"defaults": {}, "items": {}, "visual": {}}
     merged = {
         "kind": "unsorted",
@@ -584,29 +572,9 @@ def _with_tag(fields: dict, tag: str) -> dict:
     return fields
 
 
-def add_misc_items(volumes: list[dict], book_id: str, misc_dir: Path, fallback_volume_id: str, store: dict) -> None:
-    """Place misc artwork in its volume (and chapter, when known), tagged misc (web-only).
-    Misc with a chapter blur until the reader reaches it; misc with no volume are spoilers until the end.
-    Placement comes from MISC_PLACEMENT_FILE; unmapped images go to the fallback volume at volume level."""
-    if not misc_dir.exists():
-        return
-    placement = load_misc_placement()
-    fallback = next((v for v in volumes if v["id"] == fallback_volume_id), None)
-    for img in sorted(misc_dir.glob("*.webp")):
-        spot = placement.get(img.name, {})
-        volume_number = spot.get("volume")
-        target, chapter = _resolve_placement(volumes, volume_number, int(spot.get("chapter") or 0), fallback)
-        if target is None:
-            continue
-        rel = f"{misc_dir.name}/{img.name}"
-        caption = resolve_art_meta(rel, store)["title"] or img.stem.replace("_", " ").strip()
-        _add_loose_entry(target, book_id, rel, img, caption, chapter,
-                         spoiler=volume_number is None, tag="misc", store=store)
-
-
 def add_art_items(volumes: list[dict], book_id: str, art_dir: Path, fallback_volume_id: str, store: dict) -> None:
-    """Place loose art from images/art/ (web-only, tagged misc). Volume and chapter come from metadata;
-    unplaced art goes to the fallback volume as a spoiler until the end, like unplaced misc."""
+    """Place loose art from images/art/ (web-only). Volume and chapter come from metadata;
+    unplaced art goes to the fallback volume as a spoiler until the end."""
     if not art_dir.exists():
         return
     fallback = next((v for v in volumes if v["id"] == fallback_volume_id), None)
@@ -641,8 +609,6 @@ def build_gallery(
             include_empty_volumes=bdef["include_empty_volumes"],
             store=store,
         )
-        if bdef.get("misc_dir"):
-            add_misc_items(volumes_list, bdef["id"], bdef["misc_dir"], bdef["misc_volume_id"], store)
         add_art_items(volumes_list, bdef["id"], ART_DIR, bdef.get("misc_volume_id", "bonus"), store)
         apply_overrides(volumes_list, store)
         characters = tag_characters(volumes_list, load_characters(bdef["id"]))

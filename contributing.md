@@ -108,11 +108,11 @@ Want to add or improve an illustration for a chapter or end-of-volume gallery?
 
 ### 🎨 Adding Art to the Explorer (`/gallery`)
 
-The `/gallery` page also lists web-only art from `images/misc/` and `images/art/`. Every image in the repo, chapter illustrations included, has one record in `images/image_context.json`. Its hand-curated gallery data goes in that record's `"art"` object:
+The `/gallery` page also lists web-only art from `images/art/`. Every image in the repo, chapter illustrations included, has one record in `images/image_context.json`. Its hand-curated gallery data goes in that record's `"art"` object:
 
 ```json
 {
-  "path": "images/misc/Amon.webp",
+  "path": "images/art/lotm/Amon.webp",
   "...": "derived fields: size, chapter placements, visual description",
   "art": { "kind": "fan", "artist": "Example Artist", "credit_basis": "signature, bottom right", "tags": ["chibi"] }
 }
@@ -135,7 +135,7 @@ python scripts/tools/import_art.py temp/drive_inbox           # preview
 python scripts/tools/import_art.py temp/drive_inbox --apply   # convert to WebP and add stubs
 ```
 
-The tool writes WebP files to `images/art/<folder>/` and adds an `"art"` stub to `images/image_context.json` for new images only; run `build_image_context.py --sync` afterwards to fill in the rest of each record. Fill in `artist` and `source` for each stub, then run `python scripts/build_gallery.py`. Files under `images/art/` and `images/misc/` are web-only: the EPUB and image optimiser skip them.
+The tool writes WebP files to `images/art/<folder>/` and adds an `"art"` stub to `images/image_context.json` for new images only; run `build_image_context.py --sync` afterwards to fill in the rest of each record. Fill in `artist` and `source` for each stub, then run `python scripts/build_gallery.py`. Files under `images/art/` are web-only: the EPUB and image optimiser skip them.
 
 ---
 
