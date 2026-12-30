@@ -12537,6 +12537,7 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
+                "comic",
                 "monochrome"
               ],
               "characters": [
@@ -12698,6 +12699,7 @@
               "artist": "Krusier (Kiuyan Ran)",
               "source": "https://www.artstation.com/krusier",
               "tags": [
+                "tribute",
                 "cover"
               ],
               "characters": [
@@ -12759,7 +12761,7 @@
               "id": "coi-vol2-002",
               "src": "/assets/images/coi/vol_2/0124_doll_messenger.webp",
               "caption": "The doll messenger",
-              "category": "scenes",
+              "category": "characters",
               "chapterSlug": 124,
               "chapterTitle": "Method of Self-Protection",
               "width": 1426,
@@ -12949,7 +12951,7 @@
               "id": "coi-vol2-012",
               "src": "/assets/images/coi/vol_2/Miscellaneous/mother_tree_of_desire_emblem.webp",
               "caption": "Mother Tree of Desire (Emblem)",
-              "category": "artifacts",
+              "category": "artworks",
               "chapterSlug": 263,
               "chapterTitle": "Choice",
               "width": 690,
@@ -13086,7 +13088,9 @@
               "kind": "official",
               "artist": "Tianwen Kadokawa",
               "source": "",
-              "tags": [],
+              "tags": [
+                "tarot"
+              ],
               "characters": [
                 "hela"
               ]
@@ -13277,7 +13281,8 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "monochrome"
               ],
               "characters": [
                 "hela"
@@ -13287,7 +13292,7 @@
               "id": "coi-vol3-016",
               "src": "/assets/images/coi/vol_3/Miscellaneous/will_auceptin_ice_cream.webp",
               "caption": "Will Auceptin's ice cream",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 494,
               "chapterTitle": "\"Stolen\" Information",
               "width": 1080,
@@ -13297,7 +13302,8 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "non_canon"
               ],
               "characters": [
                 "will_auceptin"
@@ -13307,7 +13313,7 @@
               "id": "coi-vol3-017",
               "src": "/assets/images/coi/vol_3/Miscellaneous/major_arcana_at_play.webp",
               "caption": "The Major Arcana at play",
-              "category": "artworks",
+              "category": "scenes",
               "chapterSlug": 494,
               "chapterTitle": "\"Stolen\" Information",
               "width": 1080,
@@ -13325,7 +13331,7 @@
               "id": "coi-vol3-018",
               "src": "/assets/images/coi/vol_3/Miscellaneous/puppy_party.webp",
               "caption": "Puppy party",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 494,
               "chapterTitle": "\"Stolen\" Information",
               "width": 700,
@@ -13343,7 +13349,7 @@
               "id": "coi-vol3-019",
               "src": "/assets/images/coi/vol_3/Miscellaneous/goddess_of_fate_emblem.webp",
               "caption": "Goddess of Fate (Emblem)",
-              "category": "artifacts",
+              "category": "artworks",
               "chapterSlug": 494,
               "chapterTitle": "\"Stolen\" Information",
               "width": 690,
@@ -13538,7 +13544,7 @@
               "id": "coi-vol4-009",
               "src": "/assets/images/coi/vol_4/Miscellaneous/magician_hermit_judgment.webp",
               "caption": "The Magician, The Hermit and Judgment",
-              "category": "characters",
+              "category": "artworks",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 1426,
@@ -13547,7 +13553,9 @@
               "kind": "official",
               "artist": "Tianwen Kadokawa",
               "source": "",
-              "tags": [],
+              "tags": [
+                "monochrome"
+              ],
               "characters": [
                 "cattleya",
                 "fors_wall",
@@ -13594,7 +13602,7 @@
               "id": "coi-vol4-012",
               "src": "/assets/images/coi/vol_4/Miscellaneous/book_10_artwork.webp",
               "caption": "Book 10 cover artwork",
-              "category": "artworks",
+              "category": "scenes",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 2000,
@@ -13613,7 +13621,7 @@
               "id": "coi-vol4-013",
               "src": "/assets/images/coi/vol_4/Miscellaneous/chasel_rabbit.webp",
               "caption": "Chasel, the Rabbit of Knowledge",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 1080,
@@ -13633,7 +13641,7 @@
               "id": "coi-vol4-014",
               "src": "/assets/images/coi/vol_4/Miscellaneous/three_at_sea.webp",
               "caption": "Three's company at sea",
-              "category": "artworks",
+              "category": "scenes",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 1080,
@@ -13651,7 +13659,7 @@
               "id": "coi-vol4-015",
               "src": "/assets/images/coi/vol_4/Miscellaneous/pica_bestiary_of_ludwig.webp",
               "caption": "The Pica Bestiary of Ludwig",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 710,
@@ -13671,7 +13679,7 @@
               "id": "coi-vol4-016",
               "src": "/assets/images/coi/vol_4/Miscellaneous/ludwig_gastronomic_journal.webp",
               "caption": "Ludwig's gastronomic journal",
-              "category": "artworks",
+              "category": "artifacts",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 722,
@@ -13681,7 +13689,8 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "comic"
               ],
               "characters": [
                 "ludwig"
@@ -13691,7 +13700,7 @@
               "id": "coi-vol4-017",
               "src": "/assets/images/coi/vol_4/Miscellaneous/ludwig_veteran_gourmand.webp",
               "caption": "Ludwig, the veteran gourmand",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 2000,
@@ -13711,7 +13720,7 @@
               "id": "coi-vol4-018",
               "src": "/assets/images/coi/vol_4/Miscellaneous/reinette_tinekerr_heart.webp",
               "caption": "Reinette Tinekerr's heart",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 735,
               "chapterTitle": "I Have Sinned",
               "width": 2000,
@@ -13874,7 +13883,7 @@
               "id": "coi-vol5-008",
               "src": "/assets/images/coi/vol_5/Miscellaneous/another_day_of_happy_play.webp",
               "caption": "Another day of happy play!",
-              "category": "artworks",
+              "category": "scenes",
               "chapterSlug": 884,
               "chapterTitle": "The Future He Proclaimed",
               "width": 2000,
@@ -13902,7 +13911,8 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "non_canon"
               ],
               "characters": []
             },
@@ -13910,7 +13920,7 @@
               "id": "coi-vol5-010",
               "src": "/assets/images/coi/vol_5/Miscellaneous/ding_your_good_friend_lumian.webp",
               "caption": "\"Ding, your good friend Lumian has been promoted to Demoness of Despair\"",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 884,
               "chapterTitle": "The Future He Proclaimed",
               "width": 1429,
@@ -13930,7 +13940,7 @@
               "id": "coi-vol5-011",
               "src": "/assets/images/coi/vol_5/Miscellaneous/her_beauty_is_so_striking.webp",
               "caption": "\"Her beauty is so striking it's almost aggressive\"",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 884,
               "chapterTitle": "The Future He Proclaimed",
               "width": 1429,
@@ -13948,7 +13958,7 @@
               "id": "coi-vol5-012",
               "src": "/assets/images/coi/vol_5/Miscellaneous/just_being_alive.webp",
               "caption": "\"Just being alive is good enough\"",
-              "category": "artworks",
+              "category": "characters",
               "chapterSlug": 884,
               "chapterTitle": "The Future He Proclaimed",
               "width": 1429,
@@ -13976,7 +13986,8 @@
               "artist": "Tianwen Kadokawa",
               "source": "",
               "tags": [
-                "chibi"
+                "chibi",
+                "meme"
               ],
               "characters": []
             },
@@ -13993,7 +14004,9 @@
               "kind": "official",
               "artist": "Yuewen Group",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {
@@ -14009,7 +14022,9 @@
               "kind": "official",
               "artist": "Yuewen Group",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             },
             {
@@ -14041,7 +14056,9 @@
               "kind": "official",
               "artist": "Yuewen Group",
               "source": "",
-              "tags": [],
+              "tags": [
+                "promo"
+              ],
               "characters": []
             }
           ]

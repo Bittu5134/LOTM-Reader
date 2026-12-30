@@ -47,6 +47,7 @@
         "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
         "title": "Aurore riding through the mountains",
         "tags": [
+          "comic",
           "monochrome"
         ],
         "characters": [
@@ -171,7 +172,8 @@
         "title": "The doll messenger",
         "tags": [
           "monochrome"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "004"
     },
@@ -13330,7 +13332,10 @@
           "aurore_lee",
           "lumian_lee"
         ],
-        "category": "artworks"
+        "category": "artworks",
+        "tags": [
+          "tribute"
+        ]
       },
       "id": "283"
     },
@@ -13414,7 +13419,8 @@
         "title": "Circle of Inevitability (Emblem)",
         "tags": [
           "promo"
-        ]
+        ],
+        "category": "artifacts"
       },
       "id": "285"
     },
@@ -13623,7 +13629,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 4"
+        "title": "Chinese Edition Cover, Book 4",
+        "category": "artworks"
       },
       "id": "290"
     },
@@ -13833,7 +13840,8 @@
         ],
         "characters": [
           "mother_tree_of_desire"
-        ]
+        ],
+        "category": "artworks"
       },
       "id": "295"
     },
@@ -13998,7 +14006,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 6"
+        "title": "Chinese Edition Cover, Book 6",
+        "category": "artworks"
       },
       "id": "299"
     },
@@ -14079,7 +14088,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 7"
+        "title": "Chinese Edition Cover, Book 7",
+        "category": "artworks"
       },
       "id": "301"
     },
@@ -14118,7 +14128,8 @@
         "title": "Goddess of Fate (Emblem)",
         "tags": [
           "promo"
-        ]
+        ],
+        "category": "artworks"
       },
       "id": "302"
     },
@@ -14158,7 +14169,10 @@
         "characters": [
           "hela"
         ],
-        "category": "characters"
+        "category": "characters",
+        "tags": [
+          "tarot"
+        ]
       },
       "id": "303"
     },
@@ -14195,7 +14209,8 @@
         "artist": "Tianwen Kadokawa",
         "credit_basis": "publisher named in the source file name; illustrator to be determined",
         "tags": [
-          "chibi"
+          "chibi",
+          "monochrome"
         ],
         "title": "Hela (chibi)",
         "characters": [
@@ -14240,7 +14255,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "The Major Arcana at play"
+        "title": "The Major Arcana at play",
+        "category": "scenes"
       },
       "id": "305"
     },
@@ -14279,7 +14295,8 @@
         "title": "Mother Goddess of Depravity (Emblem)",
         "tags": [
           "promo"
-        ]
+        ],
+        "category": "artifacts"
       },
       "id": "306"
     },
@@ -14318,7 +14335,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "Puppy party"
+        "title": "Puppy party",
+        "category": "characters"
       },
       "id": "307"
     },
@@ -14358,7 +14376,8 @@
           "chibi",
           "comic"
         ],
-        "title": "Telegraph group night chat"
+        "title": "Telegraph group night chat",
+        "category": "artworks"
       },
       "id": "308"
     },
@@ -14560,12 +14579,14 @@
         "artist": "Tianwen Kadokawa",
         "credit_basis": "publisher named in the source file name; illustrator to be determined",
         "tags": [
-          "chibi"
+          "chibi",
+          "non_canon"
         ],
         "title": "Will Auceptin's ice cream",
         "characters": [
           "will_auceptin"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "313"
     },
@@ -14605,7 +14626,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 9"
+        "title": "Chinese Edition Cover, Book 9",
+        "category": "artworks"
       },
       "id": "314"
     },
@@ -14645,7 +14667,8 @@
         "tags": [
           "alternate"
         ],
-        "title": "Book 10 cover artwork"
+        "title": "Book 10 cover artwork",
+        "category": "scenes"
       },
       "id": "315"
     },
@@ -14685,7 +14708,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 10"
+        "title": "Chinese Edition Cover, Book 10",
+        "category": "artworks"
       },
       "id": "316"
     },
@@ -14727,7 +14751,8 @@
         "title": "Chasel, the Rabbit of Knowledge",
         "characters": [
           "chasel"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "317"
     },
@@ -14841,12 +14866,14 @@
         "artist": "Tianwen Kadokawa",
         "credit_basis": "publisher named in the source file name; illustrator to be determined",
         "tags": [
-          "chibi"
+          "chibi",
+          "comic"
         ],
         "title": "Ludwig's gastronomic journal",
         "characters": [
           "ludwig"
-        ]
+        ],
+        "category": "artifacts"
       },
       "id": "320"
     },
@@ -14888,7 +14915,8 @@
         "title": "Ludwig, the veteran gourmand",
         "characters": [
           "ludwig"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "321"
     },
@@ -14929,7 +14957,11 @@
           "cattleya",
           "fors_wall",
           "xio_derecha"
-        ]
+        ],
+        "tags": [
+          "monochrome"
+        ],
+        "category": "artworks"
       },
       "id": "322"
     },
@@ -14971,7 +15003,8 @@
         "title": "The Pica Bestiary of Ludwig",
         "characters": [
           "ludwig"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "323"
     },
@@ -15013,7 +15046,8 @@
         "title": "Reinette Tinekerr's heart",
         "characters": [
           "reinette_tinekerr"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "324"
     },
@@ -15094,7 +15128,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "Three's company at sea"
+        "title": "Three's company at sea",
+        "category": "scenes"
       },
       "id": "326"
     },
@@ -15134,7 +15169,8 @@
         "characters": [
           "franca_roland",
           "jenna"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "327"
     },
@@ -15173,7 +15209,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "Another day of happy play!"
+        "title": "Another day of happy play!",
+        "category": "scenes"
       },
       "id": "328"
     },
@@ -15210,7 +15247,8 @@
         "artist": "Krusier (Kiuyan Ran)",
         "credit_basis": "same artwork as a signed post on the artist's ArtStation",
         "source": "https://www.artstation.com/krusier",
-        "title": "Book 11 cover artwork"
+        "title": "Book 11 cover artwork",
+        "category": "artworks"
       },
       "id": "329"
     },
@@ -15249,7 +15287,8 @@
         "tags": [
           "cover"
         ],
-        "title": "Chinese Edition Cover, Book 12"
+        "title": "Chinese Edition Cover, Book 12",
+        "category": "artworks"
       },
       "id": "330"
     },
@@ -15291,7 +15330,8 @@
         "title": "\"Ding, your good friend Lumian has been promoted to Demoness of Despair\"",
         "characters": [
           "lumian_lee"
-        ]
+        ],
+        "category": "characters"
       },
       "id": "331"
     },
@@ -15330,7 +15370,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "\"Her beauty is so striking it's almost aggressive\""
+        "title": "\"Her beauty is so striking it's almost aggressive\"",
+        "category": "characters"
       },
       "id": "332"
     },
@@ -15367,7 +15408,10 @@
         "artist": "Yuewen Group",
         "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
         "title": "Inextinguishable Ravings (Emblem)",
-        "category": "pathways"
+        "category": "pathways",
+        "tags": [
+          "promo"
+        ]
       },
       "id": "333"
     },
@@ -15406,7 +15450,8 @@
         "tags": [
           "chibi"
         ],
-        "title": "\"Just being alive is good enough\""
+        "title": "\"Just being alive is good enough\"",
+        "category": "characters"
       },
       "id": "334"
     },
@@ -15443,9 +15488,11 @@
         "artist": "Tianwen Kadokawa",
         "credit_basis": "publisher named in the source file name; illustrator to be determined",
         "tags": [
-          "chibi"
+          "chibi",
+          "meme"
         ],
-        "title": "\"My godfather became my godmother?\""
+        "title": "\"My godfather became my godmother?\"",
+        "category": "artworks"
       },
       "id": "335"
     },
@@ -15559,9 +15606,11 @@
         "artist": "Tianwen Kadokawa",
         "credit_basis": "publisher named in the source file name; illustrator to be determined",
         "tags": [
-          "chibi"
+          "chibi",
+          "non_canon"
         ],
-        "title": "The puppy bus"
+        "title": "The puppy bus",
+        "category": "artworks"
       },
       "id": "338"
     },
@@ -15598,7 +15647,10 @@
         "artist": "Yuewen Group",
         "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
         "title": "Supernova Dominator (Emblem)",
-        "category": "pathways"
+        "category": "pathways",
+        "tags": [
+          "promo"
+        ]
       },
       "id": "339"
     },
@@ -15635,7 +15687,10 @@
         "artist": "Yuewen Group",
         "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
         "title": "Uncertain Mist (Emblem)",
-        "category": "pathways"
+        "category": "pathways",
+        "tags": [
+          "promo"
+        ]
       },
       "id": "340"
     },
