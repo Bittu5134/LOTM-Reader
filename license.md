@@ -56,11 +56,6 @@ Artists identified from watermarks and signatures on the images and from artist 
 * **Xiaohongshu (rednote):** `ID 2620732032`, `ID 295235090`, `ID 5399279668`, `ID 5430856422`, `ID 572907481`, `ID 63816535570`, `ID 888269526`, `ID 95309682728`
 * **Signature or other:** `awrne_`, `fawanwenjiupao75017`, `ganbuganrangwochumeilin`, `kongzheng504`, `liaooooo`, `maikelaien`, `moyhconan`, `Noire`, `OSOT`, `Silver Traveller`, `sleepy1292673668`, `summerdaygloom`, `wuyanrumeng`, `ywmegane`, `zhongzhixian`, `zszero`, `一个什么也发不出去的大寄院`, `咕咕菇`, `明烛风西`, `羽織Haori`
 
-### Cards of Blasphemy
-Major Arcana deck by **Vermilion Concept**, based on the Cards of Blasphemy of the novels and shown on the `/gallery` page only. All rights belong to its creators; please support them.
-* **Source:** [Kickstarter project](https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana)
-* **Buy the deck:** [shop.vermilion.cc](https://shop.vermilion.cc/products/cards-of-blasphemy)
-
 ### Community Archive Sources
 * **Google Drive (Reddit LOTM Art Folder):** [drive.google.com/drive/folders/1xuRl-VvCrUYuWa0ZyjJL3fzHF1DOCCPk](https://drive.google.com/drive/folders/1xuRl-VvCrUYuWa0ZyjJL3fzHF1DOCCPk)
 * **MEGA (`Images.zip` & `Art LOTM.zip`):** [mega.nz/folder/GdAFXS4K](https://mega.nz/folder/GdAFXS4K#OnH8HqHI7N04FKbFx_cRXA)
