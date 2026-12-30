@@ -57,6 +57,7 @@ Artists identified from watermarks and signatures on the images and from artist 
 * **MEGA (Uncompressed Art Archive):** [mega.nz/file/zUoyRRjY](https://mega.nz/file/zUoyRRjY#D3C_Di2Z-jygdZNrsLpdpFIDvhdxn2Rt7IQujvhENS0)
 * **MEGA (Official & Fan Arts EPUB):** [mega.nz/file/SypliTwC](https://mega.nz/file/SypliTwC#aXaZXe8Y6qEujoym6ZEq0RoBxAQKos7N1exX_xF67bA)
 * **Google Drive (LotM Gallery: Source Castle):** [drive.google.com/drive/folders/1I999DvsFyp9klkmKfaiRw7hxwI54uw3A](https://drive.google.com/drive/folders/1I999DvsFyp9klkmKfaiRw7hxwI54uw3A). Official and fan art used on the `/gallery` page. Per-image artist credits are in `images/image_context.json` where known.
+* **Reddit (Official Major Arcana):** [high-resolution set](https://www.reddit.com/r/LordofTheMysteries/comments/1yj70mf/lotm_art_all_22_major_arcana_tarot_cards_in_high/). Tarot cards printed in the Yen Press edition, illustrator to be determined. Shown on the `/gallery` page only.
 * **Additional Social Links:** [Xiaohongshu (Ch 211, ID: 778204128)](http://xhslink.com/o/8xxuuA86KNY), [Weibo Reference](https://weibo.com/5976068882/5087400189755480)
 
 ---
