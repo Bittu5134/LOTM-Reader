@@ -2,15 +2,15 @@
   "schema_version": 2,
   "art_fields": "Hand-curated, read by scripts/build_gallery.py for the /gallery page; kept across rebuilds. kind: official | fan | unsorted (unsorted shows only under All). artist/source: credited on the page, leave blank if unknown and never guess. credit_basis: the evidence for a credit (not shown). title, category (scenes | characters | artworks | locations | artifacts | pathways), tags (fixed list in build_gallery.py TAGS), characters / no_characters (slugs from scripts/assets/characters.json). Loose art only: book (lotm | coi), volume, chapter.",
   "summary": {
-    "total_images": 937,
+    "total_images": 938,
     "with_visual_context": 605,
     "by_role": {
       "inline": 259,
       "cover": 20,
-      "gallery": 468,
+      "gallery": 469,
       "unreferenced": 190
     },
-    "with_art": 937
+    "with_art": 938
   },
   "images": [
     {
@@ -17131,7 +17131,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 217.9,
+      "size_kb": 230.5,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -17168,7 +17168,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 271.1,
+      "size_kb": 253.7,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -17252,7 +17252,7 @@
           "chapter_num": 1034,
           "chapter_title": "Tarot Club",
           "category": "Volume 6",
-          "line": 353,
+          "line": 355,
           "kind": "gallery",
           "gallery_section": "Art",
           "alt": "Book 13 cover artwork",
@@ -17320,7 +17320,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 207.2,
+      "size_kb": 249.5,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -17347,6 +17347,43 @@
         "category": "pathways"
       },
       "id": "384"
+    },
+    {
+      "path": "images/coi/vol_6/Pathways/progress_3.webp",
+      "filename": "progress_3.webp",
+      "book": "coi",
+      "folder": "vol_6/Pathways",
+      "role": "gallery",
+      "width": 1414,
+      "height": 2000,
+      "aspect": 0.71,
+      "size_kb": 248.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "coi",
+          "chapter_file": "chapters/coi/webnovel/1034.md",
+          "chapter_num": 1034,
+          "chapter_title": "Tarot Club",
+          "category": "Volume 6",
+          "line": 351,
+          "kind": "gallery",
+          "gallery_section": "Pathways Guide",
+          "alt": "",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "kind": "fan",
+        "artist": "LOTM-Reader community",
+        "credit_basis": "page made for this project",
+        "title": "Pathways Progress, Volume 6 (3)",
+        "category": "pathways"
+      },
+      "id": "385"
     },
     {
       "path": "images/coi/vol_6/Pathways/shaman_pathway.webp",
@@ -17383,7 +17420,7 @@
         "title": "Shaman Pathway",
         "category": "pathways"
       },
-      "id": "385"
+      "id": "386"
     },
     {
       "path": "images/coi/vol_7/Miscellaneous/high_dimensional_overseer_emblem.webp",
@@ -17423,7 +17460,7 @@
         ],
         "category": "pathways"
       },
-      "id": "386"
+      "id": "387"
     },
     {
       "path": "images/coi/vol_7/Miscellaneous/monarch_of_decay_emblem.webp",
@@ -17463,7 +17500,7 @@
         ],
         "category": "pathways"
       },
-      "id": "387"
+      "id": "388"
     },
     {
       "path": "images/coi/vol_7/Pathways/calamity_of_destruction.webp",
@@ -17500,7 +17537,7 @@
         "title": "Calamity of Destruction",
         "category": "pathways"
       },
-      "id": "388"
+      "id": "389"
     },
     {
       "path": "images/coi/vol_7/Pathways/demon_of_knowledge.webp",
@@ -17537,7 +17574,7 @@
         "title": "Demon of Knowledge",
         "category": "pathways"
       },
-      "id": "389"
+      "id": "390"
     },
     {
       "path": "images/coi/vol_7/Pathways/eternal_darkness.webp",
@@ -17574,7 +17611,7 @@
         "title": "Eternal Darkness",
         "category": "pathways"
       },
-      "id": "390"
+      "id": "391"
     },
     {
       "path": "images/coi/vol_7/Pathways/father_of_devils.webp",
@@ -17611,7 +17648,7 @@
         "title": "Father of Devils",
         "category": "pathways"
       },
-      "id": "391"
+      "id": "392"
     },
     {
       "path": "images/coi/vol_7/Pathways/god_almighty.webp",
@@ -17648,7 +17685,7 @@
         "title": "God Almighty",
         "category": "pathways"
       },
-      "id": "392"
+      "id": "393"
     },
     {
       "path": "images/coi/vol_7/Pathways/goddess_of_origins.webp",
@@ -17685,7 +17722,7 @@
         "title": "Goddess of Origins",
         "category": "pathways"
       },
-      "id": "393"
+      "id": "394"
     },
     {
       "path": "images/coi/vol_7/Pathways/initiator_pathway.webp",
@@ -17722,7 +17759,7 @@
         "title": "Initiator Pathway",
         "category": "pathways"
       },
-      "id": "394"
+      "id": "395"
     },
     {
       "path": "images/coi/vol_7/Pathways/key_of_light.webp",
@@ -17759,7 +17796,7 @@
         "title": "Key of Light",
         "category": "pathways"
       },
-      "id": "395"
+      "id": "396"
     },
     {
       "path": "images/coi/vol_7/Pathways/lord_of_the_mysteries.webp",
@@ -17796,7 +17833,7 @@
         "title": "Lord of the Mysteries",
         "category": "pathways"
       },
-      "id": "396"
+      "id": "397"
     },
     {
       "path": "images/coi/vol_7/Pathways/patient_pathway.webp",
@@ -17833,7 +17870,7 @@
         "title": "Patient Pathway",
         "category": "pathways"
       },
-      "id": "397"
+      "id": "398"
     },
     {
       "path": "images/coi/vol_7/Pathways/progress_1.webp",
@@ -17870,7 +17907,7 @@
         "title": "Pathways Progress, Volume 7 (1)",
         "category": "pathways"
       },
-      "id": "398"
+      "id": "399"
     },
     {
       "path": "images/coi/vol_7/Pathways/progress_2.webp",
@@ -17881,7 +17918,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 225.2,
+      "size_kb": 228.3,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -17907,7 +17944,7 @@
         "title": "Pathways Progress, Volume 7 (2)",
         "category": "pathways"
       },
-      "id": "399"
+      "id": "400"
     },
     {
       "path": "images/coi/vol_7/Pathways/progress_3.webp",
@@ -17944,7 +17981,7 @@
         "title": "Pathways Progress, Volume 7 (3)",
         "category": "pathways"
       },
-      "id": "400"
+      "id": "401"
     },
     {
       "path": "images/coi/vol_7/Pathways/progress_4.webp",
@@ -17981,7 +18018,7 @@
         "title": "Pathways Progress, Volume 7 (4)",
         "category": "pathways"
       },
-      "id": "401"
+      "id": "402"
     },
     {
       "path": "images/coi/vol_7/Pathways/progress_5.webp",
@@ -18018,7 +18055,7 @@
         "title": "Pathways Progress, Volume 7 (5)",
         "category": "pathways"
       },
-      "id": "402"
+      "id": "403"
     },
     {
       "path": "images/coi/vol_7/Pathways/the_anarchy.webp",
@@ -18055,7 +18092,7 @@
         "title": "The Anarchy",
         "category": "pathways"
       },
-      "id": "403"
+      "id": "404"
     },
     {
       "path": "images/coi/vol_7/Pathways/the_hidden_fourth_pillar.webp",
@@ -18092,7 +18129,7 @@
         "title": "The Hidden Fourth Pillar",
         "category": "pathways"
       },
-      "id": "404"
+      "id": "405"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_abyss_pathway.webp",
@@ -18130,7 +18167,7 @@
         "title": "Abyss Pathway, complete",
         "category": "pathways"
       },
-      "id": "405"
+      "id": "406"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_astronomy_aficionado_pathway.webp",
@@ -18167,7 +18204,7 @@
         "title": "Astronomy Aficionado Pathway, complete",
         "category": "pathways"
       },
-      "id": "406"
+      "id": "407"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_black_emperor_pathway.webp",
@@ -18205,7 +18242,7 @@
         "title": "Black Emperor Pathway, complete",
         "category": "pathways"
       },
-      "id": "407"
+      "id": "408"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_broker_pathway.webp",
@@ -18242,7 +18279,7 @@
         "title": "Broker Pathway, complete",
         "category": "pathways"
       },
-      "id": "408"
+      "id": "409"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_chained_pathway.webp",
@@ -18280,7 +18317,7 @@
         "title": "Chained Pathway, complete",
         "category": "pathways"
       },
-      "id": "409"
+      "id": "410"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_darkness_pathway.webp",
@@ -18318,7 +18355,7 @@
         "title": "Darkness Pathway, complete",
         "category": "pathways"
       },
-      "id": "410"
+      "id": "411"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_death_pathway.webp",
@@ -18356,7 +18393,7 @@
         "title": "Death Pathway, complete",
         "category": "pathways"
       },
-      "id": "411"
+      "id": "412"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_demoness_pathway.webp",
@@ -18394,7 +18431,7 @@
         "title": "Demoness Pathway, complete",
         "category": "pathways"
       },
-      "id": "412"
+      "id": "413"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_door_pathway.webp",
@@ -18432,7 +18469,7 @@
         "title": "Door Pathway, complete",
         "category": "pathways"
       },
-      "id": "413"
+      "id": "414"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_dreamless_pathway.webp",
@@ -18469,7 +18506,7 @@
         "title": "Dreamless Pathway, complete",
         "category": "pathways"
       },
-      "id": "414"
+      "id": "415"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_error_pathway.webp",
@@ -18507,7 +18544,7 @@
         "title": "Error Pathway, complete",
         "category": "pathways"
       },
-      "id": "415"
+      "id": "416"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_fool_pathway.webp",
@@ -18545,7 +18582,7 @@
         "title": "Fool Pathway, complete",
         "category": "pathways"
       },
-      "id": "416"
+      "id": "417"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_hanged_man_pathway.webp",
@@ -18583,7 +18620,7 @@
         "title": "Hanged Man Pathway, complete",
         "category": "pathways"
       },
-      "id": "417"
+      "id": "418"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_hermit_pathway.webp",
@@ -18621,7 +18658,7 @@
         "title": "Hermit Pathway, complete",
         "category": "pathways"
       },
-      "id": "418"
+      "id": "419"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_inevitability_pathway.webp",
@@ -18658,7 +18695,7 @@
         "title": "Inevitability Pathway, complete",
         "category": "pathways"
       },
-      "id": "419"
+      "id": "420"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_initiator_pathway.webp",
@@ -18695,7 +18732,7 @@
         "title": "Initiator Pathway, complete",
         "category": "pathways"
       },
-      "id": "420"
+      "id": "421"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_justiciar_pathway.webp",
@@ -18733,7 +18770,7 @@
         "title": "Justiciar Pathway, complete",
         "category": "pathways"
       },
-      "id": "421"
+      "id": "422"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_moon_pathway.webp",
@@ -18771,7 +18808,7 @@
         "title": "Moon Pathway, complete",
         "category": "pathways"
       },
-      "id": "422"
+      "id": "423"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_mother_pathway.webp",
@@ -18809,7 +18846,7 @@
         "title": "Mother Pathway, complete",
         "category": "pathways"
       },
-      "id": "423"
+      "id": "424"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_paragon_pathway.webp",
@@ -18847,7 +18884,7 @@
         "title": "Paragon Pathway, complete",
         "category": "pathways"
       },
-      "id": "424"
+      "id": "425"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_patient_pathway.webp",
@@ -18884,7 +18921,7 @@
         "title": "Patient Pathway, complete",
         "category": "pathways"
       },
-      "id": "425"
+      "id": "426"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_red_priest_pathway.webp",
@@ -18922,7 +18959,7 @@
         "title": "Red Priest Pathway, complete",
         "category": "pathways"
       },
-      "id": "426"
+      "id": "427"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_scrooge_pathway.webp",
@@ -18959,7 +18996,7 @@
         "title": "Scrooge Pathway, complete",
         "category": "pathways"
       },
-      "id": "427"
+      "id": "428"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_shaman_pathway.webp",
@@ -18996,7 +19033,7 @@
         "title": "Shaman Pathway, complete",
         "category": "pathways"
       },
-      "id": "428"
+      "id": "429"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_sun_pathway.webp",
@@ -19034,7 +19071,7 @@
         "title": "Sun Pathway, complete",
         "category": "pathways"
       },
-      "id": "429"
+      "id": "430"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_tramp_pathway.webp",
@@ -19071,7 +19108,7 @@
         "title": "Tramp Pathway, complete",
         "category": "pathways"
       },
-      "id": "430"
+      "id": "431"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_twilight_giant_pathway.webp",
@@ -19109,7 +19146,7 @@
         "title": "Twilight Giant Pathway, complete",
         "category": "pathways"
       },
-      "id": "431"
+      "id": "432"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_tyrant_pathway.webp",
@@ -19147,7 +19184,7 @@
         "title": "Tyrant Pathway, complete",
         "category": "pathways"
       },
-      "id": "432"
+      "id": "433"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_villain_pathway.webp",
@@ -19184,7 +19221,7 @@
         "title": "Villain Pathway, complete",
         "category": "pathways"
       },
-      "id": "433"
+      "id": "434"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_visionary_pathway.webp",
@@ -19222,7 +19259,7 @@
         "title": "Visionary Pathway, complete",
         "category": "pathways"
       },
-      "id": "434"
+      "id": "435"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_wheel_of_fortune_pathway.webp",
@@ -19260,7 +19297,7 @@
         "title": "Wheel of Fortune Pathway, complete",
         "category": "pathways"
       },
-      "id": "435"
+      "id": "436"
     },
     {
       "path": "images/coi/vol_8/Pathways/complete_white_tower_pathway.webp",
@@ -19298,7 +19335,7 @@
         "title": "White Tower Pathway, complete",
         "category": "pathways"
       },
-      "id": "436"
+      "id": "437"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_1.webp",
@@ -19335,7 +19372,7 @@
         "title": "Pathways Progress, Volume 8 (1)",
         "category": "pathways"
       },
-      "id": "437"
+      "id": "438"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_2.webp",
@@ -19346,7 +19383,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 231.8,
+      "size_kb": 234.6,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -19372,7 +19409,7 @@
         "title": "Pathways Progress, Volume 8 (2)",
         "category": "pathways"
       },
-      "id": "438"
+      "id": "439"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_3.webp",
@@ -19409,7 +19446,7 @@
         "title": "Pathways Progress, Volume 8 (3)",
         "category": "pathways"
       },
-      "id": "439"
+      "id": "440"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_4.webp",
@@ -19446,7 +19483,7 @@
         "title": "Pathways Progress, Volume 8 (4)",
         "category": "pathways"
       },
-      "id": "440"
+      "id": "441"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_5.webp",
@@ -19483,7 +19520,7 @@
         "title": "Pathways Progress, Volume 8 (5)",
         "category": "pathways"
       },
-      "id": "441"
+      "id": "442"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_6.webp",
@@ -19494,7 +19531,7 @@
       "width": 1414,
       "height": 2000,
       "aspect": 0.71,
-      "size_kb": 247.1,
+      "size_kb": 246.9,
       "has_alpha_cutout": false,
       "chapter_credits_hint": [],
       "placements": [
@@ -19520,7 +19557,7 @@
         "title": "Pathways Progress, Volume 8 (6)",
         "category": "pathways"
       },
-      "id": "442"
+      "id": "443"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_7.webp",
@@ -19557,7 +19594,7 @@
         "title": "Pathways Progress, Volume 8 (7)",
         "category": "pathways"
       },
-      "id": "443"
+      "id": "444"
     },
     {
       "path": "images/coi/vol_8/Pathways/progress_8.webp",
@@ -19594,7 +19631,7 @@
         "title": "Pathways Progress, Volume 8 (8)",
         "category": "pathways"
       },
-      "id": "444"
+      "id": "445"
     },
     {
       "path": "images/lotm/backgrounds/tingen_city.webp",
@@ -19640,7 +19677,7 @@
         "kind": "official",
         "title": "Tingen City (Loen Kingdom)"
       },
-      "id": "445"
+      "id": "446"
     },
     {
       "path": "images/lotm/book/0005.webp",
@@ -19785,7 +19822,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "446"
+      "id": "447"
     },
     {
       "path": "images/lotm/book/0006.webp",
@@ -19826,7 +19863,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "447"
+      "id": "448"
     },
     {
       "path": "images/lotm/book/0007.webp",
@@ -19867,7 +19904,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "448"
+      "id": "449"
     },
     {
       "path": "images/lotm/book/0008.webp",
@@ -19908,7 +19945,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "449"
+      "id": "450"
     },
     {
       "path": "images/lotm/book/0009.webp",
@@ -20040,7 +20077,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "450"
+      "id": "451"
     },
     {
       "path": "images/lotm/book/0015.webp",
@@ -20087,7 +20124,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Klein Moretti (as a Nighthawk)"
       },
-      "id": "451"
+      "id": "452"
     },
     {
       "path": "images/lotm/characters/derrick_berg.webp",
@@ -20133,7 +20170,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Derrick Berg"
       },
-      "id": "452"
+      "id": "453"
     },
     {
       "path": "images/lotm/characters/klein_moretti_beginning_of_the.webp",
@@ -20179,7 +20216,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Klein Moretti (starting of the Novel)"
       },
-      "id": "453"
+      "id": "454"
     },
     {
       "path": "images/lotm/characters/the_fool.webp",
@@ -20226,7 +20263,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "The Fool"
       },
-      "id": "454"
+      "id": "455"
     },
     {
       "path": "images/lotm/vol_1/0209_dunn_smith_fell_backward.webp",
@@ -20275,7 +20312,7 @@
         "title": "Chapter 209 — Light (Scene 4)",
         "artist": "unknown"
       },
-      "id": "455"
+      "id": "456"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/a_flip_of_a_coin_an_initiation.webp",
@@ -20321,7 +20358,7 @@
         "title": "A flip of a coin, an initiation to the world of the supernatural (Scene 5)",
         "artist": "unknown"
       },
-      "id": "456"
+      "id": "457"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/a_smog_silhouette_of_roselle_g.webp",
@@ -20372,7 +20409,7 @@
         "title": "A smog silhouette of Roselle Gustav overlooking a city (Scene 6)",
         "artist": "unknown"
       },
-      "id": "457"
+      "id": "458"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/audrey_hall_and_susie.webp",
@@ -20425,7 +20462,7 @@
         "title": "Audrey Hall and Susie",
         "artist": "unknown"
       },
-      "id": "458"
+      "id": "459"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/clown_klein_moretti_playing_tr.webp",
@@ -20480,7 +20517,7 @@
         "title": "Clown Klein Moretti playing tricks for Melissa Moretti and Benson Moretti (Scene 7)",
         "artist": "unknown"
       },
-      "id": "459"
+      "id": "460"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/fors_wall_writing_a_novel.webp",
@@ -20531,7 +20568,7 @@
         "title": "Fors Wall writing a novel (Scene 8)",
         "artist": "unknown"
       },
-      "id": "460"
+      "id": "461"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/george_augustus_iii_on_his_thr.webp",
@@ -20582,7 +20619,7 @@
         "title": "George Augustus III on his throne (Scene 9)",
         "artist": "unknown"
       },
-      "id": "461"
+      "id": "462"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/klein_moretti_and_the_red_pray.webp",
@@ -20633,7 +20670,7 @@
         "title": "Klein Moretti and the red prayer lights inside Sefirah (Scene 10)",
         "artist": "unknown"
       },
-      "id": "462"
+      "id": "463"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/luck_enhancement_ritual.webp",
@@ -20679,7 +20716,7 @@
         "title": "Luck Enhancement Ritual (Scene 11)",
         "artist": "unknown"
       },
-      "id": "463"
+      "id": "464"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/nighthawks.webp",
@@ -20733,7 +20770,7 @@
         "title": "Nighthawks",
         "artist": "unknown"
       },
-      "id": "464"
+      "id": "465"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_01_daly_simone_and_dunn_smi.webp",
@@ -20781,7 +20818,7 @@
         "title": "Daly Simone and Dunn Smith at the Desk (Scene 15)",
         "artist": "unknown"
       },
-      "id": "465"
+      "id": "466"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_03_klein_playing_violin_on.webp",
@@ -20829,7 +20866,7 @@
         "kind": "fan",
         "title": "Klein Playing Violin on the Balcony with Benson & Melissa (Scene 16)"
       },
-      "id": "466"
+      "id": "467"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_04_moretti_siblings_autumn.webp",
@@ -20877,7 +20914,7 @@
         "kind": "fan",
         "title": "Moretti Siblings Autumn Picnic (Scene 17)"
       },
-      "id": "467"
+      "id": "468"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_05_klein_benson_melissa_at.webp",
@@ -20926,7 +20963,7 @@
         "kind": "fan",
         "title": "Klein, Benson & Melissa at Home (Scene 18)"
       },
-      "id": "468"
+      "id": "469"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_06_tingen_nighthawks_quarte.webp",
@@ -20977,7 +21014,7 @@
         "kind": "fan",
         "title": "Tingen Nighthawks Quartet"
       },
-      "id": "469"
+      "id": "470"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_07_klein_moretti_clown_make.webp",
@@ -21024,7 +21061,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "470"
+      "id": "471"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_08_audrey_hall_portrait_wit.webp",
@@ -21079,7 +21116,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "471"
+      "id": "472"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_09_audrey_hall_oil_portrait.webp",
@@ -21127,7 +21164,7 @@
         "artist": "沈知年",
         "credit_basis": "Watermark reads 沈知年の私人稿 (artist's private draft) with the Japanese 'サンプル / 無断転載を禁ず' (Sample / no reproduction) mark, plus a Latin 'Sample' line."
       },
-      "id": "472"
+      "id": "473"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_13_derrick_berg_praying_to.webp",
@@ -21174,7 +21211,7 @@
         "title": "Derrick Berg Praying to The Fool (Scene 19)",
         "artist": "unknown"
       },
-      "id": "473"
+      "id": "474"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_14_daly_simone_full_body.webp",
@@ -21221,7 +21258,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "474"
+      "id": "475"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_15_daly_simone_sketch_portr.webp",
@@ -21265,7 +21302,7 @@
         "kind": "fan",
         "title": "Daly Simone Sketch Portrait (Scene 20)"
       },
-      "id": "475"
+      "id": "476"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_16_daly_simone_on_the_velve.webp",
@@ -21312,7 +21349,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "476"
+      "id": "477"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_18_dunn_smith_reading_in_th.webp",
@@ -21358,7 +21395,7 @@
         "title": "Dunn Smith Reading in the Study (Scene 21)",
         "artist": "unknown"
       },
-      "id": "477"
+      "id": "478"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_21_klein_dunn_smith_leonard.webp",
@@ -21409,7 +21446,7 @@
         "title": "Klein, Dunn Smith & Leonard Mitchell in St. Selena's Cathedral",
         "artist": "unknown"
       },
-      "id": "478"
+      "id": "479"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_audrey_hall_susie_afternoon_tea.webp",
@@ -21460,7 +21497,7 @@
         "credit_basis": "Faint semi-transparent anti-theft watermark across the middle (only fragments legible, e.g. 'to steal'); no artist handle readable.",
         "title": "Audrey Hall and Susie Enjoying Afternoon Tea (Scene 24)"
       },
-      "id": "479"
+      "id": "480"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_dunn_smith_cat_klein_chibi.webp",
@@ -21515,7 +21552,7 @@
         ],
         "title": "Dunn Smith Surrounded by Chibi Cat Kleins (\"Captain!!!\") (Scene 23)"
       },
-      "id": "480"
+      "id": "481"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/v1_nighthawks_team_at_desk.webp",
@@ -21567,7 +21604,7 @@
         "kind": "fan",
         "title": "Klein, Leonard, Dunn Smith, and Daly Simone at the Nighthawks Desk"
       },
-      "id": "481"
+      "id": "482"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0055_throne_engraving.webp",
@@ -21614,7 +21651,7 @@
         "title": "Ch 55 Alternate — Giant Stone Throne Covered in Maggots (B&W Engraving) (Scene 22)",
         "artist": "unknown"
       },
-      "id": "482"
+      "id": "483"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0209_dunn_smiling.webp",
@@ -21662,7 +21699,7 @@
         "kind": "fan",
         "title": "Dunn Smith Holding Saint Selena's Ashes (Scene 12)"
       },
-      "id": "483"
+      "id": "484"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0212_graveyard_alt.webp",
@@ -21711,7 +21748,7 @@
         ],
         "title": "Ch 212 Alternate — Klein Mourning in the Graveyard (Scene 13)"
       },
-      "id": "484"
+      "id": "485"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0213_clown_klein_street_farewell.webp",
@@ -21764,7 +21801,7 @@
         "title": "Ch 213 Alternate Scene — Clown Klein Giving Flowers to Melissa & Benson (depicted outside \"Backlund Park\") (Scene 25)",
         "artist": "unknown"
       },
-      "id": "485"
+      "id": "486"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0213_klein_watching_grave.webp",
@@ -21819,7 +21856,7 @@
         "title": "Klein Watching Over Benson and Melissa at His Grave (Vol 1 Tribute) (Scene 14)",
         "artist": "unknown"
       },
-      "id": "486"
+      "id": "487"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_0_08_quill.webp",
@@ -21863,7 +21900,7 @@
         "title": "Sealed Artifact 0-08 (Official Concept Art)",
         "artist": "unknown"
       },
-      "id": "487"
+      "id": "488"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_azik_copper_whistle.webp",
@@ -21910,7 +21947,7 @@
         ],
         "title": "Azik's Copper Whistle"
       },
-      "id": "488"
+      "id": "489"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_dream_charm.webp",
@@ -21954,7 +21991,7 @@
         "title": "Dream Charm (Official Concept Art)",
         "artist": "unknown"
       },
-      "id": "489"
+      "id": "490"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_flaring_sun_charm.webp",
@@ -22000,7 +22037,7 @@
         "title": "Flaring Sun Charm (Official Concept Art)",
         "artist": "unknown"
       },
-      "id": "490"
+      "id": "491"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_the_fool_emblem.webp",
@@ -22047,7 +22084,7 @@
         "credit_basis": "Bottom of poster: '©2018 上海玄霆娱乐信息技术有限公司' copyright line and '诡秘之主官方微博' official Weibo handle.",
         "title": "The Fool — Official Sacred Emblem Poster"
       },
-      "id": "491"
+      "id": "492"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_topaz_room_official.webp",
@@ -22094,7 +22131,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "492"
+      "id": "493"
     },
     {
       "path": "images/lotm/vol_1/Miscellaneous/vol1_zhou_mingrui_promo.webp",
@@ -22141,7 +22178,7 @@
         "kind": "fan",
         "title": "Zhou Mingrui — Modern Day Promo Art"
       },
-      "id": "493"
+      "id": "494"
     },
     {
       "path": "images/lotm/backgrounds/backlund_city.webp",
@@ -22187,7 +22224,7 @@
         "kind": "official",
         "title": "Backlund (Leon Kingdom)"
       },
-      "id": "494"
+      "id": "495"
     },
     {
       "path": "images/lotm/book/0021.webp",
@@ -22230,7 +22267,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "495"
+      "id": "496"
     },
     {
       "path": "images/lotm/book/0022.webp",
@@ -22273,7 +22310,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "496"
+      "id": "497"
     },
     {
       "path": "images/lotm/book/0099.webp",
@@ -22407,7 +22444,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "497"
+      "id": "498"
     },
     {
       "path": "images/lotm/characters/azik_eggers.webp",
@@ -22451,7 +22488,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Azik Eggers"
       },
-      "id": "498"
+      "id": "499"
     },
     {
       "path": "images/lotm/characters/emlyn_white.webp",
@@ -22497,7 +22534,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Emlyn White (The Moon)"
       },
-      "id": "499"
+      "id": "500"
     },
     {
       "path": "images/lotm/characters/ince_zangwill.webp",
@@ -22543,7 +22580,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Ince Zangwill"
       },
-      "id": "500"
+      "id": "501"
     },
     {
       "path": "images/lotm/characters/sharron.webp",
@@ -22589,7 +22626,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Sharron"
       },
-      "id": "501"
+      "id": "502"
     },
     {
       "path": "images/lotm/characters/sherlock_moriarty.webp",
@@ -22636,7 +22673,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Klein Moretti (as Sherlock Moriarty)"
       },
-      "id": "502"
+      "id": "503"
     },
     {
       "path": "images/lotm/vol_2/0222_ian_wright.webp",
@@ -22686,7 +22723,7 @@
           "cover"
         ]
       },
-      "id": "503"
+      "id": "504"
     },
     {
       "path": "images/lotm/vol_2/0271_isengard_stanton.webp",
@@ -22736,7 +22773,7 @@
           "cover"
         ]
       },
-      "id": "504"
+      "id": "505"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/dorian_gray_abraham_ponders_th.webp",
@@ -22787,7 +22824,7 @@
         "title": "Dorian Gray Abraham ponders the murmuring curse of the Abraham Family (Scene 2)",
         "artist": "unknown"
       },
-      "id": "505"
+      "id": "506"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/ouroboros_and_will_auceptin_me.webp",
@@ -22840,7 +22877,7 @@
         "title": "Ouroboros and Will Auceptin metaphysically surround the symbol of the Wheel of Fortune Pathway and its Sefirah, the Key of Light",
         "artist": "unknown"
       },
-      "id": "506"
+      "id": "507"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/sherlock_moriarty_yuewen.webp",
@@ -22892,7 +22929,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "official logo or © mark on the image"
       },
-      "id": "507"
+      "id": "508"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_01_emlyn_white_mystical_too.webp",
@@ -22937,7 +22974,7 @@
         "kind": "fan",
         "title": "Emlyn White & Mystical Toolkit"
       },
-      "id": "508"
+      "id": "509"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_02_father_utravsky_emlyn_wh.webp",
@@ -22985,7 +23022,7 @@
         "title": "Father Utravsky & Emlyn White (Color)",
         "artist": "unknown"
       },
-      "id": "509"
+      "id": "510"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_03_father_utravsky_emlyn_wh.webp",
@@ -23031,7 +23068,7 @@
         "kind": "fan",
         "title": "Father Utravsky & Emlyn White (Candlelight)"
       },
-      "id": "510"
+      "id": "511"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_05_trissy_and_shadow.webp",
@@ -23077,7 +23114,7 @@
         "title": "Trissy and Shadow",
         "artist": "unknown"
       },
-      "id": "511"
+      "id": "512"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_06_sharron_in_red_roses.webp",
@@ -23126,7 +23163,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "512"
+      "id": "513"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_07_sharron_golden_butterfli.webp",
@@ -23174,7 +23211,7 @@
         "title": "Sharron & Golden Butterflies",
         "category": "characters"
       },
-      "id": "513"
+      "id": "514"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_09_xio_derecha_arbiter_card.webp",
@@ -23225,7 +23262,7 @@
           "xio_derecha"
         ]
       },
-      "id": "514"
+      "id": "515"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_10_xio_derecha_sketch_portr.webp",
@@ -23271,7 +23308,7 @@
         ],
         "title": "Xio Derecha Sketch Portrait (Scene 4)"
       },
-      "id": "515"
+      "id": "516"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_11_xio_derecha_with_sword_b.webp",
@@ -23318,7 +23355,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "516"
+      "id": "517"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_12_xio_derecha_dramatic_lig.webp",
@@ -23365,7 +23402,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "517"
+      "id": "518"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_13_sherlock_moriarty_demone.webp",
@@ -23413,7 +23450,7 @@
         "title": "Sherlock Moriarty & Demonesses",
         "artist": "unknown"
       },
-      "id": "518"
+      "id": "519"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_14_sherlock_moriarty_detect.webp",
@@ -23462,7 +23499,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "519"
+      "id": "520"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_15_trissy_smoking_with_blue.webp",
@@ -23511,7 +23548,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "520"
+      "id": "521"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/v2_reinette_tinekerr_sharron_window.webp",
@@ -23560,7 +23597,7 @@
         "credit_basis": "Lofter watermark bottom left reading 'TIN_LOFTER ID: tin-nit'",
         "title": "Reinette Tinekerr and Sharron Before the Stained-Glass Window (Scene 3)"
       },
-      "id": "521"
+      "id": "522"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/vol2_0482_backlund_steam_station.webp",
@@ -23605,7 +23642,7 @@
         "credit_basis": "Lord of the Mysteries logo on the image",
         "title": "Backlund Steam Station — Title Artwork"
       },
-      "id": "522"
+      "id": "523"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/vol2_arrodes_mirror.webp",
@@ -23652,7 +23689,7 @@
         ],
         "title": "Arrodes' Mirror"
       },
-      "id": "523"
+      "id": "524"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/vol2_axe_of_hurricane.webp",
@@ -23698,7 +23735,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "524"
+      "id": "525"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/vol2_creeping_hunger.webp",
@@ -23742,7 +23779,7 @@
         "title": "Creeping Hunger (Official Concept Art)",
         "artist": "unknown"
       },
-      "id": "525"
+      "id": "526"
     },
     {
       "path": "images/lotm/vol_2/Miscellaneous/vol2_scarlet_lunar_corona.webp",
@@ -23788,7 +23825,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "526"
+      "id": "527"
     },
     {
       "path": "images/lotm/book/0032.webp",
@@ -23831,7 +23868,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "527"
+      "id": "528"
     },
     {
       "path": "images/lotm/book/0033.webp",
@@ -23874,7 +23911,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "528"
+      "id": "529"
     },
     {
       "path": "images/lotm/book/0042.webp",
@@ -23920,7 +23957,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "529"
+      "id": "530"
     },
     {
       "path": "images/lotm/characters/cattleya.webp",
@@ -23966,7 +24003,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Cattleya (The Hermit)"
       },
-      "id": "530"
+      "id": "531"
     },
     {
       "path": "images/lotm/characters/cynthia.webp",
@@ -24013,7 +24050,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Cynthia / Mother Tree of Desire"
       },
-      "id": "531"
+      "id": "532"
     },
     {
       "path": "images/lotm/characters/danitz_dubois.webp",
@@ -24059,7 +24096,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Blazing Danitz (Danitz Dubois)"
       },
-      "id": "532"
+      "id": "533"
     },
     {
       "path": "images/lotm/characters/will_auceptin.webp",
@@ -24105,7 +24142,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Will Auceptin"
       },
-      "id": "533"
+      "id": "534"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/anderson_in_search_of_treasure.webp",
@@ -24156,7 +24193,7 @@
         "title": "Anderson in search of treasures on an island out in the sea. (Scene 2)",
         "artist": "unknown"
       },
-      "id": "534"
+      "id": "535"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/bernadette_gustav_hands_a_plan.webp",
@@ -24209,7 +24246,7 @@
         "title": "Bernadette Gustav hands a planetarium to Cattleya. (Scene 3)",
         "artist": "unknown"
       },
-      "id": "535"
+      "id": "536"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/danitz_with_cohinem_chalice_af.webp",
@@ -24262,7 +24299,7 @@
         "title": "Danitz with Cohinem chalice after returning from Groselle's Travels.",
         "artist": "unknown"
       },
-      "id": "536"
+      "id": "537"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/edwina_edwards_and_danitz.webp",
@@ -24315,7 +24352,7 @@
         "title": "Edwina Edwards and Danitz.",
         "artist": "unknown"
       },
-      "id": "537"
+      "id": "538"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/gehrman_sparrow_mr_azik_and_re.webp",
@@ -24367,7 +24404,7 @@
         "title": "Gehrman Sparrow, Mr. Azik and Reinette Tinekerr.",
         "artist": "unknown"
       },
-      "id": "538"
+      "id": "539"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/goddess_of_harvest_omebella_an.webp",
@@ -24420,7 +24457,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "539"
+      "id": "540"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/leticia_dolera_mesmerized_by_t.webp",
@@ -24471,7 +24508,7 @@
         "title": "Leticia Dolera mesmerized by the Book of Calamity. (Scene 4)",
         "artist": "unknown"
       },
-      "id": "540"
+      "id": "541"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/tracy_sitting_in_her_captain_s.webp",
@@ -24522,7 +24559,7 @@
         "title": "Tracy sitting in her Captain's room on her ship, the Ailment.",
         "artist": "unknown"
       },
-      "id": "541"
+      "id": "542"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_01_edwina_edwards_cattleya.webp",
@@ -24570,7 +24607,7 @@
         "title": "Edwina Edwards & Cattleya Reading",
         "artist": "unknown"
       },
-      "id": "542"
+      "id": "543"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_02_galleon_emerging_from_op.webp",
@@ -24611,7 +24648,7 @@
         "title": "Galleon Emerging from Open Book",
         "artist": "unknown"
       },
-      "id": "543"
+      "id": "544"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_03_gehrman_sparrow_in_the_r.webp",
@@ -24659,7 +24696,7 @@
         "artist": "-鱼鳞天-",
         "credit_basis": "watermark: Weibo @-鱼鳞天-"
       },
-      "id": "544"
+      "id": "545"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_04_gehrman_sparrow_with_cre.webp",
@@ -24708,7 +24745,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "545"
+      "id": "546"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_05_gehrman_sparrow_danitz_u.webp",
@@ -24758,7 +24795,7 @@
         "title": "Gehrman Sparrow & Danitz Under the Light",
         "artist": "unknown"
       },
-      "id": "546"
+      "id": "547"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_06_gehrman_sparrow_stabbing.webp",
@@ -24806,7 +24843,7 @@
         "title": "Gehrman Sparrow Stabbing Pirate (Scene 5)",
         "artist": "unknown"
       },
-      "id": "547"
+      "id": "548"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_07_gehrman_sparrow_sunset_c.webp",
@@ -24855,7 +24892,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "548"
+      "id": "549"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_08_volume_3_sea_cast_collag.webp",
@@ -24911,7 +24948,7 @@
         "title": "Volume 3 Sea Cast Collage",
         "artist": "unknown"
       },
-      "id": "549"
+      "id": "550"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_10_fors_wall_with_chibi_xio.webp",
@@ -24963,7 +25000,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "550"
+      "id": "551"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_11_fors_wall_drinking.webp",
@@ -25010,7 +25047,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "551"
+      "id": "552"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_12_fors_wall_raising_starli.webp",
@@ -25056,7 +25093,7 @@
         "title": "Fors Wall Raising Starlight",
         "artist": "unknown"
       },
-      "id": "552"
+      "id": "553"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_13_fors_wall_with_scroll.webp",
@@ -25103,7 +25140,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "553"
+      "id": "554"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_15_fors_wall_holding_a_lant.webp",
@@ -25150,7 +25187,7 @@
         "title": "Fors Wall Holding a Lantern",
         "category": "characters"
       },
-      "id": "554"
+      "id": "555"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_16_fors_wall_by_the_mirror.webp",
@@ -25197,7 +25234,7 @@
         "title": "Fors Wall by the Mirror",
         "artist": "unknown"
       },
-      "id": "555"
+      "id": "556"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_17_alger_wilson_at_sunset.webp",
@@ -25244,7 +25281,7 @@
         "title": "Alger Wilson at Sunset",
         "category": "characters"
       },
-      "id": "556"
+      "id": "557"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_18_alger_wilson_close_up.webp",
@@ -25291,7 +25328,7 @@
         "title": "Alger Wilson Close-Up",
         "category": "characters"
       },
-      "id": "557"
+      "id": "558"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_19_cattleya_ix_the_hermit_c.webp",
@@ -25343,7 +25380,7 @@
           "tarot"
         ]
       },
-      "id": "558"
+      "id": "559"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_20_cattleya_portrait.webp",
@@ -25388,7 +25425,7 @@
         "artist": "awrne_",
         "credit_basis": "signature: @awrne_"
       },
-      "id": "559"
+      "id": "560"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_22_cattleya_the_future_sail.webp",
@@ -25435,7 +25472,7 @@
         "kind": "fan",
         "title": "Cattleya & The Future Sailing"
       },
-      "id": "560"
+      "id": "561"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_24_cattleya_reading_a_glowi.webp",
@@ -25482,7 +25519,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "561"
+      "id": "562"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_26_edwina_edwards_xvi_the_t.webp",
@@ -25533,7 +25570,7 @@
           "tarot"
         ]
       },
-      "id": "562"
+      "id": "563"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_27_danitz_dubois_portrait.webp",
@@ -25582,7 +25619,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "563"
+      "id": "564"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_28_reinette_tinekerr_in_dar.webp",
@@ -25629,7 +25666,7 @@
         "title": "Reinette Tinekerr in Darkness",
         "category": "characters"
       },
-      "id": "564"
+      "id": "565"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_29_reinette_tinekerr_surrou.webp",
@@ -25676,7 +25713,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "565"
+      "id": "566"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/v3_gehrman_sparrow_frank_lee_mushroom_comic.webp",
@@ -25724,7 +25761,7 @@
         "kind": "fan",
         "title": "Gehrman Sparrow Stopping Frank Lee's Mushrooms (Comic) (Scene 6)"
       },
-      "id": "566"
+      "id": "567"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/vol3_0701_giants_never_ret.webp",
@@ -25771,7 +25808,7 @@
         "kind": "fan",
         "title": "Groselle — \"Giants Never Retreat!\""
       },
-      "id": "567"
+      "id": "568"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/vol3_leymanos_travels.webp",
@@ -25818,7 +25855,7 @@
         "title": "Leymano's Travels (Official Concept Sheet)",
         "artist": "unknown"
       },
-      "id": "568"
+      "id": "569"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/vol3_liveseyd_concept.webp",
@@ -25862,7 +25899,7 @@
         "title": "Liveseyd Concept Art (Official)",
         "artist": "unknown"
       },
-      "id": "569"
+      "id": "570"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/vol3_lord_of_storms_emblem.webp",
@@ -25910,7 +25947,7 @@
         ],
         "title": "Lord of Storms — Official Sacred Emblem Poster"
       },
-      "id": "570"
+      "id": "571"
     },
     {
       "path": "images/lotm/vol_3/Miscellaneous/vol3_sea_god_scepter.webp",
@@ -25957,7 +25994,7 @@
         "title": "Sea God Scepter (Official Concept Sheet)",
         "artist": "unknown"
       },
-      "id": "571"
+      "id": "572"
     },
     {
       "path": "images/lotm/backgrounds/inverted_mausoleum.webp",
@@ -26003,7 +26040,7 @@
         "kind": "official",
         "title": "Inverted Mausoleum / Salinger / Death's Mausoleum (Berserk Sea)"
       },
-      "id": "572"
+      "id": "573"
     },
     {
       "path": "images/lotm/book/0045.webp",
@@ -26049,7 +26086,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "573"
+      "id": "574"
     },
     {
       "path": "images/lotm/book/0046.webp",
@@ -26095,7 +26132,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "574"
+      "id": "575"
     },
     {
       "path": "images/lotm/characters/reinette_tinekerr.webp",
@@ -26141,7 +26178,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Reinette Tinekerr"
       },
-      "id": "575"
+      "id": "576"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/adam.webp",
@@ -26191,7 +26228,7 @@
         "title": "Adam",
         "artist": "unknown"
       },
-      "id": "576"
+      "id": "577"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/evernight_goddess.webp",
@@ -26237,7 +26274,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Evernight Goddess"
       },
-      "id": "577"
+      "id": "578"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/ouroboros.webp",
@@ -26283,7 +26320,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Ouroboros"
       },
-      "id": "578"
+      "id": "579"
     },
     {
       "path": "images/lotm/vol_4/0837_cathedral_of_hangers.webp",
@@ -26330,7 +26367,7 @@
         "kind": "fan",
         "title": "Klein inside the ruined gothic cathedral (Scene 13)"
       },
-      "id": "579"
+      "id": "580"
     },
     {
       "path": "images/lotm/vol_4/0852_leonard_cemetery_shvl.webp",
@@ -26376,7 +26413,7 @@
         "title": "Leonard Mitchell at the cemetery (Scene 2)",
         "artist": "unknown"
       },
-      "id": "580"
+      "id": "581"
     },
     {
       "path": "images/lotm/vol_4/0945_before_leonard_s_watch_th.webp",
@@ -26431,7 +26468,7 @@
         "title": "The Lovers — Dunn and Daly Dancing",
         "artist": "unknown"
       },
-      "id": "581"
+      "id": "582"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/ancient_sun_god_s_death_at_the.webp",
@@ -26483,7 +26520,7 @@
         "title": "Ancient Sun God's death at the hands of the three Kings of Angels. (Scene 3)",
         "artist": "unknown"
       },
-      "id": "582"
+      "id": "583"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/blood_emperor_alista_tudor_pre.webp",
@@ -26536,7 +26573,7 @@
         "title": "Blood Emperor Alista Tudor preparing for his Apotheosis Ritual to kill Medici, Sauron and Einhorn. (Scene 4)",
         "artist": "unknown"
       },
-      "id": "583"
+      "id": "584"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/death_salinger_holding_the_red.webp",
@@ -26589,7 +26626,7 @@
         "title": "Death Salinger holding the Red Priest Pathway's Uniqueness. (Scene 5)",
         "artist": "unknown"
       },
-      "id": "584"
+      "id": "585"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/klein_praying_to_the_evernight.webp",
@@ -26640,7 +26677,7 @@
         ],
         "title": "Klein praying to The Evernight Goddess. (Scene 6)"
       },
-      "id": "585"
+      "id": "586"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/reinette_tinekerr_and_sharron.webp",
@@ -26694,7 +26731,7 @@
         "title": "Reinette Tinekerr and Sharron.",
         "artist": "unknown"
       },
-      "id": "586"
+      "id": "587"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_01_azik_eggers_among_skulls.webp",
@@ -26742,7 +26779,7 @@
         "title": "Azik Eggers Among Skulls",
         "category": "characters"
       },
-      "id": "587"
+      "id": "588"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_03_azik_eggers_bone_serpent.webp",
@@ -26788,7 +26825,7 @@
         "title": "Azik Eggers & Bone Serpent Collage",
         "artist": "unknown"
       },
-      "id": "588"
+      "id": "589"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_05_dragon_travelers.webp",
@@ -26832,7 +26869,7 @@
         "title": "Dragon & Travelers (Monochrome Ink) (Scene 10)",
         "artist": "unknown"
       },
-      "id": "589"
+      "id": "590"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_06_azik_eggers_death_consul.webp",
@@ -26878,7 +26915,7 @@
         "title": "Azik Eggers — Death Consul & Serpent (Scene 11)",
         "artist": "unknown"
       },
-      "id": "590"
+      "id": "591"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_07_dwayne_dant_s_toasting_w.webp",
@@ -26927,7 +26964,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "591"
+      "id": "592"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_08_gehrman_sparrow_pale_han.webp",
@@ -26976,7 +27013,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "592"
+      "id": "593"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_09_azik_eggers_card.webp",
@@ -27026,7 +27063,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "593"
+      "id": "594"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_10_azik_eggers_portrait.webp",
@@ -27073,7 +27110,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "594"
+      "id": "595"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_11_roselle_gustav_baron_wit.webp",
@@ -27118,7 +27155,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "595"
+      "id": "596"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/v4_12_azik_or_roselle_fourth_e.webp",
@@ -27164,7 +27201,7 @@
         "kind": "fan",
         "title": "Azik Eggers — Fourth Epoch Portrait (Scene 12)"
       },
-      "id": "596"
+      "id": "597"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/vol4_0843_mr_a_alt.webp",
@@ -27213,7 +27250,7 @@
         "title": "Mr. A Surrounded by Red Mushrooms (Ch 843 Alternate) (Scene 9)",
         "artist": "unknown"
       },
-      "id": "597"
+      "id": "598"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/vol4_0851_leonard_sherlock.webp",
@@ -27262,7 +27299,7 @@
         "kind": "fan",
         "title": "Leonard Comparing Sherlock Moriarty (Scene 14)"
       },
-      "id": "598"
+      "id": "599"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/vol4_0857_chibi_audrey_alf.webp",
@@ -27316,7 +27353,7 @@
         "title": "Chibi Xio and Fors Spying on Dwayne Dantès (Scene 7)",
         "artist": "unknown"
       },
-      "id": "599"
+      "id": "600"
     },
     {
       "path": "images/lotm/vol_4/Miscellaneous/vol4_0945_dunn_daly_alt.webp",
@@ -27367,7 +27404,7 @@
         "title": "Dunn Smith and Daly Simone Dancing (Alternate) (Scene 8)",
         "artist": "unknown"
       },
-      "id": "600"
+      "id": "601"
     },
     {
       "path": "images/lotm/backgrounds/calderon_city.webp",
@@ -27413,7 +27450,7 @@
         "kind": "fan",
         "title": "Calderon City"
       },
-      "id": "601"
+      "id": "602"
     },
     {
       "path": "images/lotm/backgrounds/mind_world.webp",
@@ -27459,7 +27496,7 @@
         "kind": "official",
         "title": "Dreamland Mysterious Island (Mind World)"
       },
-      "id": "602"
+      "id": "603"
     },
     {
       "path": "images/lotm/book/0055.webp",
@@ -27505,7 +27542,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "603"
+      "id": "604"
     },
     {
       "path": "images/lotm/book/0056.webp",
@@ -27551,7 +27588,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "604"
+      "id": "605"
     },
     {
       "path": "images/lotm/characters/leonard_mitchell.webp",
@@ -27597,7 +27634,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Leonard Mitchell (The Star)"
       },
-      "id": "605"
+      "id": "606"
     },
     {
       "path": "images/lotm/characters/roselle_gustav.webp",
@@ -27643,7 +27680,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Roselle Gustav"
       },
-      "id": "606"
+      "id": "607"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/sauron_einhorn_medici.webp",
@@ -27689,7 +27726,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Sauron Einhorn Medici"
       },
-      "id": "607"
+      "id": "608"
     },
     {
       "path": "images/lotm/characters/trissy.webp",
@@ -27735,7 +27772,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Trissy"
       },
-      "id": "608"
+      "id": "609"
     },
     {
       "path": "images/lotm/characters/xio_derecha.webp",
@@ -27781,7 +27818,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Xio Derecha (Judgement)"
       },
-      "id": "609"
+      "id": "610"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/artist_rendition_of_trissy_str.webp",
@@ -27833,7 +27870,7 @@
         "title": "Artist Rendition of Trissy straying from the path chosen by Primordial Demoness. (Scene 1)",
         "artist": "unknown"
       },
-      "id": "610"
+      "id": "611"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/cohinem_and_elf_king_soniathry.webp",
@@ -27887,7 +27924,7 @@
         "title": "Cohinem and Elf King Soniathrym.",
         "artist": "unknown"
       },
-      "id": "611"
+      "id": "612"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/death_consul_azik_eggers.webp",
@@ -27939,7 +27976,7 @@
         "title": "Death Consul Azik Eggers. (Scene 2)",
         "artist": "unknown"
       },
-      "id": "612"
+      "id": "613"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/demoness_sect_hands_a_black_em.webp",
@@ -27986,7 +28023,7 @@
         "title": "Demoness Sect hands a Black Emperor's sword and crown to a member of the Augustus Family.",
         "artist": "unknown"
       },
-      "id": "613"
+      "id": "614"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/fourth_epoch_solomon_empire.webp",
@@ -28027,7 +28064,7 @@
         "title": "Fourth Epoch, Solomon Empire.",
         "artist": "unknown"
       },
-      "id": "614"
+      "id": "615"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/fourth_epoch_tudor_trunsoest_u.webp",
@@ -28068,7 +28105,7 @@
         "title": "Fourth Epoch, Tudor-Trunsoest United Empire.",
         "artist": "unknown"
       },
-      "id": "615"
+      "id": "616"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/george_augustus_iii_awakens_fr.webp",
@@ -28120,7 +28157,7 @@
         "title": "George Augustus III awakens from a nightmare, he dreams of his failure to reach Godhood and his death. (Scene 3)",
         "artist": "unknown"
       },
-      "id": "616"
+      "id": "617"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/katarina_pelle_and_the_mirror.webp",
@@ -28173,7 +28210,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "617"
+      "id": "618"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/loen_citizens_mourning_for_geo.webp",
@@ -28223,7 +28260,7 @@
         "title": "Loen citizens mourning for George Augustus III after his failed ritual. (Scene 4)",
         "artist": "unknown"
       },
-      "id": "618"
+      "id": "619"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/mobet_zoroast_and_siatas.webp",
@@ -28277,7 +28314,7 @@
         "title": "Mobet Zoroast and Siatas.",
         "artist": "unknown"
       },
-      "id": "619"
+      "id": "620"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/the_black_emperor_solomon_gett.webp",
@@ -28330,7 +28367,7 @@
         "title": "The Black Emperor Solomon enthroned (The Hierophant card)",
         "artist": "unknown"
       },
-      "id": "620"
+      "id": "621"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/trissy_cheek_symbolically_comm.webp",
@@ -28382,7 +28419,7 @@
         "title": "Trissy Cheek symbolically committing suicide. (Scene 5)",
         "artist": "unknown"
       },
-      "id": "621"
+      "id": "622"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_02_gehrman_sparrow_fleeing.webp",
@@ -28432,7 +28469,7 @@
         "kind": "fan",
         "title": "Gehrman Sparrow Fleeing the Pack (Scene 7)"
       },
-      "id": "622"
+      "id": "623"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_04_goddess_of_beauty_primor.webp",
@@ -28476,7 +28513,7 @@
         "credit_basis": "Handwritten-style signature/monogram with date (2020.11.16) at bottom-right; glyphs not readable as a name",
         "title": "Goddess of Beauty / Primordial Painting"
       },
-      "id": "623"
+      "id": "624"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_05_red_priest_ensemble_clas.webp",
@@ -28522,7 +28559,7 @@
         "title": "Red Priest Ensemble Clash (Scene 8)",
         "artist": "unknown"
       },
-      "id": "624"
+      "id": "625"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_07_medici_bloodied_portrait.webp",
@@ -28569,7 +28606,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "625"
+      "id": "626"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_08_medici_flaming_hair_armo.webp",
@@ -28616,7 +28653,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "626"
+      "id": "627"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_09_trissy_broken_mirror_bac.webp",
@@ -28662,7 +28699,7 @@
         "credit_basis": "watermark: Weibo @_对酒当鸽_",
         "title": "Trissy — Broken Mirror & Backlund Smog"
       },
-      "id": "627"
+      "id": "628"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_10_trissy_demonesses_collag.webp",
@@ -28708,7 +28745,7 @@
         "title": "Trissy & Demonesses Collage",
         "artist": "unknown"
       },
-      "id": "628"
+      "id": "629"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_11_trissy_demoness_shattere.webp",
@@ -28753,7 +28790,7 @@
         "title": "Trissy / Demoness — Shattered Mirror & Snakes",
         "category": "characters"
       },
-      "id": "629"
+      "id": "630"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_12_true_creator_three_auror.webp",
@@ -28801,7 +28838,7 @@
         "title": "True Creator & Three Antagonist Figures",
         "artist": "unknown"
       },
-      "id": "630"
+      "id": "631"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/v5_red_priest_sauron_einhorn_medici.webp",
@@ -28849,7 +28886,7 @@
         "kind": "fan",
         "title": "Red Priest Raising His Sword Over a Fallen Giant Beast (Scene 9)"
       },
-      "id": "631"
+      "id": "632"
     },
     {
       "path": "images/lotm/vol_5/Miscellaneous/vol5_0996_dwayne_poker_bw.webp",
@@ -28895,7 +28932,7 @@
         "kind": "fan",
         "title": "Dwayne Dantès at the Poker Table (B&W Alternate, Ch 996) (Scene 6)"
       },
-      "id": "632"
+      "id": "633"
     },
     {
       "path": "images/lotm/backgrounds/city_of_silver.webp",
@@ -28941,7 +28978,7 @@
         "kind": "official",
         "title": "City of Silver (Forsaken Land of the Gods)"
       },
-      "id": "633"
+      "id": "634"
     },
     {
       "path": "images/lotm/book/0066.webp",
@@ -28987,7 +29024,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "634"
+      "id": "635"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/aucuses.webp",
@@ -29037,7 +29074,7 @@
         "title": "Aucuses",
         "artist": "unknown"
       },
-      "id": "635"
+      "id": "636"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/herabergen.webp",
@@ -29087,7 +29124,7 @@
         "title": "Herabergen",
         "artist": "unknown"
       },
-      "id": "636"
+      "id": "637"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/leodero.webp",
@@ -29137,7 +29174,7 @@
         "title": "Leodero",
         "artist": "unknown"
       },
-      "id": "637"
+      "id": "638"
     },
     {
       "path": "images/lotm/characters/spoiler_characters/sasrir.webp",
@@ -29187,7 +29224,7 @@
         "title": "Sasrir",
         "artist": "unknown"
       },
-      "id": "638"
+      "id": "639"
     },
     {
       "path": "images/lotm/characters/true_creator.webp",
@@ -29233,7 +29270,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "True Creator"
       },
-      "id": "639"
+      "id": "640"
     },
     {
       "path": "images/lotm/characters/zhou_mingrui.webp",
@@ -29279,7 +29316,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Zhou Mingrui"
       },
-      "id": "640"
+      "id": "641"
     },
     {
       "path": "images/lotm/vol_6/1179_fors_and_xio_comic.webp",
@@ -29332,7 +29369,7 @@
         "title": "Fors and Xio comic strip (Scene 8)",
         "artist": "unknown"
       },
-      "id": "641"
+      "id": "642"
     },
     {
       "path": "images/lotm/vol_6/1236_in_the_vast_desert_klein.webp",
@@ -29381,7 +29418,7 @@
         "kind": "fan",
         "title": "Klein beneath the crimson moon (Scene 7)"
       },
-      "id": "642"
+      "id": "643"
     },
     {
       "path": "images/lotm/vol_6/1263_under_the_blazing_sunligh.webp",
@@ -29430,7 +29467,7 @@
         "title": "Chapter 1263 — The Final Watch (Scene 6)",
         "artist": "unknown"
       },
-      "id": "643"
+      "id": "644"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/artist_rendition_of_the_goddes.webp",
@@ -29483,7 +29520,7 @@
         "title": "Artist Rendition of the Goddess of Harvest Omebella and her youngest son, Badheil, dying under the Crimson Moon in the Forsaken Land of the Gods.",
         "artist": "unknown"
       },
-      "id": "644"
+      "id": "645"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/derrick_berg_s_first_time_seei.webp",
@@ -29535,7 +29572,7 @@
         "title": "Derrick Berg's first time seeing the outside world, palms facing the sun. (Scene 9)",
         "artist": "unknown"
       },
-      "id": "645"
+      "id": "646"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/fors_being_targeted_by_botis_a.webp",
@@ -29588,7 +29625,7 @@
         "title": "Fors being targeted by Botis and Mr.X. (Scene 10)",
         "artist": "unknown"
       },
-      "id": "646"
+      "id": "647"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/gerhman_colin_derrick_and_lovi.webp",
@@ -29646,7 +29683,7 @@
         "title": "Gehrman, Colin, Derrick and Lovia arrive at the Giant's Hall. (Scene 11)",
         "artist": "unknown"
       },
-      "id": "647"
+      "id": "648"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/queen_of_calamity_cohinem_hold.webp",
@@ -29698,7 +29735,7 @@
         "title": "Queen of Calamity Cohinem holding her favorite cup. (Scene 12)",
         "artist": "unknown"
       },
-      "id": "648"
+      "id": "649"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/the_chained_god_being_manipula.webp",
@@ -29750,7 +29787,7 @@
         "title": "The Chained God being manipulated by Mother Tree of Desire. (Scene 13)",
         "artist": "unknown"
       },
-      "id": "649"
+      "id": "650"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_01_chorus_of_amon_avatars.webp",
@@ -29799,7 +29836,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "650"
+      "id": "651"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_02_lovia_crimson_finale.webp",
@@ -29848,7 +29885,7 @@
         "title": "Lovia — Crimson Finale",
         "artist": "unknown"
       },
-      "id": "651"
+      "id": "652"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_03_amon_amidst_lightning_an.webp",
@@ -29894,7 +29931,7 @@
         "title": "Amon Amidst Lightning and Ravens",
         "artist": "unknown"
       },
-      "id": "652"
+      "id": "653"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_04_true_creator_weeping_cro.webp",
@@ -29941,7 +29978,7 @@
         "kind": "fan",
         "title": "True Creator Weeping Cross & Raven"
       },
-      "id": "653"
+      "id": "654"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_05_adam_angel_of_imaginatio.webp",
@@ -29988,7 +30025,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "654"
+      "id": "655"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_06_amon_intruder_at_the_doo.webp",
@@ -30039,7 +30076,7 @@
           "amon"
         ]
       },
-      "id": "655"
+      "id": "656"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_07_amon_raven_portrait.webp",
@@ -30087,7 +30124,7 @@
         "title": "Amon & Raven Portrait",
         "category": "characters"
       },
-      "id": "656"
+      "id": "657"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_08_amon_in_pointed_hat.webp",
@@ -30135,7 +30172,7 @@
         "title": "Amon in Pointed Hat",
         "category": "characters"
       },
-      "id": "657"
+      "id": "658"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_09_amon_releasing_a_raven.webp",
@@ -30184,7 +30221,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "658"
+      "id": "659"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_10_ancient_sun_god_descendi.webp",
@@ -30232,7 +30269,7 @@
         "title": "Ancient Sun God Descending",
         "artist": "unknown"
       },
-      "id": "659"
+      "id": "660"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_11_ancient_sun_god_true_cre.webp",
@@ -30281,7 +30318,7 @@
         "title": "Ancient Sun God / True Creator — Crown of Thorns",
         "category": "characters"
       },
-      "id": "660"
+      "id": "661"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_12_ouroboros_angel_of_fate.webp",
@@ -30328,7 +30365,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "661"
+      "id": "662"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_13_ancient_sun_god_six_ange.webp",
@@ -30384,7 +30421,7 @@
         "title": "Ancient Sun God & Six Angels Mural",
         "artist": "unknown"
       },
-      "id": "662"
+      "id": "663"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_14_the_kings_of_angels.webp",
@@ -30427,7 +30464,7 @@
         "title": "The Kings of Angels",
         "artist": "unknown"
       },
-      "id": "663"
+      "id": "664"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/v6_leonard_clown_klein_cat_cafe.webp",
@@ -30478,7 +30515,7 @@
         "credit_basis": "'Sample' and '盗用禁止 / No reproduction without permission' watermark; 'noire' under it may be the artist name, unconfirmed",
         "title": "Leonard and Clown Klein Outside the Cat Cafe (Fan AU) (Scene 16)"
       },
-      "id": "664"
+      "id": "665"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_1153_giant_path_alt.webp",
@@ -30523,7 +30560,7 @@
         "kind": "fan",
         "title": "Ch 1153 Alternate — Path to the Giant King's Court"
       },
-      "id": "665"
+      "id": "666"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_1266_colin_iliad_final_moments.webp",
@@ -30571,7 +30608,7 @@
         "credit_basis": "credit text: 绘图: Osot—酒保",
         "title": "Chief Colin Iliad's final moments on the steps of the Giant King's Court (Scene 15)"
       },
-      "id": "666"
+      "id": "667"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_1266_colin_walking_into_light.webp",
@@ -30621,7 +30658,7 @@
         "title": "Derrick opening the Giant King's Court doors as Klein watches Colin Iliad walk into the light",
         "artist": "unknown"
       },
-      "id": "667"
+      "id": "668"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_1266_evernight_six_arms_scythe.webp",
@@ -30667,7 +30704,7 @@
         "title": "The Evernight Goddess with her six arms and black sickle (Scene 14)",
         "artist": "unknown"
       },
-      "id": "668"
+      "id": "669"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_1266_lightseeker_fan_cover.webp",
@@ -30711,7 +30748,7 @@
         "credit_basis": "curator caption: 'by Silver Traveller'",
         "title": "Fan-made Volume 6: Lightseeker panoramic cover illustration (by Silver Traveller)"
       },
-      "id": "669"
+      "id": "670"
     },
     {
       "path": "images/lotm/vol_6/Miscellaneous/vol6_amon_family_emblem.webp",
@@ -30759,7 +30796,7 @@
         "credit_basis": "Bottom-left reads \"©2018 上海玄霆娱乐信息技术有限公司\" (publisher copyright line); bottom-right \"@诡秘之主官方微博\" (official Weibo handle).",
         "title": "Amon Family — Official Sacred Emblem Poster"
       },
-      "id": "670"
+      "id": "671"
     },
     {
       "path": "images/lotm/book/0074.webp",
@@ -30805,7 +30842,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "671"
+      "id": "672"
     },
     {
       "path": "images/lotm/book/0075.webp",
@@ -30851,7 +30888,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "672"
+      "id": "673"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/all_of_klein_moretti_s_identit.webp",
@@ -30911,7 +30948,7 @@
         "title": "All of Klein Moretti's identities Klein, Gehrman, Merlin, Sherlock and Dwayne.",
         "artist": "unknown"
       },
-      "id": "673"
+      "id": "674"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/bethel_abraham_sealed_in_an_is.webp",
@@ -30964,7 +31001,7 @@
         "title": "Bethel Abraham sealed in an isolated space of storms and darkness. (Scene 2)",
         "artist": "unknown"
       },
-      "id": "674"
+      "id": "675"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/klein_moretti_and_the_city_uto.webp",
@@ -31018,7 +31055,7 @@
         "title": "Klein Moretti and the city Utopia.",
         "artist": "unknown"
       },
-      "id": "675"
+      "id": "676"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/mr_door_holding_a_heart_pierce.webp",
@@ -31071,7 +31108,7 @@
         "title": "Mr. Door holding a heart pierced by swords with the Earth in the background. (Scene 3)",
         "artist": "unknown"
       },
-      "id": "676"
+      "id": "677"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/the_celestial_worthy_of_heaven.webp",
@@ -31123,7 +31160,7 @@
         "title": "The Celestial Worthy of Heaven and Earth for Blessings and the Transmigrators trapped in Sefirah Castle's cocoons.",
         "artist": "unknown"
       },
-      "id": "677"
+      "id": "678"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_01_merlin_hermes_golden_sta.webp",
@@ -31171,7 +31208,7 @@
         "title": "Merlin Hermes — Golden Starlight",
         "artist": "unknown"
       },
-      "id": "678"
+      "id": "679"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_02_merlin_hermes_with_tarot.webp",
@@ -31221,7 +31258,7 @@
           "merlin_hermes"
         ]
       },
-      "id": "679"
+      "id": "680"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_03_merlin_hermes_on_the_tra.webp",
@@ -31268,7 +31305,7 @@
         "kind": "fan",
         "title": "Merlin Hermes on the Train (Scene 4)"
       },
-      "id": "680"
+      "id": "681"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_04_mr_door_looking_out_at_c.webp",
@@ -31316,7 +31353,7 @@
         "kind": "fan",
         "title": "Mr. Door Looking Out at Crimson Moons"
       },
-      "id": "681"
+      "id": "682"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_06_merlin_hermes_white_dove.webp",
@@ -31365,7 +31402,7 @@
         "title": "Merlin Hermes & White Doves",
         "artist": "unknown"
       },
-      "id": "682"
+      "id": "683"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_07_merlin_hermes_waving_his.webp",
@@ -31412,7 +31449,7 @@
         "kind": "fan",
         "title": "Merlin Hermes Waving His Staff at Utopia (Scene 5)"
       },
-      "id": "683"
+      "id": "684"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_09_the_fool_atop_a_giant_ki.webp",
@@ -31463,7 +31500,7 @@
         "title": "The Fool Atop a Giant King Chess Piece",
         "artist": "unknown"
       },
-      "id": "684"
+      "id": "685"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_10_merlin_hermes_surrounded.webp",
@@ -31512,7 +31549,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "685"
+      "id": "686"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_11_merlin_hermes_playing_ma.webp",
@@ -31561,7 +31598,7 @@
         ],
         "title": "Merlin Hermes Playing Mandolin (Scene 6)"
       },
-      "id": "686"
+      "id": "687"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_12_mother_earth_lilith.webp",
@@ -31611,7 +31648,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "687"
+      "id": "688"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_13_mr_door_among_the_stars.webp",
@@ -31658,7 +31695,7 @@
         "title": "Mr. Door Among the Stars & Crimson Eyes",
         "artist": "unknown"
       },
-      "id": "688"
+      "id": "689"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_14_bethel_abraham_blue_butt.webp",
@@ -31705,7 +31742,7 @@
         "title": "Bethel Abraham — Blue Butterflies",
         "artist": "unknown"
       },
-      "id": "689"
+      "id": "690"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_15_bethel_abraham_beneath_t.webp",
@@ -31753,7 +31790,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "690"
+      "id": "691"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_16_bethel_abraham_astral_po.webp",
@@ -31800,7 +31837,7 @@
         "title": "Bethel Abraham & Astral Portal",
         "artist": "unknown"
       },
-      "id": "691"
+      "id": "692"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_17_bethel_abraham_walking_i.webp",
@@ -31848,7 +31885,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "692"
+      "id": "693"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_18_bethel_abraham_golden_ho.webp",
@@ -31895,7 +31932,7 @@
         "title": "Bethel Abraham Golden Horizon",
         "artist": "unknown"
       },
-      "id": "693"
+      "id": "694"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_20_klein_s_four_identities.webp",
@@ -31949,7 +31986,7 @@
         "title": "Klein's Four Identities at Utopia / Backlund / Tingen Station (Scene 7)",
         "artist": "unknown"
       },
-      "id": "694"
+      "id": "695"
     },
     {
       "path": "images/lotm/vol_7/Miscellaneous/v7_klein_top_hat_white_doves_summer.webp",
@@ -31996,7 +32033,7 @@
         "kind": "fan",
         "title": "Klein with Top Hat, Flowers, and White Doves"
       },
-      "id": "695"
+      "id": "696"
     },
     {
       "path": "images/lotm/backgrounds/sefirah_castle.webp",
@@ -32037,7 +32074,7 @@
         "title": "Above the Gray fog, Tarot Club (Sefirah Castle)",
         "artist": "unknown"
       },
-      "id": "696"
+      "id": "697"
     },
     {
       "path": "images/lotm/backgrounds/spirit_world.webp",
@@ -32078,7 +32115,7 @@
         "title": "Sefirah Castle above the Spirit World",
         "artist": "unknown"
       },
-      "id": "697"
+      "id": "698"
     },
     {
       "path": "images/lotm/book/0080.webp",
@@ -32122,7 +32159,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "698"
+      "id": "699"
     },
     {
       "path": "images/lotm/book/0081.webp",
@@ -32169,7 +32206,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "699"
+      "id": "700"
     },
     {
       "path": "images/lotm/book/0082.webp",
@@ -32216,7 +32253,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "700"
+      "id": "701"
     },
     {
       "path": "images/lotm/book/0083.webp",
@@ -32263,7 +32300,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "701"
+      "id": "702"
     },
     {
       "path": "images/lotm/book/0084.webp",
@@ -32311,7 +32348,7 @@
         "credit_basis": "official character poster series: same frame and name seal as the logo-marked 'Klein Moretti as a Nighthawk' poster",
         "title": "Klein Moretti ( - The Fool - )"
       },
-      "id": "702"
+      "id": "703"
     },
     {
       "path": "images/lotm/vol_8/1386_amon_monocle_shatters.webp",
@@ -32357,7 +32394,7 @@
         "kind": "fan",
         "title": "Amon's Crystal Monocle Shattering (B&W Alternate) (Scene 4)"
       },
-      "id": "703"
+      "id": "704"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/amon_returning_his_door_pathwa.webp",
@@ -32408,7 +32445,7 @@
         "title": "Amon returning \"His\" Door Pathway Beyonder Characteristics to the Abraham Family.",
         "artist": "unknown"
       },
-      "id": "704"
+      "id": "705"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/five_coins_tainted_by_the_aura.webp",
@@ -32463,7 +32500,7 @@
         "title": "Five coins tainted by the aura of Sefirah Castle float above Zhou Mingrui, as he travels the ruined city of Earth inside his dream, a battlefield between him and the Celestial Worthy of Heaven and Earth for Blessings.",
         "artist": "unknown"
       },
-      "id": "705"
+      "id": "706"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/the_evernight_goddess_defeats.webp",
@@ -32515,7 +32552,7 @@
         "title": "The Evernight Goddess defeats the Mother of the Sky at the Nation of the Evernight.",
         "artist": "unknown"
       },
-      "id": "706"
+      "id": "707"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_01_klein_reading_a_newspape.webp",
@@ -32562,7 +32599,7 @@
         "kind": "fan",
         "title": "Klein Reading a Newspaper on the Train (Modern Day) (Scene 5)"
       },
-      "id": "707"
+      "id": "708"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_02_amon_falling_through_the.webp",
@@ -32608,7 +32645,7 @@
         "kind": "fan",
         "title": "Amon Falling Through the Abyss"
       },
-      "id": "708"
+      "id": "709"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_03_adam_medici_golden_ruins.webp",
@@ -32655,7 +32692,7 @@
         "kind": "fan",
         "title": "Adam & Medici — Golden Ruins"
       },
-      "id": "709"
+      "id": "710"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_04_evernight_goddess_klein.webp",
@@ -32703,7 +32740,7 @@
         "kind": "fan",
         "title": "Evernight Goddess, Klein & Crowned Figure (Roselle/Antigonus)"
       },
-      "id": "710"
+      "id": "711"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_05_crimson_moon_over_sefira.webp",
@@ -32752,7 +32789,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "711"
+      "id": "712"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_06_amon_under_the_crimson_m.webp",
@@ -32797,7 +32834,7 @@
         "kind": "fan",
         "title": "Amon Under the Crimson Moon"
       },
-      "id": "712"
+      "id": "713"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_07_all_amon_dinner_parasiti.webp",
@@ -32844,7 +32881,7 @@
         "kind": "fan",
         "title": "All-Amon Dinner / Parasitized Tarot Club (Scene 6)"
       },
-      "id": "713"
+      "id": "714"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_08_the_fool_silhouette_agai.webp",
@@ -32892,7 +32929,7 @@
         "title": "The Fool Silhouette Against the Moon",
         "artist": "unknown"
       },
-      "id": "714"
+      "id": "715"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_09_the_fool_klein_smiling_w.webp",
@@ -32941,7 +32978,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "715"
+      "id": "716"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_10_klein_s_four_identities.webp",
@@ -32987,7 +33024,7 @@
         "title": "Klein's Four Identities (Eyes Strip) (Scene 7)",
         "artist": "unknown"
       },
-      "id": "716"
+      "id": "717"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_11_klein_s_identities_evolu.webp",
@@ -33046,7 +33083,7 @@
         ],
         "title": "Klein's Identities Evolution Silhouette"
       },
-      "id": "717"
+      "id": "718"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_12_evernight_goddess_playin.webp",
@@ -33092,7 +33129,7 @@
         "title": "Evernight Goddess Playing Chess (Scene 8)",
         "artist": "unknown"
       },
-      "id": "718"
+      "id": "719"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_13_evernight_goddess_in_cri.webp",
@@ -33139,7 +33176,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "719"
+      "id": "720"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_14_evernight_goddess_with_b.webp",
@@ -33186,7 +33223,7 @@
           "evernight_goddess"
         ]
       },
-      "id": "720"
+      "id": "721"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_16_evernight_goddess_rising.webp",
@@ -33232,7 +33269,7 @@
         "title": "Evernight Goddess Rising in Blood Pool",
         "artist": "unknown"
       },
-      "id": "721"
+      "id": "722"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_18_evernight_goddess_side_p.webp",
@@ -33278,7 +33315,7 @@
         "title": "Evernight Goddess Side Profile",
         "category": "characters"
       },
-      "id": "722"
+      "id": "723"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_19_evernight_goddess_before.webp",
@@ -33324,7 +33361,7 @@
         "title": "Evernight Goddess Before the Blood Moon",
         "artist": "unknown"
       },
-      "id": "723"
+      "id": "724"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_20_evernight_goddess_seated.webp",
@@ -33373,7 +33410,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "724"
+      "id": "725"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_21_evernight_goddess_fallen.webp",
@@ -33419,7 +33456,7 @@
         "title": "Evernight Goddess & Fallen Angels (Scene 9)",
         "artist": "unknown"
       },
-      "id": "725"
+      "id": "726"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_22_evernight_goddess_with_c.webp",
@@ -33466,7 +33503,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "726"
+      "id": "727"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_23_dreamscape_figure.webp",
@@ -33512,7 +33549,7 @@
         "title": "Lilac-haired youth with lantern",
         "category": "characters"
       },
-      "id": "727"
+      "id": "728"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_24_celestial_worthy_inverte.webp",
@@ -33558,7 +33595,7 @@
         "kind": "fan",
         "title": "Celestial Worthy / Inverted Cross Above Fog"
       },
-      "id": "728"
+      "id": "729"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_audrey_klein_cupcake_chibi.webp",
@@ -33606,7 +33643,7 @@
         "kind": "fan",
         "title": "Audrey Holding a Chibi Klein Cupcake (Scene 11)"
       },
-      "id": "729"
+      "id": "730"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/v8_klein_sleeping_tentacles_chessboard.webp",
@@ -33654,7 +33691,7 @@
         "credit_basis": "Weibo watermark on right edge, handle reads as '@在拂梦图中安眠' (check), 'Prohibited Using' and 'For Display Only' text",
         "title": "The Fool Asleep Amid Tentacles, Gold Pounds, and Chess Pieces (Scene 10)"
       },
-      "id": "730"
+      "id": "731"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_1387_amon_monocle_alt.webp",
@@ -33700,7 +33737,7 @@
         ],
         "title": "Amon's Shattering Monocle (Close-up) (Scene 3)"
       },
-      "id": "731"
+      "id": "732"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_1390_ensemble_banner.webp",
@@ -33746,7 +33783,7 @@
         "title": "Lord of the Mysteries — Ensemble Tribute",
         "artist": "unknown"
       },
-      "id": "732"
+      "id": "733"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_pathway_symbols_cod.webp",
@@ -33793,7 +33830,7 @@
         ],
         "title": "Assassin & Hunter Pathway Symbols (Official)"
       },
-      "id": "733"
+      "id": "734"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_pathway_symbols_ed.webp",
@@ -33838,7 +33875,7 @@
         "kind": "official",
         "title": "Sleepless, Corpse Collector & Warrior Pathway Symbols (Official)"
       },
-      "id": "734"
+      "id": "735"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_pathway_symbols_ga.webp",
@@ -33885,7 +33922,7 @@
         ],
         "title": "Secrets Suppliant, Bard, Sailor, Spectator & Reader Pathway Symbols (Official)"
       },
-      "id": "735"
+      "id": "736"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_pathway_symbols_lotm.webp",
@@ -33930,7 +33967,7 @@
         "kind": "official",
         "title": "Apprentice, Marauder & Seer (Fool) Pathway Symbols (Official)"
       },
-      "id": "736"
+      "id": "737"
     },
     {
       "path": "images/lotm/vol_8/Miscellaneous/vol8_the_fool_klein_seq0.webp",
@@ -33980,7 +34017,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "737"
+      "id": "738"
     },
     {
       "path": "images/lotm/book/0089.webp",
@@ -34024,7 +34061,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "738"
+      "id": "739"
     },
     {
       "path": "images/lotm/book/0090.webp",
@@ -34071,7 +34108,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "739"
+      "id": "740"
     },
     {
       "path": "images/lotm/book/0091.webp",
@@ -34118,7 +34155,7 @@
         "kind": "unsorted",
         "artist": "unknown"
       },
-      "id": "740"
+      "id": "741"
     },
     {
       "path": "images/lotm/book/0092.webp",
@@ -34164,7 +34201,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "part of the Lord of the Mysteries logo at the top right"
       },
-      "id": "741"
+      "id": "742"
     },
     {
       "path": "images/lotm/book/0093.webp",
@@ -34210,7 +34247,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "part of the Lord of the Mysteries logo at the top right"
       },
-      "id": "742"
+      "id": "743"
     },
     {
       "path": "images/lotm/book/0094.webp",
@@ -34257,7 +34294,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "part of the Lord of the Mysteries logo at the top right"
       },
-      "id": "743"
+      "id": "744"
     },
     {
       "path": "images/lotm/book/0095.webp",
@@ -34303,7 +34340,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "诡秘之主 title logo at bottom right, same book-art set as lotm/book/0092-0094"
       },
-      "id": "744"
+      "id": "745"
     },
     {
       "path": "images/lotm/book/0096.webp",
@@ -34351,7 +34388,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "official logo or © mark on the image"
       },
-      "id": "745"
+      "id": "746"
     },
     {
       "path": "images/lotm/book/0097.webp",
@@ -34398,7 +34435,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "official logo or © mark on the image"
       },
-      "id": "746"
+      "id": "747"
     },
     {
       "path": "images/lotm/book/0098.webp",
@@ -34445,7 +34482,7 @@
         "artist": "Lord of the Mysteries official (China Literature)",
         "credit_basis": "official logo or © mark on the image"
       },
-      "id": "747"
+      "id": "748"
     },
     {
       "path": "images/art/coi/book_03_artwork_sketch.webp",
@@ -34475,7 +34512,7 @@
         "volume": 2,
         "category": "artworks"
       },
-      "id": "748"
+      "id": "749"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/abyss.webp",
@@ -34503,7 +34540,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "749"
+      "id": "750"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/black_emperor.webp",
@@ -34531,7 +34568,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "750"
+      "id": "751"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/chained.webp",
@@ -34559,7 +34596,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "751"
+      "id": "752"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/darkness.webp",
@@ -34587,7 +34624,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "752"
+      "id": "753"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/death.webp",
@@ -34615,7 +34652,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "753"
+      "id": "754"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/demoness.webp",
@@ -34643,7 +34680,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "754"
+      "id": "755"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/door.webp",
@@ -34671,7 +34708,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "755"
+      "id": "756"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/error.webp",
@@ -34699,7 +34736,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "756"
+      "id": "757"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/fool.webp",
@@ -34727,7 +34764,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "757"
+      "id": "758"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/hanged_man.webp",
@@ -34755,7 +34792,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "758"
+      "id": "759"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/hermit.webp",
@@ -34783,7 +34820,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "759"
+      "id": "760"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/justiciar.webp",
@@ -34811,7 +34848,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "760"
+      "id": "761"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/moon.webp",
@@ -34839,7 +34876,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "761"
+      "id": "762"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/mother.webp",
@@ -34867,7 +34904,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "762"
+      "id": "763"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/paragon.webp",
@@ -34895,7 +34932,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "763"
+      "id": "764"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/red_priest.webp",
@@ -34923,7 +34960,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "764"
+      "id": "765"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/sun.webp",
@@ -34951,7 +34988,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "765"
+      "id": "766"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/twilight_giant.webp",
@@ -34979,7 +35016,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "766"
+      "id": "767"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/tyrant.webp",
@@ -35007,7 +35044,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "767"
+      "id": "768"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/visionary.webp",
@@ -35035,7 +35072,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "768"
+      "id": "769"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/wheel_of_fortune.webp",
@@ -35063,7 +35100,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "769"
+      "id": "770"
     },
     {
       "path": "images/art/coi/cards_of_blasphemy/white_tower.webp",
@@ -35091,7 +35128,7 @@
         "category": "artifacts",
         "book": "coi"
       },
-      "id": "770"
+      "id": "771"
     },
     {
       "path": "images/art/coi/medici_and_a_boy.webp",
@@ -35119,7 +35156,7 @@
         ],
         "category": "characters"
       },
-      "id": "771"
+      "id": "772"
     },
     {
       "path": "images/art/lotm/0164_they_were_cold_and_ruthle.webp",
@@ -35146,7 +35183,7 @@
         "chapter": 164,
         "book": "lotm"
       },
-      "id": "772"
+      "id": "773"
     },
     {
       "path": "images/art/lotm/0209_he_looked_down_to_see_a_s.webp",
@@ -35173,7 +35210,7 @@
         "chapter": 209,
         "book": "lotm"
       },
-      "id": "773"
+      "id": "774"
     },
     {
       "path": "images/art/lotm/0648_giant_kings_court.webp",
@@ -35198,7 +35235,7 @@
         "chapter": 648,
         "book": "lotm"
       },
-      "id": "774"
+      "id": "775"
     },
     {
       "path": "images/art/lotm/1117_the_five_figures_on_the_l.webp",
@@ -35222,7 +35259,7 @@
         "chapter": 1117,
         "book": "lotm"
       },
-      "id": "775"
+      "id": "776"
     },
     {
       "path": "images/art/lotm/Amanises.webp",
@@ -35246,7 +35283,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "776"
+      "id": "777"
     },
     {
       "path": "images/art/lotm/Amon.webp",
@@ -35270,7 +35307,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "777"
+      "id": "778"
     },
     {
       "path": "images/art/lotm/Aucuses Crop.webp",
@@ -35296,7 +35333,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "778"
+      "id": "779"
     },
     {
       "path": "images/art/lotm/Frank Lee.webp",
@@ -35320,7 +35357,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "779"
+      "id": "780"
     },
     {
       "path": "images/art/lotm/Gehrman Sparrow.webp",
@@ -35344,7 +35381,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "780"
+      "id": "781"
     },
     {
       "path": "images/art/lotm/Leodero Crop.webp",
@@ -35370,7 +35407,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "781"
+      "id": "782"
     },
     {
       "path": "images/art/lotm/Reinette Tinekerr.webp",
@@ -35394,7 +35431,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "782"
+      "id": "783"
     },
     {
       "path": "images/art/lotm/Roselle Gustav.webp",
@@ -35418,7 +35455,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "783"
+      "id": "784"
     },
     {
       "path": "images/art/lotm/Salted Fish.webp",
@@ -35445,7 +35482,7 @@
         ],
         "book": "lotm"
       },
-      "id": "784"
+      "id": "785"
     },
     {
       "path": "images/art/lotm/Sasrir Crop.webp",
@@ -35471,7 +35508,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "785"
+      "id": "786"
     },
     {
       "path": "images/art/lotm/Sharon.webp",
@@ -35495,7 +35532,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "786"
+      "id": "787"
     },
     {
       "path": "images/art/lotm/The Fool.webp",
@@ -35519,7 +35556,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "787"
+      "id": "788"
     },
     {
       "path": "images/art/lotm/city_of_silver_1280x589_old.webp",
@@ -35545,7 +35582,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "788"
+      "id": "789"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_1_b2bc158d-5c17-45f4-bb49-c30c08453fe1.webp",
@@ -35573,7 +35610,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "789"
+      "id": "790"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_1_c12940b8-bb97-453a-aff0-cb9adf12c257.webp",
@@ -35596,7 +35633,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "790"
+      "id": "791"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_3_74091a9a-1494-4343-a7dd-2edcfdad51a4.webp",
@@ -35624,7 +35661,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "791"
+      "id": "792"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_3_images (2).webp",
@@ -35647,7 +35684,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "792"
+      "id": "793"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_3_lotm (2).webp",
@@ -35674,7 +35711,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "793"
+      "id": "794"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_3_让兴趣，更有趣 (6).webp",
@@ -35702,7 +35739,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "794"
+      "id": "795"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_4_Dwayne Dantès (Lord Of the Mysteries).webp",
@@ -35731,7 +35768,7 @@
         "volume": 4,
         "book": "lotm"
       },
-      "id": "795"
+      "id": "796"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_4_Leonard (Lord of the Mysteries).webp",
@@ -35759,7 +35796,7 @@
         "volume": 4,
         "book": "lotm"
       },
-      "id": "796"
+      "id": "797"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_5_RDT_20250319_2021404897903577021537042.webp",
@@ -35786,7 +35823,7 @@
         "volume": 5,
         "book": "lotm"
       },
-      "id": "797"
+      "id": "798"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_5_Trissy LOTM.webp",
@@ -35815,7 +35852,7 @@
         "volume": 5,
         "book": "lotm"
       },
-      "id": "798"
+      "id": "799"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_8_89986754-d00c-4ed3-b78c-a3c2c3653ebd.webp",
@@ -35838,7 +35875,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "799"
+      "id": "800"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_8_Klein Moretti.webp",
@@ -35869,7 +35906,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "800"
+      "id": "801"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_Volume_8_RDT_20250307_2056036236035021571793482.webp",
@@ -35893,7 +35930,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "801"
+      "id": "802"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_0a117e08-0fe3-47ef-8bdb-122f55d8f1eb.webp",
@@ -35917,7 +35954,7 @@
         "title": "Character Ensemble Poster",
         "book": "lotm"
       },
-      "id": "802"
+      "id": "803"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_750455c9-eded-40e7-bd8f-b155930220ae.webp",
@@ -35943,7 +35980,7 @@
         ],
         "book": "lotm"
       },
-      "id": "803"
+      "id": "804"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_Lord Of The Mysteries_诡秘之主_➤ Artist_Cre_on pic (1).webp",
@@ -35967,7 +36004,7 @@
         "title": "Red-Haired Scholar and Young Mage in the Library",
         "book": "lotm"
       },
-      "id": "804"
+      "id": "805"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_Lord of the Mysteries Klein.webp",
@@ -35993,7 +36030,7 @@
         "credit_basis": "Lofter watermark 'PANDASIREN HTTP://PANDASIREN.LOFTER.COM/' across the middle of the image",
         "book": "lotm"
       },
-      "id": "805"
+      "id": "806"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_RDT_20250321_0127424617956375108433758.webp",
@@ -36014,7 +36051,7 @@
         "kind": "fan",
         "book": "lotm"
       },
-      "id": "806"
+      "id": "807"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_fa109ec8-dc92-424d-a37e-a5de641ae698.webp",
@@ -36040,7 +36077,7 @@
         "kind": "fan",
         "book": "lotm"
       },
-      "id": "807"
+      "id": "808"
     },
     {
       "path": "images/art/lotm/gdrive_reddit_general_(most_are_no_让兴趣，更有趣 (4).webp",
@@ -36066,7 +36103,7 @@
         "kind": "fan",
         "book": "lotm"
       },
-      "id": "808"
+      "id": "809"
     },
     {
       "path": "images/art/lotm/klein_moretti_nighthawk.webp",
@@ -36093,7 +36130,7 @@
         ],
         "book": "lotm"
       },
-      "id": "809"
+      "id": "810"
     },
     {
       "path": "images/art/lotm/major_arcana/00_fool.webp",
@@ -36123,7 +36160,7 @@
         ],
         "category": "artworks"
       },
-      "id": "810"
+      "id": "811"
     },
     {
       "path": "images/art/lotm/major_arcana/01_magician.webp",
@@ -36150,7 +36187,7 @@
         "title": "Major Arcana: The Magician",
         "category": "artworks"
       },
-      "id": "811"
+      "id": "812"
     },
     {
       "path": "images/art/lotm/major_arcana/02_high_priestess.webp",
@@ -36177,7 +36214,7 @@
         "title": "Major Arcana: The High Priestess",
         "category": "artworks"
       },
-      "id": "812"
+      "id": "813"
     },
     {
       "path": "images/art/lotm/major_arcana/03_empress.webp",
@@ -36204,7 +36241,7 @@
         "title": "Major Arcana: The Empress",
         "category": "artworks"
       },
-      "id": "813"
+      "id": "814"
     },
     {
       "path": "images/art/lotm/major_arcana/04_emperor.webp",
@@ -36231,7 +36268,7 @@
         "title": "Major Arcana: The Emperor",
         "category": "artworks"
       },
-      "id": "814"
+      "id": "815"
     },
     {
       "path": "images/art/lotm/major_arcana/05_hierophant.webp",
@@ -36258,7 +36295,7 @@
         "title": "Major Arcana: The Hierophant",
         "category": "artworks"
       },
-      "id": "815"
+      "id": "816"
     },
     {
       "path": "images/art/lotm/major_arcana/06_lovers.webp",
@@ -36285,7 +36322,7 @@
         "title": "Major Arcana: The Lovers",
         "category": "artworks"
       },
-      "id": "816"
+      "id": "817"
     },
     {
       "path": "images/art/lotm/major_arcana/07_chariot.webp",
@@ -36312,7 +36349,7 @@
         "title": "Major Arcana: The Chariot",
         "category": "artworks"
       },
-      "id": "817"
+      "id": "818"
     },
     {
       "path": "images/art/lotm/major_arcana/08_strength.webp",
@@ -36339,7 +36376,7 @@
         "title": "Major Arcana: Strength",
         "category": "artworks"
       },
-      "id": "818"
+      "id": "819"
     },
     {
       "path": "images/art/lotm/major_arcana/09_hermit.webp",
@@ -36366,7 +36403,7 @@
         "title": "Major Arcana: The Hermit",
         "category": "artworks"
       },
-      "id": "819"
+      "id": "820"
     },
     {
       "path": "images/art/lotm/major_arcana/10_wheel_of_fortune.webp",
@@ -36393,7 +36430,7 @@
         "title": "Major Arcana: Wheel of Fortune",
         "category": "artworks"
       },
-      "id": "820"
+      "id": "821"
     },
     {
       "path": "images/art/lotm/major_arcana/11_justice.webp",
@@ -36420,7 +36457,7 @@
         "title": "Major Arcana: Justice",
         "category": "artworks"
       },
-      "id": "821"
+      "id": "822"
     },
     {
       "path": "images/art/lotm/major_arcana/12_hanged_man.webp",
@@ -36447,7 +36484,7 @@
         "title": "Major Arcana: The Hanged Man",
         "category": "artworks"
       },
-      "id": "822"
+      "id": "823"
     },
     {
       "path": "images/art/lotm/major_arcana/13_death.webp",
@@ -36474,7 +36511,7 @@
         "title": "Major Arcana: Death",
         "category": "artworks"
       },
-      "id": "823"
+      "id": "824"
     },
     {
       "path": "images/art/lotm/major_arcana/14_temperance.webp",
@@ -36501,7 +36538,7 @@
         "title": "Major Arcana: Temperance",
         "category": "artworks"
       },
-      "id": "824"
+      "id": "825"
     },
     {
       "path": "images/art/lotm/major_arcana/15_devil.webp",
@@ -36528,7 +36565,7 @@
         "title": "Major Arcana: The Devil",
         "category": "artworks"
       },
-      "id": "825"
+      "id": "826"
     },
     {
       "path": "images/art/lotm/major_arcana/16_tower.webp",
@@ -36555,7 +36592,7 @@
         "title": "Major Arcana: The Tower",
         "category": "artworks"
       },
-      "id": "826"
+      "id": "827"
     },
     {
       "path": "images/art/lotm/major_arcana/17_star.webp",
@@ -36582,7 +36619,7 @@
         "title": "Major Arcana: The Star",
         "category": "artworks"
       },
-      "id": "827"
+      "id": "828"
     },
     {
       "path": "images/art/lotm/major_arcana/18_moon.webp",
@@ -36609,7 +36646,7 @@
         "title": "Major Arcana: The Moon",
         "category": "artworks"
       },
-      "id": "828"
+      "id": "829"
     },
     {
       "path": "images/art/lotm/major_arcana/19_sun.webp",
@@ -36636,7 +36673,7 @@
         "title": "Major Arcana: The Sun",
         "category": "artworks"
       },
-      "id": "829"
+      "id": "830"
     },
     {
       "path": "images/art/lotm/major_arcana/20_judgement.webp",
@@ -36663,7 +36700,7 @@
         "title": "Major Arcana: Judgement",
         "category": "artworks"
       },
-      "id": "830"
+      "id": "831"
     },
     {
       "path": "images/art/lotm/major_arcana/21_world.webp",
@@ -36690,7 +36727,7 @@
         "title": "Major Arcana: The World",
         "category": "artworks"
       },
-      "id": "831"
+      "id": "832"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-001.webp",
@@ -36717,7 +36754,7 @@
         "credit_basis": "Webnovel logo on the cover",
         "book": "lotm"
       },
-      "id": "832"
+      "id": "833"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-112.webp",
@@ -36744,7 +36781,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "833"
+      "id": "834"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-127.webp",
@@ -36768,7 +36805,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "834"
+      "id": "835"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-128.webp",
@@ -36792,7 +36829,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "835"
+      "id": "836"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-136.webp",
@@ -36814,7 +36851,7 @@
         "credit_basis": "artist's '-SAMPLE-' watermark",
         "book": "lotm"
       },
-      "id": "836"
+      "id": "837"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-151.webp",
@@ -36841,7 +36878,7 @@
         ],
         "book": "lotm"
       },
-      "id": "837"
+      "id": "838"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-153.webp",
@@ -36865,7 +36902,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "838"
+      "id": "839"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-155.webp",
@@ -36889,7 +36926,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "839"
+      "id": "840"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-173.webp",
@@ -36916,7 +36953,7 @@
         ],
         "book": "lotm"
       },
-      "id": "840"
+      "id": "841"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-182.webp",
@@ -36942,7 +36979,7 @@
         ],
         "book": "lotm"
       },
-      "id": "841"
+      "id": "842"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-195.webp",
@@ -36966,7 +37003,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "842"
+      "id": "843"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-197.webp",
@@ -36989,7 +37026,7 @@
         "title": "Masked Figure in Light",
         "book": "lotm"
       },
-      "id": "843"
+      "id": "844"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-204.webp",
@@ -37012,7 +37049,7 @@
         "credit_basis": "artist's 'COMMISSION … do not repost without permission' watermark",
         "book": "lotm"
       },
-      "id": "844"
+      "id": "845"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-205.webp",
@@ -37038,7 +37075,7 @@
         ],
         "book": "lotm"
       },
-      "id": "845"
+      "id": "846"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-213.webp",
@@ -37063,7 +37100,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "846"
+      "id": "847"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-221.webp",
@@ -37089,7 +37126,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "847"
+      "id": "848"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-223.webp",
@@ -37116,7 +37153,7 @@
         ],
         "book": "lotm"
       },
-      "id": "848"
+      "id": "849"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-235.webp",
@@ -37139,7 +37176,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "849"
+      "id": "850"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-238.webp",
@@ -37165,7 +37202,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "850"
+      "id": "851"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-239.webp",
@@ -37189,7 +37226,7 @@
         "credit_basis": "official logo or © mark on the image",
         "book": "lotm"
       },
-      "id": "851"
+      "id": "852"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-249.webp",
@@ -37213,7 +37250,7 @@
         "category": "characters",
         "book": "lotm"
       },
-      "id": "852"
+      "id": "853"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-253.webp",
@@ -37236,7 +37273,7 @@
         "credit_basis": "artist's 'SAMPLE 無断転用禁止' watermark",
         "book": "lotm"
       },
-      "id": "853"
+      "id": "854"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-254.webp",
@@ -37259,7 +37296,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "854"
+      "id": "855"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-257.webp",
@@ -37282,7 +37319,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "855"
+      "id": "856"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-261.webp",
@@ -37305,7 +37342,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "856"
+      "id": "857"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-263.webp",
@@ -37328,7 +37365,7 @@
         "artist": "SalaryDuck1221",
         "book": "lotm"
       },
-      "id": "857"
+      "id": "858"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-269.webp",
@@ -37350,7 +37387,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "858"
+      "id": "859"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-275.webp",
@@ -37376,7 +37413,7 @@
         ],
         "book": "lotm"
       },
-      "id": "859"
+      "id": "860"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-277.webp",
@@ -37398,7 +37435,7 @@
         "artist": "unknown",
         "book": "lotm"
       },
-      "id": "860"
+      "id": "861"
     },
     {
       "path": "images/art/lotm/mega_epub_IMG-286.webp",
@@ -37425,7 +37462,7 @@
         ],
         "book": "lotm"
       },
-      "id": "861"
+      "id": "862"
     },
     {
       "path": "images/art/lotm/v1_02_klein_moretti_falling_ab.webp",
@@ -37451,7 +37488,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "862"
+      "id": "863"
     },
     {
       "path": "images/art/lotm/v1_10_audrey_hall_hat_portrait.webp",
@@ -37478,7 +37515,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "863"
+      "id": "864"
     },
     {
       "path": "images/art/lotm/v1_11_audrey_hall_with_parasol.webp",
@@ -37505,7 +37542,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "864"
+      "id": "865"
     },
     {
       "path": "images/art/lotm/v1_17_dunn_smith_full_body.webp",
@@ -37532,7 +37569,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "865"
+      "id": "866"
     },
     {
       "path": "images/art/lotm/v1_19_dunn_smith_framed_card.webp",
@@ -37560,7 +37597,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "866"
+      "id": "867"
     },
     {
       "path": "images/art/lotm/v1_20_dunn_smith_with_pipe.webp",
@@ -37587,7 +37624,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "867"
+      "id": "868"
     },
     {
       "path": "images/art/lotm/v1_22_audrey_seated_gentleman.webp",
@@ -37615,7 +37652,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "868"
+      "id": "869"
     },
     {
       "path": "images/art/lotm/v2_08_sharron_standing_full_bo.webp",
@@ -37642,7 +37679,7 @@
         "volume": 2,
         "book": "lotm"
       },
-      "id": "869"
+      "id": "870"
     },
     {
       "path": "images/art/lotm/v3_09_reinette_tinekerr.webp",
@@ -37672,7 +37709,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "870"
+      "id": "871"
     },
     {
       "path": "images/art/lotm/v3_14_fors_wall_falling_hair.webp",
@@ -37699,7 +37736,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "871"
+      "id": "872"
     },
     {
       "path": "images/art/lotm/v3_21_cattleya_monochrome_sket.webp",
@@ -37730,7 +37767,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "872"
+      "id": "873"
     },
     {
       "path": "images/art/lotm/v3_23_cattleya.webp",
@@ -37757,7 +37794,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "873"
+      "id": "874"
     },
     {
       "path": "images/art/lotm/v3_25_gehrman_sparrow_on_the_o.webp",
@@ -37784,7 +37821,7 @@
         "volume": 3,
         "book": "lotm"
       },
-      "id": "874"
+      "id": "875"
     },
     {
       "path": "images/art/lotm/v4_02_azik_eggers_klein_morett.webp",
@@ -37811,7 +37848,7 @@
         "volume": 4,
         "book": "lotm"
       },
-      "id": "875"
+      "id": "876"
     },
     {
       "path": "images/art/lotm/v5_03_trissy_and_serpents.webp",
@@ -37838,7 +37875,7 @@
         "volume": 5,
         "book": "lotm"
       },
-      "id": "876"
+      "id": "877"
     },
     {
       "path": "images/art/lotm/v5_06_ouroboros_will_auceptin.webp",
@@ -37865,7 +37902,7 @@
         "volume": 5,
         "book": "lotm"
       },
-      "id": "877"
+      "id": "878"
     },
     {
       "path": "images/art/lotm/v7_05_bethel_abraham_mr_door.webp",
@@ -37893,7 +37930,7 @@
         "volume": 7,
         "book": "lotm"
       },
-      "id": "878"
+      "id": "879"
     },
     {
       "path": "images/art/lotm/v7_08_merlin_hermes_embracing.webp",
@@ -37919,7 +37956,7 @@
         "volume": 7,
         "book": "lotm"
       },
-      "id": "879"
+      "id": "880"
     },
     {
       "path": "images/art/lotm/v7_19_earth_mother_lilith.webp",
@@ -37950,7 +37987,7 @@
         "volume": 7,
         "book": "lotm"
       },
-      "id": "880"
+      "id": "881"
     },
     {
       "path": "images/art/lotm/v8_15_evernight_goddess.webp",
@@ -37979,7 +38016,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "881"
+      "id": "882"
     },
     {
       "path": "images/art/lotm/v8_17_evernight_goddess_klein.webp",
@@ -38006,7 +38043,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "882"
+      "id": "883"
     },
     {
       "path": "images/art/lotm/vol1_0213_clown_card.webp",
@@ -38036,7 +38073,7 @@
         "chapter": 213,
         "book": "lotm"
       },
-      "id": "883"
+      "id": "884"
     },
     {
       "path": "images/art/lotm/vol1_audrey_hall_card.webp",
@@ -38064,7 +38101,7 @@
         "volume": 1,
         "book": "lotm"
       },
-      "id": "884"
+      "id": "885"
     },
     {
       "path": "images/art/lotm/vol2_0482_gallery_02.webp",
@@ -38091,7 +38128,7 @@
         "chapter": 482,
         "book": "lotm"
       },
-      "id": "885"
+      "id": "886"
     },
     {
       "path": "images/art/lotm/vol4_0837_cathedral_alt.webp",
@@ -38116,7 +38153,7 @@
         "chapter": 837,
         "book": "lotm"
       },
-      "id": "886"
+      "id": "887"
     },
     {
       "path": "images/art/lotm/vol5_1117_rose_redemp_alt.webp",
@@ -38142,7 +38179,7 @@
         "chapter": 1117,
         "book": "lotm"
       },
-      "id": "887"
+      "id": "888"
     },
     {
       "path": "images/art/lotm/vol6_1266_gallery_05.webp",
@@ -38169,7 +38206,7 @@
         "chapter": 1266,
         "book": "lotm"
       },
-      "id": "888"
+      "id": "889"
     },
     {
       "path": "images/art/lotm/vol7_1353_blasphemer_key.webp",
@@ -38195,7 +38232,7 @@
         "chapter": 1353,
         "book": "lotm"
       },
-      "id": "889"
+      "id": "890"
     },
     {
       "path": "images/art/lotm/vol8_1363_audrey_tea_bw.webp",
@@ -38227,7 +38264,7 @@
         "chapter": 1363,
         "book": "lotm"
       },
-      "id": "890"
+      "id": "891"
     },
     {
       "path": "images/art/lotm/vol8_1394_ending_tribute.webp",
@@ -38256,7 +38293,7 @@
         "chapter": 1394,
         "book": "lotm"
       },
-      "id": "891"
+      "id": "892"
     },
     {
       "path": "images/art/lotm/vol8_mother_tree_of_desire.webp",
@@ -38283,7 +38320,7 @@
         "volume": 8,
         "book": "lotm"
       },
-      "id": "892"
+      "id": "893"
     },
     {
       "path": "images/lotm/book/0010.webp",
@@ -38319,7 +38356,7 @@
         "title": "0010",
         "artist": "unknown"
       },
-      "id": "893"
+      "id": "894"
     },
     {
       "path": "images/lotm/book/0011.webp",
@@ -38355,7 +38392,7 @@
         "title": "0011",
         "artist": "unknown"
       },
-      "id": "894"
+      "id": "895"
     },
     {
       "path": "images/lotm/book/0012.webp",
@@ -38391,7 +38428,7 @@
         "title": "0012",
         "artist": "unknown"
       },
-      "id": "895"
+      "id": "896"
     },
     {
       "path": "images/lotm/book/0013.webp",
@@ -38427,7 +38464,7 @@
         "title": "0013",
         "artist": "unknown"
       },
-      "id": "896"
+      "id": "897"
     },
     {
       "path": "images/lotm/book/0014.webp",
@@ -38462,7 +38499,7 @@
         "title": "0014",
         "artist": "unknown"
       },
-      "id": "897"
+      "id": "898"
     },
     {
       "path": "images/lotm/book/0016.webp",
@@ -38497,7 +38534,7 @@
         "title": "0016",
         "artist": "unknown"
       },
-      "id": "898"
+      "id": "899"
     },
     {
       "path": "images/lotm/book/0017.webp",
@@ -38528,7 +38565,7 @@
         "title": "0017",
         "artist": "unknown"
       },
-      "id": "899"
+      "id": "900"
     },
     {
       "path": "images/lotm/book/0018.webp",
@@ -38559,7 +38596,7 @@
         "title": "0018",
         "artist": "unknown"
       },
-      "id": "900"
+      "id": "901"
     },
     {
       "path": "images/lotm/book/0023.webp",
@@ -38595,7 +38632,7 @@
         "title": "0023",
         "artist": "unknown"
       },
-      "id": "901"
+      "id": "902"
     },
     {
       "path": "images/lotm/book/0024.webp",
@@ -38631,7 +38668,7 @@
         "title": "0024",
         "artist": "unknown"
       },
-      "id": "902"
+      "id": "903"
     },
     {
       "path": "images/lotm/book/0025.webp",
@@ -38668,7 +38705,7 @@
         "title": "0025",
         "artist": "unknown"
       },
-      "id": "903"
+      "id": "904"
     },
     {
       "path": "images/lotm/book/0026.webp",
@@ -38703,7 +38740,7 @@
         "title": "0026",
         "artist": "unknown"
       },
-      "id": "904"
+      "id": "905"
     },
     {
       "path": "images/lotm/book/0027.webp",
@@ -38738,7 +38775,7 @@
         "title": "0027",
         "artist": "unknown"
       },
-      "id": "905"
+      "id": "906"
     },
     {
       "path": "images/lotm/book/0028.webp",
@@ -38773,7 +38810,7 @@
         "title": "0028",
         "artist": "unknown"
       },
-      "id": "906"
+      "id": "907"
     },
     {
       "path": "images/lotm/book/0029.webp",
@@ -38804,7 +38841,7 @@
         "title": "0029",
         "artist": "unknown"
       },
-      "id": "907"
+      "id": "908"
     },
     {
       "path": "images/lotm/book/0034.webp",
@@ -38842,7 +38879,7 @@
         "title": "0034",
         "artist": "unknown"
       },
-      "id": "908"
+      "id": "909"
     },
     {
       "path": "images/lotm/book/0035.webp",
@@ -38878,7 +38915,7 @@
         "title": "0035",
         "artist": "unknown"
       },
-      "id": "909"
+      "id": "910"
     },
     {
       "path": "images/lotm/book/0036.webp",
@@ -38913,7 +38950,7 @@
         "title": "0036",
         "artist": "unknown"
       },
-      "id": "910"
+      "id": "911"
     },
     {
       "path": "images/lotm/book/0037.webp",
@@ -38948,7 +38985,7 @@
         "title": "0037",
         "artist": "unknown"
       },
-      "id": "911"
+      "id": "912"
     },
     {
       "path": "images/lotm/book/0038.webp",
@@ -38983,7 +39020,7 @@
         "title": "0038",
         "artist": "unknown"
       },
-      "id": "912"
+      "id": "913"
     },
     {
       "path": "images/lotm/book/0039.webp",
@@ -39018,7 +39055,7 @@
         "title": "0039",
         "artist": "unknown"
       },
-      "id": "913"
+      "id": "914"
     },
     {
       "path": "images/lotm/book/0040.webp",
@@ -39053,7 +39090,7 @@
         "title": "0040",
         "artist": "unknown"
       },
-      "id": "914"
+      "id": "915"
     },
     {
       "path": "images/lotm/book/0041.webp",
@@ -39089,7 +39126,7 @@
         "title": "0041",
         "artist": "unknown"
       },
-      "id": "915"
+      "id": "916"
     },
     {
       "path": "images/lotm/book/0047.webp",
@@ -39126,7 +39163,7 @@
         "title": "0047",
         "artist": "unknown"
       },
-      "id": "916"
+      "id": "917"
     },
     {
       "path": "images/lotm/book/0048.webp",
@@ -39161,7 +39198,7 @@
         "title": "0048",
         "artist": "unknown"
       },
-      "id": "917"
+      "id": "918"
     },
     {
       "path": "images/lotm/book/0049.webp",
@@ -39196,7 +39233,7 @@
         "title": "0049",
         "artist": "unknown"
       },
-      "id": "918"
+      "id": "919"
     },
     {
       "path": "images/lotm/book/0050.webp",
@@ -39231,7 +39268,7 @@
         "title": "0050",
         "artist": "unknown"
       },
-      "id": "919"
+      "id": "920"
     },
     {
       "path": "images/lotm/book/0051.webp",
@@ -39266,7 +39303,7 @@
         "title": "0051",
         "artist": "unknown"
       },
-      "id": "920"
+      "id": "921"
     },
     {
       "path": "images/lotm/book/0052.webp",
@@ -39297,7 +39334,7 @@
         "title": "0052",
         "artist": "unknown"
       },
-      "id": "921"
+      "id": "922"
     },
     {
       "path": "images/lotm/book/0057.webp",
@@ -39333,7 +39370,7 @@
         "title": "0057",
         "artist": "unknown"
       },
-      "id": "922"
+      "id": "923"
     },
     {
       "path": "images/lotm/book/0058.webp",
@@ -39369,7 +39406,7 @@
         "title": "0058",
         "artist": "unknown"
       },
-      "id": "923"
+      "id": "924"
     },
     {
       "path": "images/lotm/book/0059.webp",
@@ -39404,7 +39441,7 @@
         "title": "0059",
         "artist": "unknown"
       },
-      "id": "924"
+      "id": "925"
     },
     {
       "path": "images/lotm/book/0060.webp",
@@ -39439,7 +39476,7 @@
         "title": "0060",
         "artist": "unknown"
       },
-      "id": "925"
+      "id": "926"
     },
     {
       "path": "images/lotm/book/0061.webp",
@@ -39474,7 +39511,7 @@
         "title": "0061",
         "artist": "unknown"
       },
-      "id": "926"
+      "id": "927"
     },
     {
       "path": "images/lotm/book/0062.webp",
@@ -39510,7 +39547,7 @@
         "title": "0062",
         "artist": "unknown"
       },
-      "id": "927"
+      "id": "928"
     },
     {
       "path": "images/lotm/book/0063.webp",
@@ -39541,7 +39578,7 @@
         "title": "0063",
         "artist": "unknown"
       },
-      "id": "928"
+      "id": "929"
     },
     {
       "path": "images/lotm/book/0067.webp",
@@ -39577,7 +39614,7 @@
         "title": "0067",
         "artist": "unknown"
       },
-      "id": "929"
+      "id": "930"
     },
     {
       "path": "images/lotm/book/0068.webp",
@@ -39612,7 +39649,7 @@
         "title": "0068",
         "artist": "unknown"
       },
-      "id": "930"
+      "id": "931"
     },
     {
       "path": "images/lotm/book/0069.webp",
@@ -39647,7 +39684,7 @@
         "title": "0069",
         "artist": "unknown"
       },
-      "id": "931"
+      "id": "932"
     },
     {
       "path": "images/lotm/book/0070.webp",
@@ -39682,7 +39719,7 @@
         "title": "0070",
         "artist": "unknown"
       },
-      "id": "932"
+      "id": "933"
     },
     {
       "path": "images/lotm/book/0071.webp",
@@ -39713,7 +39750,7 @@
         "title": "0071",
         "artist": "unknown"
       },
-      "id": "933"
+      "id": "934"
     },
     {
       "path": "images/lotm/book/0076.webp",
@@ -39750,7 +39787,7 @@
         "title": "0076",
         "artist": "unknown"
       },
-      "id": "934"
+      "id": "935"
     },
     {
       "path": "images/lotm/book/0077.webp",
@@ -39781,7 +39818,7 @@
         "title": "0077",
         "artist": "unknown"
       },
-      "id": "935"
+      "id": "936"
     },
     {
       "path": "images/lotm/book/0085.webp",
@@ -39812,7 +39849,7 @@
         "title": "0085",
         "artist": "unknown"
       },
-      "id": "936"
+      "id": "937"
     },
     {
       "path": "images/lotm/book/0086.webp",
@@ -39843,7 +39880,7 @@
         "title": "0086",
         "artist": "unknown"
       },
-      "id": "937"
+      "id": "938"
     }
   ]
 }

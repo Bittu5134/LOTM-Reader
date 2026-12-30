@@ -14781,6 +14781,22 @@
             },
             {
               "id": "coi-vol6-004",
+              "src": "/assets/images/coi/vol_6/Pathways/progress_3.webp",
+              "caption": "Pathways Progress, Volume 6 (3)",
+              "category": "pathways",
+              "chapterSlug": 1034,
+              "chapterTitle": "Tarot Club",
+              "width": 1414,
+              "height": 2000,
+              "spoiler": true,
+              "kind": "fan",
+              "artist": "LOTM-Reader community",
+              "source": "",
+              "tags": [],
+              "characters": []
+            },
+            {
+              "id": "coi-vol6-005",
               "src": "/assets/images/coi/vol_6/Miscellaneous/book_13_artwork.webp",
               "caption": "Book 13 cover artwork",
               "category": "artworks",
