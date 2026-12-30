@@ -19447,6 +19447,358 @@
       "id": "401"
     },
     {
+      "path": "images/art/coi/cards_of_blasphemy/fool.webp",
+      "filename": "fool.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Fool",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/door.webp",
+      "filename": "door.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Door",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/paragon.webp",
+      "filename": "paragon.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Paragon",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/demoness.webp",
+      "filename": "demoness.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Demoness",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/black_emperor.webp",
+      "filename": "black_emperor.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Black Emperor",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/tyrant.webp",
+      "filename": "tyrant.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Tyrant",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/error.webp",
+      "filename": "error.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Error",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/red_priest.webp",
+      "filename": "red_priest.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Red Priest",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/twilight_giant.webp",
+      "filename": "twilight_giant.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Twilight Giant",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/hermit.webp",
+      "filename": "hermit.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Hermit",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/wheel_of_fortune.webp",
+      "filename": "wheel_of_fortune.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Wheel of Fortune",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/visionary.webp",
+      "filename": "visionary.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Visionary",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/hanged_man.webp",
+      "filename": "hanged_man.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Hanged Man",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/death.webp",
+      "filename": "death.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Death",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/chained.webp",
+      "filename": "chained.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Chained",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/abyss.webp",
+      "filename": "abyss.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Abyss",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/white_tower.webp",
+      "filename": "white_tower.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: White Tower",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/darkness.webp",
+      "filename": "darkness.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Darkness",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/moon.webp",
+      "filename": "moon.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Moon",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/sun.webp",
+      "filename": "sun.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Sun",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/justiciar.webp",
+      "filename": "justiciar.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Justiciar",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
+      "path": "images/art/coi/cards_of_blasphemy/mother.webp",
+      "filename": "mother.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "Vermilion Concept",
+        "credit_basis": "creator of the Kickstarter project the images come from",
+        "source": "https://www.kickstarter.com/projects/vermilionconcept/cards-of-blasphemy-cthulhu-inspired-tarot-major-arcana",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Card of Blasphemy: Mother",
+        "category": "artifacts",
+        "book": "coi"
+      }
+    },
+    {
       "path": "images/lotm/vol_4/Miscellaneous/v4_05_dragon_travelers.webp",
       "filename": "v4_05_dragon_travelers.webp",
       "book": "lotm",
