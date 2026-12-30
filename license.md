@@ -70,6 +70,12 @@ Major Arcana deck by **Vermilion Concept**, based on the Cards of Blasphemy of t
 * **Reddit (Official Major Arcana):** [high-resolution set](https://www.reddit.com/r/LordofTheMysteries/comments/1yj70mf/lotm_art_all_22_major_arcana_tarot_cards_in_high/). Tarot cards printed in the Yen Press edition, illustrator to be determined. Shown on the `/gallery` page only.
 * **Additional Social Links:** [Xiaohongshu (Ch 211, ID: 778204128)](http://xhslink.com/o/8xxuuA86KNY), [Weibo Reference](https://weibo.com/5976068882/5087400189755480)
 
+### Circle of Inevitability Pathways Guide
+Pages made for this project, in the style of the Book 1 guide.
+* **Tarot cards:** official Major Arcana, as printed in the Yen Press edition of _Lord of the Mysteries_ (illustrator to be determined; [high-resolution set on Reddit](https://www.reddit.com/r/LordofTheMysteries/comments/1yj70mf/lotm_art_all_22_major_arcana_tarot_cards_in_high/))
+* **Emblems:** `Yuewen Group` and the Book 1 guide
+* **Sequence names in violet:** absent from the novels, given by the author on WeChat ([posts archived and translated on the fan wiki](https://lordofthemysteries.fandom.com/wiki/Cuttlefish_That_Loves_Diving/Archive))
+
 ---
 
 ## ⚖️ Legal Disclaimer
