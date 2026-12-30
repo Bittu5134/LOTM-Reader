@@ -587,5 +587,152 @@
       ]
     }
   },
-  "coi": {}
+  "coi": {
+    "lumian_lee": {
+      "name": "Lumian Lee",
+      "aliases": [
+        "lumian",
+        "louis berry"
+      ]
+    },
+    "aurore_lee": {
+      "name": "Aurore Lee",
+      "aliases": [
+        "aurore"
+      ]
+    },
+    "jenna": {
+      "name": "Jenna",
+      "aliases": [
+        "jenna",
+        "celia bello"
+      ]
+    },
+    "franca_roland": {
+      "name": "Franca Roland",
+      "aliases": [
+        "franca"
+      ]
+    },
+    "charlie": {
+      "name": "Charlie",
+      "aliases": [
+        "charlie"
+      ]
+    },
+    "anthony_reid": {
+      "name": "Anthony Reid",
+      "aliases": [
+        "anthony"
+      ]
+    },
+    "hela": {
+      "name": "Hela",
+      "aliases": [
+        "hela"
+      ]
+    },
+    "pualis": {
+      "name": "Pualis de Roquefort",
+      "aliases": [
+        "pualis"
+      ]
+    },
+    "ludwig": {
+      "name": "Ludwig",
+      "aliases": [
+        "ludwig"
+      ]
+    },
+    "termiboros": {
+      "name": "Termiboros",
+      "aliases": [
+        "termiboros"
+      ]
+    },
+    "chasel": {
+      "name": "Chasel",
+      "aliases": [
+        "chasel"
+      ]
+    },
+    "naboredisley": {
+      "name": "Naboredisley",
+      "aliases": [
+        "naboredisley"
+      ]
+    },
+    "primordial_demoness": {
+      "name": "Primordial Demoness",
+      "aliases": [
+        "primordial demoness"
+      ]
+    },
+    "sauron_einhorn_medici": {
+      "name": "Medici",
+      "aliases": [
+        "medici"
+      ]
+    },
+    "true_creator": {
+      "name": "True Creator",
+      "aliases": [
+        "true creator"
+      ]
+    },
+    "amon": {
+      "name": "Amon",
+      "aliases": [
+        "amon"
+      ]
+    },
+    "alger_wilson": {
+      "name": "Alger Wilson",
+      "aliases": [
+        "alger"
+      ]
+    },
+    "fors_wall": {
+      "name": "Fors Wall",
+      "aliases": [
+        "fors"
+      ]
+    },
+    "cattleya": {
+      "name": "Cattleya",
+      "aliases": [
+        "cattleya"
+      ]
+    },
+    "xio_derecha": {
+      "name": "Xio Derecha",
+      "aliases": [
+        "xio"
+      ]
+    },
+    "roselle_gustav": {
+      "name": "Roselle Gustav",
+      "aliases": [
+        "roselle"
+      ]
+    },
+    "bernadette_gustav": {
+      "name": "Bernadette Gustav",
+      "aliases": [
+        "bernadette"
+      ]
+    },
+    "will_auceptin": {
+      "name": "Will Auceptin",
+      "aliases": [
+        "will auceptin"
+      ]
+    },
+    "reinette_tinekerr": {
+      "name": "Reinette Tinekerr",
+      "aliases": [
+        "reinette"
+      ]
+    }
+  }
 }
