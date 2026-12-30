@@ -12256,6 +12256,824 @@
       "id": "251"
     },
     {
+      "path": "images/coi/vol_1/Miscellaneous/book_02_cover.webp",
+      "filename": "book_02_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 2"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/book_04_cover.webp",
+      "filename": "book_04_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 4"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/book_06_cover.webp",
+      "filename": "book_06_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 6"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/book_07_cover.webp",
+      "filename": "book_07_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 7"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/book_09_cover.webp",
+      "filename": "book_09_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 9"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/book_10_cover.webp",
+      "filename": "book_10_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 10"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/book_12_cover.webp",
+      "filename": "book_12_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "New Star Press",
+        "credit_basis": "publisher printed on the cover; illustrator to be determined",
+        "tags": [
+          "cover"
+        ],
+        "title": "Chinese Edition Cover, Book 12"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/lumian_seven_of_wands.webp",
+      "filename": "lumian_seven_of_wands.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Lumian Lee (Seven of Wands)"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/aurore_birthday_2023.webp",
+      "filename": "aurore_birthday_2023.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "tags": [
+          "promo",
+          "chibi"
+        ],
+        "title": "Aurore Lee, 2023 birthday art"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/lumian_birthday_2023.webp",
+      "filename": "lumian_birthday_2023.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "tags": [
+          "promo",
+          "chibi"
+        ],
+        "title": "Lumian Lee, 2023 birthday art"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/book_01_artwork.webp",
+      "filename": "book_01_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Book 1 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/book_01_artwork_detail.webp",
+      "filename": "book_01_artwork_detail.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Aurore and Lumian (detail of the Book 1 artwork)"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/book_02_artwork.webp",
+      "filename": "book_02_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Book 2 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/Miscellaneous/circle_of_inevitability_emblem.webp",
+      "filename": "circle_of_inevitability_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Circle of Inevitability (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/franca_roland.webp",
+      "filename": "franca_roland.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
+        "title": "Franca Roland"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/jenna_seven_of_cups.webp",
+      "filename": "jenna_seven_of_cups.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Jenna (Seven of Cups)"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/judgment_and_franca.webp",
+      "filename": "judgment_and_franca.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Judgment and Franca",
+        "characters": [
+          "xio_derecha"
+        ]
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/charlie_nostalgia.webp",
+      "filename": "charlie_nostalgia.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Charlie, \"Nostalgia\""
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/book_03_artwork.webp",
+      "filename": "book_03_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "alternate"
+        ],
+        "title": "Book 3 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/book_04_artwork.webp",
+      "filename": "book_04_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "alternate"
+        ],
+        "title": "Book 4 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/Miscellaneous/mother_tree_of_desire_emblem.webp",
+      "filename": "mother_tree_of_desire_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Mother Tree of Desire (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/termiboros.webp",
+      "filename": "termiboros.webp",
+      "art": {
+        "kind": "unsorted",
+        "artist": "unknown",
+        "title": "Termiboros"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/anthony_four_of_swords.webp",
+      "filename": "anthony_four_of_swords.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "tarot"
+        ],
+        "title": "Anthony Reid (Four of Swords)"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/hela.webp",
+      "filename": "hela.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Hela"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/book_05_artwork.webp",
+      "filename": "book_05_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Book 5 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/book_06_artwork.webp",
+      "filename": "book_06_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Book 6 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/book_07_artwork.webp",
+      "filename": "book_07_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "alternate"
+        ],
+        "title": "Book 7 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/wanted_lumian_lee.webp",
+      "filename": "wanted_lumian_lee.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Wanted: Lumian Lee"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/wanted_celia_bello.webp",
+      "filename": "wanted_celia_bello.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Wanted: Celia Bello"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/wanted_pualis.webp",
+      "filename": "wanted_pualis.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Wanted: Pualis de Roquefort"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/telegraph_group_night_chat.webp",
+      "filename": "telegraph_group_night_chat.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Telegraph group night chat"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/hela_chibi.webp",
+      "filename": "hela_chibi.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Hela (chibi)"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/will_auceptin_ice_cream.webp",
+      "filename": "will_auceptin_ice_cream.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Will Auceptin's ice cream"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/major_arcana_at_play.webp",
+      "filename": "major_arcana_at_play.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "The Major Arcana at play"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/puppy_party.webp",
+      "filename": "puppy_party.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Puppy party"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/goddess_of_fate_emblem.webp",
+      "filename": "goddess_of_fate_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Goddess of Fate (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/Miscellaneous/mother_goddess_of_depravity_emblem.webp",
+      "filename": "mother_goddess_of_depravity_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Mother Goddess of Depravity (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/louis_berry.webp",
+      "filename": "louis_berry.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "same print format as \"The two Demonesses\" by the same publisher; illustrator to be determined",
+        "title": "Louis Berry"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/two_demonesses.webp",
+      "filename": "two_demonesses.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "The two Demonesses",
+        "characters": [
+          "franca_roland",
+          "jenna"
+        ]
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/ludwig.webp",
+      "filename": "ludwig.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Ludwig"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/the_hermit.webp",
+      "filename": "the_hermit.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "tarot"
+        ],
+        "title": "The Hermit",
+        "characters": [
+          "cattleya"
+        ]
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/magician_hermit_judgment.webp",
+      "filename": "magician_hermit_judgment.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "The Magician, The Hermit and Judgment",
+        "characters": [
+          "fors_wall",
+          "cattleya",
+          "xio_derecha"
+        ]
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/book_10_artwork.webp",
+      "filename": "book_10_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "alternate"
+        ],
+        "title": "Book 10 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/chasel_rabbit.webp",
+      "filename": "chasel_rabbit.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Chasel, the Rabbit of Knowledge"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/three_at_sea.webp",
+      "filename": "three_at_sea.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Three's company at sea"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/pica_bestiary_of_ludwig.webp",
+      "filename": "pica_bestiary_of_ludwig.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "The Pica Bestiary of Ludwig"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/ludwig_gastronomic_journal.webp",
+      "filename": "ludwig_gastronomic_journal.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Ludwig's gastronomic journal"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/ludwig_veteran_gourmand.webp",
+      "filename": "ludwig_veteran_gourmand.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Ludwig, the veteran gourmand"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/Miscellaneous/reinette_tinekerr_heart.webp",
+      "filename": "reinette_tinekerr_heart.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Reinette Tinekerr's heart"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/primordial_demoness.webp",
+      "filename": "primordial_demoness.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Primordial Demoness"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/book_11_artwork.webp",
+      "filename": "book_11_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Book 11 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/another_day_of_happy_play.webp",
+      "filename": "another_day_of_happy_play.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "Another day of happy play!"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/puppy_bus.webp",
+      "filename": "puppy_bus.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "The puppy bus"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/ding_your_good_friend_lumian.webp",
+      "filename": "ding_your_good_friend_lumian.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "\"Ding, your good friend Lumian has been promoted to Demoness of Despair\""
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/her_beauty_is_so_striking.webp",
+      "filename": "her_beauty_is_so_striking.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "\"Her beauty is so striking it's almost aggressive\""
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/just_being_alive.webp",
+      "filename": "just_being_alive.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "\"Just being alive is good enough\""
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/my_godfather_became_my_godmother.webp",
+      "filename": "my_godfather_became_my_godmother.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "tags": [
+          "chibi"
+        ],
+        "title": "\"My godfather became my godmother?\""
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/uncertain_mist_emblem.webp",
+      "filename": "uncertain_mist_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Uncertain Mist (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/supernova_dominator_emblem.webp",
+      "filename": "supernova_dominator_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Supernova Dominator (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/primordial_hunger_emblem.webp",
+      "filename": "primordial_hunger_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Primordial Hunger (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/Miscellaneous/inextinguishable_ravings_emblem.webp",
+      "filename": "inextinguishable_ravings_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Inextinguishable Ravings (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_6/Miscellaneous/book_13_artwork.webp",
+      "filename": "book_13_artwork.webp",
+      "art": {
+        "kind": "official",
+        "artist": "New Star Press",
+        "credit_basis": "publisher printed on the cover, posted by Yuewen Group; illustrator to be determined",
+        "source": "https://x.com/OfficialYuewen/status/2136839747901505553",
+        "title": "Book 13 cover artwork"
+      }
+    },
+    {
+      "path": "images/coi/vol_7/Miscellaneous/high_dimensional_overseer_emblem.webp",
+      "filename": "high_dimensional_overseer_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "High-Dimensional Overseer (Emblem)"
+      }
+    },
+    {
+      "path": "images/coi/vol_7/Miscellaneous/monarch_of_decay_emblem.webp",
+      "filename": "monarch_of_decay_emblem.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Yuewen Group",
+        "credit_basis": "Yuewen Group logo on the image; illustrator to be determined",
+        "title": "Monarch of Decay (Emblem)"
+      }
+    },
+    {
+      "path": "images/art/coi/book_03_artwork_sketch.webp",
+      "filename": "book_03_artwork_sketch.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "sketch"
+        ],
+        "title": "Book 3 cover artwork, early sketch",
+        "book": "coi",
+        "volume": 2
+      }
+    },
+    {
+      "path": "images/art/coi/medici_and_a_boy.webp",
+      "filename": "medici_and_a_boy.webp",
+      "art": {
+        "kind": "fan",
+        "artist": "xinxue801 (LOFTER)",
+        "credit_basis": "LOFTER signature, bottom left",
+        "source": "https://xinxue801.lofter.com/",
+        "title": "Medici and a boy",
+        "book": "coi"
+      }
+    },
+    {
       "path": "images/lotm/book/0053.webp",
       "filename": "0053.webp",
       "book": "lotm",
