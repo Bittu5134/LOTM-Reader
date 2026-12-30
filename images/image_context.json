@@ -4946,6 +4946,259 @@
       "id": "101"
     },
     {
+      "path": "images/coi/book/vol_1_cover.webp",
+      "filename": "vol_1_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 1: Nightmare"
+      }
+    },
+    {
+      "path": "images/coi/book/vol_2_cover.webp",
+      "filename": "vol_2_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 2: Lightseeker"
+      }
+    },
+    {
+      "path": "images/coi/book/vol_3_cover.webp",
+      "filename": "vol_3_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "published on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 3: Conspirer"
+      }
+    },
+    {
+      "path": "images/coi/book/vol_4_cover.webp",
+      "filename": "vol_4_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 4: Sinner"
+      }
+    },
+    {
+      "path": "images/coi/book/vol_5_cover.webp",
+      "filename": "vol_5_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 5: Demoness"
+      }
+    },
+    {
+      "path": "images/coi/book/vol_6_cover.webp",
+      "filename": "vol_6_cover.webp",
+      "art": {
+        "kind": "official",
+        "artist": "New Star Press",
+        "credit_basis": "publisher printed on the cover, posted by Yuewen Group; illustrator to be determined",
+        "source": "https://x.com/OfficialYuewen/status/2136839747901505553",
+        "tags": [
+          "cover"
+        ],
+        "title": "Volume 6: Dreamweaver"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/0017_aurore_riding_a_pony.webp",
+      "filename": "0017_aurore_riding_a_pony.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
+        "title": "Aurore riding through the mountains"
+      }
+    },
+    {
+      "path": "images/coi/vol_1/0038_three_sheep.webp",
+      "filename": "0038_three_sheep.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
+        "title": "The three sheep"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/0115_catacombs_of_trier.webp",
+      "filename": "0115_catacombs_of_trier.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "Weibo watermark of Tianwen Kadokawa (@天角小说局); illustrator to be determined",
+        "title": "The catacombs of Trier"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/0124_doll_messenger.webp",
+      "filename": "0124_doll_messenger.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "The doll messenger"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/0165_salle_de_bal_brise_dance.webp",
+      "filename": "0165_salle_de_bal_brise_dance.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Lumian and Jenna at the Salle de Bal Brise"
+      }
+    },
+    {
+      "path": "images/coi/vol_2/0254_tree_of_shadow.webp",
+      "filename": "0254_tree_of_shadow.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "The Tree of Shadow",
+        "characters": [
+          "lumian_lee"
+        ]
+      }
+    },
+    {
+      "path": "images/coi/vol_3/0409_fire_execution.webp",
+      "filename": "0409_fire_execution.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Fire execution"
+      }
+    },
+    {
+      "path": "images/coi/vol_3/0491_red_angel_medici.webp",
+      "filename": "0491_red_angel_medici.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Red Angel Medici"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/0576_palace_beneath_the_sea.webp",
+      "filename": "0576_palace_beneath_the_sea.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "The palace beneath the sea"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/0624_naboredisley.webp",
+      "filename": "0624_naboredisley.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "Naboredisley"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/0629_new_city_of_silver.webp",
+      "filename": "0629_new_city_of_silver.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "The New City of Silver"
+      }
+    },
+    {
+      "path": "images/coi/vol_4/0735_true_creator_idol.webp",
+      "filename": "0735_true_creator_idol.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Krusier (Kiuyan Ran)",
+        "credit_basis": "same artwork as a signed post on the artist's ArtStation",
+        "source": "https://www.artstation.com/krusier",
+        "title": "The True Creator's idol"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/0743_alger_the_stormbringer.webp",
+      "filename": "0743_alger_the_stormbringer.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Alger, the Stormbringer"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/0869_roselle_and_bernadette.webp",
+      "filename": "0869_roselle_and_bernadette.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Roselle and Bernadette"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/0876_amon.webp",
+      "filename": "0876_amon.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Amon"
+      }
+    },
+    {
+      "path": "images/coi/vol_5/0880_lumian_demoness_of_despair.webp",
+      "filename": "0880_lumian_demoness_of_despair.webp",
+      "art": {
+        "kind": "official",
+        "artist": "Tianwen Kadokawa",
+        "credit_basis": "publisher named in the source file name; illustrator to be determined",
+        "title": "Lumian, Demoness of Despair"
+      }
+    },
+    {
       "path": "images/lotm/backgrounds/giant_king_s_court.webp",
       "filename": "giant_king_s_court.webp",
       "book": "lotm",
